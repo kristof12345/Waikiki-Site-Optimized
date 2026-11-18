@@ -10,9 +10,10 @@ Visual Concept & Animation:
 - Cutaway of Tokamak / Stellarator Chamber: Glowing deuterium-tritium plasma vortex
   pulsating in the magnetic confinement chamber (@keyframes pulse + rotating particle rings).
 - Magnetic Coils and Cryostat: High-temperature superconducting magnet fields rendered
-  with glowing flux lines.
+  with glowing flux lines, detailed breeder blanket modules, tungsten divertor cassettes,
+  and architectural reactor hall bay.
 - Live Grid Power Transmission: Animated dashed energy flows routing high-voltage power
-  across the three provinces, with live telemetry gauges.
+  across the three provinces, with live telemetry gauges and substation switchgear details.
 
 Links standalone SVGs into en/infrastructure.html and hu/infrastructure.html (#energy section) via <img> tags.
 """
@@ -77,7 +78,8 @@ def d_coil_path(cx: float, cy: float, r_in: float, r_out: float, h_half: float, 
 
 def build_fusion_grid_svg(lang: str = "en") -> str:
     is_hu = lang == "hu"
-    clip_id = "fg-clip-hu" if is_hu else "fg-clip-en"
+    pfx = f"fg-{lang}"
+    clip_id = f"{pfx}-clip"
 
     if is_hu:
         hud_title = "KERESKEDELMI HIDROGÉNFÚZIÓS KOMPLEXUM ÉS INTELLIGENS HÁLÓZAT"
@@ -224,6 +226,13 @@ def build_fusion_grid_svg(lang: str = "en") -> str:
         <clipPath id="{clip_id}-plasma-torus">
             <path d="M{n(rcx - 150)},{n(rcy)} A150,72 0 1,0 {n(rcx + 150)},{n(rcy)} A150,72 0 1,0 {n(rcx - 150)},{n(rcy)} Z M{n(rcx - 46)},{n(rcy)} A46,21 0 1,1 {n(rcx + 46)},{n(rcy)} A46,21 0 1,1 {n(rcx - 46)},{n(rcy)} Z" fill-rule="evenodd" />
         </clipPath>
+        <pattern id="{pfx}-hex-mesh" width="12" height="12" patternUnits="userSpaceOnUse">
+            <path d="M6,0 L12,3.5 L12,8.5 L6,12 L0,8.5 L0,3.5 Z" fill="none" stroke="#38bdf8" stroke-width="0.45" stroke-opacity="0.16" />
+        </pattern>
+        <pattern id="{pfx}-blanket-tile" width="10" height="8" patternUnits="userSpaceOnUse">
+            <rect width="9" height="7" rx="1" fill="none" stroke="#9ec5db" stroke-width="0.4" stroke-opacity="0.22" />
+            <line x1="0" y1="3.5" x2="9" y2="3.5" stroke="#38bdf8" stroke-width="0.3" stroke-opacity="0.15" />
+        </pattern>
         <style>
             @keyframes fg-pulse {{
                 0%, 100% {{ opacity: 0.82; transform: scale(0.985); }}
@@ -305,74 +314,98 @@ def build_fusion_grid_svg(lang: str = "en") -> str:
                 font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
             }}
         </style>
-        <linearGradient id="fg-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#030d17" />
-            <stop offset="45%" stop-color="#06192b" />
-            <stop offset="100%" stop-color="#030f1a" />
+        <linearGradient id="{pfx}-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#020912" />
+            <stop offset="35%" stop-color="#051626" />
+            <stop offset="70%" stop-color="#071d30" />
+            <stop offset="100%" stop-color="#030d18" />
         </linearGradient>
-        <radialGradient id="fg-reactor-ambience" cx="24%" cy="52%" r="36%">
-            <stop offset="0%" stop-color="#ff7b29" stop-opacity="0.28" />
-            <stop offset="42%" stop-color="#a855f7" stop-opacity="0.14" />
-            <stop offset="75%" stop-color="#0284c7" stop-opacity="0.08" />
+        <radialGradient id="{pfx}-reactor-ambience" cx="24%" cy="52%" r="38%">
+            <stop offset="0%" stop-color="#ff7b29" stop-opacity="0.32" />
+            <stop offset="38%" stop-color="#c026d3" stop-opacity="0.16" />
+            <stop offset="72%" stop-color="#0284c7" stop-opacity="0.09" />
             <stop offset="100%" stop-color="#030d17" stop-opacity="0" />
         </radialGradient>
-        <radialGradient id="fg-grid-ambience" cx="76%" cy="50%" r="38%">
-            <stop offset="0%" stop-color="#0284c7" stop-opacity="0.20" />
-            <stop offset="55%" stop-color="#0f3d5e" stop-opacity="0.10" />
+        <radialGradient id="{pfx}-grid-ambience" cx="76%" cy="50%" r="40%">
+            <stop offset="0%" stop-color="#0284c7" stop-opacity="0.22" />
+            <stop offset="55%" stop-color="#0f3d5e" stop-opacity="0.11" />
             <stop offset="100%" stop-color="#030d17" stop-opacity="0" />
         </radialGradient>
-        <linearGradient id="fg-cryostat-shell" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#2c4c66" />
-            <stop offset="40%" stop-color="#173147" />
-            <stop offset="80%" stop-color="#0b1d2c" />
-            <stop offset="100%" stop-color="#06111b" />
+        <linearGradient id="{pfx}-cryostat-shell" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#3b6382" />
+            <stop offset="25%" stop-color="#224159" />
+            <stop offset="55%" stop-color="#13293b" />
+            <stop offset="85%" stop-color="#091724" />
+            <stop offset="100%" stop-color="#040c14" />
         </linearGradient>
-        <linearGradient id="fg-blanket-metal" x1="0%" y1="0%" x2="0%" y2="100%">
-            <stop offset="0%" stop-color="#487294" />
-            <stop offset="50%" stop-color="#23425c" />
-            <stop offset="100%" stop-color="#0e2233" />
+        <linearGradient id="{pfx}-blanket-metal" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#5887ad" />
+            <stop offset="30%" stop-color="#325878" />
+            <stop offset="70%" stop-color="#1a344a" />
+            <stop offset="100%" stop-color="#0c1c2b" />
         </linearGradient>
-        <linearGradient id="fg-hts-coil" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#ffe299" />
-            <stop offset="35%" stop-color="#e5a93c" />
-            <stop offset="75%" stop-color="#9e6916" />
-            <stop offset="100%" stop-color="#593808" />
+        <linearGradient id="{pfx}-steel-bevel" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#1c384f" />
+            <stop offset="35%" stop-color="#4e7a9e" />
+            <stop offset="50%" stop-color="#7aa7cc" />
+            <stop offset="65%" stop-color="#396080" />
+            <stop offset="100%" stop-color="#112536" />
         </linearGradient>
-        <linearGradient id="fg-plasma-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+        <linearGradient id="{pfx}-hts-coil" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#fff0bd" />
+            <stop offset="22%" stop-color="#f5c46e" />
+            <stop offset="50%" stop-color="#d4912a" />
+            <stop offset="78%" stop-color="#8f5b0d" />
+            <stop offset="100%" stop-color="#4a2c03" />
+        </linearGradient>
+        <linearGradient id="{pfx}-copper-bus" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#ffd28a" />
+            <stop offset="45%" stop-color="#e08e36" />
+            <stop offset="100%" stop-color="#703b0a" />
+        </linearGradient>
+        <linearGradient id="{pfx}-plasma-grad" x1="0%" y1="0%" x2="100%" y2="0%">
             <stop offset="0%" stop-color="#ec4899" />
             <stop offset="22%" stop-color="#ff6a00" />
-            <stop offset="50%" stop-color="#fff3b0" />
+            <stop offset="50%" stop-color="#fff7d6" />
             <stop offset="78%" stop-color="#ff6a00" />
             <stop offset="100%" stop-color="#a855f7" />
         </linearGradient>
-        <radialGradient id="fg-d-section-plasma" cx="50%" cy="50%" r="52%">
+        <radialGradient id="{pfx}-d-section-plasma" cx="50%" cy="50%" r="52%">
             <stop offset="0%" stop-color="#ffffff" />
-            <stop offset="32%" stop-color="#fde047" />
-            <stop offset="65%" stop-color="#f97316" />
-            <stop offset="90%" stop-color="#c026d3" stop-opacity="0.85" />
+            <stop offset="28%" stop-color="#fef08a" />
+            <stop offset="58%" stop-color="#f97316" />
+            <stop offset="86%" stop-color="#c026d3" stop-opacity="0.88" />
             <stop offset="100%" stop-color="#7e22ce" stop-opacity="0" />
         </radialGradient>
-        <linearGradient id="fg-solenoid-cyl" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stop-color="#173752" />
-            <stop offset="35%" stop-color="#5ca4d6" />
-            <stop offset="60%" stop-color="#cdeaff" />
-            <stop offset="85%" stop-color="#2a5c85" />
-            <stop offset="100%" stop-color="#0d2236" />
+        <linearGradient id="{pfx}-solenoid-cyl" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#0f273d" />
+            <stop offset="22%" stop-color="#356f9e" />
+            <stop offset="46%" stop-color="#89c8f5" />
+            <stop offset="56%" stop-color="#e3f4ff" />
+            <stop offset="72%" stop-color="#4889bd" />
+            <stop offset="90%" stop-color="#1b3f5e" />
+            <stop offset="100%" stop-color="#091a29" />
         </linearGradient>
-        <linearGradient id="fg-flux-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <linearGradient id="{pfx}-flux-grad" x1="0%" y1="0%" x2="100%" y2="100%">
             <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.95" />
-            <stop offset="50%" stop-color="#bae6fd" stop-opacity="1" />
+            <stop offset="50%" stop-color="#e0f2fe" stop-opacity="1" />
             <stop offset="100%" stop-color="#0284c7" stop-opacity="0.85" />
         </linearGradient>
-        <linearGradient id="fg-card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#082135" stop-opacity="0.95" />
-            <stop offset="100%" stop-color="#041320" stop-opacity="0.95" />
+        <linearGradient id="{pfx}-card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0b2840" stop-opacity="0.96" />
+            <stop offset="50%" stop-color="#061929" stop-opacity="0.96" />
+            <stop offset="100%" stop-color="#030f1a" stop-opacity="0.98" />
         </linearGradient>
-        <filter id="fg-glow" x="-25%" y="-25%" width="150%" height="150%">
+        <linearGradient id="{pfx}-card-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.09" />
+            <stop offset="35%" stop-color="#ffffff" stop-opacity="0.02" />
+            <stop offset="100%" stop-color="#000000" stop-opacity="0.2" />
+        </linearGradient>
+        <filter id="{pfx}-glow" x="-25%" y="-25%" width="150%" height="150%">
             <feGaussianBlur stdDeviation="4" result="blur" />
             <feComposite in="SourceGraphic" in2="blur" operator="over" />
         </filter>
-        <filter id="fg-soft-glow" x="-35%" y="-35%" width="170%" height="170%">
+        <filter id="{pfx}-soft-glow" x="-35%" y="-35%" width="170%" height="170%">
             <feGaussianBlur stdDeviation="8" result="blur" />
             <feComposite in="SourceGraphic" in2="blur" operator="over" />
         </filter>
@@ -381,24 +414,39 @@ def build_fusion_grid_svg(lang: str = "en") -> str:
     body: list[str] = []
 
     # 1. Background & Ambient Glows
-    body.append(f'<rect width="{W}" height="{H}" fill="url(#fg-bg)" />')
-    body.append(f'<rect width="{W}" height="{H}" fill="url(#fg-reactor-ambience)" />')
-    body.append(f'<rect width="{W}" height="{H}" fill="url(#fg-grid-ambience)" />')
+    body.append(f'<rect width="{W}" height="{H}" fill="url(#{pfx}-bg)" />')
+    body.append(f'<rect width="{W}" height="{H}" fill="url(#{pfx}-reactor-ambience)" />')
+    body.append(f'<rect width="{W}" height="{H}" fill="url(#{pfx}-grid-ambience)" />')
 
-    # 2. Engineering Blueprint Coordinate Grid
+    # 2. Engineering Blueprint Coordinate Grid & Architectural Reactor Hall Background
     grid_lines = []
     for x in range(40, W, 40):
         grid_lines.append(f"M{x},0 V{H}")
     for y in range(40, H, 40):
         grid_lines.append(f"M0,{y} H{W}")
     body.append(
-        f'<path d="{" ".join(grid_lines)}" stroke="#6BA4D9" stroke-width="0.6" opacity="0.09" />'
+        f'<path d="{" ".join(grid_lines)}" stroke="#6BA4D9" stroke-width="0.6" opacity="0.08" />'
     )
+
+    # Architectural Reactor Hall Gantry, Containment Dome Ribs & Crane Rail
+    body.append(f"""    <!-- Reactor Containment Hall Architectural Structure -->
+    <g opacity="0.24" stroke="#4c7ea3" fill="none">
+        <!-- Containment dome arch ribs behind tokamak -->
+        <path d="M24,432 V136 C24,90 528,90 528,136 V432" stroke-width="1.5" stroke-dasharray="12 6" />
+        <path d="M42,432 V146 C42,106 510,106 510,146 V432" stroke-width="0.9" />
+        <!-- Overhead bridge crane girder & maintenance hoist above reactor -->
+        <rect x="44" y="124" width="464" height="7" fill="#0b2236" stroke="#3c6e91" stroke-width="0.9" />
+        <path d="M50,124 L62,131 L74,124 L86,131 L98,124 L110,131 L122,124 L134,131 L146,124 L158,131 L170,124 L182,131 L194,124 L206,131 L218,124 L230,131 L242,124 L254,131 L266,124 L278,131 L290,124 L302,131 L314,124 L326,131 L338,124 L350,131 L362,124 L374,131 L386,124 L398,131 L410,124 L422,131 L434,124 L446,131 L458,124 L470,131 L482,124 L494,131 L504,124" stroke-width="0.7" />
+        <rect x="{n(rcx - 28)}" y="121" width="56" height="12" rx="2" fill="#173752" stroke="#6ba4d9" stroke-width="1" />
+        <line x1="{n(rcx - 10)}" y1="133" x2="{n(rcx - 10)}" y2="146" stroke-width="1.2" />
+        <line x1="{n(rcx + 10)}" y1="133" x2="{n(rcx + 10)}" y2="146" stroke-width="1.2" />
+    </g>""")
+
     # Polar target rings around Tokamak center
-    body.append(f"""    <g stroke="#6BA4D9" stroke-width="0.7" fill="none" opacity="0.16">
-        <circle cx="{n(rcx)}" cy="{n(rcy)}" r="210" stroke-dasharray="3 6" />
-        <circle cx="{n(rcx)}" cy="{n(rcy)}" r="172" />
-        <line x1="{n(rcx - 222)}" y1="{n(rcy)}" x2="{n(rcx + 222)}" y2="{n(rcy)}" stroke-dasharray="4 4" />
+    body.append(f"""    <g stroke="#6BA4D9" stroke-width="0.7" fill="none" opacity="0.18">
+        <circle cx="{n(rcx)}" cy="{n(rcy)}" r="212" stroke-dasharray="3 6" />
+        <circle cx="{n(rcx)}" cy="{n(rcy)}" r="174" />
+        <line x1="{n(rcx - 224)}" y1="{n(rcy)}" x2="{n(rcx + 224)}" y2="{n(rcy)}" stroke-dasharray="4 4" />
         <line x1="{n(rcx)}" y1="{n(rcy - 190)}" x2="{n(rcx)}" y2="{n(rcy + 180)}" stroke-dasharray="4 4" />
     </g>""")
 
@@ -406,9 +454,9 @@ def build_fusion_grid_svg(lang: str = "en") -> str:
     body.append(f"""    <!-- Zone Headers -->
     <g font-size="9.5" font-weight="800" letter-spacing="1.1">
         <text x="28" y="72" fill="{GOLD}">{zone1_hdr}</text>
-        <line x1="28" y1="78" x2="532" y2="78" stroke="{GOLD}" stroke-width="0.8" opacity="0.4" />
+        <line x1="28" y1="78" x2="532" y2="78" stroke="{GOLD}" stroke-width="0.9" opacity="0.45" />
         <text x="580" y="72" fill="{CYAN}">{zone2_hdr}</text>
-        <line x1="580" y1="78" x2="1132" y2="78" stroke="{CYAN}" stroke-width="0.8" opacity="0.4" />
+        <line x1="580" y1="78" x2="1132" y2="78" stroke="{CYAN}" stroke-width="0.9" opacity="0.45" />
     </g>""")
 
     # ==========================================================================
@@ -419,46 +467,105 @@ def build_fusion_grid_svg(lang: str = "en") -> str:
     # 3a. Cryostat Lower Pedestal, Sub-Reactor Cryo-Manifolds & Divertor Exhaust
     tokamak.append(f"""    <!-- Cryostat Base Pedestal & Divertor Sub-Assembly -->
     <g>
-        <polygon points="{n(rcx - 160)},428 {n(rcx - 136)},378 {n(rcx + 136)},378 {n(rcx + 160)},428" fill="#071826" stroke="#2c5370" stroke-width="1.4" />
-        <rect x="{n(rcx - 178)}" y="424" width="356" height="10" rx="3" fill="#122c42" stroke="#3c6e91" stroke-width="1.2" />
+        <!-- Ambient floor shadow beneath reactor pedestal -->
+        <ellipse cx="{n(rcx)}" cy="434" rx="205" ry="9" fill="#01060c" opacity="0.75" />
+        <!-- Sub-floor seismic isolation foundation pad -->
+        <rect x="{n(rcx - 192)}" y="428" width="384" height="8" rx="2" fill="#0b1e2e" stroke="#2c5370" stroke-width="1" />
+        <!-- Sloped steel cryostat pedestal skirt -->
+        <polygon points="{n(rcx - 164)},424 {n(rcx - 138)},376 {n(rcx + 138)},376 {n(rcx + 164)},424" fill="url(#{pfx}-cryostat-shell)" stroke="#38678a" stroke-width="1.4" />
+        <!-- Pedestal structural gussets & inspection hatches -->
+        <polygon points="{n(rcx - 152)},424 {n(rcx - 132)},380 {n(rcx - 114)},380 {n(rcx - 128)},424" fill="#0d2336" stroke="#2c5370" stroke-width="0.8" />
+        <polygon points="{n(rcx + 152)},424 {n(rcx + 132)},380 {n(rcx + 114)},380 {n(rcx + 128)},424" fill="#0d2336" stroke="#2c5370" stroke-width="0.8" />
+        <rect x="{n(rcx - 48)}" y="390" width="96" height="28" rx="3" fill="#051320" stroke="#3c6e91" stroke-width="1" />
+        <!-- Cryo-pump turbomolecular cylinders in pedestal bay -->
+        <rect x="{n(rcx - 38)}" y="394" width="18" height="20" rx="2" fill="url(#{pfx}-steel-bevel)" stroke="#5c93ba" stroke-width="0.7" />
+        <rect x="{n(rcx - 9)}" y="394" width="18" height="20" rx="2" fill="url(#{pfx}-steel-bevel)" stroke="#5c93ba" stroke-width="0.7" />
+        <rect x="{n(rcx + 20)}" y="394" width="18" height="20" rx="2" fill="url(#{pfx}-steel-bevel)" stroke="#5c93ba" stroke-width="0.7" />
+        <!-- Heavy base flange ring with bolt heads -->
+        <rect x="{n(rcx - 180)}" y="422" width="360" height="9" rx="3" fill="url(#{pfx}-steel-bevel)" stroke="#4c82ab" stroke-width="1.1" />
         <!-- Support struts -->
-        <g stroke="#3c6e91" stroke-width="2.5">
-            <line x1="{n(rcx - 116)}" y1="382" x2="{n(rcx - 130)}" y2="424" />
-            <line x1="{n(rcx - 62)}" y1="388" x2="{n(rcx - 68)}" y2="424" />
-            <line x1="{n(rcx + 62)}" y1="388" x2="{n(rcx + 68)}" y2="424" />
-            <line x1="{n(rcx + 116)}" y1="382" x2="{n(rcx + 130)}" y2="424" />
+        <g stroke="#4b82ab" stroke-width="2.6">
+            <line x1="{n(rcx - 116)}" y1="380" x2="{n(rcx - 130)}" y2="422" />
+            <line x1="{n(rcx - 66)}" y1="385" x2="{n(rcx - 72)}" y2="422" />
+            <line x1="{n(rcx + 66)}" y1="385" x2="{n(rcx + 72)}" y2="422" />
+            <line x1="{n(rcx + 116)}" y1="380" x2="{n(rcx + 130)}" y2="422" />
         </g>
         <!-- Cryo-cooling He-4 pipes (20 K) -->
-        <path d="M{n(rcx - 94)},406 H{n(rcx + 94)}" stroke="{CYAN}" stroke-width="2" stroke-dasharray="6 4" class="flux-line" opacity="0.8" />
+        <path d="M{n(rcx - 108)},405 H{n(rcx + 108)}" stroke="#091e30" stroke-width="4.5" stroke-linecap="round" />
+        <path d="M{n(rcx - 108)},405 H{n(rcx + 108)}" stroke="{CYAN}" stroke-width="2" stroke-dasharray="6 4" class="flux-line" opacity="0.9" />
     </g>""")
 
     # 3b. Outer Cryostat Vacuum Vessel & Lithium Breeding Blanket (Rear Cutaway Shell)
+    # Build radial blanket module segments along the upper/lower shell
+    blanket_segments = []
+    for deg in range(0, 360, 15):
+        r1x, r1y = 152.0, 82.0
+        r2x, r2y = 165.0, 96.0
+        x1 = rcx + r1x * math.cos(math.radians(deg))
+        y1 = rcy + r1y * math.sin(math.radians(deg))
+        x2 = rcx + r2x * math.cos(math.radians(deg))
+        y2 = rcy + r2y * math.sin(math.radians(deg))
+        blanket_segments.append(f"M{n(x1)},{n(y1)} L{n(x2)},{n(y2)}")
+
+    bolt_dots = []
+    for deg in range(10, 360, 20):
+        bx = rcx + 193.0 * math.cos(math.radians(deg))
+        by = rcy + 120.0 * math.sin(math.radians(deg))
+        bolt_dots.append(f'<circle cx="{n(bx)}" cy="{n(by)}" r="1.4" fill="#8bbce0" opacity="0.7" />')
+
     tokamak.append(f"""    <!-- Outer Cryostat Vessel & Lithium Breeding Blanket -->
     <g>
-        <!-- Outer cryostat shell -->
-        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="198" ry="124" fill="url(#fg-cryostat-shell)" stroke="#4c7ea3" stroke-width="2" />
+        <!-- Outer cryostat shell with multi-stop metallic shading -->
+        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="200" ry="126" fill="url(#{pfx}-cryostat-shell)" stroke="#5c93ba" stroke-width="2.2" />
+        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="193" ry="120" fill="none" stroke="#18354c" stroke-width="4.5" />
+        {"".join(bolt_dots)}
         <!-- Cryostat structural ribs -->
-        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="188" ry="116" fill="none" stroke="#294d69" stroke-width="2" stroke-dasharray="10 8" />
-        <!-- Thermal cryo-shield (20 K) -->
-        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="178" ry="108" fill="#071724" stroke="{CYAN}" stroke-width="1.2" stroke-opacity="0.65" />
-        <!-- Lithium-6 Tritium Breeding Blanket -->
-        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="165" ry="96" fill="url(#fg-blanket-metal)" stroke="#6ba4d9" stroke-width="1.5" />
-        <!-- Inner vacuum chamber dark background -->
-        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="152" ry="82" fill="#040b14" stroke="#3b698c" stroke-width="1.2" />
+        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="186" ry="114" fill="none" stroke="#345f82" stroke-width="2.2" stroke-dasharray="12 7" />
+        <!-- Active 20 K Liquid Helium Thermal Cryo-Shield -->
+        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="178" ry="108" fill="#061522" stroke="{CYAN}" stroke-width="1.4" stroke-opacity="0.75" />
+        <!-- Lithium-6 Tritium Breeding Blanket with cellular tile texture & radial module joints -->
+        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="165" ry="96" fill="url(#{pfx}-blanket-metal)" stroke="#7cb6e0" stroke-width="1.6" />
+        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="165" ry="96" fill="url(#{pfx}-blanket-tile)" />
+        <path d="{" ".join(blanket_segments)}" stroke="#0b1d2e" stroke-width="1.1" opacity="0.75" />
+        <!-- First-wall tungsten-armored inner vacuum chamber -->
+        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="152" ry="82" fill="#030911" stroke="#487ca3" stroke-width="1.5" />
+        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="150" ry="80" fill="url(#{pfx}-hex-mesh)" />
     </g>""")
 
-    # 3c. Neutral Beam Injector (NBI) Port on Left Side (x=24..86)
-    tokamak.append(f"""    <!-- Neutral Beam Injector (NBI) Port -->
+    # 3c. Neutral Beam Injector (NBI) Port on Left Side (x=18..92) + Upper Diagnostics Turrets
+    tokamak.append(f"""    <!-- Upper Cryostat Diagnostics & ECRH Waveguide Turrets -->
     <g>
-        <polygon points="30,{n(rcy - 22)} 86,{n(rcy - 16)} 86,{n(rcy + 16)} 30,{n(rcy + 22)}" fill="url(#fg-blanket-metal)" stroke="#5c93ba" stroke-width="1.4" />
-        <rect x="22" y="{n(rcy - 16)}" width="12" height="32" rx="2" fill="#18364f" stroke="{GOLD}" stroke-width="1.2" />
+        <!-- Left upper diagnostic port -->
+        <path d="M{n(rcx - 78)},{n(rcy - 114)} L{n(rcx - 84)},{n(rcy - 132)} L{n(rcx - 62)},{n(rcy - 132)} L{n(rcx - 58)},{n(rcy - 117)} Z" fill="url(#{pfx}-steel-bevel)" stroke="#5c93ba" stroke-width="1" />
+        <ellipse cx="{n(rcx - 73)}" cy="{n(rcy - 132)}" rx="12" ry="3" fill="#2c5370" stroke="#8fd3ff" stroke-width="0.9" />
+        <!-- Right upper diagnostic port -->
+        <path d="M{n(rcx + 58)},{n(rcy - 117)} L{n(rcx + 62)},{n(rcy - 132)} L{n(rcx + 84)},{n(rcy - 132)} L{n(rcx + 78)},{n(rcy - 114)} Z" fill="url(#{pfx}-steel-bevel)" stroke="#5c93ba" stroke-width="1" />
+        <ellipse cx="{n(rcx + 73)}" cy="{n(rcy - 132)}" rx="12" ry="3" fill="#2c5370" stroke="#8fd3ff" stroke-width="0.9" />
+    </g>
+    <!-- Neutral Beam Injector (NBI) Port -->
+    <g>
+        <!-- NBI Outer Accelerator Box & Ion Source Chamber -->
+        <polygon points="26,{n(rcy - 24)} 88,{n(rcy - 17)} 88,{n(rcy + 17)} 26,{n(rcy + 24)}" fill="url(#{pfx}-blanket-metal)" stroke="#6ba4d9" stroke-width="1.5" />
+        <!-- Cooling ribs & vacuum bellows on NBI duct -->
+        <g stroke="#1b3a54" stroke-width="1.4">
+            <line x1="40" y1="{n(rcy - 22)}" x2="40" y2="{n(rcy + 22)}" />
+            <line x1="52" y1="{n(rcy - 20)}" x2="52" y2="{n(rcy + 20)}" />
+            <line x1="64" y1="{n(rcy - 19)}" x2="64" y2="{n(rcy + 19)}" />
+            <line x1="76" y1="{n(rcy - 18)}" x2="76" y2="{n(rcy + 18)}" />
+        </g>
+        <!-- High-voltage electrostatic grid stack at ion source rear -->
+        <rect x="16" y="{n(rcy - 19)}" width="13" height="38" rx="2.5" fill="url(#{pfx}-steel-bevel)" stroke="{GOLD}" stroke-width="1.3" />
+        <rect x="12" y="{n(rcy - 11)}" width="5" height="22" rx="1.5" fill="#d4912a" stroke="#ffe299" stroke-width="0.8" />
+        <!-- Cryo-feed line into NBI -->
+        <path d="M32,{n(rcy + 23)} V{n(rcy + 34)} H60" fill="none" stroke="{CYAN}" stroke-width="1.2" opacity="0.7" />
         <!-- High-energy Deuterium neutral beam injection stream -->
-        <line x1="34" y1="{n(rcy)}" x2="140" y2="{n(rcy)}" stroke="{CYAN}" stroke-width="4" opacity="0.35" filter="url(#fg-glow)" />
-        <line x1="34" y1="{n(rcy)}" x2="140" y2="{n(rcy)}" stroke="#e0f2fe" stroke-width="1.8" stroke-dasharray="6 4" class="grid-flow-fast" />
+        <polygon points="29,{n(rcy - 5)} 146,{n(rcy - 11)} 146,{n(rcy + 11)} 29,{n(rcy + 5)}" fill="{CYAN}" opacity="0.16" />
+        <line x1="30" y1="{n(rcy)}" x2="146" y2="{n(rcy)}" stroke="{CYAN}" stroke-width="4.5" opacity="0.4" filter="url(#{pfx}-glow)" />
+        <line x1="30" y1="{n(rcy)}" x2="146" y2="{n(rcy)}" stroke="#e0f2fe" stroke-width="2" stroke-dasharray="6 4" class="grid-flow-fast" />
         <g>
-            <rect x="16" y="{n(rcy - 47)}" width="82" height="24" rx="5" fill="{INK}" stroke="#3c6e91" stroke-width="0.9" opacity="0.94" />
-            <text x="57" y="{n(rcy - 36)}" fill="{CYAN}" font-size="7.0" font-weight="800" text-anchor="middle" letter-spacing="0.3">{lbl_nbi}</text>
-            <text x="57" y="{n(rcy - 26.5)}" fill="{MUTED}" font-size="6.5" font-weight="700" text-anchor="middle">{lbl_nbi_sub}</text>
+            <rect x="16" y="{n(rcy - 50)}" width="84" height="25" rx="5" fill="{INK}" stroke="#4b82ab" stroke-width="1" opacity="0.95" />
+            <text x="58" y="{n(rcy - 38.5)}" fill="{CYAN}" font-size="7.0" font-weight="800" text-anchor="middle" letter-spacing="0.3">{lbl_nbi}</text>
+            <text x="58" y="{n(rcy - 28.5)}" fill="{MUTED}" font-size="6.5" font-weight="700" text-anchor="middle">{lbl_nbi_sub}</text>
         </g>
     </g>""")
 
@@ -474,28 +581,35 @@ def build_fusion_grid_svg(lang: str = "en") -> str:
         ctrl_y = rcy - 120 * math.cos(rad)
         rear_coils.append(
             f'<path d="M{n(x_inner)},{n(y_inner)} Q{n(ctrl_x)},{n(ctrl_y)} {n(x_outer)},{n(y_outer)}" '
-            f'fill="none" stroke="url(#fg-hts-coil)" stroke-width="6.5" stroke-linecap="round" opacity="0.82" />'
+            f'fill="none" stroke="#06131f" stroke-width="9" stroke-linecap="round" opacity="0.7" />'
         )
         rear_coils.append(
             f'<path d="M{n(x_inner)},{n(y_inner)} Q{n(ctrl_x)},{n(ctrl_y)} {n(x_outer)},{n(y_outer)}" '
-            f'fill="none" stroke="{CYAN}" stroke-width="1.3" stroke-dasharray="5 4" class="flux-line" opacity="0.7" />'
+            f'fill="none" stroke="url(#{pfx}-hts-coil)" stroke-width="6.5" stroke-linecap="round" opacity="0.88" />'
+        )
+        rear_coils.append(
+            f'<path d="M{n(x_inner)},{n(y_inner)} Q{n(ctrl_x)},{n(ctrl_y)} {n(x_outer)},{n(y_outer)}" '
+            f'fill="none" stroke="{CYAN}" stroke-width="1.3" stroke-dasharray="5 4" class="flux-line" opacity="0.75" />'
         )
     tokamak.append("    <!-- Rear Toroidal Field (TF) HTS Coils -->\n    <g>\n        " + "\n        ".join(rear_coils) + "\n    </g>")
 
     # 3e. Poloidal Field (PF) Outer Ring Coils (Back Half)
     tokamak.append(f"""    <!-- Poloidal Field (PF) Outer Coils (Rear Arcs) -->
     <g fill="none">
-        <path d="M{n(rcx - 182)},{n(rcy - 52)} A182,46 0 0,1 {n(rcx + 182)},{n(rcy - 52)}" stroke="#3b76a3" stroke-width="5" opacity="0.75" />
-        <path d="M{n(rcx - 192)},{n(rcy)} A192,54 0 0,1 {n(rcx + 192)},{n(rcy)}" stroke="#3b76a3" stroke-width="5.5" opacity="0.75" />
-        <path d="M{n(rcx - 182)},{n(rcy + 52)} A182,46 0 0,1 {n(rcx + 182)},{n(rcy + 52)}" stroke="#3b76a3" stroke-width="5" opacity="0.75" />
+        <path d="M{n(rcx - 182)},{n(rcy - 52)} A182,46 0 0,1 {n(rcx + 182)},{n(rcy - 52)}" stroke="#10273b" stroke-width="7.5" opacity="0.85" />
+        <path d="M{n(rcx - 182)},{n(rcy - 52)} A182,46 0 0,1 {n(rcx + 182)},{n(rcy - 52)}" stroke="#4889bd" stroke-width="4.8" opacity="0.8" />
+        <path d="M{n(rcx - 192)},{n(rcy)} A192,54 0 0,1 {n(rcx + 192)},{n(rcy)}" stroke="#10273b" stroke-width="8" opacity="0.85" />
+        <path d="M{n(rcx - 192)},{n(rcy)} A192,54 0 0,1 {n(rcx + 192)},{n(rcy)}" stroke="#4889bd" stroke-width="5.2" opacity="0.8" />
+        <path d="M{n(rcx - 182)},{n(rcy + 52)} A182,46 0 0,1 {n(rcx + 182)},{n(rcy + 52)}" stroke="#10273b" stroke-width="7.5" opacity="0.85" />
+        <path d="M{n(rcx - 182)},{n(rcy + 52)} A182,46 0 0,1 {n(rcx + 182)},{n(rcy + 52)}" stroke="#4889bd" stroke-width="4.8" opacity="0.8" />
     </g>""")
 
     # 3f. Glowing Deuterium-Tritium (D-T) Plasma Vortex & Rotating Particle Rings
     helical_lines = []
-    num_twists = 12
+    num_twists = 14
     for i in range(num_twists):
         a0 = i * 360.0 / num_twists
-        a1 = a0 + 110.0
+        a1 = a0 + 115.0
         r0_x, r0_y = 144.0, 68.0
         r1_x, r1_y = 52.0, 24.0
         x0 = rcx + r0_x * math.cos(math.radians(a0))
@@ -506,17 +620,17 @@ def build_fusion_grid_svg(lang: str = "en") -> str:
         ym = rcy + 46.0 * math.sin(math.radians((a0 + a1) * 0.5))
         helical_lines.append(
             f'<path d="M{n(x0)},{n(y0)} Q{n(xm)},{n(ym)} {n(x1)},{n(y1)}" '
-            f'fill="none" stroke="#fde047" stroke-width="1.6" stroke-dasharray="7 5" class="particle-ring-cw" opacity="0.65" />'
+            f'fill="none" stroke="#fde047" stroke-width="1.6" stroke-dasharray="7 5" class="particle-ring-cw" opacity="0.7" />'
         )
 
     tokamak.append(f"""    <!-- Glowing Deuterium-Tritium (D-T) Plasma Torus Vortex -->
     <g class="plasma-pulse">
-        <!-- Outer magenta-orange plasma mantle -->
-        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="112" ry="50" fill="none" stroke="#c026d3" stroke-width="44" opacity="0.32" filter="url(#fg-soft-glow)" />
-        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="104" ry="46" fill="none" stroke="url(#fg-plasma-grad)" stroke-width="32" opacity="0.78" filter="url(#fg-glow)" />
+        <!-- Outer magenta-orange scrape-off layer & plasma mantle -->
+        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="112" ry="50" fill="none" stroke="#c026d3" stroke-width="46" opacity="0.34" filter="url(#{pfx}-soft-glow)" />
+        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="104" ry="46" fill="none" stroke="url(#{pfx}-plasma-grad)" stroke-width="32" opacity="0.82" filter="url(#{pfx}-glow)" />
         <!-- Ignited 150M °C core plasma ring -->
-        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="100" ry="44" fill="none" stroke="#ffae34" stroke-width="17" class="core-pulse" filter="url(#fg-glow)" />
-        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="100" ry="44" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.95" />
+        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="100" ry="44" fill="none" stroke="#ffae34" stroke-width="17" class="core-pulse" filter="url(#{pfx}-glow)" />
+        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="100" ry="44" fill="none" stroke="#ffffff" stroke-width="6.5" opacity="0.96" />
     </g>
     <!-- Helical Magnetic Twist Filaments & Rotating Particle Rings -->
     <g clip-path="url(#{clip_id}-plasma-torus)">
@@ -524,37 +638,37 @@ def build_fusion_grid_svg(lang: str = "en") -> str:
     </g>
     <g fill="none">
         <!-- Rotating Particle Ring 1 (Outer Fast Deuterium Stream) -->
-        <ellipse id="fg-orbit-1-{lang}" cx="{n(rcx)}" cy="{n(rcy)}" rx="120" ry="54" stroke="#fde047" stroke-width="2" class="particle-ring-cw" opacity="0.9" />
+        <ellipse id="{pfx}-orbit-1" cx="{n(rcx)}" cy="{n(rcy)}" rx="120" ry="54" stroke="#fde047" stroke-width="2" class="particle-ring-cw" opacity="0.9" />
         <!-- Rotating Particle Ring 2 (Counter-Rotating Tritium Stream) -->
-        <ellipse id="fg-orbit-2-{lang}" cx="{n(rcx)}" cy="{n(rcy)}" rx="85" ry="37" stroke="#38bdf8" stroke-width="1.8" class="particle-ring-ccw" opacity="0.9" />
+        <ellipse id="{pfx}-orbit-2" cx="{n(rcx)}" cy="{n(rcy)}" rx="85" ry="37" stroke="#38bdf8" stroke-width="1.8" class="particle-ring-ccw" opacity="0.9" />
         <!-- Rotating Particle Ring 3 (Core Alpha Heating Stream) -->
-        <ellipse id="fg-orbit-3-{lang}" cx="{n(rcx)}" cy="{n(rcy)}" rx="102" ry="45" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="10 14" class="particle-ring-cw" opacity="0.85" />
+        <ellipse id="{pfx}-orbit-3" cx="{n(rcx)}" cy="{n(rcy)}" rx="102" ry="45" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="10 14" class="particle-ring-cw" opacity="0.85" />
     </g>
     <!-- Orbiting High-Energy Fusion Ions (SMIL animateMotion) -->
-    <g filter="url(#fg-glow)">
+    <g filter="url(#{pfx}-glow)">
         <circle r="4" fill="#ffffff" stroke="#f97316" stroke-width="1.5">
             <animateMotion dur="3.4s" repeatCount="indefinite">
-                <mpath href="#fg-orbit-1-{lang}" />
+                <mpath href="#{pfx}-orbit-1" />
             </animateMotion>
         </circle>
         <circle r="3.5" fill="#fde047">
             <animateMotion dur="3.4s" begin="-1.7s" repeatCount="indefinite">
-                <mpath href="#fg-orbit-1-{lang}" />
+                <mpath href="#{pfx}-orbit-1" />
             </animateMotion>
         </circle>
         <circle r="3.5" fill="#38bdf8" stroke="#ffffff" stroke-width="1">
             <animateMotion dur="2.8s" repeatCount="indefinite">
-                <mpath href="#fg-orbit-2-{lang}" />
+                <mpath href="#{pfx}-orbit-2" />
             </animateMotion>
         </circle>
         <circle r="3" fill="#e0f2fe">
             <animateMotion dur="2.8s" begin="-1.4s" repeatCount="indefinite">
-                <mpath href="#fg-orbit-2-{lang}" />
+                <mpath href="#{pfx}-orbit-2" />
             </animateMotion>
         </circle>
         <circle r="4.2" fill="#fffbeb" stroke="#ec4899" stroke-width="1.4">
             <animateMotion dur="2.2s" repeatCount="indefinite">
-                <mpath href="#fg-orbit-3-{lang}" />
+                <mpath href="#{pfx}-orbit-3" />
             </animateMotion>
         </circle>
     </g>""")
@@ -564,17 +678,31 @@ def build_fusion_grid_svg(lang: str = "en") -> str:
         dcx = rcx + side * 100.0
         dcy = rcy
         frame_d = d_coil_path(rcx, dcy, 60, 142, 52, side)
-        vessel_d = d_coil_path(rcx, dcy, 66, 134, 44, side)
+        blanket_d = d_coil_path(rcx, dcy, 63, 138, 48, side)
+        vessel_d = d_coil_path(rcx, dcy, 67, 133, 43, side)
         plasma_d1 = d_coil_path(rcx, dcy, 72, 128, 36, side)
         plasma_d2 = d_coil_path(rcx, dcy, 80, 118, 25, side)
         plasma_d3 = d_coil_path(rcx, dcy, 88, 110, 13, side)
         div_x = rcx + side * 93.0
+
+        # Blanket module subdivision ticks around the D-section wall
+        ticks = []
+        for ty_off in (-36, -24, -12, 0, 12, 24, 36):
+            tx_in = rcx + side * 62
+            tx_out = rcx + side * 67
+            ticks.append(f"M{n(tx_in)},{n(dcy + ty_off)} H{n(tx_out)}")
+
         tokamak.append(f"""    <!-- Cutaway Torus Cross-Section ({label_tag}) -->
     <g>
-        <path d="{frame_d}" fill="#0f293d" stroke="#75b0db" stroke-width="2" />
-        <path d="{vessel_d}" fill="#06131f" stroke="{GOLD}" stroke-width="1.3" />
+        <!-- Outer stainless vacuum vessel structural frame -->
+        <path d="{frame_d}" fill="#0d2538" stroke="#85bee8" stroke-width="2" />
+        <!-- Segmented lithium breeder blanket modules inside cutaway wall -->
+        <path d="{blanket_d}" fill="url(#{pfx}-blanket-tile)" stroke="#487ca3" stroke-width="1.2" />
+        <path d="{" ".join(ticks)}" stroke="#85bee8" stroke-width="0.9" opacity="0.7" />
+        <!-- First-wall tungsten armor boundary -->
+        <path d="{vessel_d}" fill="#05111c" stroke="{GOLD}" stroke-width="1.4" />
         <!-- Glowing D-Shaped Plasma Cross-Section -->
-        <path d="{plasma_d1}" fill="url(#fg-d-section-plasma)" class="plasma-pulse" filter="url(#fg-glow)" />
+        <path d="{plasma_d1}" fill="url(#{pfx}-d-section-plasma)" class="plasma-pulse" filter="url(#{pfx}-glow)" />
         <!-- Nested Magnetic Flux Surfaces -->
         <path d="{plasma_d1}" fill="none" stroke="#f97316" stroke-width="1.4" stroke-dasharray="4 3" class="flux-line" />
         <path d="{plasma_d2}" fill="none" stroke="#fde047" stroke-width="1.3" stroke-dasharray="3 3" class="flux-line" />
@@ -585,34 +713,41 @@ def build_fusion_grid_svg(lang: str = "en") -> str:
             <circle r="8.5" fill="none" stroke="{CYAN}" stroke-width="1.1" stroke-dasharray="3 3" class="rotor-ccw" opacity="0.9" />
             <circle r="2.8" fill="#ffffff" />
         </g>
-        <!-- Tungsten Divertor Cassette & X-Point Strike Plume at bottom of D-Section -->
-        <path d="M{n(div_x - 15)},{n(dcy + 44)} L{n(div_x - 9)},{n(dcy + 56)} L{n(div_x + 9)},{n(dcy + 56)} L{n(div_x + 15)},{n(dcy + 44)} Z" fill="#1e3f5a" stroke="{GOLD}" stroke-width="1.2" />
-        <path d="M{n(div_x)},{n(dcy + 34)} L{n(div_x - 8)},{n(dcy + 53)} M{n(div_x)},{n(dcy + 34)} L{n(div_x + 8)},{n(dcy + 53)}" stroke="#ff9233" stroke-width="2" stroke-linecap="round" opacity="0.9" />
+        <!-- Water-Cooled Tungsten Divertor Cassette & Magnetic X-Point Strike Plume -->
+        <path d="M{n(div_x - 17)},{n(dcy + 43)} L{n(div_x - 11)},{n(dcy + 58)} L{n(div_x + 11)},{n(dcy + 58)} L{n(div_x + 17)},{n(dcy + 43)} Z" fill="url(#{pfx}-steel-bevel)" stroke="{GOLD}" stroke-width="1.2" />
+        <path d="M{n(div_x - 12)},{n(dcy + 47)} Q{n(div_x)},{n(dcy + 53)} {n(div_x + 12)},{n(dcy + 47)}" fill="none" stroke="{CYAN}" stroke-width="1" />
+        <path d="M{n(div_x)},{n(dcy + 33)} L{n(div_x - 9)},{n(dcy + 54)} M{n(div_x)},{n(dcy + 33)} L{n(div_x + 9)},{n(dcy + 54)}" stroke="#ff9233" stroke-width="2.2" stroke-linecap="round" opacity="0.95" />
+        <circle cx="{n(div_x)}" cy="{n(dcy + 33)}" r="2.2" fill="#ffffff" />
     </g>""")
 
     # 3h. Central Solenoid (CS) Superconducting Induction Column (Center of Torus)
+    solenoid_packs = []
+    for sy in range(-60, 66, 12):
+        solenoid_packs.append(
+            f'<line x1="{n(rcx - 24)}" y1="{n(rcy + sy)}" x2="{n(rcx + 24)}" y2="{n(rcy + sy)}" stroke="#06192b" stroke-width="1.6" />'
+            f'<line x1="{n(rcx - 23)}" y1="{n(rcy + sy + 2)}" x2="{n(rcx + 23)}" y2="{n(rcy + sy + 2)}" stroke="#ffffff" stroke-width="0.6" opacity="0.45" />'
+        )
     tokamak.append(f"""    <!-- Central Solenoid (CS) Superconducting Column -->
     <g>
-        <rect x="{n(rcx - 23)}" y="{n(rcy - 74)}" width="46" height="148" rx="6" fill="url(#fg-solenoid-cyl)" stroke="#8fd3ff" stroke-width="1.8" />
+        <!-- Main cylindrical HTS solenoid stack -->
+        <rect x="{n(rcx - 24)}" y="{n(rcy - 76)}" width="48" height="152" rx="6" fill="url(#{pfx}-solenoid-cyl)" stroke="#9be0ff" stroke-width="1.8" />
+        <!-- Vertical tie-rod tensioners along solenoid column -->
+        <line x1="{n(rcx - 16)}" y1="{n(rcy - 74)}" x2="{n(rcx - 16)}" y2="{n(rcy + 74)}" stroke="#091e30" stroke-width="1.2" opacity="0.55" />
+        <line x1="{n(rcx + 16)}" y1="{n(rcy - 74)}" x2="{n(rcx + 16)}" y2="{n(rcy + 74)}" stroke="#091e30" stroke-width="1.2" opacity="0.55" />
         <!-- Stacked REBCO Solenoid Pancake Windings -->
-        <g stroke="#06192b" stroke-width="1.6">
-            <line x1="{n(rcx - 23)}" y1="{n(rcy - 54)}" x2="{n(rcx + 23)}" y2="{n(rcy - 54)}" />
-            <line x1="{n(rcx - 23)}" y1="{n(rcy - 36)}" x2="{n(rcx + 23)}" y2="{n(rcy - 36)}" />
-            <line x1="{n(rcx - 23)}" y1="{n(rcy - 18)}" x2="{n(rcx + 23)}" y2="{n(rcy - 18)}" />
-            <line x1="{n(rcx - 23)}" y1="{n(rcy)}" x2="{n(rcx + 23)}" y2="{n(rcy)}" />
-            <line x1="{n(rcx - 23)}" y1="{n(rcy + 18)}" x2="{n(rcx + 23)}" y2="{n(rcy + 18)}" />
-            <line x1="{n(rcx - 23)}" y1="{n(rcy + 36)}" x2="{n(rcx + 23)}" y2="{n(rcy + 36)}" />
-            <line x1="{n(rcx - 23)}" y1="{n(rcy + 54)}" x2="{n(rcx + 23)}" y2="{n(rcy + 54)}" />
+        <g>
+            {"".join(solenoid_packs)}
         </g>
         <!-- Glowing superconducting induction rings on Central Solenoid -->
-        <g stroke="{CYAN}" stroke-width="1.6" stroke-dasharray="5 3" class="flux-line">
-            <line x1="{n(rcx - 25)}" y1="{n(rcy - 45)}" x2="{n(rcx + 25)}" y2="{n(rcy - 45)}" />
-            <line x1="{n(rcx - 25)}" y1="{n(rcy - 9)}" x2="{n(rcx + 25)}" y2="{n(rcy - 9)}" />
-            <line x1="{n(rcx - 25)}" y1="{n(rcy + 27)}" x2="{n(rcx + 25)}" y2="{n(rcy + 27)}" />
+        <g stroke="{CYAN}" stroke-width="1.8" stroke-dasharray="5 3" class="flux-line">
+            <line x1="{n(rcx - 26)}" y1="{n(rcy - 45)}" x2="{n(rcx + 26)}" y2="{n(rcy - 45)}" />
+            <line x1="{n(rcx - 26)}" y1="{n(rcy - 9)}" x2="{n(rcx + 26)}" y2="{n(rcy - 9)}" />
+            <line x1="{n(rcx - 26)}" y1="{n(rcy + 27)}" x2="{n(rcx + 26)}" y2="{n(rcy + 27)}" />
         </g>
-        <!-- Solenoid Top Dome & Cryo Busbar -->
-        <ellipse cx="{n(rcx)}" cy="{n(rcy - 74)}" rx="23" ry="8" fill="#5ca4d6" stroke="#cdeaff" stroke-width="1.4" />
-        <ellipse cx="{n(rcx)}" cy="{n(rcy + 74)}" rx="23" ry="8" fill="#173752" stroke="#5ca4d6" stroke-width="1.4" />
+        <!-- Solenoid Top/Bottom Pre-Compression Rings & Cryo Busbars -->
+        <ellipse cx="{n(rcx)}" cy="{n(rcy - 76)}" rx="24" ry="8" fill="url(#{pfx}-steel-bevel)" stroke="#cdeaff" stroke-width="1.4" />
+        <ellipse cx="{n(rcx)}" cy="{n(rcy - 76)}" rx="12" ry="3.5" fill="#091e30" stroke="{CYAN}" stroke-width="0.9" />
+        <ellipse cx="{n(rcx)}" cy="{n(rcy + 76)}" rx="24" ry="8" fill="#173752" stroke="#5ca4d6" stroke-width="1.4" />
     </g>""")
 
     # 3i. Front Cutaway Toroidal Field (TF) Coils & Glowing Magnetic Flux Lines
@@ -623,24 +758,30 @@ def build_fusion_grid_svg(lang: str = "en") -> str:
 
     tokamak.append(f"""    <!-- Front Cutaway REBCO Superconducting TF Coils & Glowing Flux Lines -->
     <g>
-        <!-- Left Master TF Coil Casing -->
-        <path d="{left_tf_outer}" fill="none" stroke="url(#fg-hts-coil)" stroke-width="7.5" stroke-linejoin="round" />
+        <!-- Left Master TF Coil Casing with dark shadow border -->
+        <path d="{left_tf_outer}" fill="none" stroke="#061421" stroke-width="10" stroke-linejoin="round" />
+        <path d="{left_tf_outer}" fill="none" stroke="url(#{pfx}-hts-coil)" stroke-width="7.5" stroke-linejoin="round" />
         <path d="{left_tf_inner}" fill="none" stroke="#081b2b" stroke-width="3" />
-        <!-- Right Master TF Coil Casing -->
-        <path d="{right_tf_outer}" fill="none" stroke="url(#fg-hts-coil)" stroke-width="7.5" stroke-linejoin="round" />
+        <!-- Right Master TF Coil Casing with dark shadow border -->
+        <path d="{right_tf_outer}" fill="none" stroke="#061421" stroke-width="10" stroke-linejoin="round" />
+        <path d="{right_tf_outer}" fill="none" stroke="url(#{pfx}-hts-coil)" stroke-width="7.5" stroke-linejoin="round" />
         <path d="{right_tf_inner}" fill="none" stroke="#081b2b" stroke-width="3" />
         <!-- Glowing HTS Magnetic Flux Lines Looping Through Coils -->
-        <path d="{left_tf_outer}" fill="none" stroke="url(#fg-flux-grad)" stroke-width="2" class="flux-line" filter="url(#fg-glow)" />
-        <path d="{right_tf_outer}" fill="none" stroke="url(#fg-flux-grad)" stroke-width="2" class="flux-line" filter="url(#fg-glow)" />
+        <path d="{left_tf_outer}" fill="none" stroke="url(#{pfx}-flux-grad)" stroke-width="2" class="flux-line" filter="url(#{pfx}-glow)" />
+        <path d="{right_tf_outer}" fill="none" stroke="url(#{pfx}-flux-grad)" stroke-width="2" class="flux-line" filter="url(#{pfx}-glow)" />
         <!-- Outer Poloidal Magnetic Dipole Flux Field Loops -->
-        <path d="M{n(rcx)},{n(rcy - 82)} C{n(rcx - 228)},{n(rcy - 142)} {n(rcx - 228)},{n(rcy + 142)} {n(rcx)},{n(rcy + 82)}" fill="none" stroke="{CYAN}" stroke-width="1.5" class="flux-line" opacity="0.72" />
-        <path d="M{n(rcx)},{n(rcy - 82)} C{n(rcx + 228)},{n(rcy - 142)} {n(rcx + 228)},{n(rcy + 142)} {n(rcx)},{n(rcy + 82)}" fill="none" stroke="{CYAN}" stroke-width="1.5" class="flux-line" opacity="0.72" />
+        <path d="M{n(rcx)},{n(rcy - 82)} C{n(rcx - 228)},{n(rcy - 142)} {n(rcx - 228)},{n(rcy + 142)} {n(rcx)},{n(rcy + 82)}" fill="none" stroke="{CYAN}" stroke-width="1.5" class="flux-line" opacity="0.75" />
+        <path d="M{n(rcx)},{n(rcy - 82)} C{n(rcx + 228)},{n(rcy - 142)} {n(rcx + 228)},{n(rcy + 142)} {n(rcx)},{n(rcy + 82)}" fill="none" stroke="{CYAN}" stroke-width="1.5" class="flux-line" opacity="0.75" />
         <!-- Front Poloidal Coil Cutaway Segments (Left & Right Flanks) -->
-        <path d="M{n(rcx - 190)},{n(rcy - 12)} A190,54 0 0,0 {n(rcx - 128)},{n(rcy + 40)}" fill="none" stroke="#5ca4d6" stroke-width="6" stroke-linecap="round" />
-        <path d="M{n(rcx + 190)},{n(rcy - 12)} A190,54 0 0,1 {n(rcx + 128)},{n(rcy + 40)}" fill="none" stroke="#5ca4d6" stroke-width="6" stroke-linecap="round" />
-        <!-- Cutaway Bolt Flanges on Poloidal Rings -->
-        <circle cx="{n(rcx - 128)}" cy="{n(rcy + 40)}" r="4.5" fill="{GOLD}" stroke="{INK}" stroke-width="1" />
-        <circle cx="{n(rcx + 128)}" cy="{n(rcy + 40)}" r="4.5" fill="{GOLD}" stroke="{INK}" stroke-width="1" />
+        <path d="M{n(rcx - 190)},{n(rcy - 12)} A190,54 0 0,0 {n(rcx - 128)},{n(rcy + 40)}" fill="none" stroke="#081826" stroke-width="8.5" stroke-linecap="round" />
+        <path d="M{n(rcx - 190)},{n(rcy - 12)} A190,54 0 0,0 {n(rcx - 128)},{n(rcy + 40)}" fill="none" stroke="#64aee0" stroke-width="6" stroke-linecap="round" />
+        <path d="M{n(rcx + 190)},{n(rcy - 12)} A190,54 0 0,1 {n(rcx + 128)},{n(rcy + 40)}" fill="none" stroke="#081826" stroke-width="8.5" stroke-linecap="round" />
+        <path d="M{n(rcx + 190)},{n(rcy - 12)} A190,54 0 0,1 {n(rcx + 128)},{n(rcy + 40)}" fill="none" stroke="#64aee0" stroke-width="6" stroke-linecap="round" />
+        <!-- Cutaway Conductor Matrix End-Caps on Poloidal Rings -->
+        <circle cx="{n(rcx - 128)}" cy="{n(rcy + 40)}" r="5" fill="{GOLD}" stroke="{INK}" stroke-width="1.2" />
+        <circle cx="{n(rcx - 128)}" cy="{n(rcy + 40)}" r="2" fill="#fff7d6" />
+        <circle cx="{n(rcx + 128)}" cy="{n(rcy + 40)}" r="5" fill="{GOLD}" stroke="{INK}" stroke-width="1.2" />
+        <circle cx="{n(rcx + 128)}" cy="{n(rcy + 40)}" r="2" fill="#fff7d6" />
     </g>""")
 
     # 3j. Callout Labels Around Tokamak Chamber
@@ -648,36 +789,36 @@ def build_fusion_grid_svg(lang: str = "en") -> str:
     <g font-size="8.2" font-weight="800" letter-spacing="0.5">
         <!-- Top-Left Callout: HTS Magnet Coils -->
         <g>
-            <line x1="{n(rcx - 92)}" y1="{n(rcy - 66)}" x2="132" y2="115" stroke="{GOLD}" stroke-width="1.1" />
-            <circle cx="{n(rcx - 92)}" cy="{n(rcy - 66)}" r="3" fill="{GOLD}" />
-            <rect x="24" y="90" width="216" height="34" rx="6" fill="{INK}" stroke="{GOLD}" stroke-width="1" opacity="0.94" />
+            <line x1="{n(rcx - 92)}" y1="{n(rcy - 66)}" x2="132" y2="115" stroke="{GOLD}" stroke-width="1.2" />
+            <circle cx="{n(rcx - 92)}" cy="{n(rcy - 66)}" r="3.2" fill="{GOLD}" stroke="{INK}" stroke-width="0.8" />
+            <rect x="24" y="90" width="216" height="34" rx="6" fill="url(#{pfx}-card-bg)" stroke="{GOLD}" stroke-width="1.1" />
             <text x="36" y="105" fill="{GOLD}">{lbl_hts_coil}</text>
             <text x="36" y="118" fill="{MUTED}" font-size="7.2" font-weight="600">{lbl_hts_sub}</text>
         </g>
 
         <!-- Top-Center Callout: Central Solenoid -->
         <g>
-            <line x1="{n(rcx)}" y1="{n(rcy - 76)}" x2="355" y2="115" stroke="{CYAN}" stroke-width="1.1" />
-            <circle cx="{n(rcx)}" cy="{n(rcy - 76)}" r="3" fill="{CYAN}" />
-            <rect x="326" y="90" width="186" height="34" rx="6" fill="{INK}" stroke="{CYAN}" stroke-width="1" opacity="0.94" />
+            <line x1="{n(rcx)}" y1="{n(rcy - 76)}" x2="355" y2="115" stroke="{CYAN}" stroke-width="1.2" />
+            <circle cx="{n(rcx)}" cy="{n(rcy - 76)}" r="3.2" fill="{CYAN}" stroke="{INK}" stroke-width="0.8" />
+            <rect x="326" y="90" width="186" height="34" rx="6" fill="url(#{pfx}-card-bg)" stroke="{CYAN}" stroke-width="1.1" />
             <text x="338" y="105" fill="{CYAN}">{lbl_solenoid}</text>
             <text x="338" y="118" fill="{MUTED}" font-size="7.2" font-weight="600">{lbl_solenoid_sub}</text>
         </g>
 
         <!-- Bottom-Left Callout: Lithium Blanket & Cryostat -->
         <g>
-            <line x1="{n(rcx - 144)}" y1="{n(rcy + 60)}" x2="120" y2="394" stroke="#6BA4D9" stroke-width="1.1" />
-            <circle cx="{n(rcx - 144)}" cy="{n(rcy + 60)}" r="3" fill="#6BA4D9" />
-            <rect x="24" y="386" width="234" height="34" rx="6" fill="{INK}" stroke="#6BA4D9" stroke-width="1" opacity="0.94" />
+            <line x1="{n(rcx - 144)}" y1="{n(rcy + 60)}" x2="120" y2="394" stroke="#6BA4D9" stroke-width="1.2" />
+            <circle cx="{n(rcx - 144)}" cy="{n(rcy + 60)}" r="3.2" fill="#6BA4D9" stroke="{INK}" stroke-width="0.8" />
+            <rect x="24" y="386" width="234" height="34" rx="6" fill="url(#{pfx}-card-bg)" stroke="#6BA4D9" stroke-width="1.1" />
             <text x="36" y="401" fill="#e0f2fe">{lbl_blanket}</text>
             <text x="36" y="414" fill="{MUTED}" font-size="7.2" font-weight="600">{lbl_blanket_sub}</text>
         </g>
 
         <!-- Center-Bottom Callout: D-T Plasma Vortex -->
         <g>
-            <line x1="{n(rcx)}" y1="{n(rcy + 44)}" x2="412" y2="394" stroke="{ORANGE}" stroke-width="1.2" />
-            <circle cx="{n(rcx)}" cy="{n(rcy + 44)}" r="3.2" fill="{ORANGE}" />
-            <rect x="300" y="386" width="224" height="34" rx="6" fill="{INK}" stroke="{ORANGE}" stroke-width="1.1" opacity="0.95" />
+            <line x1="{n(rcx)}" y1="{n(rcy + 44)}" x2="412" y2="394" stroke="{ORANGE}" stroke-width="1.3" />
+            <circle cx="{n(rcx)}" cy="{n(rcy + 44)}" r="3.4" fill="{ORANGE}" stroke="{INK}" stroke-width="0.8" />
+            <rect x="300" y="386" width="224" height="34" rx="6" fill="url(#{pfx}-card-bg)" stroke="{ORANGE}" stroke-width="1.2" />
             <text x="312" y="401" fill="#fde047">{lbl_plasma}</text>
             <text x="312" y="414" fill="{MUTED}" font-size="7.2" font-weight="600">{lbl_plasma_sub}</text>
         </g>
@@ -686,22 +827,42 @@ def build_fusion_grid_svg(lang: str = "en") -> str:
     body.extend(tokamak)
 
     # ==========================================================================
-    # 4. THERMAL-TO-HVDC CONVERTER BRIDGE (x = 468 .. 580)
+    # 4. THERMAL-TO-HVDC CONVERTER BRIDGE (x = 466 .. 586)
     # ==========================================================================
     body.append(f"""    <!-- Thermal Blanket to ±800 kV HVDC Converter Coupling -->
     <g>
-        <!-- Primary superheated helium/lithium thermal transfer ducts -->
-        <path d="M466,{n(rcy - 18)} H538" stroke="{ORANGE}" stroke-width="5" opacity="0.32" filter="url(#fg-glow)" />
-        <path d="M466,{n(rcy + 18)} H538" stroke="{CYAN}" stroke-width="5" opacity="0.32" filter="url(#fg-glow)" />
+        <!-- Insulated primary superheated helium/lithium thermal transfer ducts -->
+        <path d="M466,{n(rcy - 18)} H492" stroke="#1b3b54" stroke-width="8" stroke-linecap="round" />
+        <path d="M466,{n(rcy + 18)} H492" stroke="#1b3b54" stroke-width="8" stroke-linecap="round" />
+        <path d="M466,{n(rcy - 18)} H538" stroke="{ORANGE}" stroke-width="5" opacity="0.35" filter="url(#{pfx}-glow)" />
+        <path d="M466,{n(rcy + 18)} H538" stroke="{CYAN}" stroke-width="5" opacity="0.35" filter="url(#{pfx}-glow)" />
         <path d="M466,{n(rcy - 18)} H538" stroke="#fde047" stroke-width="2.2" stroke-dasharray="8 5" class="grid-flow-fast" />
         <path d="M466,{n(rcy + 18)} H538" stroke="{CYAN}" stroke-width="2.2" stroke-dasharray="8 5" class="grid-flow" />
 
+        <!-- High-voltage ceramic ribbed bushings on top & bottom of HVDC Converter Station -->
+        <g stroke="#5c93ba" stroke-width="0.9" fill="#183852">
+            <rect x="512" y="{n(rcy - 49)}" width="6" height="11" rx="1" />
+            <line x1="511" y1="{n(rcy - 46)}" x2="519" y2="{n(rcy - 46)}" stroke="#9be0ff" />
+            <line x1="511" y1="{n(rcy - 42)}" x2="519" y2="{n(rcy - 42)}" stroke="#9be0ff" />
+            <rect x="535" y="{n(rcy - 49)}" width="6" height="11" rx="1" />
+            <line x1="534" y1="{n(rcy - 46)}" x2="542" y2="{n(rcy - 46)}" stroke="#9be0ff" />
+            <line x1="534" y1="{n(rcy - 42)}" x2="542" y2="{n(rcy - 42)}" stroke="#9be0ff" />
+            <rect x="558" y="{n(rcy - 49)}" width="6" height="11" rx="1" />
+            <line x1="557" y1="{n(rcy - 46)}" x2="565" y2="{n(rcy - 46)}" stroke="#9be0ff" />
+            <line x1="557" y1="{n(rcy - 42)}" x2="565" y2="{n(rcy - 42)}" stroke="#9be0ff" />
+        </g>
+
         <!-- HVDC Converter & Transformer Hub Node (cx=538, cy=264) -->
-        <rect x="490" y="{n(rcy - 38)}" width="96" height="76" rx="10" fill="url(#fg-card-bg)" stroke="{GOLD}" stroke-width="1.6" />
-        <!-- Transformer coils symbol -->
-        <circle cx="528" cy="{n(rcy - 8)}" r="11" fill="none" stroke="{GOLD}" stroke-width="1.8" />
-        <circle cx="548" cy="{n(rcy - 8)}" r="11" fill="none" stroke="{CYAN}" stroke-width="1.8" />
-        <line x1="538" y1="{n(rcy - 22)}" x2="538" y2="{n(rcy + 6)}" stroke="#ffffff" stroke-width="1.4" />
+        <rect x="490" y="{n(rcy - 38)}" width="96" height="76" rx="10" fill="url(#{pfx}-card-bg)" stroke="{GOLD}" stroke-width="1.6" />
+        <rect x="493" y="{n(rcy - 35)}" width="90" height="70" rx="8" fill="url(#{pfx}-card-sheen)" stroke="#38678a" stroke-width="0.6" stroke-opacity="0.5" />
+        <!-- Cooling radiator fins on transformer flanks -->
+        <path d="M495,{n(rcy - 24)} V{n(rcy + 4)} M499,{n(rcy - 24)} V{n(rcy + 4)} M577,{n(rcy - 24)} V{n(rcy + 4)} M581,{n(rcy - 24)} V{n(rcy + 4)}" stroke="#356182" stroke-width="1.2" />
+        <!-- Dual-winding HVDC converter transformer coils symbol -->
+        <circle cx="528" cy="{n(rcy - 9)}" r="11.5" fill="#04111c" stroke="{GOLD}" stroke-width="2" />
+        <circle cx="548" cy="{n(rcy - 9)}" r="11.5" fill="none" stroke="{CYAN}" stroke-width="2" />
+        <line x1="538" y1="{n(rcy - 23)}" x2="538" y2="{n(rcy + 5)}" stroke="#ffffff" stroke-width="1.5" />
+        <circle cx="528" cy="{n(rcy - 9)}" r="3" fill="{GOLD}" />
+        <circle cx="548" cy="{n(rcy - 9)}" r="3" fill="{CYAN}" />
         <text x="538" y="{n(rcy + 19)}" fill="{GOLD}" font-size="6.8" font-weight="800" text-anchor="middle" letter-spacing="0.4">{lbl_hvdc_hub}</text>
         <text x="538" y="{n(rcy + 29.5)}" fill="{CYAN}" font-size="6.7" font-weight="800" text-anchor="middle" letter-spacing="0.5">{lbl_hvdc_sub}</text>
     </g>""")
@@ -719,7 +880,8 @@ def build_fusion_grid_svg(lang: str = "en") -> str:
     # Main vertical HVDC busbar linking the converter hub to the 3 telemetry gauges
     gauge_els.append(f"""    <!-- HVDC Primary Dispatch Busbar -->
     <g fill="none">
-        <path d="M586,{n(rcy)} H588 V142 H596 M588,256 H596 M588,{n(rcy)} V370 H596" stroke="{GOLD}" stroke-width="2.2" />
+        <path d="M586,{n(rcy)} H588 V142 H596 M588,256 H596 M588,{n(rcy)} V370 H596" stroke="#183852" stroke-width="5" stroke-linejoin="round" />
+        <path d="M586,{n(rcy)} H588 V142 H596 M588,256 H596 M588,{n(rcy)} V370 H596" stroke="{GOLD}" stroke-width="2.2" stroke-linejoin="round" />
         <path d="M586,{n(rcy)} H588 V142 H596 M588,256 H596 M588,{n(rcy)} V370 H596" stroke="#ffffff" stroke-width="1.4" class="grid-flow-fast" />
     </g>""")
 
@@ -732,21 +894,33 @@ def build_fusion_grid_svg(lang: str = "en") -> str:
         val_d = arc_path(gcx, gcy, gr, 135, fill_angle)
         tip_x, tip_y = polar(gcx, gcy, gr, fill_angle)
 
+        # Precision tick marks around gauge dial
+        dial_ticks = []
+        for t_idx in range(10):
+            t_deg = 135 + t_idx * 30
+            tx0, ty0 = polar(gcx, gcy, gr - 6.5, t_deg)
+            tx1, ty1 = polar(gcx, gcy, gr - 4.2, t_deg)
+            dial_ticks.append(f"M{n(tx0)},{n(ty0)} L{n(tx1)},{n(ty1)}")
+
         gauge_els.append(f"""    <!-- Telemetry Gauge Card: {title} -->
     <g>
-        <rect x="596" y="{gy}" width="238" height="100" rx="10" fill="url(#fg-card-bg)" stroke="{col}" stroke-width="1.3" stroke-opacity="0.8" />
+        <rect x="596" y="{gy}" width="238" height="100" rx="10" fill="url(#{pfx}-card-bg)" stroke="{col}" stroke-width="1.4" stroke-opacity="0.85" />
+        <rect x="598" y="{gy + 2}" width="234" height="96" rx="8.5" fill="url(#{pfx}-card-sheen)" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.08" />
+        <!-- Corner telemetry micro-accents -->
+        <path d="M604,{gy + 10} V{gy + 6} H610 M826,{gy + 10} V{gy + 6} H820" fill="none" stroke="{col}" stroke-width="1" opacity="0.6" />
         <!-- Circular Arc Telemetry Gauge -->
-        <path d="{track_d}" fill="none" stroke="#122d42" stroke-width="6.5" stroke-linecap="round" />
-        <path d="{val_d}" fill="none" stroke="{col}" stroke-width="6.5" stroke-linecap="round" filter="url(#fg-glow)" />
+        <path d="{track_d}" fill="none" stroke="#10293d" stroke-width="7" stroke-linecap="round" />
+        <path d="{" ".join(dial_ticks)}" stroke="#4f82a8" stroke-width="1" opacity="0.7" />
+        <path d="{val_d}" fill="none" stroke="{col}" stroke-width="6.5" stroke-linecap="round" filter="url(#{pfx}-glow)" />
         <circle cx="{n(tip_x)}" cy="{n(tip_y)}" r="3.5" fill="#ffffff" class="beacon" />
-        <circle cx="{n(gcx)}" cy="{n(gcy)}" r="20" fill="#04101a" stroke="#1e3f5a" stroke-width="1" />
+        <circle cx="{n(gcx)}" cy="{n(gcy)}" r="19.5" fill="#04101a" stroke="#234969" stroke-width="1.1" />
         <text x="{n(gcx)}" y="{n(gcy + 4)}" fill="{hi_col}" font-size="12" font-weight="800" text-anchor="middle">{val}</text>
         <!-- Telemetry Readout Text -->
         <text x="672" y="{gy + 22}" fill="{hi_col}" font-size="8.5" font-weight="800" letter-spacing="0.5">{title}</text>
         <text x="672" y="{gy + 37.5}" fill="#e2f1fc" font-size="6.8" font-weight="600">{sub1}</text>
         <text x="672" y="{gy + 50}" fill="{MUTED}" font-size="6.7" font-weight="600">{sub2}</text>
         <!-- Status Pill -->
-        <rect x="670" y="{gy + 62}" width="154" height="22" rx="11" fill="#04121c" stroke="{col}" stroke-width="1" />
+        <rect x="670" y="{gy + 62}" width="154" height="22" rx="11" fill="#030e17" stroke="{col}" stroke-width="1.1" />
         <circle cx="682" cy="{gy + 73}" r="3" fill="{col}" class="beacon" />
         <text x="753" y="{gy + 76}" fill="{hi_col}" font-size="6.7" font-weight="800" text-anchor="middle" letter-spacing="0.3">{pill}</text>
     </g>""")
@@ -764,26 +938,30 @@ def build_fusion_grid_svg(lang: str = "en") -> str:
     corr_els: list[str] = []
     corr_els.append(f"""    <!-- Inter-Provincial Synchronous Tie-Line (3 Provinces / 2 Time Zones) -->
     <g fill="none">
-        <path id="fg-tie-bus-{lang}" d="M858,142 V370" stroke="#3b76a3" stroke-width="4" opacity="0.45" />
+        <path id="{pfx}-tie-bus" d="M858,142 V370" stroke="#183a54" stroke-width="7" stroke-linecap="round" opacity="0.7" />
+        <path d="M858,142 V370" stroke="#3b76a3" stroke-width="3.5" opacity="0.6" />
         <path d="M858,142 V370" stroke="{CYAN}" stroke-width="1.8" stroke-dasharray="6 5" class="flux-line" />
         <!-- Transmission Substation Nodes along the Tie-Line -->
-        <g stroke="{GOLD}" stroke-width="1.2" fill="#061826">
-            <circle cx="858" cy="142" r="5" />
-            <circle cx="858" cy="256" r="5" />
-            <circle cx="858" cy="370" r="5" />
+        <g stroke="{GOLD}" stroke-width="1.4" fill="#061826">
+            <circle cx="858" cy="142" r="6.5" />
+            <circle cx="858" cy="142" r="2.5" fill="{GOLD}" />
+            <circle cx="858" cy="256" r="6.5" />
+            <circle cx="858" cy="256" r="2.5" fill="{GREEN}" />
+            <circle cx="858" cy="370" r="6.5" />
+            <circle cx="858" cy="370" r="2.5" fill="{CYAN}" />
         </g>
         <circle r="3.5" fill="#ffffff">
             <animateMotion dur="3.6s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear">
-                <mpath href="#fg-tie-bus-{lang}" />
+                <mpath href="#{pfx}-tie-bus" />
             </animateMotion>
         </circle>
     </g>""")
 
     for cid, cpath, ccol, cdur in corridors:
-        pid = f"fg-corr-{cid}-{lang}"
+        pid = f"{pfx}-corr-{cid}"
         corr_els.append(f"""    <!-- Corridor: {cid} -->
     <g>
-        <path id="{pid}" d="{cpath}" fill="none" stroke="{ccol}" stroke-width="5" opacity="0.25" filter="url(#fg-glow)" />
+        <path id="{pid}" d="{cpath}" fill="none" stroke="{ccol}" stroke-width="5.5" opacity="0.28" filter="url(#{pfx}-glow)" />
         <path d="{cpath}" fill="none" stroke="{ccol}" stroke-width="2.4" class="grid-flow" />
         <circle r="4" fill="#ffffff" stroke="{ccol}" stroke-width="1.5">
             <animateMotion dur="{cdur}" repeatCount="indefinite">
@@ -805,39 +983,46 @@ def build_fusion_grid_svg(lang: str = "en") -> str:
     stat_dot_offset = 74 if is_hu else 52
     for py, name, tz, desc, load, mix, stat, col, hi_col, bar_w in provinces:
         fill_px = int(152 * bar_w)
+        # Segmented ticks over the load bar
+        bar_ticks = " ".join(f"M{898 + bx},{py + 46} V{py + 54}" for bx in range(19, 152, 19))
         prov_els.append(f"""    <!-- Provincial Grid Node: {name} -->
     <g>
-        <rect x="884" y="{py}" width="248" height="100" rx="10" fill="url(#fg-card-bg)" stroke="{col}" stroke-width="1.5" />
+        <rect x="884" y="{py}" width="248" height="100" rx="10" fill="url(#{pfx}-card-bg)" stroke="{col}" stroke-width="1.5" />
+        <rect x="886" y="{py + 2}" width="244" height="96" rx="8.5" fill="url(#{pfx}-card-sheen)" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.08" />
         <!-- Province Header & Time Zone Pill -->
         <text x="898" y="{py + 21}" fill="#ffffff" font-size="8.6" font-weight="800" letter-spacing="0.3">{name}</text>
-        <rect x="1024" y="{py + 9}" width="96" height="16" rx="8" fill="#04101a" stroke="#2c5370" stroke-width="0.9" />
+        <rect x="1024" y="{py + 9}" width="96" height="16" rx="8" fill="#030e17" stroke="#346385" stroke-width="1" />
         <text x="1072" y="{py + 20}" fill="{hi_col}" font-size="6.1" font-weight="800" text-anchor="middle" letter-spacing="0.2">{tz}</text>
         <!-- Infrastructure Sub-description -->
         <text x="898" y="{py + 37}" fill="{MUTED}" font-size="7.0" font-weight="600">{desc}</text>
         <!-- Live Load Bar -->
-        <rect x="898" y="{py + 46}" width="152" height="8" rx="4" fill="#04101a" stroke="#1c3b54" stroke-width="0.8" />
+        <rect x="898" y="{py + 46}" width="152" height="8" rx="4" fill="#030d17" stroke="#224663" stroke-width="0.9" />
         <rect x="898" y="{py + 46}" width="{fill_px}" height="8" rx="4" fill="{col}" />
+        <path d="{bar_ticks}" stroke="#04101a" stroke-width="0.9" opacity="0.55" />
         <!-- Animated energy pulse overlay on load bar -->
-        <line x1="900" y1="{py + 50}" x2="{898 + fill_px - 2}" y2="{py + 50}" stroke="#ffffff" stroke-width="2" stroke-dasharray="6 8" class="grid-flow-fast" opacity="0.65" />
+        <line x1="900" y1="{py + 50}" x2="{898 + fill_px - 2}" y2="{py + 50}" stroke="#ffffff" stroke-width="2" stroke-dasharray="6 8" class="grid-flow-fast" opacity="0.7" />
         <text x="1118" y="{py + 54}" fill="{hi_col}" font-size="11" font-weight="800" text-anchor="end">{load}</text>
         <!-- Bottom Telemetry Row -->
         <text x="898" y="{py + 76}" fill="#e2f1fc" font-size="7.2" font-weight="800" letter-spacing="0.3">{mix}</text>
         <circle cx="{1118 - stat_dot_offset}" cy="{py + 73}" r="3.2" fill="{GREEN}" class="beacon" />
         <text x="1118" y="{py + 76}" fill="{GREEN}" font-size="7.2" font-weight="800" text-anchor="end" letter-spacing="0.4">{stat}</text>
-        <!-- Mini Live Waveform Sine Curve -->
-        <path d="M898,{py + 88} Q910,{py + 82} 922,{py + 88} T946,{py + 88} T970,{py + 88} T994,{py + 88} T1018,{py + 88} T1042,{py + 88} T1066,{py + 88} T1090,{py + 88} T1118,{py + 88}" fill="none" stroke="{col}" stroke-width="1.1" opacity="0.65" />
+        <!-- Mini Live 60.00 Hz AC Waveform Sine Curve with baseline -->
+        <line x1="898" y1="{py + 88}" x2="1118" y2="{py + 88}" stroke="#1c3d57" stroke-width="0.6" stroke-dasharray="2 3" />
+        <path d="M898,{py + 88} Q910,{py + 82} 922,{py + 88} T946,{py + 88} T970,{py + 88} T994,{py + 88} T1018,{py + 88} T1042,{py + 88} T1066,{py + 88} T1090,{py + 88} T1118,{py + 88}" fill="none" stroke="{col}" stroke-width="1.2" opacity="0.75" />
     </g>""")
 
     body.extend(prov_els)
 
     # ==========================================================================
-    # 7. TOP & BOTTOM HUD OVERLAYS (Consistent with station & missile-defense SVGs)
+    # 7. TOP & BOTTOM HUD OVERLAYS (Properly centered and fitted for EN and HU)
     # ==========================================================================
-    hud_title_x = 348 if is_hu else 344
+    hud_w = 576 if is_hu else 564
+    hud_x = (W - hud_w) / 2
     body.append(f"""    <!-- TOP HUD STATUS BAR -->
     <g font-size="10.2" font-weight="800" letter-spacing="1.0">
-        <rect x="328" y="16" width="482" height="32" rx="16" fill="{INK}" stroke="{GOLD}" stroke-width="1.2" opacity="0.95" />
-        <text x="{hud_title_x}" y="36.5" fill="#fbf7f0">{hud_title}</text>
+        <rect x="{n(hud_x)}" y="16" width="{n(hud_w)}" height="32" rx="16" fill="url(#{pfx}-card-bg)" stroke="{GOLD}" stroke-width="1.3" />
+        <circle cx="{n(hud_x + 20)}" cy="32" r="3.5" fill="{GREEN}" class="beacon" />
+        <text x="{n(W / 2 + 8)}" y="36" fill="#fbf7f0" text-anchor="middle">{hud_title}</text>
     </g>""")
 
     # Bottom Center Legend Pill
@@ -865,20 +1050,20 @@ def build_fusion_grid_svg(lang: str = "en") -> str:
     shift = (W / 2) - (legend_x0 - 18 + legend_w / 2)
     body.append(f"""    <!-- Bottom Legend Pill -->
     <g transform="translate({n(shift)}, 0)" font-size="8.8" font-weight="700" letter-spacing="0.5">
-        <rect x="{legend_x0 - 18}" y="{H - 55}" width="{n(legend_w)}" height="36" rx="18" fill="{INK}" stroke="rgba(107, 164, 217, 0.45)" stroke-width="1" opacity="0.95" />
+        <rect x="{legend_x0 - 18}" y="{H - 55}" width="{n(legend_w)}" height="36" rx="18" fill="url(#{pfx}-card-bg)" stroke="rgba(107, 164, 217, 0.55)" stroke-width="1.1" />
         {"".join(legend_els)}
     </g>""")
 
     # Bottom-Left & Bottom-Right Corner Telemetry Badges
     body.append(f"""    <!-- Bottom-left corner badge -->
     <g font-size="8.8" font-weight="700" letter-spacing="0.5">
-        <rect x="24" y="{H - 68}" width="296" height="48" rx="8" fill="{INK}" stroke="rgba(245, 196, 110, 0.45)" stroke-width="1" opacity="0.95" />
+        <rect x="24" y="{H - 68}" width="296" height="48" rx="8" fill="url(#{pfx}-card-bg)" stroke="rgba(245, 196, 110, 0.55)" stroke-width="1.1" />
         <text x="38" y="{H - 46}" fill="{GOLD}">{badge_l1}</text>
         <text x="38" y="{H - 31}" fill="#bedbd6" font-size="7.8" letter-spacing="0.4">{badge_l2}</text>
     </g>
     <!-- Bottom-right corner badge -->
     <g font-size="8.8" font-weight="700" letter-spacing="0.5" text-anchor="end">
-        <rect x="{W - 320}" y="{H - 68}" width="296" height="48" rx="8" fill="{INK}" stroke="rgba(56, 189, 248, 0.45)" stroke-width="1" opacity="0.95" />
+        <rect x="{W - 320}" y="{H - 68}" width="296" height="48" rx="8" fill="url(#{pfx}-card-bg)" stroke="rgba(56, 189, 248, 0.55)" stroke-width="1.1" />
         <text x="{W - 38}" y="{H - 46}" fill="{CYAN}">{badge_r1}</text>
         <text x="{W - 38}" y="{H - 31}" fill="#bedbd6" font-size="7.8" letter-spacing="0.4">{badge_r2}</text>
     </g>""")

@@ -56,82 +56,214 @@
             }
         </style>
         <clipPath id="tg-clip">
-                            <rect width="640" height="480" rx="40" />
-                        </clipPath>
-                        <linearGradient id="tg-sky" x1="0" y1="0" x2="0" y2="1">
-                            <stop offset="0" stop-color="#fbf1e4" style="stop-color:var(--ill-sky-2, #fbf1e4)" />
-                            <stop offset="1" stop-color="#f6e7d3" style="stop-color:var(--ill-sky, #f6e7d3)" />
-                        </linearGradient>
-                        <linearGradient id="tg-sea" x1="0" y1="0" x2="0" y2="1">
-                            <stop offset="0" stop-color="#6ba4d9" style="stop-color:var(--ill-sea-2, #6ba4d9)" />
-                            <stop offset="1" stop-color="#1a528f" style="stop-color:var(--ill-sea, #1a528f)" />
-                        </linearGradient>
+            <rect width="640" height="480" rx="40" />
+        </clipPath>
+        <linearGradient id="tg-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#fdf6ec" style="stop-color:var(--ill-sky-2, #fbf1e4)" />
+            <stop offset="52%" stop-color="#f7e6cf" style="stop-color:var(--ill-sky, #f6e7d3)" />
+            <stop offset="100%" stop-color="#f1caaa" />
+        </linearGradient>
+        <radialGradient id="tg-sun-glow" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0%" stop-color="#f5c46e" stop-opacity="0.72" />
+            <stop offset="55%" stop-color="#e3735a" stop-opacity="0.28" />
+            <stop offset="100%" stop-color="#e3735a" stop-opacity="0" />
+        </radialGradient>
+        <linearGradient id="tg-sun-disc" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#f7b267" />
+            <stop offset="55%" stop-color="#e3735a" />
+            <stop offset="100%" stop-color="#c95a41" />
+        </linearGradient>
+        <linearGradient id="tg-sea" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#5c9ad2" style="stop-color:var(--ill-sea-2, #6ba4d9)" />
+            <stop offset="35%" stop-color="#2c6db0" />
+            <stop offset="72%" stop-color="#1a528f" style="stop-color:var(--ill-sea, #1a528f)" />
+            <stop offset="100%" stop-color="#3898a8" />
+        </linearGradient>
+        <linearGradient id="tg-sand-grad" x1="0.2" y1="0" x2="0.6" y2="1">
+            <stop offset="0%" stop-color="#f4ebd0" />
+            <stop offset="45%" stop-color="#e8dcb8" style="stop-color:var(--ill-sand, #e8dcb8)" />
+            <stop offset="100%" stop-color="#d2be92" />
+        </linearGradient>
+        <linearGradient id="tg-wet-sand" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#b8d7f2" stop-opacity="0.55" />
+            <stop offset="50%" stop-color="#c9b489" stop-opacity="0.75" />
+            <stop offset="100%" stop-color="#b8d7f2" stop-opacity="0.45" />
+        </linearGradient>
+        <linearGradient id="tg-trunk-grad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#8c6239" />
+            <stop offset="45%" stop-color="#5c3d22" />
+            <stop offset="100%" stop-color="#2e1d0f" />
+        </linearGradient>
+        <linearGradient id="tg-sail-main" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#ffffff" />
+            <stop offset="65%" stop-color="#f4f8fc" />
+            <stop offset="100%" stop-color="#c8ddf0" />
+        </linearGradient>
+        <linearGradient id="tg-sail-jib" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#e8826b" />
+            <stop offset="55%" stop-color="#c95a41" />
+            <stop offset="100%" stop-color="#963924" />
+        </linearGradient>
+        <g id="tg-frond-dark">
+            <path d="M0,0 C28,-26 68,-26 98,2 C91,-2 85,-6 78,-9 L83,1 C75,-4 68,-8 61,-11 L65,0 C57,-6 50,-9 43,-12 L46,-1 C38,-6 31,-9 24,-11 L27,-2 C19,-5 11,-6 0,0 Z" class="f-leaf" />
+            <path d="M0,0 C30,-22 68,-21 98,2" fill="none" stroke="#2d5a36" stroke-width="1.3" stroke-linecap="round" />
+            <path d="M12,-8 C24,-18 44,-22 64,-18 L58,-24 C46,-23 35,-20 26,-15 L32,-22 C22,-18 12,-12 0,0 Z" fill="#3b7046" />
+        </g>
+        <g id="tg-frond-lit">
+            <path d="M0,0 C28,-26 68,-26 98,2 C91,-2 85,-6 78,-9 L83,1 C75,-4 68,-8 61,-11 L65,0 C57,-6 50,-9 43,-12 L46,-1 C38,-6 31,-9 24,-11 L27,-2 C19,-5 11,-6 0,0 Z" class="f-leaf2" />
+            <path d="M0,0 C30,-22 68,-21 98,2" fill="none" stroke="#82bf78" stroke-width="1.2" stroke-linecap="round" />
+            <path d="M12,-8 C24,-18 44,-22 64,-18 L58,-24 C46,-23 35,-20 26,-15 L32,-22 C22,-18 12,-12 0,0 Z" fill="#78b874" />
+        </g>
     </defs>
     <g clip-path="url(#tg-clip)">
-                        <rect width="640" height="480" fill="url(#tg-sky)" />
-                        <circle cx="420" cy="300" r="120" class="f-sun2" opacity=".3" />
-                        <circle cx="420" cy="300" r="78" class="f-sun" />
-                        <g class="drift">
-                            <ellipse cx="120" cy="96" rx="48" ry="11" class="f-white" opacity=".85" />
-                            <ellipse cx="150" cy="86" rx="28" ry="11" class="f-white" opacity=".85" />
-                        </g>
-                        <g class="drift" style="animation-delay:-7s">
-                            <ellipse cx="520" cy="70" rx="44" ry="10" class="f-white" opacity=".75" />
-                        </g>
-                        <path d="M250 120l8 5 8-5M276 140l6 4 6-4M230 150l6 4 6-4" class="k-ink" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                        <polygon points="456,302 484,262 512,302" class="f-glass" />
-                        <polygon points="456,302 484,262 512,302" class="k-gold" stroke-width="1.5" />
-                        <rect x="516" y="270" width="12" height="32" class="f-ink3" />
-                        <rect x="530" y="282" width="10" height="20" class="f-ink2" />
-                        <rect x="430" y="280" width="12" height="22" class="f-ink3" />
-                        <rect x="544" y="262" width="8" height="40" class="f-ink3" />
-                        <rect y="300" width="640" height="180" fill="url(#tg-sea)" />
-                        <g class="f-sun2" opacity=".55">
-                            <rect x="370" y="316" width="100" height="4" rx="2" />
-                            <rect x="385" y="332" width="70" height="4" rx="2" />
-                            <rect x="398" y="348" width="44" height="4" rx="2" />
-                        </g>
-                        <g class="bob">
-                            <path d="M300 372h76l-11 13h-54z" class="f-white" />
-                            <path d="M338 368V300l30 66z" class="f-white" />
-                            <path d="M334 368V306l-22 60z" class="f-coral" />
-                            <path d="M338 370V296" class="k-ink" stroke-width="2" />
-                        </g>
-                        <path d="M0 404 C 170 360, 330 384, 640 452 V480 H0z" class="f-sand" />
-                        <path d="M0 420 C 170 380, 330 402, 640 466" class="k-white" stroke-width="2" opacity=".6" />
-                        <path d="M150 470 C 146 400, 162 330, 200 270" class="k-ink2" stroke-width="13" stroke-linecap="round" />
-                        <path d="M150 470 C 146 400, 162 330, 200 270" class="k-gold" stroke-width="13" stroke-dasharray="2 12" opacity=".5" />
-                        <g transform="translate(200 270)">
-                            <path d="M0 0 C 30 -30, 75 -26, 96 4 C 66 -10, 34 -10, 0 0z" class="f-leaf" transform="rotate(-170)" />
-                            <path d="M0 0 C 30 -30, 75 -26, 96 4 C 66 -10, 34 -10, 0 0z" class="f-leaf2" transform="rotate(-130)" />
-                            <path d="M0 0 C 30 -30, 75 -26, 96 4 C 66 -10, 34 -10, 0 0z" class="f-leaf" transform="rotate(-90)" />
-                            <path d="M0 0 C 30 -30, 75 -26, 96 4 C 66 -10, 34 -10, 0 0z" class="f-leaf2" transform="rotate(-50)" />
-                            <path d="M0 0 C 30 -30, 75 -26, 96 4 C 66 -10, 34 -10, 0 0z" class="f-leaf" transform="rotate(-10)" />
-                            <path d="M0 0 C 30 -30, 75 -26, 96 4 C 66 -10, 34 -10, 0 0z" class="f-leaf2" transform="rotate(25)" />
-                            <path d="M0 0 C 30 -30, 75 -26, 96 4 C 66 -10, 34 -10, 0 0z" class="f-leaf2" transform="rotate(150)" />
-                            <circle cx="-6" cy="8" r="6" class="f-gold" />
-                            <circle cx="6" cy="10" r="6" class="f-gold" />
-                        </g>
-                        <path d="M548 456V394" class="k-ink" stroke-width="3" />
-                        <path d="M500 398 Q548 344 596 398z" class="f-coral" />
-                        <path d="M532 398 Q548 350 564 398z" class="f-white" opacity=".85" />
-                        <rect x="470" y="440" width="44" height="30" rx="5" class="f-ink2" />
-                        <path d="M482 440v-7h20v7" class="k-ink" stroke-width="3" />
-                        <rect x="470" y="452" width="44" height="4" class="f-gold" />
-                        <path d="M90 214 C 210 70, 420 64, 560 176" class="k-coral dash" stroke-width="2.6" stroke-linecap="round" />
-                        <g transform="translate(90 214)">
-                            <circle r="8" class="f-coral pulse" />
-                            <circle r="6" class="f-coral" />
-                            <circle r="2.5" class="f-white" />
-                        </g>
-                        <g transform="translate(560 176)">
-                            <circle r="8" class="f-coral pulse" style="animation-delay:1.2s" />
-                            <circle r="6" class="f-coral" />
-                            <circle r="2.5" class="f-white" />
-                        </g>
-                        <g>
-                            <path d="M-16 -2.4H10l7 2.4-7 2.4H-16z M-4 -2.4-11 -14h5l9 11.6z M-4 2.4-11 14h5l9-11.6z M-16 -2.4-20 -8h3.5l5 5.6z M-16 2.4-20 8h3.5l5-5.6z" class="f-ink" />
-                            <animateMotion dur="7s" repeatCount="indefinite" rotate="auto" path="M90 214 C 210 70, 420 64, 560 176" />
-                        </g>
-                    </g>
+        <rect width="640" height="480" fill="url(#tg-sky)" />
+        <circle cx="420" cy="300" r="155" fill="url(#tg-sun-glow)" />
+        <circle cx="420" cy="300" r="118" class="f-sun2" opacity="0.28" />
+        <circle cx="420" cy="300" r="78" fill="url(#tg-sun-disc)" />
+        <g class="drift">
+            <path d="M68,102 C58,102 53,96 59,90 C63,83 76,79 88,82 C96,72 114,70 128,76 C138,69 158,68 170,77 C180,75 192,81 194,89 C202,91 204,100 193,102 Z" class="f-white" opacity="0.9" />
+            <path d="M64,102 C95,97 156,97 193,102 C160,105 95,105 64,102 Z" fill="#d9c3b0" opacity="0.5" />
+        </g>
+        <g class="drift" style="animation-delay:-7s">
+            <path d="M472,75 C464,75 460,70 465,65 C470,59 482,56 492,60 C500,52 518,51 529,58 C539,56 552,61 554,68 C562,70 562,75 552,75 Z" class="f-white" opacity="0.82" />
+            <path d="M470,75 C495,72 530,72 552,75 C530,77 495,77 470,75 Z" fill="#d9c3b0" opacity="0.45" />
+        </g>
+        <path d="M247,121 C251,117 255,118 258,123 C261,118 265,117 269,121 C265,119 261,121 258,125 C255,121 251,119 247,121 Z M274,141 C277,138 280,139 282,143 C284,139 287,138 290,141 C287,139.5 284,141 282,144.5 C280,141 277,139.5 274,141 Z M228,151 C231,148 234,149 236,153 C238,149 241,148 244,151 C241,149.5 238,151 236,154.5 C234,151 231,149.5 228,151 Z" fill="#002244" opacity="0.88" />
+        <g id="tg-horizon-island-and-skyline">
+            <path d="M355,300 Q388,282 426,290 L578,290 Q608,278 640,288 L640,300 Z" fill="#c99f84" opacity="0.55" />
+            <path d="M430,278 H442 V300 H430 Z M516,268 H528 V301 H516 Z M543,260 H552 V301 H543 Z" class="f-ink3" />
+            <path d="M444,285 H453 V300 H444 Z M516,268 L522,262 L528,268 Z M530,280 H540 V301 H530 Z M554,276 H564 V301 H554 Z" class="f-ink2" />
+            <path d="M430,278 H433 V300 H430 Z M516,268 H519 V301 H516 Z M543,260 H545.5 V301 H543 Z" fill="#6ba4d9" opacity="0.5" />
+            <polygon points="456,301 484,262 512,301" class="f-glass" />
+            <polygon points="456,301 484,262 490,301" fill="#ffffff" opacity="0.55" />
+            <path d="M484,262 L474,301 M484,262 L494,301 M471,280 H497 M464,290 H504" class="k-gold" stroke-width="0.7" opacity="0.7" />
+            <polygon points="480,268 484,262 488,268" class="f-gold" />
+            <polygon points="456,301 484,262 512,301" class="k-gold" stroke-width="1.4" stroke-linejoin="round" />
+            <line x1="547.5" y1="260" x2="547.5" y2="252" stroke="#002244" stroke-width="0.9" />
+            <rect x="424" y="299" width="146" height="2" class="f-sand" />
+        </g>
+        <g id="tg-ocean">
+            <rect y="300" width="640" height="180" fill="url(#tg-sea)" />
+            <line x1="0" y1="300.5" x2="640" y2="300.5" stroke="#b8d7f2" stroke-width="1" opacity="0.65" />
+            <g class="f-sun2" opacity="0.68">
+                <rect x="358" y="306" width="124" height="3" rx="1.5" />
+                <rect x="368" y="314" width="104" height="3.5" rx="1.7" />
+                <rect x="378" y="323" width="84" height="3.2" rx="1.6" />
+                <rect x="385" y="332" width="70" height="3.5" rx="1.7" />
+                <rect x="392" y="341" width="56" height="3" rx="1.5" />
+                <rect x="398" y="350" width="44" height="3.2" rx="1.6" />
+                <rect x="406" y="359" width="28" height="2.6" rx="1.3" />
+                <rect x="412" y="367" width="16" height="2.2" rx="1.1" />
+            </g>
+            <path d="M45,326 H78 M125,342 H152 M215,322 H248 M265,355 H290 M545,335 H578 M585,368 H618" stroke="#b8d7f2" stroke-width="1.3" stroke-linecap="round" opacity="0.55" />
+        </g>
+        <g class="bob" id="tg-sailboat">
+            <ellipse cx="338" cy="386" rx="36" ry="3" fill="#002244" opacity="0.28" />
+            <line x1="337" y1="371" x2="337" y2="294" class="k-ink" stroke-width="2" stroke-linecap="round" />
+            <path d="M337,295 L302,371 M337,295 L373,371" stroke="#002244" stroke-width="0.6" opacity="0.55" />
+            <polygon points="337,294 343,296 337,298" class="f-coral" />
+            <path d="M339,298 C355,318 366,342 371,365 C358,364 348,364 339,366 Z" fill="url(#tg-sail-main)" stroke="#b8d7f2" stroke-width="0.6" />
+            <path d="M346,320 H356 M343,336 H362 M341,352 H367" stroke="#6ba4d9" stroke-width="0.7" opacity="0.6" />
+            <line x1="337" y1="366.5" x2="372" y2="365.5" stroke="#002244" stroke-width="1.6" stroke-linecap="round" />
+            <path d="M335,303 C328,325 318,346 306,365 C317,363 326,363 334,365 C333,344 334,322 335,303 Z" fill="url(#tg-sail-jib)" />
+            <path d="M322,371 L327,366.5 L350,366.5 L355,371 Z" class="f-white" stroke="#002244" stroke-width="0.7" />
+            <path d="M329,368 H335 L334,370 H327.5 Z M337,368 H344 L345,370 H337 Z" fill="#003366" />
+            <path d="M298,371 L376,371 C372,377 368,382 363,384 L311,384 C306,381 302,376 298,371 Z" class="f-white" stroke="#002244" stroke-width="0.8" />
+            <line x1="303" y1="375.5" x2="372" y2="375.5" stroke="#c29a57" stroke-width="1.3" />
+            <path d="M308,381.5 L366,381.5 L363,384.5 L311,384.5 Z" class="f-ink2" />
+            <path d="M292,384.5 Q338,387 382,384.5" fill="none" stroke="#fffdf9" stroke-width="1.6" stroke-linecap="round" opacity="0.9" />
+        </g>
+        <g id="tg-beach-and-surf">
+            <path d="M0,394 C170,350 330,374 640,442 V480 H0 Z" fill="#46a0b0" opacity="0.55" />
+            <path d="M0,396 C170,352 330,376 640,444" fill="none" stroke="#fffdf9" stroke-width="2.2" stroke-linecap="round" opacity="0.82" />
+            <path d="M0,400 C170,356 330,380 640,448 V480 H0 Z" fill="url(#tg-wet-sand)" />
+            <path d="M0 404 C 170 360, 330 384, 640 452 V480 H0z" fill="url(#tg-sand-grad)" />
+            <path d="M0 404 C 170 360, 330 384, 640 452" fill="none" stroke="#fffdf9" stroke-width="2.5" stroke-linecap="round" opacity="0.9" />
+            <path d="M0 420 C 170 380, 330 402, 640 466" class="k-white" stroke-width="1.8" opacity="0.55" />
+            <path d="M40,442 Q115,428 195,434 M255,432 Q345,438 435,456" fill="none" stroke="#d4c29a" stroke-width="1.2" stroke-linecap="round" opacity="0.65" />
+            <g transform="translate(268, 444) rotate(-12)" fill="#c95a41" opacity="0.8">
+                <path d="M0,-4.5 L1.2,-1.2 L4.5,-1 L1.8,1 L2.8,4.2 L0,2.2 L-2.8,4.2 L-1.8,1 L-4.5,-1 L-1.2,-1.2 Z" />
+                <circle r="0.8" fill="#f5c46e" />
+            </g>
+        </g>
+        <g id="tg-palm-tree">
+            <ellipse cx="152" cy="471" rx="26" ry="5" fill="#bda87e" opacity="0.65" />
+            <path d="M141,472 C138,402 155,330 195,269 L204,272 C168,332 153,402 158,472 Z" fill="url(#tg-trunk-grad)" stroke="#002244" stroke-width="0.9" />
+            <path d="M143,470 C140,402 157,331 196,271" fill="none" stroke="#c29a57" stroke-width="1.8" stroke-linecap="round" opacity="0.65" />
+            <path d="M142,456 Q149,458 157,456 M142,440 Q149,442 156,440 M143,424 Q150,426 157,424 M144,408 Q151,410 158,408 M146,392 Q153,394 159,392 M149,376 Q155,378 162,376 M152,360 Q159,362 165,360 M157,344 Q163,346 169,344 M162,328 Q168,330 174,328 M169,312 Q175,314 180,312 M177,296 Q182,298 188,296 M185,282 Q191,284 196,282" fill="none" stroke="#26170b" stroke-width="1.1" opacity="0.65" stroke-linecap="round" />
+            <g transform="translate(200 270)">
+                <use href="#tg-frond-dark" transform="rotate(-172) scale(0.95)" />
+                <use href="#tg-frond-dark" transform="rotate(-135)" />
+                <use href="#tg-frond-dark" transform="rotate(-92) scale(1.04)" />
+                <use href="#tg-frond-dark" transform="rotate(-48)" />
+                <use href="#tg-frond-dark" transform="rotate(-8) scale(1.02)" />
+                <use href="#tg-frond-lit" transform="rotate(-152) scale(0.96)" />
+                <use href="#tg-frond-lit" transform="rotate(-112)" />
+                <use href="#tg-frond-lit" transform="rotate(-68) scale(1.02)" />
+                <use href="#tg-frond-lit" transform="rotate(-26)" />
+                <use href="#tg-frond-lit" transform="rotate(24) scale(0.95)" />
+                <use href="#tg-frond-lit" transform="rotate(148) scale(0.92)" />
+                <circle cx="-7" cy="7" r="6" fill="#784c24" stroke="#26170b" stroke-width="0.7" />
+                <circle cx="-8.5" cy="5.5" r="2" fill="#c29a57" opacity="0.75" />
+                <circle cx="5" cy="9" r="6.2" fill="#8c5a2b" stroke="#26170b" stroke-width="0.7" />
+                <circle cx="3.2" cy="7" r="2.2" fill="#f5c46e" opacity="0.65" />
+                <circle cx="-1" cy="12.5" r="5.5" fill="#633d1b" stroke="#26170b" stroke-width="0.7" />
+                <circle cx="-2.2" cy="11" r="1.8" fill="#c29a57" opacity="0.65" />
+            </g>
+        </g>
+        <g id="tg-beach-resort-umbrella-and-luggage">
+            <ellipse cx="548" cy="457" rx="34" ry="5.5" fill="#bda87e" opacity="0.65" />
+            <ellipse cx="494" cy="471" rx="28" ry="4.5" fill="#bda87e" opacity="0.72" />
+            <path d="M518,454 L564,454 L576,438 M524,454 L520,460 M560,454 L564,460" fill="none" stroke="#784c24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M520,451.5 L562,451.5 L573,437" fill="none" stroke="#fffdf9" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M528,451.5 H544" stroke="#c95a41" stroke-width="2.8" stroke-linecap="round" />
+            <line x1="548" y1="457" x2="548" y2="362" stroke="#5c3d22" stroke-width="3.2" stroke-linecap="round" />
+            <line x1="547.2" y1="457" x2="547.2" y2="362" stroke="#c29a57" stroke-width="1" />
+            <path d="M498,398 Q523,344 548,364 Q573,344 598,398 Q585,393 572,398 Q560,393 548,398 Q536,393 524,398 Q511,393 498,398 Z" class="f-coral" stroke="#002244" stroke-width="0.9" stroke-linejoin="round" />
+            <path d="M524,398 Q536,356 548,364 Q560,356 572,398 Q560,393 548,398 Q536,393 524,398 Z" class="f-white" stroke="#002244" stroke-width="0.8" stroke-linejoin="round" />
+            <path d="M548,364 V398" stroke="#c29a57" stroke-width="1" opacity="0.65" />
+            <path d="M546,364 L548,357 L550,364 Z" class="f-gold" stroke="#002244" stroke-width="0.6" />
+            <circle cx="548" cy="356.5" r="1.5" class="f-gold" />
+
+            <path d="M483,440 V431 H501 V440" class="k-ink" stroke-width="2.4" stroke-linejoin="round" />
+            <rect x="481" y="429.5" width="22" height="2.8" rx="1.2" fill="#002244" />
+            <rect x="470" y="440" width="44" height="30" rx="5" class="f-ink2" stroke="#001833" stroke-width="1" />
+            <rect x="471.5" y="441.5" width="41" height="12" rx="3.5" fill="#1a4f80" opacity="0.45" />
+            <path d="M480,442 V468 M504,442 V468" stroke="#001833" stroke-width="0.9" opacity="0.55" />
+            <path d="M470,452 H514 V456 H470 Z M476,440 H479.5 V470 H476 Z M504.5,440 H508 V470 H504.5 Z" class="f-gold" />
+            <rect x="475.2" y="451" width="5" height="6" rx="0.8" fill="#f5c46e" stroke="#002244" stroke-width="0.6" />
+            <rect x="503.8" y="451" width="5" height="6" rx="0.8" fill="#f5c46e" stroke="#002244" stroke-width="0.6" />
+            <polygon points="485,445 493,444 494,449 486,450" fill="#c95a41" stroke="#fffdf9" stroke-width="0.5" />
+            <circle cx="496" cy="462" r="3" fill="#6ba4d9" stroke="#fffdf9" stroke-width="0.5" />
+            <circle cx="476" cy="471" r="2" fill="#001833" />
+            <circle cx="508" cy="471" r="2" fill="#001833" />
+        </g>
+        <g id="tg-flight-arc-and-jet">
+            <path d="M90 214 C 210 70, 420 64, 560 176" fill="none" stroke="#fffdf9" stroke-width="4.5" stroke-linecap="round" opacity="0.4" />
+            <path d="M90 214 C 210 70, 420 64, 560 176" class="k-coral dash" stroke-width="2.6" stroke-linecap="round" />
+            <g transform="translate(90 214)">
+                <circle r="9" class="f-coral pulse" />
+                <circle r="6.5" class="f-coral" stroke="#fffdf9" stroke-width="1.2" />
+                <circle r="2.5" class="f-white" />
+            </g>
+            <g transform="translate(560 176)">
+                <circle r="9" class="f-coral pulse" style="animation-delay:1.2s" />
+                <circle r="6.5" class="f-coral" stroke="#fffdf9" stroke-width="1.2" />
+                <circle r="2.5" class="f-white" />
+            </g>
+            <g>
+                <path d="M-22,-6 H-48 M-22,6 H-48" stroke="#fffdf9" stroke-width="1.6" stroke-linecap="round" opacity="0.65" />
+                <path d="M2,-2.2 L-11,-19 L-15.5,-19 L-6,-2.2 Z M2,2.2 L-11,19 L-15.5,19 L-6,2.2 Z M-14,-1.8 L-21,-9.5 L-24,-9.5 L-18.5,-1.2 Z M-14,1.8 L-21,9.5 L-24,9.5 L-18.5,1.2 Z" fill="#002244" />
+                <path d="M-1,-2.2 L-11.5,-18.2 L-13.5,-18.2 L-4.5,-2.2 Z M-1,2.2 L-11.5,18.2 L-13.5,18.2 L-4.5,2.2 Z" fill="#1a4f80" />
+                <path d="M-11,-19 H-15.5 L-16.8,-21 H-12.5 Z M-11,19 H-15.5 L-16.8,21 H-12.5 Z" class="f-coral" />
+                <rect x="-4" y="-10.5" width="6.5" height="3.2" rx="1.2" fill="#c29a57" stroke="#002244" stroke-width="0.6" />
+                <rect x="-4" y="7.3" width="6.5" height="3.2" rx="1.2" fill="#c29a57" stroke="#002244" stroke-width="0.6" />
+                <path d="M-22,0 C-19,-2.4 -14,-2.8 11,-2.8 C16,-2.8 20,-1.4 21.5,0 C20,1.4 16,2.8 11,2.8 C-14,2.8 -19,2.4 -22,0 Z" fill="#fffdf9" stroke="#002244" stroke-width="0.9" />
+                <path d="M-19,0 H17" stroke="#c29a57" stroke-width="0.9" />
+                <path d="M15.5,-1.8 C17.5,-1.4 18.8,-0.7 19.2,0 C18.8,0.7 17.5,1.4 15.5,1.8 L14.5,1.2 L14.5,-1.2 Z" fill="#002244" />
+                <path d="M-15,0 L-22,0" stroke="#c95a41" stroke-width="1.8" stroke-linecap="round" />
+                <animateMotion dur="7s" repeatCount="indefinite" rotate="auto" path="M90 214 C 210 70, 420 64, 560 176" />
+            </g>
+        </g>
+    </g>
 </svg>

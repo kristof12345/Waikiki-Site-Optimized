@@ -3,240 +3,348 @@
         <clipPath id="enriq-vp">
             <rect width="480" height="300"/>
         </clipPath>
+        <!-- Tropical Rift Valley Sky & Sun -->
         <linearGradient id="enriq-sky" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#3c82be"/>
-            <stop offset="0.45" stop-color="#84bee4"/>
-            <stop offset="0.78" stop-color="#d8ecf6"/>
-            <stop offset="1" stop-color="#fae8cc"/>
+            <stop offset="0" stop-color="#2c6fa8"/>
+            <stop offset="0.38" stop-color="#69aad9"/>
+            <stop offset="0.72" stop-color="#bdddf0"/>
+            <stop offset="0.9" stop-color="#e8e8dc"/>
+            <stop offset="1" stop-color="#f7e3c4"/>
         </linearGradient>
-        <radialGradient id="enriq-sun" cx="88" cy="52" r="115" gradientUnits="userSpaceOnUse">
-            <stop offset="0" stop-color="#ffffff" stop-opacity="0.98"/>
-            <stop offset="0.14" stop-color="#fffce6" stop-opacity="0.88"/>
-            <stop offset="0.36" stop-color="#ffecb8" stop-opacity="0.46"/>
-            <stop offset="0.72" stop-color="#fae8cc" stop-opacity="0.14"/>
-            <stop offset="1" stop-color="#fae8cc" stop-opacity="0"/>
+        <radialGradient id="enriq-sun" cx="88" cy="52" r="128" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset="0.13" stop-color="#fffce6" stop-opacity="0.92"/>
+            <stop offset="0.34" stop-color="#ffebb5" stop-opacity="0.52"/>
+            <stop offset="0.68" stop-color="#f7dfc0" stop-opacity="0.18"/>
+            <stop offset="1" stop-color="#f7dfc0" stop-opacity="0"/>
         </radialGradient>
+        <!-- Aerial Perspective Mountain Gradients -->
+        <linearGradient id="enriq-mtn-distant" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#969eb8"/>
+            <stop offset="0.5" stop-color="#b4adc0"/>
+            <stop offset="1" stop-color="#d4c4be"/>
+        </linearGradient>
         <linearGradient id="enriq-mtn-far" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#c49c82"/>
-            <stop offset="0.55" stop-color="#b48a6e"/>
-            <stop offset="1" stop-color="#9c745a"/>
+            <stop offset="0" stop-color="#bf9b86"/>
+            <stop offset="0.55" stop-color="#ad856d"/>
+            <stop offset="1" stop-color="#946e56"/>
         </linearGradient>
-        <linearGradient id="enriq-mtn-mid-lit" x1="0" y1="0" x2="0.3" y2="1">
-            <stop offset="0" stop-color="#e0b284"/>
-            <stop offset="0.5" stop-color="#c89466"/>
-            <stop offset="1" stop-color="#a6744c"/>
+        <linearGradient id="enriq-mtn-lit" x1="0" y1="0" x2="0.25" y2="1">
+            <stop offset="0" stop-color="#E8BE90"/>
+            <stop offset="0.45" stop-color="#CE9A6B"/>
+            <stop offset="0.82" stop-color="#AD784E"/>
+            <stop offset="1" stop-color="#8F5E38"/>
         </linearGradient>
-        <linearGradient id="enriq-mtn-mid-shd" x1="0" y1="0" x2="0.4" y2="1">
-            <stop offset="0" stop-color="#9e7252"/>
-            <stop offset="0.55" stop-color="#7e563c"/>
-            <stop offset="1" stop-color="#5e3e2a"/>
+        <linearGradient id="enriq-mtn-shd" x1="0" y1="0" x2="0.35" y2="1">
+            <stop offset="0" stop-color="#94684A"/>
+            <stop offset="0.48" stop-color="#734C33"/>
+            <stop offset="0.85" stop-color="#573723"/>
+            <stop offset="1" stop-color="#422818"/>
         </linearGradient>
+        <!-- Hypersaline Lago Enriquillo Gradient -->
         <linearGradient id="enriq-lake" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#78e4dc"/>
-            <stop offset="0.28" stop-color="#38b8c2"/>
-            <stop offset="0.68" stop-color="#18889c"/>
-            <stop offset="1" stop-color="#0e5870"/>
+            <stop offset="0" stop-color="#88ede3"/>
+            <stop offset="0.18" stop-color="#48c7cc"/>
+            <stop offset="0.48" stop-color="#2299ad"/>
+            <stop offset="0.78" stop-color="#126e85"/>
+            <stop offset="1" stop-color="#0a4a5e"/>
         </linearGradient>
+        <!-- Evaporite Shore & Desert Floor -->
         <linearGradient id="enriq-shore" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#e8d8b4"/>
-            <stop offset="0.45" stop-color="#d4be92"/>
-            <stop offset="1" stop-color="#b89c6c"/>
+            <stop offset="0" stop-color="#ebdbb8"/>
+            <stop offset="0.4" stop-color="#d6be92"/>
+            <stop offset="0.78" stop-color="#ba9d6d"/>
+            <stop offset="1" stop-color="#9c7e4e"/>
         </linearGradient>
-        <!-- Reusable Caribbean Flamingo Symbols (Standing & Feeding) -->
+        <!-- Flamingo Plumage Gradients -->
+        <linearGradient id="enriq-flam-body" x1="0" y1="0" x2="0.3" y2="1">
+            <stop offset="0" stop-color="#ff9c91"/>
+            <stop offset="0.45" stop-color="#f76b60"/>
+            <stop offset="0.85" stop-color="#db423b"/>
+            <stop offset="1" stop-color="#b82b25"/>
+        </linearGradient>
+        <linearGradient id="enriq-flam-wing" x1="0" y1="0" x2="0.5" y2="1">
+            <stop offset="0" stop-color="#ffbdb5"/>
+            <stop offset="0.5" stop-color="#ff857a"/>
+            <stop offset="1" stop-color="#e34d44"/>
+        </linearGradient>
+        <linearGradient id="enriq-cactus-grad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#76a365"/>
+            <stop offset="0.35" stop-color="#527d46"/>
+            <stop offset="0.72" stop-color="#385c30"/>
+            <stop offset="1" stop-color="#254020"/>
+        </linearGradient>
+
+        <!-- Standing Caribbean Flamingo (Phoenicopterus ruber) -->
         <g id="enriq-flam-stand">
-            <!-- Water reflection -->
-            <ellipse cx="0" cy="29" rx="7.5" ry="2.2" fill="#f47c74" opacity="0.32"/>
-            <path d="M-4,28 Q0,31 4,28 M-2,31 Q1,33 5,31" stroke="#f47c74" stroke-width="1.2" fill="none" opacity="0.28"/>
-            <!-- Ripples around ankles -->
-            <ellipse cx="1" cy="27.5" rx="9" ry="2" fill="none" stroke="#ffffff" stroke-width="0.75" opacity="0.65"/>
+            <!-- Soft rippled reflection in hypersaline water -->
+            <ellipse cx="0" cy="29.5" rx="8" ry="2.2" fill="#eb6b63" opacity="0.28"/>
+            <path d="M-5,28.5 C-2,29.5 2,29.5 5,28.5 M-4,31 C-1,32 3,32 6,31 M0,28 L0,35" stroke="#f47c74" stroke-width="1.1" fill="none" opacity="0.26"/>
+            <!-- Concentric water ripples around tarsus -->
+            <ellipse cx="1.5" cy="27.5" rx="9.5" ry="2" fill="none" stroke="#e8fcfb" stroke-width="0.75" opacity="0.7"/>
+            <ellipse cx="1.5" cy="27.5" rx="5.5" ry="1.1" fill="none" stroke="#ffffff" stroke-width="0.6" opacity="0.55"/>
             <!-- Long slender legs with tibiotarsal joints -->
-            <path d="M2,0 L2.5,14.5 L3,27.5 M-1.5,0 L-3.5,13.5 L2.5,18.5" stroke="#d86870" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="2.5" cy="14.5" r="1.25" fill="#b4424c"/>
-            <circle cx="-3.5" cy="13.5" r="1.25" fill="#b4424c"/>
-            <!-- Sculpted body & folded wing plumage -->
-            <path d="M-14,-2 C-12,-11.5 -1.5,-13.5 8.5,-8 C12.5,-5.8 11.5,0.5 5,1.8 C-2,2.8 -9.5,1.2 -14,-2 Z" fill="#f46e65"/>
-            <path d="M-9.5,-6.8 C-3,-11 4.5,-9.8 6.5,-4 C2,-0.8 -5.5,-0.8 -9.5,-6.8 Z" fill="#ff9e94"/>
-            <path d="M-11.5,-3.5 C-6,-4.8 -0.5,-3.5 3.5,-1.2 L-13,-1.2 Z" fill="#d93c36" opacity="0.82"/>
-            <!-- Black primary wing tips -->
-            <path d="M-14,-2 L-18.5,2.5 L-11,0.6 Z" fill="#18181c"/>
-            <!-- Sinuous S-curved neck -->
-            <path d="M7,-6 C15,-14.5 6.8,-24.5 5.8,-31.5 C5,-35.5 8,-37.5 10.2,-36.2" stroke="#f46e65" stroke-width="3.1" fill="none" stroke-linecap="round"/>
-            <path d="M6,-6.5 C13.5,-14.5 5.8,-24.5 5,-31.5" stroke="#ffb4aa" stroke-width="1" fill="none" stroke-linecap="round"/>
-            <!-- Head, yellow eye & hooked bicolored bill -->
-            <circle cx="10.2" cy="-35.8" r="2.9" fill="#f46e65"/>
-            <circle cx="11" cy="-36.2" r="0.7" fill="#fae24c"/>
-            <circle cx="11" cy="-36.2" r="0.3" fill="#111111"/>
-            <path d="M12.4,-36.8 C15.8,-36.2 17.2,-33.6 15.8,-30.4 C14.2,-31.5 13.2,-33.6 11.8,-34.8 Z" fill="#fdeae8"/>
-            <path d="M14.4,-34.2 C16.5,-33.2 16.8,-31.5 15.8,-30.4 C14.4,-31.2 14,-32.5 14.4,-34.2 Z" fill="#16161a"/>
+            <path d="M2,0 L2.5,14.5 L3,27.5 M-1.5,0 L-3.8,13.5 L2.5,18.2" stroke="#d4636b" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M1.7,0 L2.2,14.5 L2.7,27.5" stroke="#f2969c" stroke-width="0.45" fill="none"/>
+            <circle cx="2.5" cy="14.5" r="1.25" fill="#ad3b44"/>
+            <circle cx="-3.8" cy="13.5" r="1.2" fill="#ad3b44"/>
+            <!-- Drooping tail & black primary flight feathers -->
+            <path d="M-13,-2.5 L-18.8,2.8 L-14.5,1.8 L-16.8,3.6 L-10.5,0.6 Z" fill="#17171c"/>
+            <!-- Sculpted torso & lower belly shadow -->
+            <path d="M-14.2,-2 C-12.2,-11.8 -1.5,-13.8 8.5,-8.2 C12.6,-5.8 11.8,0.6 5.2,1.9 C-1.8,3 -9.6,1.4 -14.2,-2 Z" fill="url(#enriq-flam-body)"/>
+            <path d="M-12,-2.8 C-6,-4.2 0,-3 4.5,-0.8 C1,1.8 -6,1.8 -12,-2.8 Z" fill="#ba2925" opacity="0.65"/>
+            <!-- Layered scapulars & upper wing coverts -->
+            <path d="M-10.5,-6.5 C-4,-11.5 4.5,-10.2 7,-4 C3,-0.5 -5.5,-0.2 -10.5,-6.5 Z" fill="url(#enriq-flam-wing)"/>
+            <path d="M-8.5,-7.5 C-3.5,-10.2 2.5,-9.2 4.8,-5.2 C1,-3.2 -4.5,-3.5 -8.5,-7.5 Z" fill="#ffd0ca" opacity="0.55"/>
+            <!-- Graceful S-curved neck with cylindrical shading -->
+            <path d="M6.8,-6 C15.2,-14.5 6.8,-24.5 5.8,-31.5 C5,-35.5 8,-37.5 10.2,-36.2" stroke="#d93b34" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+            <path d="M6.5,-6.2 C14.6,-14.5 6.4,-24.5 5.5,-31.5 C4.8,-35.3 7.8,-37.2 10,-36" stroke="#f76e64" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+            <path d="M5.8,-6.6 C13.5,-14.5 5.6,-24.5 4.8,-31.5" stroke="#ffb8b0" stroke-width="0.9" fill="none" stroke-linecap="round"/>
+            <!-- Sculpted head, pale bare lore skin, golden eye & bent bicolored bill -->
+            <circle cx="10.2" cy="-35.8" r="2.9" fill="#f5675d"/>
+            <path d="M10.5,-36.8 C12,-37 13.2,-36.2 13,-35 C11.8,-34.8 10.8,-35.2 10.5,-36.8 Z" fill="#fce8e6"/>
+            <circle cx="11.1" cy="-36.1" r="0.72" fill="#f7df48"/>
+            <circle cx="11.1" cy="-36.1" r="0.32" fill="#121212"/>
+            <!-- Hooked filter-feeding bill (pale pink-ivory base, jet-black tip) -->
+            <path d="M12.3,-36.9 C15.8,-36.3 17.3,-33.7 15.8,-30.3 C14.2,-31.4 13.1,-33.5 11.7,-34.8 Z" fill="#fce8e6"/>
+            <path d="M14.3,-34.4 C16.6,-33.3 16.9,-31.5 15.8,-30.3 C14.3,-31.1 13.9,-32.5 14.3,-34.4 Z" fill="#17171c"/>
         </g>
+
+        <!-- Filter-Feeding Caribbean Flamingo -->
         <g id="enriq-flam-feed">
-            <ellipse cx="2" cy="29" rx="8.5" ry="2.2" fill="#f47c74" opacity="0.32"/>
-            <ellipse cx="1" cy="27.5" rx="9" ry="2" fill="none" stroke="#ffffff" stroke-width="0.75" opacity="0.65"/>
-            <path d="M2,0 L3,14.5 L3.5,27.5 M-2,0 L-3,14.5 L-3.5,27.5" stroke="#d86870" stroke-width="1.25" fill="none" stroke-linecap="round"/>
-            <circle cx="3" cy="14.5" r="1.25" fill="#b4424c"/>
-            <circle cx="-3" cy="14.5" r="1.25" fill="#b4424c"/>
-            <path d="M-14,-2 C-12,-11.5 -1.5,-13.5 8.5,-8 C12.5,-5.8 11.5,0.5 5,1.8 C-2,2.8 -9.5,1.2 -14,-2 Z" fill="#f46e65"/>
-            <path d="M-9.5,-6.8 C-3,-11 4.5,-9.8 6.5,-4 C2,-0.8 -5.5,-0.8 -9.5,-6.8 Z" fill="#ff9e94"/>
-            <path d="M-11.5,-3.5 C-6,-4.8 -0.5,-3.5 3.5,-1.2 L-13,-1.2 Z" fill="#d93c36" opacity="0.82"/>
-            <path d="M-14,-2 L-18.5,2.5 L-11,0.6 Z" fill="#18181c"/>
-            <!-- Arching neck dipping bill into hypersaline water -->
-            <path d="M8,-6 C16.5,-3.5 19.5,10.5 16,23.5 C15,26.2 13,27 11,26" stroke="#f46e65" stroke-width="3.1" fill="none" stroke-linecap="round"/>
-            <path d="M8,-6.5 C15.5,-4 18.5,9.5 15.2,22.5" stroke="#ffb4aa" stroke-width="1" fill="none" stroke-linecap="round"/>
-            <circle cx="12.5" cy="25.5" r="2.7" fill="#f46e65"/>
-            <path d="M11,26.5 C8,27.5 6.5,26 7.5,24 C9,24.5 10.5,25.5 11.5,26 Z" fill="#16161a"/>
-            <!-- Feeding concentric ripples around bill -->
-            <ellipse cx="11" cy="27.2" rx="6.5" ry="1.4" fill="none" stroke="#ffffff" stroke-width="0.7" opacity="0.68"/>
+            <ellipse cx="3" cy="29.5" rx="9" ry="2.2" fill="#eb6b63" opacity="0.28"/>
+            <path d="M-2,28.5 C2,29.5 8,29.5 12,28.5" stroke="#f47c74" stroke-width="1.1" fill="none" opacity="0.26"/>
+            <ellipse cx="1" cy="27.5" rx="9" ry="2" fill="none" stroke="#e8fcfb" stroke-width="0.75" opacity="0.7"/>
+            <path d="M2,0 L3,14.5 L3.5,27.5 M-2,0 L-3,14.5 L-3.5,27.5" stroke="#d4636b" stroke-width="1.25" fill="none" stroke-linecap="round"/>
+            <circle cx="3" cy="14.5" r="1.25" fill="#ad3b44"/>
+            <circle cx="-3" cy="14.5" r="1.25" fill="#ad3b44"/>
+            <path d="M-13,-2.5 L-18.8,2.8 L-14.5,1.8 L-16.8,3.6 L-10.5,0.6 Z" fill="#17171c"/>
+            <path d="M-14.2,-2 C-12.2,-11.8 -1.5,-13.8 8.5,-8.2 C12.6,-5.8 11.8,0.6 5.2,1.9 C-1.8,3 -9.6,1.4 -14.2,-2 Z" fill="url(#enriq-flam-body)"/>
+            <path d="M-10.5,-6.5 C-4,-11.5 4.5,-10.2 7,-4 C3,-0.5 -5.5,-0.2 -10.5,-6.5 Z" fill="url(#enriq-flam-wing)"/>
+            <path d="M-8.5,-7.5 C-3.5,-10.2 2.5,-9.2 4.8,-5.2 C1,-3.2 -4.5,-3.5 -8.5,-7.5 Z" fill="#ffd0ca" opacity="0.55"/>
+            <!-- Arching neck dipping inverted bill into hypersaline brine -->
+            <path d="M7.8,-6 C16.5,-3.5 19.5,10.5 16,23.5 C15,26.2 13,27 11,26" stroke="#d93b34" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+            <path d="M7.8,-6.2 C16.2,-3.7 19.1,10.2 15.7,23.2 C14.8,25.9 12.8,26.7 11,25.8" stroke="#f76e64" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+            <path d="M7.8,-6.6 C15.4,-4 18.4,9.5 15.1,22.5" stroke="#ffb8b0" stroke-width="0.9" fill="none" stroke-linecap="round"/>
+            <circle cx="12.5" cy="25.5" r="2.7" fill="#f5675d"/>
+            <path d="M11.2,26.6 C8.2,27.5 6.4,26.2 7.4,24 C9,24.5 10.6,25.4 11.8,26 Z" fill="#17171c"/>
+            <path d="M12,26.2 C10.2,26.8 9,26 9.4,24.8 C10.5,25.1 11.5,25.6 12,26.2 Z" fill="#fce8e6"/>
+            <ellipse cx="11" cy="27.2" rx="6.8" ry="1.4" fill="none" stroke="#ffffff" stroke-width="0.7" opacity="0.72"/>
+            <ellipse cx="11" cy="27.2" rx="3.8" ry="0.75" fill="none" stroke="#e8fcfb" stroke-width="0.55" opacity="0.55"/>
         </g>
     </defs>
+
     <g clip-path="url(#enriq-vp)">
-        <!-- ============================================================== -->
-        <!-- SKY, SUN CORONA & CUMULUS CLOUDS                               -->
-        <!-- ============================================================== -->
+        <!-- 1. Tropical Rift Valley Sky & Sun -->
         <rect width="480" height="202" fill="url(#enriq-sky)"/>
-        <circle cx="88" cy="52" r="115" fill="url(#enriq-sun)"/>
-        <circle cx="88" cy="52" r="23" fill="#fff8d6" opacity="0.45"/>
-        <circle cx="88" cy="52" r="14" fill="#ffffff" opacity="0.98"/>
+        <circle cx="88" cy="52" r="128" fill="url(#enriq-sun)"/>
+        <circle cx="88" cy="52" r="26" fill="#fff9db" opacity="0.48"/>
+        <circle cx="88" cy="52" r="14.5" fill="#ffffff" opacity="0.98"/>
 
-        <!-- Sculpted Cumulus Clouds -->
-        <g opacity="0.86">
-            <path d="M202,52 C196,52 194,47 200,45 C204,43 209,43 213,39 C218,33 227,31 234,34 C240,26 252,24 261,30 C268,27 278,31 281,38 C288,38 294,42 293,47 C292,51 282,52 268,52 L214,52 Z" fill="#ffffff"/>
-            <path d="M199,49 C216,46 242,46 266,46 C280,46 289,47 292,49 C289,51 280,52 266,52 L212,52 C203,52 200,51 199,49 Z" fill="#d0e0ee" opacity="0.65"/>
-        </g>
-        <g opacity="0.78">
-            <path d="M362,64 C357,64 356,60 361,58 C365,56 369,55 373,51 C378,46 386,45 392,48 C398,42 408,41 415,46 C421,44 429,47 432,53 C438,53 442,57 441,61 C440,64 431,64 418,64 L370,64 Z" fill="#ffffff"/>
-            <path d="M360,61.5 C375,59 398,59 418,59 C430,59 438,60 440,61.5 C438,63.5 430,64 418,64 L368,64 Z" fill="#d2e2f0" opacity="0.6"/>
-        </g>
-
-        <!-- Pair of Flying Caribbean Flamingos in the Sky (Outstretched necks & black-edged coral wings) -->
-        <g transform="translate(162, 68) scale(0.85)">
-            <path d="M-14,0 L14,-1" stroke="#f46e65" stroke-width="1.6" stroke-linecap="round"/>
-            <path d="M-14,0 L-22,1.5" stroke="#d86870" stroke-width="1.1" stroke-linecap="round"/>
-            <path d="M14,-1 Q17,-1.5 18.5,0.5" stroke="#18181c" stroke-width="1.4" fill="none" stroke-linecap="round"/>
-            <path d="M-2,-0.5 C-5,-9 -12,-14 -18,-12 C-12,-8 -7,-4 -4,0 Z" fill="#ff8e84"/>
-            <path d="M-18,-12 C-14,-10 -9,-6 -6,-1 L-4,0 C-7,-4 -12,-8 -18,-12 Z" fill="#18181c"/>
-            <path d="M0,-0.5 C4,-8 11,-11 16,-9 C11,-6 6,-3 2,0 Z" fill="#f46e65"/>
-        </g>
-        <g transform="translate(188, 60) scale(0.72)">
-            <path d="M-14,0 L14,-1" stroke="#f46e65" stroke-width="1.6" stroke-linecap="round"/>
-            <path d="M-14,0 L-22,1.5" stroke="#d86870" stroke-width="1.1" stroke-linecap="round"/>
-            <path d="M14,-1 Q17,-1.5 18.5,0.5" stroke="#18181c" stroke-width="1.4" fill="none" stroke-linecap="round"/>
-            <path d="M-2,-0.5 C-5,-9 -12,-14 -18,-12 C-12,-8 -7,-4 -4,0 Z" fill="#ff8e84"/>
-            <path d="M-18,-12 C-14,-10 -9,-6 -6,-1 L-4,0 C-7,-4 -12,-8 -18,-12 Z" fill="#18181c"/>
-            <path d="M0,-0.5 C4,-8 11,-11 16,-9 C11,-6 6,-3 2,0 Z" fill="#f46e65"/>
+        <!-- Sculpted Trade-Wind Cumulus Clouds (Multi-layered billowy volumes) -->
+        <g opacity="0.92">
+            <!-- Cloud #1 (Center-Left) -->
+            <path d="M196,52 C191,52 189,47.5 195,45.5 C199,43.5 204,43 209,38.5 C214,32 224,29.5 232,33 C239,24 252,22 262,28.5 C270,25.5 280,29.5 283,37 C290,36.5 297,40.5 296,46 C295,50.5 286,52 272,52 Z" fill="#ffffff"/>
+            <!-- Soft mid-tone cloud modeling -->
+            <path d="M202,48 C206,43 215,41 222,43 C227,36 238,34 246,38 C253,34 264,35 269,41 C275,39 283,41 286,46 C289,46 293,48 292,50 L200,50 Z" fill="#e6f0f7" opacity="0.75"/>
+            <!-- Cool lavender-slate cloud base shadow -->
+            <path d="M194,48.5 C212,45.5 238,45.5 266,46 C280,46 290,47 295,49 C292,51.2 283,52 268,52 L208,52 C198,52 195,50.8 194,48.5 Z" fill="#c2d6e8" opacity="0.78"/>
+            <!-- Bright sunlit left-hand cloud puffs (facing sun at x=88) -->
+            <path d="M212,37 C216,32 223,30.5 229,33 C223,33.5 217,35.5 212,37 Z M235,31 C240,24.5 250,23.5 258,27.5 C250,27 241,28.5 235,31 Z" fill="#fffdf7"/>
         </g>
 
-        <!-- ============================================================== -->
-        <!-- SIERRA DE NEIBA & BAHORUCO ARID RIFT ESCARPMENTS               -->
-        <!-- ============================================================== -->
-        <!-- Distant Mountain Range -->
-        <path d="M0,168 L36,154 L78,136 L118,122 L144,114 L182,126 L224,138 L258,144 L298,128 L342,108 L388,92 L432,108 L480,124 L480,198 L0,198 Z" fill="url(#enriq-mtn-far)"/>
-        <path d="M0,168 L36,154 L78,136 L118,122 L144,114 L136,142 L148,172 L142,198 L0,198 Z" fill="#dfbe9f" opacity="0.45"/>
-        <path d="M258,144 L298,128 L342,108 L388,92 L378,128 L392,162 L384,198 L258,198 Z" fill="#dfbe9f" opacity="0.45"/>
-
-        <!-- Main Sculpted Arid Rift Escarpment (Sunlit Western Facets & Shadowed Eastern Canyons) -->
-        <path d="M0,164 L28,150 L62,128 L94,110 L132,126 L168,140 L186,144 L218,126 L256,100 L294,78 L332,96 L368,116 L388,124 L426,112 L462,98 L480,96 L480,198 L0,198 Z" fill="url(#enriq-mtn-mid-shd)"/>
-
-        <!-- Left Peak (94,110) Sunlit Left Slope & Faceted Spurs -->
-        <path d="M0,164 L28,150 L62,128 L94,110 L90,132 L98,156 L92,178 L102,198 L0,198 Z" fill="url(#enriq-mtn-mid-lit)"/>
-        <path d="M28,150 L62,128 L56,154 L66,178 L58,198 L18,198 L32,172 Z" fill="#ebca9e" opacity="0.45"/>
-        <path d="M62,128 L94,110 L90,132 L74,152 L66,178 L56,154 Z" fill="#f2d6ae" opacity="0.5"/>
-        <!-- Left Peak Shadowed Ravines -->
-        <path d="M94,110 L132,126 L142,158 L126,198 L102,198 L92,178 L98,156 L90,132 Z" fill="#6e4a32" opacity="0.75"/>
-        <path d="M132,126 L168,140 L176,168 L164,198 L146,198 L154,168 Z" fill="#c89668" opacity="0.55"/>
-
-        <!-- Central-Right High Peak (294,78) Sunlit Left Slope & Terraced Spurs -->
-        <path d="M186,144 L218,126 L256,100 L294,78 L288,106 L298,136 L290,166 L302,198 L164,198 L176,168 Z" fill="url(#enriq-mtn-mid-lit)"/>
-        <path d="M218,126 L256,100 L248,132 L260,162 L248,198 L206,198 L222,162 Z" fill="#ebca9e" opacity="0.48"/>
-        <path d="M256,100 L294,78 L288,106 L272,136 L260,162 L248,132 Z" fill="#f5dab2" opacity="0.55"/>
-        <!-- Central-Right Peak Shadowed Canyon & Secondary Spur -->
-        <path d="M294,78 L332,96 L368,116 L388,124 L376,162 L364,198 L302,198 L290,166 L298,136 L288,106 Z" fill="#63402a" opacity="0.8"/>
-        <path d="M332,96 L354,108 L346,142 L356,174 L342,198 L332,172 L344,136 Z" fill="#b8845a" opacity="0.5"/>
-
-        <!-- Far-Right Escarpment Slope (388,124 to 480,96) -->
-        <path d="M388,124 L426,112 L462,98 L480,96 L472,134 L480,168 L480,198 L364,198 L376,162 Z" fill="url(#enriq-mtn-mid-lit)"/>
-        <path d="M426,112 L462,98 L454,136 L466,170 L456,198 L414,198 L430,156 Z" fill="#f0d0a6" opacity="0.48"/>
-
-        <!-- Horizontal Sedimentary Fault Terraces & Alluvial Gravel Fans Along Base of Mountains -->
-        <g stroke="#f7e2c2" stroke-width="0.9" fill="none" opacity="0.55">
-            <path d="M12,162 L58,138 L92,120"/>
-            <path d="M4,176 L54,154 L94,136"/>
-            <path d="M196,148 L248,116 L290,92"/>
-            <path d="M190,164 L246,134 L294,110"/>
-            <path d="M188,180 L252,152 L292,132"/>
-            <path d="M396,136 L448,116 L478,108"/>
-            <path d="M392,154 L446,136 L478,128"/>
+        <g opacity="0.85">
+            <!-- Cloud #2 (Right) -->
+            <path d="M356,64 C351,64 350,59.5 355,57.5 C359,55.5 364,54.5 369,50 C374,44.5 383,43.5 390,46.5 C397,40 408,39 416,44.5 C423,42.5 431,45.5 434,52 C440,52 445,56 444,60.5 C443,63.5 434,64 420,64 Z" fill="#ffffff"/>
+            <path d="M362,60.5 C367,56 375,54.5 381,56.5 C387,50.5 397,49 404,52.5 C410,49.5 419,50.5 424,55 C429,53.5 436,55.5 439,59.5 L360,61.5 Z" fill="#e6f0f7" opacity="0.75"/>
+            <path d="M355,61 C372,58.5 396,58.5 419,59 C431,59 440,60 443,61.5 C440,63.5 432,64 419,64 L365,64 C358,64 356,62.8 355,61 Z" fill="#c2d6e8" opacity="0.72"/>
         </g>
-        <!-- Alluvial Gravel Cones (Bajadas) Spilling to the Lake Edge -->
-        <path d="M52,198 L94,168 L136,198 Z" fill="#d4ac82" opacity="0.65"/>
-        <path d="M52,198 L94,168 L104,198 Z" fill="#e6c49c" opacity="0.65"/>
-        <path d="M236,198 L292,158 L348,198 Z" fill="#cf9e72" opacity="0.65"/>
-        <path d="M236,198 L292,158 L304,198 Z" fill="#e5be94" opacity="0.65"/>
 
-        <!-- ============================================================== -->
-        <!-- HYPERSALINE LAGO ENRIQUILLO & EVAPORITE SALT CRUSTS            -->
-        <!-- ============================================================== -->
-        <rect x="0" y="196" width="480" height="64" fill="url(#enriq-lake)"/>
+        <!-- Pair of Flying Caribbean Flamingos in the Sky (Outstretched necks, trailing legs & black-edged coral wings) -->
+        <g transform="translate(162, 68) scale(0.88)">
+            <!-- Trailing legs & feet -->
+            <path d="M-12,0.5 L-24,2.2 M-12,1.2 L-23,3" stroke="#d4636b" stroke-width="0.95" stroke-linecap="round"/>
+            <!-- Outstretched neck & body -->
+            <path d="M-13,0 C-6,-1.8 2,-1.5 15,-0.8" stroke="#f76e64" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+            <ellipse cx="-4" cy="-0.4" rx="6.5" ry="2.2" fill="#f76e64"/>
+            <!-- Head & bent black-tipped bill -->
+            <circle cx="15.2" cy="-0.8" r="1.4" fill="#f76e64"/>
+            <path d="M16.2,-0.9 Q18.5,-1.2 19.8,0.8" stroke="#17171c" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+            <!-- Far wing & near wing with black primary feathers -->
+            <path d="M-3,-1 C-6,-9.5 -13,-14.5 -19.5,-12.5 C-13.5,-8.5 -8.5,-4.5 -5,0 Z" fill="#ff8f85"/>
+            <path d="M-19.5,-12.5 C-15,-10.5 -10,-6.5 -6.5,-1.2 L-4.5,0 C-8,-4.5 -13.5,-8.5 -19.5,-12.5 Z" fill="#17171c"/>
+            <path d="M-0.5,-0.5 C3.5,-8.5 10.5,-11.5 16,-9.5 C11,-6.5 6,-3.5 2,0 Z" fill="#e8584f"/>
+            <path d="M16,-9.5 C12.5,-7.5 8,-4.5 4,-0.8 L2,0 C6,-3.5 11,-6.5 16,-9.5 Z" fill="#17171c"/>
+        </g>
+        <g transform="translate(189, 60) scale(0.74)">
+            <path d="M-12,0.5 L-24,2.2 M-12,1.2 L-23,3" stroke="#d4636b" stroke-width="0.95" stroke-linecap="round"/>
+            <path d="M-13,0 C-6,-1.8 2,-1.5 15,-0.8" stroke="#f76e64" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+            <ellipse cx="-4" cy="-0.4" rx="6.5" ry="2.2" fill="#f76e64"/>
+            <circle cx="15.2" cy="-0.8" r="1.4" fill="#f76e64"/>
+            <path d="M16.2,-0.9 Q18.5,-1.2 19.8,0.8" stroke="#17171c" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+            <path d="M-3,-1 C-6,-9.5 -13,-14.5 -19.5,-12.5 C-13.5,-8.5 -8.5,-4.5 -5,0 Z" fill="#ff8f85"/>
+            <path d="M-19.5,-12.5 C-15,-10.5 -10,-6.5 -6.5,-1.2 L-4.5,0 C-8,-4.5 -13.5,-8.5 -19.5,-12.5 Z" fill="#17171c"/>
+            <path d="M-0.5,-0.5 C3.5,-8.5 10.5,-11.5 16,-9.5 C11,-6.5 6,-3.5 2,0 Z" fill="#e8584f"/>
+            <path d="M16,-9.5 C12.5,-7.5 8,-4.5 4,-0.8 L2,0 C6,-3.5 11,-6.5 16,-9.5 Z" fill="#17171c"/>
+        </g>
+
+        <!-- 2. Sierra de Neiba & Sierra de Bahoruco Arid Rift Escarpments -->
+        <!-- Layer A: Far-distant atmospheric blue-mauve Cordillera horizon -->
+        <path d="M0,158 L24,146 L52,138 L84,144 L118,124 L152,108 L184,116 L216,128 L248,112 L282,96 L318,104 L352,98 L392,84 L428,96 L462,108 L480,104 L480,198 L0,198 Z" fill="url(#enriq-mtn-distant)" opacity="0.65"/>
+
+        <!-- Layer B: Mid-distant warm taupe-terracotta range -->
+        <path d="M0,168 L36,154 L78,134 L118,120 L144,112 L166,119 L188,128 L224,138 L258,144 L298,126 L342,106 L366,97 L388,90 L412,99 L436,110 L480,124 L480,198 L0,198 Z" fill="url(#enriq-mtn-far)"/>
+        <!-- Sunlit western slopes on mid-distant peaks -->
+        <path d="M0,168 L36,154 L78,134 L118,120 L144,112 L136,138 L146,166 L140,198 L0,198 Z" fill="#e3c2a4" opacity="0.52"/>
+        <path d="M258,144 L298,126 L342,106 L366,97 L388,90 L378,124 L390,158 L382,198 L258,198 Z" fill="#e3c2a4" opacity="0.52"/>
+        <path d="M144,112 L166,119 L188,128 L176,162 L168,198 L140,198 L146,166 L136,138 Z" fill="#855e47" opacity="0.55"/>
+
+        <!-- Layer C: Main Sculpted Arid Rift Escarpment (Sunlit Western Facets & Shadowed Eastern Canyons) -->
+        <path d="M0,164 L26,151 L46,139 L64,126 L80,117 L94,109 L114,118 L134,126 L154,135 L170,141 L186,144 L204,134 L222,123 L240,111 L258,98 L278,86 L294,77 L314,87 L334,97 L354,108 L370,117 L388,124 L408,118 L428,111 L448,103 L464,97 L480,95 L480,198 L0,198 Z" fill="url(#enriq-mtn-shd)"/>
+
+        <!-- Left Peak (Peak at 94,109) — Sunlit Western Facets, Craggy Spurs & Eroded Gullies -->
+        <path d="M0,164 L26,151 L46,139 L64,126 L80,117 L94,109 L89,129 L97,151 L91,174 L101,198 L0,198 Z" fill="url(#enriq-mtn-lit)"/>
+        <!-- Secondary sunlit ridge facets on Left Peak -->
+        <path d="M26,151 L46,139 L64,126 L57,149 L65,172 L58,198 L16,198 L30,171 Z" fill="#edd0a8" opacity="0.48"/>
+        <path d="M64,126 L80,117 L94,109 L89,129 L75,148 L65,172 L57,149 Z" fill="#f7dec0" opacity="0.58"/>
+        <!-- Narrow shadowed arroyo gullies incised into Left Peak -->
+        <path d="M46,139 L41,158 L46,178 L39,198 L45,198 L51,176 L46,157 Z" fill="#825638" opacity="0.48"/>
+        <path d="M80,117 L73,138 L78,159 L72,182 L77,182 L82,158 L78,137 Z" fill="#825638" opacity="0.45"/>
+        <!-- Left Peak Eastern Shadowed Canyon & Secondary Spur -->
+        <path d="M94,109 L114,118 L134,126 L142,156 L128,198 L101,198 L91,174 L97,151 L89,129 Z" fill="#5e3d28" opacity="0.82"/>
+        <path d="M134,126 L154,135 L170,141 L176,168 L164,198 L146,198 L154,166 L142,156 Z" fill="#c79568" opacity="0.58"/>
+
+        <!-- Central-Right High Peak (Peak at 294,77) — Sunlit Western Slope & Terraced Limestone Spurs -->
+        <path d="M186,144 L204,134 L222,123 L240,111 L258,98 L278,86 L294,77 L288,104 L297,132 L289,162 L301,198 L164,198 L176,168 Z" fill="url(#enriq-mtn-lit)"/>
+        <!-- Faceted sunlit spurs & ridges -->
+        <path d="M222,123 L240,111 L258,98 L249,128 L261,158 L248,198 L204,198 L218,162 L212,142 Z" fill="#edd0a8" opacity="0.5"/>
+        <path d="M258,98 L278,86 L294,77 L288,104 L273,132 L261,158 L249,128 Z" fill="#f7dec0" opacity="0.62"/>
+        <!-- Incised shadowed erosion ravines on Central Peak -->
+        <path d="M240,111 L232,134 L237,158 L229,186 L235,186 L242,157 L237,133 Z" fill="#825638" opacity="0.46"/>
+        <path d="M278,86 L269,112 L275,138 L267,168 L273,168 L280,137 L274,111 Z" fill="#825638" opacity="0.45"/>
+        <!-- Central-Right Peak Deep Shadowed Eastern Canyon & Secondary Sub-Peak -->
+        <path d="M294,77 L314,87 L334,97 L354,108 L370,117 L388,124 L376,162 L364,198 L301,198 L289,162 L297,132 L288,104 Z" fill="#593824" opacity="0.85"/>
+        <path d="M334,97 L354,108 L346,140 L356,172 L342,198 L330,170 L342,134 Z" fill="#ba865c" opacity="0.55"/>
+        <path d="M314,87 L324,114 L316,146 L324,178 L312,198 L301,198 L289,162 L297,132 Z" fill="#472c1b" opacity="0.5"/>
+
+        <!-- Far-Right Escarpment Slope (388,124 to 480,95) -->
+        <path d="M388,124 L408,118 L428,111 L448,103 L464,97 L480,95 L472,132 L480,166 L480,198 L364,198 L376,162 Z" fill="url(#enriq-mtn-lit)"/>
+        <path d="M428,111 L448,103 L464,97 L455,134 L466,168 L456,198 L412,198 L428,154 Z" fill="#f2d4ab" opacity="0.52"/>
+        <path d="M448,103 L440,128 L445,154 L438,182 L443,182 L449,153 L445,127 Z" fill="#825638" opacity="0.42"/>
+
+        <!-- Natural Stepped Limestone Strata Ledges (following facet contours across sunlit & shadowed slopes) -->
+        <g fill="none" stroke-linecap="round">
+            <!-- Left peak strata bands -->
+            <path d="M18,158 L43,145 L61,133 L89,118 L112,127 L135,136" stroke="#6b452b" stroke-width="1.1" opacity="0.55"/>
+            <path d="M18,159.1 L43,146.1 L61,134.1 L89,119.1" stroke="#fae3c3" stroke-width="0.8" opacity="0.6"/>
+            <path d="M6,172 L38,158 L58,146 L94,130 L118,140 L140,149" stroke="#6b452b" stroke-width="1" opacity="0.5"/>
+            <path d="M6,173.1 L38,159.1 L58,147.1 L94,131.1" stroke="#fae3c3" stroke-width="0.75" opacity="0.55"/>
+            <!-- Central peak strata bands -->
+            <path d="M214,131 L237,117 L254,105 L289,86 L316,99 L348,115" stroke="#6b452b" stroke-width="1.15" opacity="0.55"/>
+            <path d="M214,132.2 L237,118.2 L254,106.2 L289,87.2" stroke="#fae3c3" stroke-width="0.85" opacity="0.62"/>
+            <path d="M198,148 L228,132 L250,118 L293,97 L322,111 L358,128" stroke="#6b452b" stroke-width="1.1" opacity="0.5"/>
+            <path d="M198,149.2 L228,133.2 L250,119.2 L293,98.2" stroke="#fae3c3" stroke-width="0.8" opacity="0.55"/>
+            <path d="M188,165 L222,148 L254,132 L295,114 L328,128 L368,145" stroke="#6b452b" stroke-width="1" opacity="0.48"/>
+            <path d="M188,166.1 L222,149.1 L254,133.1 L295,115.1" stroke="#fae3c3" stroke-width="0.75" opacity="0.5"/>
+            <!-- Right peak strata bands -->
+            <path d="M398,129 L426,118 L459,105 L478,103" stroke="#6b452b" stroke-width="1.1" opacity="0.52"/>
+            <path d="M398,130.1 L426,119.1 L459,106.1 L478,104.1" stroke="#fae3c3" stroke-width="0.8" opacity="0.58"/>
+            <path d="M390,147 L422,135 L456,122 L478,120" stroke="#6b452b" stroke-width="1" opacity="0.48"/>
+            <path d="M390,148.1 L422,136.1 L456,123.1 L478,121.1" stroke="#fae3c3" stroke-width="0.75" opacity="0.52"/>
+        </g>
+
+        <!-- Coalescing Alluvial Gravel Fans (Bajadas) with Braided Dry Channels at Mountain Base -->
+        <g>
+            <!-- Left bajada fan -->
+            <path d="M44,196 C62,184 78,172 93,164 C108,172 124,184 142,196 Z" fill="#c79a70" opacity="0.82"/>
+            <path d="M44,196 C62,184 78,172 93,164 C96,175 100,186 104,196 Z" fill="#e6c39a" opacity="0.75"/>
+            <path d="M93,164 C86,175 76,186 66,196 M93,164 C92,175 90,186 86,196 M93,164 C102,175 112,186 122,196" stroke="#8f633e" stroke-width="0.7" fill="none" opacity="0.55"/>
+            <!-- Central bajada fan -->
+            <path d="M224,196 C248,180 272,164 293,152 C314,164 336,180 358,196 Z" fill="#c29268" opacity="0.82"/>
+            <path d="M224,196 C248,180 272,164 293,152 C297,167 302,182 306,196 Z" fill="#e5c095" opacity="0.75"/>
+            <path d="M293,152 C282,167 268,182 252,196 M293,152 C290,167 286,182 280,196 M293,152 C306,167 320,182 334,196" stroke="#8a5d38" stroke-width="0.75" fill="none" opacity="0.55"/>
+            <!-- Right bajada fan -->
+            <path d="M398,196 C418,183 438,171 456,162 C466,171 474,182 480,192 L480,196 Z" fill="#c79a70" opacity="0.78"/>
+            <path d="M398,196 C418,183 438,171 456,162 C459,174 462,185 465,196 Z" fill="#e6c39a" opacity="0.72"/>
+        </g>
+
+        <!-- Foothill Xeric Scrub Dots along Alluvial Fans -->
+        <g fill="#6d7848" opacity="0.65">
+            <path d="M22,193 C24,191 28,191 30,193 Z M56,192 C59,189 64,189 67,192 Z M148,193 C151,190 156,190 159,193 Z"/>
+            <path d="M192,192 C195,189 201,189 204,192 Z M362,193 C365,190 371,190 374,193 Z M418,192 C421,189 426,189 429,192 Z"/>
+        </g>
+
+        <!-- 3. Hypersaline Lago Enriquillo & Evaporite Salt Crusts -->
+        <rect x="0" y="195" width="480" height="65" fill="url(#enriq-lake)"/>
+
+        <!-- Subtle Mountain Reflections in Calm Near-Shore Brine -->
+        <g opacity="0.16" fill="#7a5438">
+            <path d="M0,198 L140,198 L115,214 L35,212 Z"/>
+            <path d="M180,198 L360,198 L325,218 L215,215 Z"/>
+            <path d="M380,198 L480,198 L480,214 L405,212 Z"/>
+        </g>
 
         <!-- Far Shore Crystalline White Evaporite Salt-Flat Rim (Playas de Sal) -->
-        <path d="M0,196 C32,197 68,199.5 108,199.5 C148,199.5 186,197 226,197.5 C266,198 308,200.5 348,200 C388,199.5 436,197 480,198 L480,194.5 C436,193.5 388,195.5 348,196 C308,196.5 266,194.5 226,194 C186,193.5 148,195.5 108,195.5 C68,195.5 32,193.5 0,193.5 Z" fill="#fcfaf2"/>
-        <path d="M0,198 C42,199 88,201 134,200 C180,199 232,198.5 284,200.5 C336,202.5 398,199.5 480,200.5" stroke="#ffffff" stroke-width="1.2" fill="none" opacity="0.85"/>
+        <path d="M0,196 C32,197 68,199.5 108,199.5 C148,199.5 186,197 226,197.5 C266,198 308,200.5 348,200 C388,199.5 436,197 480,198 L480,194 C436,193 388,195 348,195.5 C308,196 266,194 226,193.5 C186,193 148,195 108,195 C68,195 32,193 0,193 Z" fill="#fcfaf2"/>
+        <path d="M0,195 C32,196 68,198 108,198 C148,198 186,195.8 226,196.2 C266,196.8 308,199 348,198.5 C388,198 436,195.8 480,196.8" stroke="#d9ceb8" stroke-width="0.9" fill="none"/>
+        <path d="M0,197.8 C42,198.8 88,200.8 134,199.8 C180,198.8 232,198.2 284,200.2 C336,202.2 398,199.2 480,200.2" stroke="#ffffff" stroke-width="1.1" fill="none" opacity="0.88"/>
 
         <!-- Sub-Surface Turquoise Brine Shoals & Salt-Crust Spit Fingers -->
-        <path d="M0,208 C48,206 96,208 132,211 C154,213 142,217 104,218 C66,219 24,217 0,215 Z" fill="#94f2ea" opacity="0.38"/>
-        <path d="M318,207 C368,205 426,206 480,209 L480,217 C432,219 374,218 334,215 C306,213 302,208 318,207 Z" fill="#94f2ea" opacity="0.38"/>
+        <path d="M0,206 C48,204 98,206 136,209.5 C158,211.5 146,216 106,217 C66,218 24,216 0,214 Z" fill="#9cf5ed" opacity="0.36"/>
+        <path d="M0,208 C36,207 74,208.5 104,211 C82,213 42,213 0,211.5 Z" fill="#d4fffa" opacity="0.28"/>
+        <path d="M312,206 C364,204 424,205 480,208 L480,216.5 C430,218.5 370,217.5 328,214.5 C300,212.5 296,207 312,206 Z" fill="#9cf5ed" opacity="0.36"/>
+        <path d="M338,208.5 C382,207 434,207.5 480,210 L480,213.5 C432,214.5 378,213.5 338,208.5 Z" fill="#d4fffa" opacity="0.26"/>
 
-        <!-- Sun-Bleached Drowned Tree Snags (Bosque Muerto) Rising from the Hypersaline Lake -->
+        <!-- 4. Sun-Bleached Drowned Tree Snags (Bosque Muerto) Rising from the Hypersaline Lake -->
+        <!-- Distant Mid-Lake Dead Snag -->
+        <g opacity="0.85">
+            <path d="M116,209 L116,219 L112,223" stroke="#9ad4d4" stroke-width="1.1" fill="none" opacity="0.35" stroke-linecap="round"/>
+            <ellipse cx="116" cy="209" rx="6.5" ry="1.1" fill="#ffffff" opacity="0.68"/>
+            <path d="M115.2,209 C115.4,203 115.6,197 115.2,193 C114.6,189 112.5,186 110,183.5 L110.8,183 C113.2,185.5 115.4,188.5 116.2,192.5 C117.2,189.5 119.5,187 122,185 L122.6,185.6 C120.2,187.8 118,190.5 116.8,194 C117,198.5 116.8,203.5 117,209 Z" fill="#e6dfd2"/>
+            <path d="M114.6,209 C115.4,207.8 116.8,207.8 117.6,209 Z" fill="#ffffff"/>
+        </g>
+
         <!-- Left Gnarled Dead Tree Snag -->
         <g>
-            <!-- Water reflection of left snag -->
-            <path d="M58,225 L57,242 L51,249 M57,234 L65,241 M58,230 L50,236" stroke="#b8d8d8" stroke-width="1.8" fill="none" opacity="0.35" stroke-linecap="round"/>
-            <ellipse cx="58" cy="225" rx="11" ry="1.8" fill="#ffffff" opacity="0.65"/>
-            <!-- 3D bleached trunk and forked branches -->
-            <path d="M56.2,225 C56.5,216 57,207 56.5,198 C55.8,191 52,185 47,180 L48.5,179.5 C53.5,184 57.2,190 58.2,197 C59.5,191 63.5,186 68,182 L69.2,183 C64.8,187 61,192 59.5,198.5 C59.8,206 59.6,215 60.2,225 Z" fill="#d8cfc0"/>
-            <path d="M56.2,225 C56.5,216 57,207 56.5,198 C55.8,191 52,185 47,180" stroke="#faf6ee" stroke-width="1.1" fill="none" stroke-linecap="round"/>
-            <path d="M57,209 C53,205 49,203 44,201 M59,204 C64,200 68,197 73,195 M52,186 C50,182 49,178 50,175" stroke="#e8e0d2" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-            <!-- White salt encrustation collar at waterline -->
-            <path d="M55.2,225 C56.5,223.5 59.8,223.5 61.2,225 Z" fill="#ffffff"/>
+            <!-- Rippled water reflection -->
+            <path d="M58,225 L57.5,243 L50,250 M57.5,234 L66,242 M58,230 L49,237" stroke="#9fd8de" stroke-width="1.9" fill="none" opacity="0.32" stroke-linecap="round"/>
+            <ellipse cx="58" cy="225" rx="11.5" ry="1.8" fill="none" stroke="#ffffff" stroke-width="0.8" opacity="0.72"/>
+            <ellipse cx="58" cy="225" rx="6.5" ry="1" fill="#ffffff" opacity="0.55"/>
+            <!-- Sculpted 3D bleached driftwood trunk & forked limbs -->
+            <path d="M55.8,225 C56.2,216 56.8,207 56.2,198 C55.4,190.5 51.5,184.5 46,179 L47.4,178.2 C52.8,183 56.8,189 58,196.5 C59.5,190 64,185 69,180.5 L70.2,181.6 C65.4,186 61.2,191.2 59.6,198 C60,206 59.8,215 60.5,225 Z" fill="#cfc4b4"/>
+            <!-- Sunlit left driftwood edge & weathered wood grain -->
+            <path d="M55.8,225 C56.2,216 56.8,207 56.2,198 C55.4,190.5 51.5,184.5 46,179 L47,178.6 C52,183.5 56,189.5 57,197.5 C57.6,206.5 57.2,215.5 57.5,225 Z" fill="#faf6ee"/>
+            <path d="M56.8,209 C52.5,205 48,202.5 42.5,200.5 L43,199.5 C48.5,201.2 53,203.5 57,207.2 M59.2,204 C64.2,199.8 68.8,196.8 74,194.5 L74.5,195.5 C69.5,198 65,201 59.5,205.5 M51.5,185.5 C49.5,181.5 48.5,177.5 49.5,174 L50.6,174.3 C49.8,177.5 50.8,181 52.8,184.8 M64.5,185.5 C66,182 67,178.5 66.5,175.5" fill="#dfd6c7" stroke="#dfd6c7" stroke-width="0.6" stroke-linecap="round"/>
+            <path d="M58.2,224 L58.2,200 M57.2,197 L52,186" stroke="#9e9280" stroke-width="0.55" fill="none" opacity="0.65"/>
+            <!-- Crystalline white salt encrustation collar at waterline -->
+            <path d="M54.6,225 C55.2,222.8 57,222.2 58.2,222.5 C59.5,222.2 61.2,222.8 61.8,225 Z" fill="#ffffff"/>
+            <path d="M55.2,225 C56.5,223.8 59.8,223.8 61.2,225 Z" fill="#d9f2f0"/>
         </g>
 
         <!-- Right Gnarled Dead Tree Snag -->
         <g>
-            <!-- Water reflection of right snag -->
-            <path d="M354,226 L355,244 L348,252 M355,236 L364,243 M354,232 L345,238" stroke="#b8d8d8" stroke-width="1.8" fill="none" opacity="0.35" stroke-linecap="round"/>
-            <ellipse cx="354" cy="226" rx="12" ry="1.9" fill="#ffffff" opacity="0.65"/>
-            <path d="M352,226 C352.5,215 353,205 352.2,195 C351.2,187 347,180 341,174 L342.6,173.5 C348.5,179 352.8,186 354,194 C355.8,187 360.5,181 366,176 L367.2,177.2 C362,182 357.5,188 355.8,195.5 C356,205 355.8,215 356.5,226 Z" fill="#d8cfc0"/>
-            <path d="M352,226 C352.5,215 353,205 352.2,195 C351.2,187 347,180 341,174" stroke="#faf6ee" stroke-width="1.2" fill="none" stroke-linecap="round"/>
-            <path d="M353,210 C348,206 343,203 338,201 M355,203 C361,199 366,196 372,193 M361,182 C363,178 365,174 364,170" stroke="#e8e0d2" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-            <path d="M351,226 C352.5,224.2 356,224.2 357.5,226 Z" fill="#ffffff"/>
-        </g>
-
-        <!-- Distant Mid-Lake Dead Snag -->
-        <g opacity="0.82">
-            <ellipse cx="116" cy="209" rx="6.5" ry="1.1" fill="#ffffff" opacity="0.6"/>
-            <path d="M116,209 L116,194 L111,187 M116,199 L121,193" stroke="#efe8dc" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+            <!-- Rippled water reflection -->
+            <path d="M354,226 L355,245 L347,253 M355,236 L365,244 M354,232 L344,239" stroke="#9fd8de" stroke-width="1.9" fill="none" opacity="0.32" stroke-linecap="round"/>
+            <ellipse cx="354" cy="226" rx="12.5" ry="1.9" fill="none" stroke="#ffffff" stroke-width="0.8" opacity="0.72"/>
+            <ellipse cx="354" cy="226" rx="7" ry="1.1" fill="#ffffff" opacity="0.55"/>
+            <path d="M351.6,226 C352.2,215 352.8,205 352,195 C351,187 346.5,180 340,173.5 L341.6,172.8 C348,178.5 352.5,185.5 353.8,193.8 C355.8,186.5 360.8,180.5 366.8,175.2 L368,176.4 C362.5,181.5 357.8,187.8 356,195.5 C356.2,205 356,215 356.8,226 Z" fill="#cfc4b4"/>
+            <path d="M351.6,226 C352.2,215 352.8,205 352,195 C351,187 346.5,180 340,173.5 L341,173.1 C347.2,179 351.6,186 352.8,194.5 C353.5,204.5 353.2,215 353.5,226 Z" fill="#faf6ee"/>
+            <path d="M352.5,210 C347.5,205.8 342.2,202.8 336.5,200.5 L337,199.4 C343,201.5 348.2,204.2 352.8,208.2 M355.5,203 C361.5,198.8 366.8,195.8 373,192.8 L373.5,193.8 C367.5,196.8 362.2,200 355.8,204.6 M361.2,181.5 C363.2,177.2 365.2,173.2 364.2,169 L365.3,169.2 C366.2,173.5 364.5,177.8 362.4,182.2 M346.5,180.5 C344.2,177 343.2,173.5 344,170" fill="#dfd6c7" stroke="#dfd6c7" stroke-width="0.6" stroke-linecap="round"/>
+            <path d="M354.2,225 L354.2,197 M355.5,195 L362,182" stroke="#9e9280" stroke-width="0.55" fill="none" opacity="0.65"/>
+            <path d="M350.4,226 C351,223.6 352.8,223 354.2,223.3 C355.6,223 357.4,223.6 358,226 Z" fill="#ffffff"/>
+            <path d="M351,226 C352.5,224.6 356,224.6 357.5,226 Z" fill="#d9f2f0"/>
         </g>
 
         <!-- Specular Brine Shimmer Lines Across Lake -->
-        <g stroke="#e8fbfa" stroke-width="0.95" fill="none" opacity="0.58" stroke-linecap="round">
-            <path d="M14,214 q9,-0.8 18,0 t18,0"/>
-            <path d="M84,218 q11,-0.8 22,0 t22,0"/>
-            <path d="M158,215 q8,-0.8 16,0 t16,0"/>
-            <path d="M242,213 q10,-0.8 20,0 t20,0"/>
-            <path d="M312,217 q9,-0.8 18,0 t18,0"/>
-            <path d="M396,215 q11,-0.8 22,0 t22,0"/>
-            <path d="M26,232 q12,-0.8 24,0 t24,0"/>
-            <path d="M188,234 q14,-0.8 28,0 t28,0"/>
-            <path d="M286,231 q11,-0.8 22,0 t22,0"/>
-            <path d="M378,235 q13,-0.8 26,0 t26,0"/>
-            <path d="M438,228 q8,-0.8 16,0 t16,0"/>
-            <path d="M68,246 q10,-0.8 20,0 t20,0"/>
-            <path d="M196,248 q15,-0.8 30,0 t30,0"/>
-            <path d="M332,247 q12,-0.8 24,0 t24,0"/>
+        <g stroke="#e8fbfa" stroke-width="0.9" fill="none" opacity="0.55" stroke-linecap="round">
+            <path d="M14,214 q9,-0.8 18,0 t18,0 M84,218 q11,-0.8 22,0 t22,0 M158,215 q8,-0.8 16,0 t16,0"/>
+            <path d="M242,213 q10,-0.8 20,0 t20,0 M312,217 q9,-0.8 18,0 t18,0 M396,215 q11,-0.8 22,0 t22,0"/>
+            <path d="M26,232 q12,-0.8 24,0 t24,0 M188,234 q14,-0.8 28,0 t28,0 M286,231 q11,-0.8 22,0 t22,0"/>
+            <path d="M378,235 q13,-0.8 26,0 t26,0 M438,228 q8,-0.8 16,0 t16,0"/>
+            <path d="M68,246 q10,-0.8 20,0 t20,0 M196,248 q15,-0.8 30,0 t30,0 M332,247 q12,-0.8 24,0 t24,0"/>
         </g>
 
-        <!-- ============================================================== -->
-        <!-- FLOCK OF CARIBBEAN FLAMINGOS WADING & FEEDING IN THE BRINE     -->
-        <!-- ============================================================== -->
+        <!-- 5. Flock of Caribbean Flamingos Wading & Feeding in the Brine -->
         <use href="#enriq-flam-stand" transform="translate(146, 212) scale(0.92, 0.92)"/>
         <use href="#enriq-flam-feed" transform="translate(178, 218) scale(0.9, 0.9)"/>
         <use href="#enriq-flam-stand" transform="translate(214, 211) scale(-0.88, 0.88)"/>
@@ -244,190 +352,267 @@
         <use href="#enriq-flam-feed" transform="translate(278, 214) scale(0.88, 0.88)"/>
         <use href="#enriq-flam-stand" transform="translate(314, 218) scale(-0.92, 0.92)"/>
 
-        <!-- ============================================================== -->
-        <!-- AMERICAN CROCODILE (Crocodylus acutus) CRUISING IN FOREGROUND  -->
-        <!-- ============================================================== -->
+        <!-- 6. American Crocodile (Crocodylus acutus) Cruising in Foreground -->
         <g transform="translate(98, 238)">
-            <!-- Submerged shadow & wake ripples -->
-            <path d="M-42,1.5 C-18,3.5 12,3.5 36,1.5" stroke="#0a4458" stroke-width="3" fill="none" opacity="0.45"/>
-            <path d="M-40,1.2 L34,1.2 M-32,3.2 L26,3.2 M-20,5 L14,5" stroke="#ffffff" stroke-width="0.85" opacity="0.65" stroke-linecap="round"/>
+            <!-- Submerged body shadow visible beneath clear brine -->
+            <path d="M-38,1 C-22,5.5 4,6.5 22,3 C14,1.5 -18,1.5 -38,1 Z" fill="#073b4c" opacity="0.55"/>
             <!-- Sculpted olive-bronze armored back, tail scutes, head & snout -->
-            <path d="M-38,0.5 C-26,-4.2 -6,-5.5 10,-3.2 C15,-6.8 20,-6.8 22.5,-3.2 C29,-3.8 35,-2.8 36.5,0.6 L-38,0.6 Z" fill="#3a4428"/>
-            <path d="M-28,-0.5 C-16,-3.8 -2,-4.5 9,-2.5 L9,0.2 L-28,0.2 Z" fill="#525e3a" opacity="0.8"/>
+            <path d="M-39,0.6 C-27,-4.4 -6,-5.8 10.5,-3.2 C15.2,-7 20.5,-7 23,-3.2 C29.5,-3.9 35.5,-2.8 37.2,0.6 Z" fill="#354024"/>
+            <!-- Sunlit dorsal bronze-olive sheen & flank scales -->
+            <path d="M-29,-0.4 C-16,-4 -2,-4.6 9.5,-2.5 C14.5,-5.8 19.5,-5.8 22,-2.5 C28,-3.1 33.5,-2.2 35.5,0.2 L-29,0.2 Z" fill="#525f39"/>
+            <path d="M-24,-1.2 C-12,-3.6 0,-3.8 8.5,-2 C2,-1.2 -12,-0.8 -24,-1.2 Z" fill="#6e7d4e" opacity="0.7"/>
+            <!-- Individual dermal scale rows along flank & neck -->
+            <g fill="#2b331d" opacity="0.75">
+                <ellipse cx="-18" cy="-1.2" rx="1.8" ry="0.7"/><ellipse cx="-12" cy="-1.6" rx="2" ry="0.75"/><ellipse cx="-6" cy="-1.8" rx="2" ry="0.75"/>
+                <ellipse cx="0" cy="-1.6" rx="1.9" ry="0.7"/><ellipse cx="6" cy="-1.2" rx="1.7" ry="0.65"/><ellipse cx="12" cy="-1.8" rx="1.5" ry="0.65"/>
+            </g>
             <!-- Armored dorsal osteoderm scute ridges & tail serrations -->
-            <path d="M-35,0.4 L-31,-3.8 L-28,0.2 L-24,-4.4 L-21,0.2 L-17,-4.6 L-13,0.2 L-9,-4.2 L-5,0.2 L-1,-3.8 L3,0.2 L7,-3.2 L10,0.2" fill="#232a18"/>
-            <!-- Jawline & interlocking white teeth -->
-            <path d="M20,-0.6 Q28,-1.2 35.5,0.2" stroke="#1b2012" stroke-width="0.9" fill="none"/>
-            <path d="M22.5,-0.7 L23,-1.6 M25.5,-0.8 L26,-1.7 M28.5,-0.8 L29,-1.6 M31.5,-0.6 L32,-1.4" stroke="#f2ecda" stroke-width="0.7" stroke-linecap="round"/>
-            <!-- Raised brow ridge & slitted golden reptile eye -->
-            <ellipse cx="18.2" cy="-4.2" rx="2.2" ry="1.8" fill="#4c5836"/>
-            <circle cx="18.5" cy="-4.3" r="0.95" fill="#f0ca38"/>
-            <path d="M18.5,-5.1 L18.5,-3.5" stroke="#111111" stroke-width="0.55"/>
+            <path d="M-36,0.4 L-32,-4 L-29,0.2 L-25,-4.6 L-21.5,0.2 L-17.5,-4.8 L-13.5,0.2 L-9.5,-4.4 L-5.5,0.2 L-1.5,-4 L2.5,0.2 L6.5,-3.4 L10,0.2 Z" fill="#1f2615"/>
+            <path d="M-32,-4 L-30.5,-0.5 M-25,-4.6 L-23.5,-0.5 M-17.5,-4.8 L-16,-0.5 M-9.5,-4.4 L-8,-0.5 M-1.5,-4 L0,-0.5" stroke="#6e7d4e" stroke-width="0.55" opacity="0.7"/>
+            <!-- Jawline & interlocking conical white teeth -->
+            <path d="M19.5,-0.5 C25,-1.2 31,-0.8 36.2,0.3" stroke="#181d10" stroke-width="0.95" fill="none"/>
+            <path d="M22,-0.6 L22.5,-1.6 M24.5,-0.8 L25,-1.5 M27,-0.8 L27.5,-1.7 M29.5,-0.7 L30,-1.4 M32,-0.6 L32.4,-1.4 M34.2,-0.3 L34.5,-1.1" stroke="#f5efe0" stroke-width="0.7" stroke-linecap="round"/>
+            <!-- Raised bony orbital ridge & slitted golden reptile eye -->
+            <ellipse cx="18.2" cy="-4.3" rx="2.4" ry="1.9" fill="#465230"/>
+            <circle cx="18.5" cy="-4.3" r="1.05" fill="#f5cf38"/>
+            <path d="M18.5,-5.2 L18.5,-3.4" stroke="#111111" stroke-width="0.55"/>
             <!-- Raised nostril boss at tip of snout -->
-            <ellipse cx="34" cy="-2" rx="1.1" ry="0.8" fill="#28301c"/>
+            <ellipse cx="34.5" cy="-2" rx="1.2" ry="0.85" fill="#262e1a"/>
+            <circle cx="34.6" cy="-2.1" r="0.35" fill="#11140b"/>
+            <!-- Surface waterline & V-wake ripples -->
+            <path d="M-42,0.8 C-18,1.5 14,1.5 39,0.8" stroke="#d4faf7" stroke-width="0.95" fill="none" opacity="0.8"/>
+            <path d="M-34,2.8 C-12,3.6 12,3.6 31,2.8 M-22,4.8 C-6,5.3 8,5.3 18,4.8" stroke="#ffffff" stroke-width="0.75" fill="none" opacity="0.6" stroke-linecap="round"/>
         </g>
 
-        <!-- ============================================================== -->
-        <!-- FOREGROUND CRYSTALLINE SALT-CRUST SHORE & ARID RIFT FLOOR      -->
-        <!-- ============================================================== -->
-        <!-- Bright White Evaporite Salt-Crust Shoreline Band -->
-        <path d="M0,256 C28,254 78,249.5 126,249.5 C174,249.5 222,255.5 268,255.5 C314,255.5 362,250.5 404,248.5 C440,246.8 466,246 480,245.5 L480,263 L0,263 Z" fill="#f7f4ec"/>
-        <path d="M0,256 C28,254 78,249.5 126,249.5 C174,249.5 222,255.5 268,255.5 C314,255.5 362,250.5 404,248.5 C440,246.8 466,246 480,245.5" stroke="#ffffff" stroke-width="1.5" fill="none"/>
+        <!-- 7. Foreground Crystalline Salt-Crust Shore & Arid Rift Floor -->
+        <!-- Bright White Evaporite Salt-Crust Shoreline Band with Crusted Salt Blisters -->
+        <path d="M0,256 C28,254 78,249.5 126,249.5 C174,249.5 222,255.5 268,255.5 C314,255.5 362,250.5 404,248.5 C440,246.8 466,246 480,245.5 L480,263 L0,263 Z" fill="#f5f1e6"/>
+        <!-- Wet brine-soaked sand edge & foam line -->
+        <path d="M0,256 C28,254 78,249.5 126,249.5 C174,249.5 222,255.5 268,255.5 C314,255.5 362,250.5 404,248.5 C440,246.8 466,246 480,245.5" stroke="#ffffff" stroke-width="1.6" fill="none"/>
+        <path d="M0,257.5 C28,255.5 78,251 126,251 C174,251 222,257 268,257 C314,257 362,252 404,250 C440,248.3 466,247.5 480,247" stroke="#d6ccb8" stroke-width="1" fill="none" opacity="0.7"/>
+        <!-- Crystalline salt-crust polygon ridges along upper shore -->
+        <path d="M18,257.5 L28,256.2 L38,257.8 M96,252.2 L112,251.2 L126,252.5 M144,252.5 L158,251.8 L172,253.2 M234,257.5 L252,256.8 L266,258.2 M338,254.2 L356,252.8 L372,254" stroke="#ffffff" stroke-width="0.9" fill="none" opacity="0.85"/>
 
         <!-- Sun-Baked Ochre Desert Floor -->
         <path d="M0,260 C28,258 78,253.5 126,253.5 C174,253.5 222,259.5 268,259.5 C314,259.5 362,254.5 404,252.5 C440,250.8 466,250 480,249.5 L480,300 L0,300 Z" fill="url(#enriq-shore)"/>
+        <!-- Subtle windblown sand ripples & shaded ground hollows -->
+        <path d="M0,266 C48,262 104,258 158,262 C112,266 52,270 0,274 Z" fill="#f2e4c6" opacity="0.45"/>
+        <path d="M268,265 C332,262 398,256 480,254 L480,264 C402,265 334,269 268,265 Z" fill="#f2e4c6" opacity="0.4"/>
+        <path d="M0,286 C76,282 158,285 242,290 C162,295 78,296 0,295 Z" fill="#8f7143" opacity="0.28"/>
 
-        <!-- Desiccation Mud Cracks & Fossilized Marine Coral/Shell Fragments on Rift Floor -->
-        <g stroke="#9e8256" stroke-width="0.8" fill="none" opacity="0.55">
-            <path d="M112,266 L128,264 L138,269 L124,274 Z M128,264 L144,261 L152,266 L138,269"/>
-            <path d="M192,272 L210,270 L222,275 L206,280 Z M210,270 L228,268 L236,273 L222,275"/>
-            <path d="M242,266 L258,264 L268,269 L252,273 Z"/>
+        <!-- Natural Polygonal Desiccation Mud Cracks on Rift Floor (replacing wireframe rectangles!) -->
+        <g stroke="#7d6239" stroke-width="0.75" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.58">
+            <path d="M108,265 L121,262 L133,265 L130,271 L115,272 L106,268 Z"/>
+            <path d="M121,262 L134,259 L146,262 L143,267 L133,265"/>
+            <path d="M133,265 L143,267 L149,272 L137,275 L130,271"/>
+            <path d="M115,272 L130,271 L137,275 L126,279 L112,276 Z"/>
+            <path d="M188,271 L202,268 L215,271 L212,277 L196,278 L186,274 Z"/>
+            <path d="M202,268 L216,265 L229,268 L226,274 L215,271"/>
+            <path d="M215,271 L226,274 L232,279 L218,282 L212,277"/>
+            <path d="M242,265 L255,263 L265,266 L260,271 L246,270 Z"/>
         </g>
-        <!-- Bleached Fossil Brain Coral & Strombus Shell Outcrops in Sand -->
-        <g>
-            <path d="M154,284 C154,279 160,276 167,276 C174,276 180,279 180,284 C174,285.5 160,285.5 154,284 Z" fill="#e8dfd0"/>
-            <path d="M157,282 C161,279 166,279 170,282 M161,283.5 C165,281 171,281 175,283.5" stroke="#b5a690" stroke-width="0.75" fill="none"/>
-            <path d="M232,288 C232,284 237,282 243,282 C249,282 254,284 254,288 Z" fill="#e4dac8"/>
-            <path d="M235,286.5 C239,284 245,284 249,286.5" stroke="#b5a690" stroke-width="0.7" fill="none"/>
+        <g stroke="#f5e6c8" stroke-width="0.5" fill="none" opacity="0.55">
+            <path d="M109,265.6 L121,262.6 L132,265.6 M122,262.6 L134,259.6 L145,262.6 M189,271.6 L202,268.6 L214,271.6"/>
         </g>
 
-        <!-- ============================================================== -->
-        <!-- SCULPTED XERIC SCRUB, OPUNTIA & COLUMNAR CACTI                 -->
-        <!-- ============================================================== -->
-        <!-- Left Xeric Acacia / Guaiacum Thorn Shrub (Layered organic foliage pads instead of circle dots!) -->
+        <!-- Pleistocene Marine Fossil Brain Coral (Diploria) & Queen Conch Shell Outcrops in Sand -->
+        <!-- Fossil Brain Coral #1 (x=167, y=282) -->
         <g>
-            <ellipse cx="84" cy="276" rx="14" ry="2.6" fill="#5e4a32" opacity="0.28"/>
-            <!-- Gnarled woody stems -->
-            <path d="M84,275 Q80,268 73,264 M84,275 Q83,266 81,260 M84,275 Q87,266 93,262 M81,267 Q76,263 70,262 M86,268 Q91,265 96,265" stroke="#685642" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-            <!-- Multi-tiered flat-topped xeric canopy pads -->
-            <path d="M64,264 C61,264 60,261 64,259.5 C67,258 73,257.5 78,259 C82,256.5 89,256.5 93,259 C97,258.5 101,260 100,262.5 C99,264.5 92,265 82,265 C72,265 67,264.5 64,264 Z" fill="#586e3c"/>
-            <path d="M66,262.5 C69,260 75,259.5 80,261 C84,258.5 91,258.5 95,261 C97,261 98,262 96,263 C88,263.5 74,263.5 66,262.5 Z" fill="#7c9454"/>
-            <path d="M72,259 C70,259 69,256.5 73,255.5 C77,254 84,254 88,255.5 C92,256.5 91,259 86,259.5 C81,260 75,259.5 72,259 Z" fill="#92ab64"/>
+            <ellipse cx="167" cy="284.5" rx="15" ry="2.6" fill="#5c4728" opacity="0.32"/>
+            <path d="M153,284 C152.5,277.5 158.5,273.5 167,273.5 C175.5,273.5 181.5,277.5 181,284 C174,286 160,286 153,284 Z" fill="#dfd5c3"/>
+            <path d="M153,284 C152.5,277.5 158.5,273.5 167,273.5 C161,275.5 157.5,279.5 157,284.5 Z" fill="#faf5eb"/>
+            <path d="M167,273.5 C175.5,273.5 181.5,277.5 181,284 C177,285.2 172,285.5 168,285 C171,280.5 170.5,276 167,273.5 Z" fill="#b8aa93"/>
+            <!-- Meandroid brain-coral labyrinth grooves -->
+            <g stroke="#8c7d66" stroke-width="0.65" fill="none" stroke-linecap="round">
+                <path d="M156,280 C159,277.5 163,277.5 166,279.5 C169,281.5 173,281 176,278.5"/>
+                <path d="M159,276.5 C163,275 168,275 172,277 C175,278.5 177,279.5 178,281.5"/>
+                <path d="M156,282.5 C160,280.5 164,281 168,282.8 C171,284 175,283.5 178,282"/>
+            </g>
+        </g>
+        <!-- Fossil Coral & Shell #2 (x=243, y=287) -->
+        <g>
+            <ellipse cx="243" cy="288.5" rx="12.5" ry="2.1" fill="#5c4728" opacity="0.3"/>
+            <path d="M231,288 C231,283 236,279.8 243,279.8 C250,279.8 255,283 255,288 C249,289.5 237,289.5 231,288 Z" fill="#dfd5c3"/>
+            <path d="M231,288 C231,283 236,279.8 243,279.8 C238,281.5 235,284.5 234.5,288.4 Z" fill="#faf5eb"/>
+            <path d="M234,285 C237.5,282.5 241.5,282.5 245,284.5 C248,286 250.5,285.5 252.5,284 M237,282 C240.5,280.8 244.5,281 248,282.8" stroke="#8c7d66" stroke-width="0.6" fill="none" stroke-linecap="round"/>
+            <!-- Small bleached fossil gastropod/conch shell beside coral -->
+            <path d="M214,289 C216,286.5 220,286.5 223,288.5 C220,289.8 216,289.8 214,289 Z" fill="#f2ece0"/>
+            <path d="M216,288 L217.5,287 M218.5,288.2 L220,287.2" stroke="#9e8e76" stroke-width="0.5"/>
+        </g>
+
+        <!-- 8. Sculpted Xeric Scrub, Opuntia & Columnar Cacti -->
+        <!-- Left Xeric Guaiacum / Bayahonda Thorn Shrub -->
+        <g>
+            <ellipse cx="84" cy="276" rx="16" ry="2.8" fill="#4f3d26" opacity="0.32"/>
+            <!-- Gnarled woody stems & twigs -->
+            <path d="M83.5,275.5 C82,271 78,267 71,263.5 M84,275.5 C83,269 81,264 79,259.5 M84.5,275.5 C86,269 89,264 94,261.5 M80,268 C76,264.5 71,262.5 66,262 M87,268.5 C91,265.5 95,264 99,264" stroke="#5e4c38" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+            <path d="M83.5,275.5 C82,271 78,267 71,263.5 M84,275.5 C83,269 81,264 79,259.5" stroke="#968169" stroke-width="0.55" fill="none" stroke-linecap="round"/>
+            <!-- Multi-tiered organic xeric canopy pads -->
+            <path d="M62,264 C59,263.5 59,260.5 63,259.2 C66,257.5 72,257 77,258.5 C81,255.8 89,255.8 93,258.5 C98,258 102,259.8 101,262.5 C99.5,264.8 92,265.5 82,265.2 C72,265.2 66,264.8 62,264 Z" fill="#44592c"/>
+            <path d="M63,262.5 C61,260.5 65,258 70,258.2 C74,256.2 81,256.2 85,258 C89,256.5 96,257 99,259.8 C100,261.8 95,263.5 88,263.5 C79,263.8 67,263.8 63,262.5 Z" fill="#657d42"/>
+            <path d="M69,259 C67,257.5 70,255 75,254.8 C79,253.2 86,253.5 89,255.2 C93,256 92,258.8 87,259.5 C81,260.2 73,260 69,259 Z" fill="#829e57"/>
+            <path d="M72,256.8 C75,254.5 82,254.2 86,255.8 C82,257.2 75,257.5 72,256.8 Z M65,260.5 C68,259 73,258.8 76,260 C72,261 68,261.2 65,260.5 Z" fill="#9fb86e"/>
         </g>
 
         <!-- Center-Right Xeric Shrub & Opuntia Prickly-Pear Cluster -->
         <g>
-            <ellipse cx="292" cy="274" rx="14" ry="2.5" fill="#5e4a32" opacity="0.28"/>
-            <path d="M292,273 Q288,266 282,262 M292,273 Q292,264 291,258 M292,273 Q296,265 302,261" stroke="#685642" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-            <path d="M275,263 C272,263 271,260 275,258.5 C279,257 285,257 289,258.5 C293,256 300,256 304,258.5 C308,258.5 310,261 307,262.5 C303,264 284,264 275,263 Z" fill="#586e3c"/>
-            <path d="M278,261 C282,259 288,259 292,260 C296,258 302,258 305,260.5 C298,262 285,262 278,261 Z" fill="#88a25c"/>
+            <ellipse cx="288" cy="274" rx="18" ry="2.8" fill="#4f3d26" opacity="0.32"/>
+            <path d="M292,273.5 C289,268 284,264 278,261.5 M292,273.5 C292,267 291,261 290,257.5 M292.5,273.5 C295,267 299,263 304,260.5" stroke="#5e4c38" stroke-width="1.45" fill="none" stroke-linecap="round"/>
+            <path d="M273,263 C270,262.5 270,259.5 274,258.2 C278,256.5 284,256.5 288,258 C292,255.5 300,255.5 304,258 C308,258 311,260.5 308,262.5 C304,264.2 283,264.2 273,263 Z" fill="#44592c"/>
+            <path d="M275,261.2 C278,258.5 285,258 290,259.2 C294,257 301,257 306,259.8 C301,262 283,262.5 275,261.2 Z" fill="#6b8546"/>
+            <path d="M282,258 C286,255.8 294,255.8 298,257.8 C293,259.2 286,259.2 282,258 Z" fill="#93b064"/>
             <!-- Opuntia (Tuna / Prickly-Pear) cactus pads beside shrub -->
-            <ellipse cx="272" cy="269" rx="4.2" ry="5.5" transform="rotate(-18 272 269)" fill="#4d7844"/>
-            <ellipse cx="271.5" cy="269" rx="3.2" ry="4.5" transform="rotate(-18 271.5 269)" fill="#689658"/>
-            <ellipse cx="267" cy="262" rx="3.5" ry="4.6" transform="rotate(-38 267 262)" fill="#58864c"/>
-            <ellipse cx="276" cy="261" rx="3.4" ry="4.5" transform="rotate(22 276 261)" fill="#58864c"/>
-            <!-- Red prickly-pear fruit (tunas) on upper pad rims -->
-            <circle cx="264.5" cy="258" r="1.3" fill="#d93848"/>
-            <circle cx="278" cy="257" r="1.3" fill="#d93848"/>
+            <ellipse cx="272" cy="269" rx="4.4" ry="5.8" transform="rotate(-18 272 269)" fill="#3b6333"/>
+            <ellipse cx="271.3" cy="268.8" rx="3.4" ry="4.8" transform="rotate(-18 271.3 268.8)" fill="#5d8c50"/>
+            <ellipse cx="266.8" cy="262" rx="3.7" ry="4.8" transform="rotate(-38 266.8 262)" fill="#436e3a"/>
+            <ellipse cx="266.2" cy="261.8" rx="2.8" ry="3.9" transform="rotate(-38 266.2 261.8)" fill="#68995a"/>
+            <ellipse cx="276.2" cy="261" rx="3.6" ry="4.7" transform="rotate(22 276.2 261)" fill="#436e3a"/>
+            <ellipse cx="275.6" cy="260.8" rx="2.7" ry="3.8" transform="rotate(22 275.6 260.8)" fill="#68995a"/>
+            <!-- Glochids & red prickly-pear fruits (tunas) -->
+            <g fill="#f0e4c8">
+                <circle cx="271" cy="268" r="0.55"/><circle cx="273" cy="270" r="0.55"/>
+                <circle cx="266" cy="261.5" r="0.55"/><circle cx="276" cy="260.5" r="0.55"/>
+            </g>
+            <ellipse cx="264.2" cy="257.8" rx="1.3" ry="1.7" transform="rotate(-35 264.2 257.8)" fill="#d92b3b"/>
+            <ellipse cx="278.2" cy="256.8" rx="1.3" ry="1.7" transform="rotate(20 278.2 256.8)" fill="#d92b3b"/>
         </g>
 
-        <!-- Foreground Left Columnar Cactus (Cereus / Stenocereus) -->
+        <!-- Foreground Left Columnar Cactus (Stenocereus / Cereus) -->
         <g>
-            <ellipse cx="36" cy="280" rx="11" ry="2.4" fill="#4a3822" opacity="0.28"/>
+            <ellipse cx="36" cy="280" rx="12" ry="2.6" fill="#3d2d1a" opacity="0.35"/>
             <!-- Left Lower Arm -->
-            <path d="M32,257 C25.5,257 23,256 23,254.2 L23,239.5 A2.5,2.5 0 0 0 18,239.5 L18,255.5 C18,259.5 25,260 32,259.8 Z" fill="#4e7a48"/>
-            <path d="M19.2,239.5 L19.2,255.5 C19.2,257.8 24,258.2 31,258.2" stroke="#7ca46c" stroke-width="1.2" fill="none" opacity="0.7"/>
-            <path d="M20.5,255 L20.5,239.5 M22,255 L22,239.5" stroke="#2e4e2a" stroke-width="0.75" fill="none" opacity="0.75"/>
+            <path d="M32,257 C25.5,257 23,256 23,254.2 L23,239.5 A2.6,2.6 0 0 0 17.8,239.5 L17.8,255.5 C17.8,259.6 25,260.2 32,260 Z" fill="#3b6134"/>
+            <path d="M19,239.5 L19,255.5 C19,258 24,258.5 31,258.5" stroke="#7da86b" stroke-width="1.3" fill="none" opacity="0.8"/>
+            <path d="M20.5,255.5 L20.5,239.5 M22,255.5 L22,239.5" stroke="#243d20" stroke-width="0.75" fill="none" opacity="0.8"/>
             <!-- Left Upper Arm -->
-            <path d="M32,242 C28.2,242 27.5,241 27.5,239.2 L27.5,231.5 A2.4,2.4 0 0 0 22.7,231.5 L22.7,240.5 C22.7,244.5 28,244.8 32,244.5 Z" fill="#4e7a48"/>
-            <path d="M24,231.5 L24,240.2" stroke="#7ca46c" stroke-width="1.1" fill="none" opacity="0.7"/>
+            <path d="M32,242 C28.2,242 27.5,241 27.5,239.2 L27.5,231.5 A2.4,2.4 0 0 0 22.7,231.5 L22.7,240.5 C22.7,244.5 28,244.8 32,244.5 Z" fill="#3b6134"/>
+            <path d="M23.9,231.5 L23.9,240.2" stroke="#7da86b" stroke-width="1.15" fill="none" opacity="0.8"/>
+            <path d="M25.2,240.2 L25.2,231.5" stroke="#243d20" stroke-width="0.7" fill="none" opacity="0.8"/>
             <!-- Right Lower Arm -->
-            <path d="M36,252 C42,252 44,251 44,249.2 L44,235.5 A2.5,2.5 0 0 1 49,235.5 L49,250.5 C49,254.5 42.5,254.8 36,254.5 Z" fill="#4e7a48"/>
-            <path d="M45.2,235.5 L45.2,250.2" stroke="#7ca46c" stroke-width="1.1" fill="none" opacity="0.7"/>
-            <path d="M46.5,250 L46.5,235.5 M48,250 L48,235.5" stroke="#2e4e2a" stroke-width="0.75" fill="none" opacity="0.75"/>
+            <path d="M36,252 C42,252 44,251 44,249.2 L44,235.5 A2.6,2.6 0 0 1 49.2,235.5 L49.2,250.5 C49.2,254.6 42.5,255 36,254.7 Z" fill="#3b6134"/>
+            <path d="M45.2,235.5 L45.2,250.2" stroke="#7da86b" stroke-width="1.2" fill="none" opacity="0.8"/>
+            <path d="M46.6,250.2 L46.6,235.5 M48,250.2 L48,235.5" stroke="#243d20" stroke-width="0.75" fill="none" opacity="0.8"/>
             <!-- Central Trunk -->
-            <path d="M30.8,279 L30.4,227.5 A3.5,3.5 0 0 1 37.4,227.5 L37,279 Q33.9,280.6 30.8,279 Z" fill="#4e7a48"/>
-            <rect x="34.2" y="225.5" width="3" height="53.5" rx="1.4" fill="#32542e" opacity="0.45"/>
-            <rect x="31.3" y="226.5" width="1.6" height="51.5" rx="0.8" fill="#82ab72" opacity="0.6"/>
-            <path d="M32.2,227.5 L32.2,277.5 M33.9,227.5 L33.9,277.5 M35.6,227.5 L35.6,277.5" stroke="#2c4a28" stroke-width="0.85" fill="none" opacity="0.8"/>
-            <!-- Spine Areoles & Radiating Spines -->
-            <g fill="#e6dcc8">
-                <circle cx="32.2" cy="231" r="0.75"/><circle cx="32.2" cy="239" r="0.75"/><circle cx="32.2" cy="247" r="0.75"/><circle cx="32.2" cy="255" r="0.75"/><circle cx="32.2" cy="263" r="0.75"/><circle cx="32.2" cy="271" r="0.75"/>
-                <circle cx="35.6" cy="231" r="0.75"/><circle cx="35.6" cy="239" r="0.75"/><circle cx="35.6" cy="247" r="0.75"/><circle cx="35.6" cy="255" r="0.75"/><circle cx="35.6" cy="263" r="0.75"/><circle cx="35.6" cy="271" r="0.75"/>
+            <path d="M30.6,279 L30.2,227.5 A3.7,3.7 0 0 1 37.6,227.5 L37.2,279 Q33.9,280.8 30.6,279 Z" fill="url(#enriq-cactus-grad)"/>
+            <path d="M31.4,227 L31.4,278" stroke="#8ab876" stroke-width="1.3" fill="none" opacity="0.65"/>
+            <path d="M32.3,227.5 L32.3,278 M34,227.5 L34,278 M35.7,227.5 L35.7,278" stroke="#223b1e" stroke-width="0.85" fill="none" opacity="0.85"/>
+            <!-- Radial Spine Clusters along ribs -->
+            <g stroke="#ebe0c8" stroke-width="0.6" stroke-linecap="round">
+                <path d="M32.3,232 l-2,-1.2 m2,1.2 l2,-1.2 M35.7,232 l-2,-1.2 m2,1.2 l2,-1.2"/>
+                <path d="M32.3,240 l-2,-1.2 m2,1.2 l2,-1.2 M35.7,240 l-2,-1.2 m2,1.2 l2,-1.2"/>
+                <path d="M32.3,248 l-2,-1.2 m2,1.2 l2,-1.2 M35.7,248 l-2,-1.2 m2,1.2 l2,-1.2"/>
+                <path d="M32.3,256 l-2,-1.2 m2,1.2 l2,-1.2 M35.7,256 l-2,-1.2 m2,1.2 l2,-1.2"/>
+                <path d="M32.3,264 l-2,-1.2 m2,1.2 l2,-1.2 M35.7,264 l-2,-1.2 m2,1.2 l2,-1.2"/>
+                <path d="M32.3,272 l-2,-1.2 m2,1.2 l2,-1.2 M35.7,272 l-2,-1.2 m2,1.2 l2,-1.2"/>
+                <path d="M20.5,244 l-1.8,-1 m1.8,1 l1.8,-1 M20.5,251 l-1.8,-1 m1.8,1 l1.8,-1"/>
+                <path d="M46.6,240 l-1.8,-1 m1.8,1 l1.8,-1 M46.6,247 l-1.8,-1 m1.8,1 l1.8,-1"/>
             </g>
             <!-- White Cactus Blossoms -->
             <g transform="translate(33.9, 224.5)">
-                <path d="M-1.2,2.5 Q-2,-1 0,-1.8 Q2,-1 1.2,2.5 Z" fill="#88b068"/>
-                <ellipse cx="-1.4" cy="-0.8" rx="1.8" ry="0.85" transform="rotate(-28 -1.4 -0.8)" fill="#fffdf6"/>
-                <ellipse cx="1.4" cy="-0.8" rx="1.8" ry="0.85" transform="rotate(28 1.4 -0.8)" fill="#fffdf6"/>
-                <ellipse cx="0" cy="-1.2" rx="1.1" ry="1.7" fill="#ffffff"/>
-                <circle cx="0" cy="-0.7" r="0.8" fill="#f4ca38"/>
+                <path d="M-1.2,2.5 Q-2,-1 0,-1.8 Q2,-1 1.2,2.5 Z" fill="#7aa35c"/>
+                <ellipse cx="-1.6" cy="-0.8" rx="2" ry="0.9" transform="rotate(-28 -1.6 -0.8)" fill="#fffdf6"/>
+                <ellipse cx="1.6" cy="-0.8" rx="2" ry="0.9" transform="rotate(28 1.6 -0.8)" fill="#fffdf6"/>
+                <ellipse cx="0" cy="-1.3" rx="1.2" ry="1.9" fill="#ffffff"/>
+                <circle cx="0" cy="-0.7" r="0.85" fill="#f5c830"/>
             </g>
-            <g transform="translate(46.5, 233.5) scale(0.85)">
-                <ellipse cx="-1.4" cy="-0.8" rx="1.8" ry="0.85" transform="rotate(-28 -1.4 -0.8)" fill="#fffdf6"/>
-                <ellipse cx="1.4" cy="-0.8" rx="1.8" ry="0.85" transform="rotate(28 1.4 -0.8)" fill="#fffdf6"/>
-                <ellipse cx="0" cy="-1.2" rx="1.1" ry="1.7" fill="#ffffff"/>
-                <circle cx="0" cy="-0.7" r="0.8" fill="#f4ca38"/>
+            <g transform="translate(46.6, 233.2) scale(0.85)">
+                <ellipse cx="-1.6" cy="-0.8" rx="2" ry="0.9" transform="rotate(-28 -1.6 -0.8)" fill="#fffdf6"/>
+                <ellipse cx="1.6" cy="-0.8" rx="2" ry="0.9" transform="rotate(28 1.6 -0.8)" fill="#fffdf6"/>
+                <ellipse cx="0" cy="-1.3" rx="1.2" ry="1.9" fill="#ffffff"/>
+                <circle cx="0" cy="-0.7" r="0.85" fill="#f5c830"/>
             </g>
         </g>
 
         <!-- Foreground Right Columnar Cacti Pair -->
         <g>
-            <ellipse cx="418" cy="273" rx="11" ry="2.4" fill="#4a3822" opacity="0.28"/>
-            <path d="M414,250 C407,250 404.5,249 404.5,247.2 L404.5,232.5 A2.5,2.5 0 0 0 399.5,232.5 L399.5,248.5 C399.5,252.5 406.5,253 414,252.8 Z" fill="#4e7a48"/>
-            <path d="M400.8,232.5 L400.8,248.2" stroke="#7ca46c" stroke-width="1.1" fill="none" opacity="0.7"/>
-            <path d="M418,244.5 C424.5,244.5 426.5,243.5 426.5,241.8 L426.5,228.5 A2.5,2.5 0 0 1 431.5,228.5 L431.5,243.2 C431.5,247.2 424.8,247.5 418,247.2 Z" fill="#4e7a48"/>
-            <path d="M427.8,228.5 L427.8,242.8" stroke="#7ca46c" stroke-width="1.1" fill="none" opacity="0.7"/>
-            <path d="M412.8,272 L412.4,220.5 A3.6,3.6 0 0 1 419.6,220.5 L419.2,272 Q416,273.6 412.8,272 Z" fill="#4e7a48"/>
-            <rect x="416.2" y="218.5" width="3.1" height="53.5" rx="1.4" fill="#32542e" opacity="0.45"/>
-            <rect x="413.4" y="219.5" width="1.6" height="51.5" rx="0.8" fill="#82ab72" opacity="0.6"/>
-            <path d="M414.2,220.5 L414.2,270.5 M416,220.5 L416,270.5 M417.8,220.5 L417.8,270.5" stroke="#2c4a28" stroke-width="0.85" fill="none" opacity="0.8"/>
+            <ellipse cx="416" cy="273" rx="12" ry="2.5" fill="#3d2d1a" opacity="0.35"/>
+            <path d="M414,250 C407,250 404.5,249 404.5,247.2 L404.5,232.5 A2.5,2.5 0 0 0 399.5,232.5 L399.5,248.5 C399.5,252.5 406.5,253 414,252.8 Z" fill="#3b6134"/>
+            <path d="M400.8,232.5 L400.8,248.2" stroke="#7da86b" stroke-width="1.2" fill="none" opacity="0.8"/>
+            <path d="M402.2,248.2 L402.2,232.5" stroke="#243d20" stroke-width="0.75" fill="none" opacity="0.8"/>
+            <path d="M418,244.5 C424.5,244.5 426.5,243.5 426.5,241.8 L426.5,228.5 A2.5,2.5 0 0 1 431.5,228.5 L431.5,243.2 C431.5,247.2 424.8,247.5 418,247.2 Z" fill="#3b6134"/>
+            <path d="M427.8,228.5 L427.8,242.8" stroke="#7da86b" stroke-width="1.2" fill="none" opacity="0.8"/>
+            <path d="M429.2,242.8 L429.2,228.5" stroke="#243d20" stroke-width="0.75" fill="none" opacity="0.8"/>
+            <path d="M412.6,272 L412.2,220.5 A3.8,3.8 0 0 1 419.8,220.5 L419.4,272 Q416,273.8 412.6,272 Z" fill="url(#enriq-cactus-grad)"/>
+            <path d="M413.5,220 L413.5,271" stroke="#8ab876" stroke-width="1.3" fill="none" opacity="0.65"/>
+            <path d="M414.2,220.5 L414.2,270.5 M416,220.5 L416,270.5 M417.8,220.5 L417.8,270.5" stroke="#223b1e" stroke-width="0.85" fill="none" opacity="0.85"/>
+            <g stroke="#ebe0c8" stroke-width="0.6" stroke-linecap="round">
+                <path d="M414.2,226 l-2,-1.2 m2,1.2 l2,-1.2 M417.8,226 l-2,-1.2 m2,1.2 l2,-1.2"/>
+                <path d="M414.2,235 l-2,-1.2 m2,1.2 l2,-1.2 M417.8,235 l-2,-1.2 m2,1.2 l2,-1.2"/>
+                <path d="M414.2,244 l-2,-1.2 m2,1.2 l2,-1.2 M417.8,244 l-2,-1.2 m2,1.2 l2,-1.2"/>
+                <path d="M414.2,253 l-2,-1.2 m2,1.2 l2,-1.2 M417.8,253 l-2,-1.2 m2,1.2 l2,-1.2"/>
+                <path d="M414.2,262 l-2,-1.2 m2,1.2 l2,-1.2 M417.8,262 l-2,-1.2 m2,1.2 l2,-1.2"/>
+            </g>
             <g transform="translate(416, 217.5)">
-                <ellipse cx="-1.4" cy="-0.8" rx="1.8" ry="0.85" transform="rotate(-28 -1.4 -0.8)" fill="#fffdf6"/>
-                <ellipse cx="1.4" cy="-0.8" rx="1.8" ry="0.85" transform="rotate(28 1.4 -0.8)" fill="#fffdf6"/>
-                <ellipse cx="0" cy="-1.2" rx="1.1" ry="1.7" fill="#ffffff"/>
-                <circle cx="0" cy="-0.7" r="0.8" fill="#f4ca38"/>
+                <ellipse cx="-1.6" cy="-0.8" rx="2" ry="0.9" transform="rotate(-28 -1.6 -0.8)" fill="#fffdf6"/>
+                <ellipse cx="1.6" cy="-0.8" rx="2" ry="0.9" transform="rotate(28 1.6 -0.8)" fill="#fffdf6"/>
+                <ellipse cx="0" cy="-1.3" rx="1.2" ry="1.9" fill="#ffffff"/>
+                <circle cx="0" cy="-0.7" r="0.85" fill="#f5c830"/>
             </g>
         </g>
         <g>
-            <ellipse cx="454" cy="279" rx="8.5" ry="1.9" fill="#4a3822" opacity="0.28"/>
-            <path d="M450.5,261 C445,261 443,260 443,258.5 L443,247.5 A2,2 0 0 0 439,247.5 L439,259.8 C439,263 444.5,263.2 450.5,263 Z" fill="#4e7a48"/>
-            <path d="M453.5,256.5 C458.5,256.5 460.2,255.8 460.2,254.2 L460.2,244.2 A2,2 0 0 1 464.2,244.2 L464.2,255.5 C464.2,258.8 459,259 453.5,258.8 Z" fill="#4e7a48"/>
-            <path d="M449.5,278 L449.2,238 A2.8,2.8 0 0 1 454.8,238 L454.5,278 Q452,279.4 449.5,278 Z" fill="#4e7a48"/>
-            <rect x="452.2" y="236.5" width="2.5" height="41.5" rx="1.1" fill="#32542e" opacity="0.45"/>
-            <rect x="450" y="237.5" width="1.2" height="39.5" rx="0.6" fill="#82ab72" opacity="0.6"/>
-            <path d="M450.6,238 L450.6,276.5 M452,238 L452,276.5 M453.4,238 L453.4,276.5" stroke="#2c4a28" stroke-width="0.75" fill="none" opacity="0.8"/>
+            <ellipse cx="452" cy="279" rx="9" ry="2" fill="#3d2d1a" opacity="0.32"/>
+            <path d="M450.5,261 C445,261 443,260 443,258.5 L443,247.5 A2,2 0 0 0 439,247.5 L439,259.8 C439,263 444.5,263.2 450.5,263 Z" fill="#3b6134"/>
+            <path d="M440.2,247.5 L440.2,259.5" stroke="#7da86b" stroke-width="1" fill="none" opacity="0.8"/>
+            <path d="M453.5,256.5 C458.5,256.5 460.2,255.8 460.2,254.2 L460.2,244.2 A2,2 0 0 1 464.2,244.2 L464.2,255.5 C464.2,258.8 459,259 453.5,258.8 Z" fill="#3b6134"/>
+            <path d="M461.4,244.2 L461.4,255.2" stroke="#7da86b" stroke-width="1" fill="none" opacity="0.8"/>
+            <path d="M449.4,278 L449.1,238 A2.9,2.9 0 0 1 454.9,238 L454.6,278 Q452,279.5 449.4,278 Z" fill="url(#enriq-cactus-grad)"/>
+            <path d="M450.2,237.5 L450.2,277" stroke="#8ab876" stroke-width="1.1" fill="none" opacity="0.65"/>
+            <path d="M450.6,238 L450.6,276.5 M452,238 L452,276.5 M453.4,238 L453.4,276.5" stroke="#223b1e" stroke-width="0.75" fill="none" opacity="0.85"/>
         </g>
 
-        <!-- ============================================================== -->
-        <!-- HISPANIOLAN RHINOCEROS IGUANA (Cyclura cornuta) ON FOSSIL ROCK -->
-        <!-- ============================================================== -->
-        <!-- Multi-Faceted Fossil-Coral Limestone Outcrop -->
+        <!-- 9. Hispaniolan Rhinoceros Iguana (Cyclura cornuta) on Weathered Karst Limestone Outcrop -->
         <g>
-            <ellipse cx="362" cy="287" rx="46" ry="5.2" fill="#3d2e1c" opacity="0.32"/>
-            <path d="M316,286 L326,274 L346,267 L376,266 L398,272 L408,285 Q362,289 316,286 Z" fill="#b4a284"/>
-            <!-- Sunlit top limestone planes -->
-            <path d="M326,274 L346,267 L376,266 L384,271 L364,276 L334,278 Z" fill="#dfd2ba"/>
-            <path d="M334,278 L364,276 L358,283 L322,285 L326,274 Z" fill="#c6b598"/>
-            <!-- Shadowed right & lower limestone facets -->
-            <path d="M376,266 L398,272 L408,285 L358,286 L364,276 L384,271 Z" fill="#7c6c54"/>
-            <!-- Limestone bedding & fossil coral pits -->
-            <path d="M328,279 L362,277 L398,280 M338,272 L372,270" stroke="#5c4e3c" stroke-width="0.85" fill="none" opacity="0.65"/>
+            <!-- Multi-Faceted Fossil-Coral Karst Limestone Outcrop -->
+            <ellipse cx="362" cy="287.5" rx="48" ry="5.5" fill="#362817" opacity="0.38"/>
+            <path d="M314,286 L321,277 L327,272 L346,266.5 L376,265.5 L395,270 L404,276 L410,285.5 Q362,289.5 314,286 Z" fill="#a89576"/>
+            <!-- Sunlit upper-left limestone table planes -->
+            <path d="M327,272 L346,266.5 L376,265.5 L385,270.5 L364,275.5 L333,277 Z" fill="#e6dac3"/>
+            <path d="M314,286 L321,277 L327,272 L333,277 L364,275.5 L356,283.5 L322,285.5 Z" fill="#cbb99b"/>
+            <path d="M333,277 L364,275.5 L359,280 L328,281.5 Z" fill="#d9c8ac"/>
+            <!-- Shadowed right & lower karst facets -->
+            <path d="M376,265.5 L395,270 L404,276 L410,285.5 L356,286.5 L364,275.5 L385,270.5 Z" fill="#73634b"/>
+            <path d="M385,270.5 L395,270 L404,276 L378,280 L364,275.5 Z" fill="#87755b"/>
+            <!-- Karst dissolution pits & bedding fractures -->
+            <path d="M324,279.5 L361,277.5 L401,280.5 M336,271.5 L373,269.5 M364,275.5 L356,286.5" stroke="#524533" stroke-width="0.8" fill="none" opacity="0.65"/>
+            <path d="M325,280.3 L361,278.3 M336,272.2 L373,270.2" stroke="#f7efe0" stroke-width="0.55" fill="none" opacity="0.6"/>
         </g>
 
         <!-- Sculpted Rhinoceros Iguana (Cyclura cornuta) Basking on Outcrop -->
         <g transform="translate(362, 265) scale(1.22)">
-            <!-- Cast shadow on top of rock -->
-            <ellipse cx="2" cy="5.5" rx="21" ry="2.5" fill="#2e2418" opacity="0.32"/>
-            <!-- Hind leg & foreleg with muscular thighs and clawed toes -->
-            <path d="M-3,0.5 L-7.5,5.2 L-11.5,5.5 M-7.5,5.2 L-10.5,6.2 M8.5,-0.2 L11.8,5.2 L15.5,5.2 M11.8,5.2 L14.8,6.0" stroke="#4f4d38" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Cast shadow on limestone slab -->
+            <ellipse cx="2" cy="5.5" rx="22" ry="2.6" fill="#291f14" opacity="0.38"/>
+            <!-- Far foreleg & hind toes -->
+            <path d="M6.5,1 L8.5,4.8 L11.5,4.8 M-5,1.5 L-8.5,4.8 L-11.5,4.8" stroke="#3b3928" stroke-width="1.8" fill="none" stroke-linecap="round"/>
             <!-- Heavy muscular tail, torso, neck & jowled head -->
-            <path d="M-36,2.8 C-24,3.8 -13,2.2 -6,-1.2 C1,-6.2 10.5,-6.2 16.5,-3.2 C20.5,-4.5 24.5,-2.5 25.8,0.8 C21,3.2 14.5,2.5 10.2,1.2 C3,3.2 -10,5.2 -36,2.8 Z" fill="#6e6b4e"/>
+            <path d="M-37,2.8 C-25,4 -13,2.4 -6,-1.2 C1,-6.4 10.5,-6.4 16.5,-3.2 C20.5,-4.6 24.8,-2.6 26,0.8 C21.2,3.3 14.5,2.6 10.2,1.2 C3,3.4 -10,5.2 -37,2.8 Z" fill="#5e5b42"/>
             <!-- Sunlit dorsal highlight & loose lateral skin folds -->
-            <path d="M-6,-1.2 C1,-4.8 9.5,-4.8 14.8,-1.5 C8.5,1.8 -1,1.8 -6,-1.2 Z" fill="#96926e" opacity="0.82"/>
-            <path d="M-2,0.5 Q3,-1.5 7,0.8 M0,1.8 Q5,0 9,1.8" stroke="#464430" stroke-width="0.75" fill="none" opacity="0.7"/>
-            <!-- Dark bands on muscular tail -->
-            <path d="M-26,2.8 L-24,1.2 M-20,2.5 L-18,0.5 M-14,1.8 L-12,-0.2" stroke="#3b3928" stroke-width="1.7" stroke-linecap="round"/>
-            <!-- Heavy pleated dewlap (throat fan) & enlarged jowl scale -->
-            <path d="M14.5,-0.2 C17.5,4.8 21.5,4.5 23.2,1.2 C20,1.5 17,0.8 14.5,-0.2 Z" fill="#5a5840"/>
-            <ellipse cx="17.2" cy="-1.2" rx="1.6" ry="1.2" fill="#888462"/>
-            <!-- Characteristic 3 Nasal Horn Tubercles on Snout! -->
-            <path d="M21.2,-2.9 L22.1,-5.1 L23,-2.7 L23.9,-4.5 L24.6,-2.1 L25.2,-3.3 L25.5,-1.6 Z" fill="#464430"/>
+            <path d="M-7,-0.8 C0.5,-5.2 9.8,-5.2 15.2,-1.6 C9,1.8 -1,2 -7,-0.8 Z" fill="#8f8b68"/>
+            <path d="M-4,-1.8 C1,-4.6 8.5,-4.6 13.5,-2 C8,-0.2 1,-0.2 -4,-1.8 Z" fill="#aba680" opacity="0.75"/>
+            <!-- Belly shadow -->
+            <path d="M-12,2.2 C-4,3.4 4,2.8 10.5,1 C5,1.5 -4,1.5 -12,2.2 Z" fill="#3d3b2a"/>
+            <!-- Loose saggy lateral skin creases -->
+            <path d="M-3,0.4 Q2,-1.8 6.5,0.8 M-1,1.7 Q4.5,-0.2 8.8,1.8 M4,-2.2 Q7,-0.5 9.5,-1.5" stroke="#3d3b2a" stroke-width="0.7" fill="none" opacity="0.75"/>
+            <!-- Near muscular hind leg & foreleg with clawed toes -->
+            <path d="M-2.5,0.2 C-4.5,1.2 -6,3.2 -7.2,5.2 L-11,5.4 M-7.2,5.2 L-9.8,6.2 M-7.2,5.2 L-5.5,6" stroke="#57543c" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M8.5,-0.2 C10,1.5 11,3.5 11.8,5.2 L15.5,5.2 M11.8,5.2 L14.8,6.1 M11.8,5.2 L13,6.3" stroke="#57543c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M-3,0 C-4.8,1 -6,2.8 -7,4.6 M8.5,-0.4 C9.8,1.2 10.8,3 11.5,4.6" stroke="#8f8b68" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+            <!-- Dark rings on muscular tail -->
+            <path d="M-28,3 L-26.2,1.5 M-22,2.8 L-20,0.9 M-16,2.2 L-14,0.1 M-10,1.2 L-8.2,-0.8" stroke="#333122" stroke-width="1.65" stroke-linecap="round"/>
+            <!-- Heavy pleated dewlap (throat fan), subtympanic shield & enlarged jowl cushion -->
+            <path d="M14.2,-0.2 C17.2,5 21.8,4.6 23.5,1.2 C20.2,1.6 17,0.8 14.2,-0.2 Z" fill="#4f4d37"/>
+            <path d="M15.5,1.2 Q18.5,3.2 21.5,1.8 M16.5,2.4 Q19,3.8 21,2.6" stroke="#363425" stroke-width="0.5" fill="none"/>
+            <ellipse cx="16.8" cy="-1.1" rx="1.8" ry="1.35" fill="#8f8b68" stroke="#42402d" stroke-width="0.45"/>
+            <circle cx="14.2" cy="-1.6" r="0.85" fill="#3b3928"/>
+            <!-- Characteristic 3 Rhinoceros Nasal Horn Tubercles on Snout -->
+            <path d="M21,-2.9 L22,-5.3 L23,-2.7 L24,-4.7 L24.7,-2.1 L25.4,-3.4 L25.7,-1.5 Z" fill="#3d3b2a"/>
+            <path d="M21.3,-3 L22,-5 L22.5,-2.8 M23.2,-2.7 L24,-4.4 L24.4,-2.2" stroke="#9e9a75" stroke-width="0.4" fill="none"/>
             <!-- Continuous serrated dorsal crest spines from nape to tail -->
-            <path d="M-16,0.6 L-14,-2.2 L-12,0.2 L-10,-3.2 L-8,-0.2 L-6,-4.4 L-4,-1.2 L-2,-5.4 L0,-1.8 L2,-5.8 L4,-2.2 L6,-5.6 L8,-2 L10,-4.8 L12,-1.6 L14,-4.2 L16,-1.2" stroke="#42402d" stroke-width="1.05" fill="none" stroke-linejoin="round"/>
-            <!-- Reptilian eye -->
-            <circle cx="19.8" cy="-1.8" r="0.95" fill="#d88828"/>
-            <circle cx="19.9" cy="-1.8" r="0.5" fill="#14120e"/>
+            <path d="M-18,0.8 L-16,-1.8 L-14,0.4 L-12,-2.6 L-10,0 L-8,-3.5 L-6,-0.5 L-4,-4.6 L-2,-1.2 L0,-5.5 L2,-1.8 L4,-5.9 L6,-2.2 L8,-5.7 L10,-2 L12,-5 L14,-1.6 L16,-4.2 L17.5,-1.2" stroke="#383626" stroke-width="1.05" fill="none" stroke-linejoin="round"/>
+            <!-- Reptilian eye & mouth line -->
+            <path d="M20.2,0.4 C22.2,0.1 24.2,0.3 25.8,0.8" stroke="#2b2a1d" stroke-width="0.6" fill="none"/>
+            <circle cx="19.8" cy="-1.9" r="1" fill="#d98826"/>
+            <circle cx="19.9" cy="-1.9" r="0.52" fill="#12100c"/>
+            <circle cx="20.1" cy="-2.1" r="0.2" fill="#ffffff"/>
         </g>
     </g>
 </svg>

@@ -3,389 +3,614 @@
         <clipPath id="tepui-vp">
             <rect width="480" height="300"/>
         </clipPath>
+        <clipPath id="tepui-cliff-clip">
+            <path d="M96,238 L108,192 L113,168 L110,132 L115,92 L126,88 L136,86 L154,88 L162,87 L178,84 L194,89 L208,86 L218,83 L242,83 L258,84 L268,88 L282,86 L298,82 L322,83 L340,84 L350,88 L364,86 L378,83 L402,84 L420,85 L438,89 L441,112 L444,132 L438,168 L446,204 L454,238 Z"/>
+        </clipPath>
+        <filter id="tepui-mist-blur" x="-10%" y="-20%" width="120%" height="140%">
+            <feGaussianBlur stdDeviation="3.5"/>
+        </filter>
         <linearGradient id="tepui-sky" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#c96e46"/>
-            <stop offset="0.36" stop-color="#e39868"/>
-            <stop offset="0.68" stop-color="#f5c99b"/>
-            <stop offset="1" stop-color="#faebd4"/>
+            <stop offset="0" stop-color="#9e523c"/>
+            <stop offset="0.24" stop-color="#c96f4a"/>
+            <stop offset="0.54" stop-color="#e69e6c"/>
+            <stop offset="0.82" stop-color="#f7cfa0"/>
+            <stop offset="1" stop-color="#fdf0d8"/>
         </linearGradient>
-        <radialGradient id="tepui-sun" cx="86" cy="54" r="135" gradientUnits="userSpaceOnUse">
+        <radialGradient id="tepui-sun" cx="86" cy="54" r="145" gradientUnits="userSpaceOnUse">
             <stop offset="0" stop-color="#ffffff"/>
-            <stop offset="0.14" stop-color="#fff8e0" stop-opacity="0.94"/>
-            <stop offset="0.35" stop-color="#ffd596" stop-opacity="0.52"/>
-            <stop offset="0.7" stop-color="#f2a968" stop-opacity="0.16"/>
-            <stop offset="1" stop-color="#f2a968" stop-opacity="0"/>
+            <stop offset="0.12" stop-color="#fff9e6" stop-opacity="0.96"/>
+            <stop offset="0.32" stop-color="#ffd89c" stop-opacity="0.58"/>
+            <stop offset="0.65" stop-color="#f2a868" stop-opacity="0.22"/>
+            <stop offset="1" stop-color="#e38c54" stop-opacity="0"/>
         </radialGradient>
+        <linearGradient id="tepui-far-ridge" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#b88c82"/>
+            <stop offset="0.5" stop-color="#cfa89c"/>
+            <stop offset="1" stop-color="#ebd2c2"/>
+        </linearGradient>
         <linearGradient id="tepui-kukenan" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#9e7870"/>
-            <stop offset="0.55" stop-color="#b8948a"/>
-            <stop offset="1" stop-color="#e3cbbd"/>
+            <stop offset="0" stop-color="#8c645e"/>
+            <stop offset="0.45" stop-color="#a88078"/>
+            <stop offset="0.85" stop-color="#cfa99c"/>
+            <stop offset="1" stop-color="#ead4c6"/>
+        </linearGradient>
+        <linearGradient id="tepui-kukenan-lit" x1="1" y1="0" x2="0" y2="0.6">
+            <stop offset="0" stop-color="#e8b89c"/>
+            <stop offset="0.5" stop-color="#c49486"/>
+            <stop offset="1" stop-color="#946c64"/>
         </linearGradient>
         <linearGradient id="tepui-wall-base" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#472d29"/>
-            <stop offset="0.25" stop-color="#754940"/>
-            <stop offset="0.65" stop-color="#613b34"/>
-            <stop offset="1" stop-color="#3d2420"/>
+            <stop offset="0" stop-color="#36201e"/>
+            <stop offset="0.22" stop-color="#58342e"/>
+            <stop offset="0.6" stop-color="#4a2b27"/>
+            <stop offset="1" stop-color="#2c1917"/>
         </linearGradient>
-        <linearGradient id="tepui-buttress-lit" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0" stop-color="#e09a78"/>
-            <stop offset="0.55" stop-color="#ba7052"/>
-            <stop offset="1" stop-color="#784436"/>
+        <linearGradient id="tepui-buttress-lit" x1="0" y1="0" x2="1" y2="0.15">
+            <stop offset="0" stop-color="#f2ac84"/>
+            <stop offset="0.32" stop-color="#d48462"/>
+            <stop offset="0.68" stop-color="#9c563f"/>
+            <stop offset="1" stop-color="#5c2f24"/>
         </linearGradient>
-        <linearGradient id="tepui-buttress-mid" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0" stop-color="#c47b5c"/>
-            <stop offset="0.6" stop-color="#96563f"/>
-            <stop offset="1" stop-color="#593127"/>
+        <linearGradient id="tepui-buttress-mid" x1="0" y1="0" x2="1" y2="0.15">
+            <stop offset="0" stop-color="#de926e"/>
+            <stop offset="0.38" stop-color="#b5694c"/>
+            <stop offset="0.75" stop-color="#7d4230"/>
+            <stop offset="1" stop-color="#47231c"/>
+        </linearGradient>
+        <linearGradient id="tepui-buttress-right" x1="0" y1="0" x2="1" y2="0.2">
+            <stop offset="0" stop-color="#c47858"/>
+            <stop offset="0.42" stop-color="#8f4e39"/>
+            <stop offset="0.8" stop-color="#572c22"/>
+            <stop offset="1" stop-color="#331814"/>
         </linearGradient>
         <linearGradient id="tepui-talus" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#4a352f"/>
-            <stop offset="0.5" stop-color="#2c4736"/>
-            <stop offset="1" stop-color="#193324"/>
+            <stop offset="0" stop-color="#52372f"/>
+            <stop offset="0.38" stop-color="#3a3c2e"/>
+            <stop offset="0.75" stop-color="#233d2b"/>
+            <stop offset="1" stop-color="#152b1e"/>
         </linearGradient>
         <linearGradient id="tepui-fall" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
-            <stop offset="0.3" stop-color="#dcf2fa" stop-opacity="0.88"/>
-            <stop offset="0.7" stop-color="#c8e8f5" stop-opacity="0.65"/>
-            <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+            <stop offset="0" stop-color="#ffffff" stop-opacity="0.96"/>
+            <stop offset="0.25" stop-color="#eaf7fc" stop-opacity="0.9"/>
+            <stop offset="0.58" stop-color="#fae8dc" stop-opacity="0.72"/>
+            <stop offset="0.85" stop-color="#fceee4" stop-opacity="0.4"/>
+            <stop offset="1" stop-color="#fff6ec" stop-opacity="0"/>
         </linearGradient>
         <linearGradient id="tepui-mist-band" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0" stop-color="#fff8f0" stop-opacity="0"/>
-            <stop offset="0.35" stop-color="#fff6ec" stop-opacity="0.85"/>
-            <stop offset="0.7" stop-color="#eef5f0" stop-opacity="0.92"/>
-            <stop offset="1" stop-color="#1f3b28" stop-opacity="0"/>
+            <stop offset="0.3" stop-color="#fff4e8" stop-opacity="0.82"/>
+            <stop offset="0.65" stop-color="#eef5f0" stop-opacity="0.92"/>
+            <stop offset="1" stop-color="#193624" stop-opacity="0"/>
         </linearGradient>
-        <linearGradient id="tepui-pitcher" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#8c1d24"/>
-            <stop offset="0.35" stop-color="#b83c2a"/>
-            <stop offset="0.7" stop-color="#7a9c38"/>
-            <stop offset="1" stop-color="#4b6e24"/>
+        <linearGradient id="tepui-canopy-mid" x1="0" y1="0" x2="0.2" y2="1">
+            <stop offset="0" stop-color="#4e8252"/>
+            <stop offset="0.35" stop-color="#2f5e3b"/>
+            <stop offset="0.75" stop-color="#1b3d27"/>
+            <stop offset="1" stop-color="#102618"/>
         </linearGradient>
-        <!-- Heliamphora nutans single pitcher symbol -->
+        <linearGradient id="tepui-canopy-fg" x1="0" y1="0" x2="0.15" y2="1">
+            <stop offset="0" stop-color="#3b6e45"/>
+            <stop offset="0.4" stop-color="#21472c"/>
+            <stop offset="0.8" stop-color="#122b1b"/>
+            <stop offset="1" stop-color="#0a1a10"/>
+        </linearGradient>
+        <linearGradient id="tepui-rock-fg" x1="0.1" y1="0" x2="0.8" y2="1">
+            <stop offset="0" stop-color="#705a58"/>
+            <stop offset="0.35" stop-color="#4f3e3e"/>
+            <stop offset="0.7" stop-color="#332728"/>
+            <stop offset="1" stop-color="#1c1516"/>
+        </linearGradient>
+        <linearGradient id="tepui-pitcher" x1="0" y1="0" x2="0.2" y2="1">
+            <stop offset="0" stop-color="#7a1119"/>
+            <stop offset="0.28" stop-color="#b82e24"/>
+            <stop offset="0.58" stop-color="#9e7428"/>
+            <stop offset="0.82" stop-color="#6d942e"/>
+            <stop offset="1" stop-color="#3b591a"/>
+        </linearGradient>
+        <linearGradient id="tepui-cloud-lit" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#fff8ee"/>
+            <stop offset="0.55" stop-color="#f7dcc2"/>
+            <stop offset="1" stop-color="#d6a88c"/>
+        </linearGradient>
+        <pattern id="tepui-strata-pat" width="40" height="18" patternUnits="userSpaceOnUse">
+            <path d="M0,4 C12,3.5 26,4.5 40,4 M0,10 C15,10.5 28,9.5 40,10 M0,15 C10,14.5 25,15.5 40,15" stroke="#261210" stroke-width="0.65" fill="none" opacity="0.32"/>
+            <path d="M0,4.8 C12,4.3 26,5.3 40,4.8 M0,10.8 C15,11.3 28,10.3 40,10.8" stroke="#f5be9d" stroke-width="0.45" fill="none" opacity="0.22"/>
+        </pattern>
+        <!-- Heliamphora nutans single pitcher symbol with realistic venation & rim -->
         <g id="tepui-heliamphora">
-            <!-- Outer pitcher body -->
-            <path d="M-3.5,0 C-4.5,-10 -6.5,-20 -7,-27 C-4,-29 4,-29 7,-27 C6.5,-20 4.5,-10 3.5,0 Z" fill="url(#tepui-pitcher)"/>
-            <!-- Sunlit left rim highlight -->
-            <path d="M-3.5,0 C-4.5,-10 -6.5,-20 -7,-27 L-3,-27 C-3,-18 -2,-9 -1.5,0 Z" fill="#a8c246" opacity="0.38"/>
+            <path d="M-3.2,0 C-4.2,-9 -6.8,-19 -7.2,-26.5 C-4.5,-29.2 4.5,-29.2 7.2,-26.5 C6.8,-19 4.2,-9 3.2,0 Z" fill="url(#tepui-pitcher)"/>
+            <!-- Translucent backlit left edge -->
+            <path d="M-3.2,0 C-4.2,-9 -6.8,-19 -7.2,-26.5 L-3.4,-26.8 C-3.2,-18 -2.1,-9 -1.4,0 Z" fill="#d4e662" opacity="0.38"/>
+            <!-- Shaded right curvature -->
+            <path d="M1.4,0 C2.2,-9 3.4,-18 3.6,-26.8 L7.2,-26.5 C6.8,-19 4.2,-9 3.2,0 Z" fill="#36080c" opacity="0.35"/>
             <!-- Dark crimson interior throat cavity -->
-            <ellipse cx="0" cy="-27" rx="6.5" ry="2.4" fill="#4a0c12"/>
-            <ellipse cx="0" cy="-27" rx="5.2" ry="1.7" fill="#2b0508"/>
+            <ellipse cx="0" cy="-26.5" rx="6.6" ry="2.5" fill="#470910"/>
+            <ellipse cx="0" cy="-26.3" rx="5.3" ry="1.8" fill="#240306"/>
+            <!-- Fine longitudinal red venation -->
+            <path d="M-3.8,-24.5 C-3.2,-17 -2.2,-9 -1.6,-2 M3.8,-24.5 C3.2,-17 2.2,-9 1.6,-2 M0,-24 L0,-1" stroke="#5e0c14" stroke-width="0.45" fill="none" opacity="0.55"/>
             <!-- Nectar spoon hood (apical lid characteristic of Heliamphora) -->
-            <path d="M-2.2,-28.5 C-2.8,-33 -1.2,-35 0,-35 C1.2,-35 2.8,-33 2.2,-28.5 Z" fill="#6e1118"/>
-            <ellipse cx="0" cy="-32.5" rx="1.2" ry="1.8" fill="#a6212a"/>
-            <!-- Rolled crimson peristome lip -->
-            <path d="M-7,-27 C-4,-25 4,-25 7,-27" fill="none" stroke="#b8252f" stroke-width="1.2" stroke-linecap="round"/>
-            <!-- Vertical vascular vein line -->
-            <path d="M0,0 L0,-25" stroke="#521216" stroke-width="0.6" opacity="0.5"/>
+            <path d="M-2.2,-28.2 C-3.1,-33.2 -1.4,-35.8 0,-35.8 C1.4,-35.8 3.1,-33.2 2.2,-28.2 Z" fill="#5e0c13"/>
+            <ellipse cx="-0.3" cy="-32.5" rx="1.2" ry="1.9" fill="#ab1f2a"/>
+            <!-- Rolled glossy crimson peristome lip & midrib suture -->
+            <path d="M-7.2,-26.5 C-4,-24.2 -0.5,-24.2 0,-23.2 C0.5,-24.2 4,-24.2 7.2,-26.5" fill="none" stroke="#c92a35" stroke-width="1.15" stroke-linecap="round"/>
+            <path d="M-6.2,-26.1 C-3.5,-24.6 -1,-24.5 -0.3,-23.8" fill="none" stroke="#ff9494" stroke-width="0.45" stroke-linecap="round" opacity="0.75"/>
         </g>
     </defs>
 
     <g clip-path="url(#tepui-vp)">
         <!-- 1. Alpenglow Sky & Sun Corona -->
         <rect width="480" height="300" fill="url(#tepui-sky)"/>
-        <circle cx="86" cy="54" r="135" fill="url(#tepui-sun)"/>
-        <circle cx="86" cy="54" r="21" fill="#fffef8"/>
+        <circle cx="86" cy="54" r="145" fill="url(#tepui-sun)"/>
+        <circle cx="86" cy="54" r="28" fill="#fff6dc" opacity="0.42"/>
+        <circle cx="86" cy="54" r="19.5" fill="#fffef8"/>
 
-        <!-- Sculpted high-altitude rose-cream cumulus & lenticular clouds -->
-        <g>
-            <path d="M332,54 C332,45 342,39 354,40 C360,30 374,26 388,30 C395,18 414,16 426,28 C438,25 450,32 452,43 C460,44 466,49 466,54 Z" fill="#fae6d2"/>
-            <path d="M338,54 C344,48 356,46 368,48 C378,40 396,39 408,46 C420,42 436,44 446,50 C454,50 460,52 464,54 Z" fill="#e0bfa4"/>
-            <ellipse cx="398" cy="54" rx="72" ry="2.8" fill="#d1a98c" opacity="0.6"/>
+        <!-- Distant Atmospheric Stratocumulus & Lenticular Cloud Banks -->
+        <g opacity="0.65">
+            <path d="M148,42 C178,37 224,36 266,39 C294,41 312,43 324,45 C284,46 232,46 186,45 C166,44 154,43 148,42 Z" fill="#fff0dc"/>
+            <path d="M168,44 C202,41 248,41 288,44 C252,46 204,46 168,44 Z" fill="#e0ab88" opacity="0.55"/>
         </g>
-        <!-- Distant high cirrus wisps -->
-        <path d="M188,36 C218,32 254,33 282,37 C252,39 216,39 188,36 Z" fill="#fff2e2" opacity="0.5"/>
+        <g>
+            <!-- High-altitude sculpted cumulus bank on right horizon -->
+            <path d="M314,58 C314,51 324,46 335,47 C341,38 353,33 365,36 C373,25 388,20 402,25 C412,17 428,18 438,28 C448,26 458,32 462,41 C470,42 476,48 475,54 C474,57 464,59 448,59 L328,59 C319,59 314,59 314,58 Z" fill="url(#tepui-cloud-lit)"/>
+            <!-- Bright sunlit upper cloud crests facing left sun -->
+            <path d="M335,47 C341,38 353,33 365,36 C373,25 388,20 402,25 C412,17 426,18 435,26 C424,23 412,26 404,33 C392,27 376,30 368,41 C356,38 344,42 338,49 C331,48 324,50 319,54 C322,49 328,47 335,47 Z" fill="#fffdf8" opacity="0.9"/>
+            <!-- Soft rose-taupe cloud base & internal billow shadows -->
+            <path d="M326,54 C342,48 360,47 374,51 C386,43 406,42 420,49 C432,45 448,46 458,52 C465,52 471,54 474,56 C468,58 456,59 438,59 L334,59 C322,59 318,57 326,54 Z" fill="#cf9e82" opacity="0.78"/>
+            <path d="M316,57 C348,55 404,55 472,57 C462,59 438,60 396,60 C354,60 324,59 316,57 Z" fill="#b8846a" opacity="0.65"/>
+        </g>
 
-        <!-- 2. Distant Kukenán Tepui Silhouette (Left Horizon, Fading into Mist) -->
+        <!-- 2. Far Distant Horizon Tepui Chain (Aerial Perspective Layer) -->
+        <path d="M428,154 L436,136 L444,132 L476,131 L484,135 L484,228 L422,228 Z" fill="url(#tepui-far-ridge)" opacity="0.75"/>
+        <path d="M84,158 L94,142 L116,140 L124,226 L78,226 Z" fill="url(#tepui-far-ridge)" opacity="0.65"/>
+
+        <!-- 3. Distant Kukenán Tepui Massif (Left Horizon, Craggy Stratified Silhouette) -->
         <g>
             <!-- Main stepped table-mountain massif -->
-            <path d="M-8,236 L-8,134 L12,131 L28,124 L78,122 L92,126 L102,144 L112,186 L124,236 Z" fill="url(#tepui-kukenan)"/>
-            <!-- Sunlit right prow facets (facing the sun at x=86) -->
-            <path d="M78,122 L92,126 L102,144 L112,186 L124,236 L88,236 L84,164 Z" fill="#d4b0a2" opacity="0.65"/>
-            <path d="M28,124 L54,123 L52,236 L22,236 Z" fill="#ba968c" opacity="0.45"/>
-            <!-- Subtle vertical cliff flutes & bedding ledges on distant tepui -->
-            <g stroke="#7d5b54" stroke-width="0.8" opacity="0.4">
-                <line x1="18" y1="131" x2="16" y2="210"/>
-                <line x1="38" y1="124" x2="36" y2="210"/>
-                <line x1="64" y1="123" x2="63" y2="210"/>
-                <line x1="84" y1="125" x2="86" y2="210"/>
-                <path d="M-4,152 L98,150 M-4,174 L106,172" fill="none"/>
-            </g>
+            <path d="M-8,236 L-8,133 L4,131 L14,129 L24,123 L44,122 L56,123 L78,121 L91,125 L96,138 L101,144 L106,168 L113,188 L124,236 Z" fill="url(#tepui-kukenan)"/>
+            <!-- Sunlit eastern cliff buttresses catching warm morning light from x=86 -->
+            <path d="M78,121 L91,125 L96,138 L101,144 L106,168 L113,188 L124,236 L86,236 L83,172 L80,142 Z" fill="url(#tepui-kukenan-lit)" opacity="0.85"/>
+            <path d="M56,123 L78,121 L80,142 L83,172 L86,236 L58,236 L60,166 Z" fill="#d9afa0" opacity="0.52"/>
+            <path d="M24,123 L46,122 L48,168 L46,236 L22,236 L25,164 Z" fill="#c79d90" opacity="0.45"/>
+            <!-- Deep recessed vertical gorge shadows on Kukenán -->
+            <path d="M46,122 L58,123 L60,166 L58,236 L46,236 L48,168 Z" fill="#78524c" opacity="0.55"/>
+            <path d="M14,129 L24,123 L25,164 L22,236 L12,236 L15,168 Z" fill="#734e48" opacity="0.5"/>
+            <!-- Natural irregular quartzite bedding terraces on Kukenán (replacing rigid grid) -->
+            <path d="M-6,144 L14,143 L24,140 L46,139 L58,141 L80,139 L97,142 L98,144 L80,141 L58,143 L46,141 L24,142 L14,145 L-6,146 Z" fill="#6e4a44" opacity="0.45"/>
+            <path d="M-6,166 L15,165 L25,162 L48,161 L60,163 L83,161 L104,164 L105,166 L83,163 L60,165 L48,163 L25,164 L15,167 L-6,168 Z" fill="#6e4a44" opacity="0.4"/>
+            <path d="M-6,189 L14,188 L24,186 L47,185 L59,187 L84,185 L112,188 L112,190 L84,187 L59,189 L47,187 L24,188 L14,190 L-6,191 Z" fill="#6e4a44" opacity="0.32"/>
+            <!-- Talus skirt at base of Kukenán -->
+            <path d="M-8,236 L8,204 L28,214 L52,198 L76,212 L98,196 L124,236 Z" fill="#7d5c54" opacity="0.48"/>
         </g>
 
-        <!-- 3. Monumental Mount Roraima Tabletop Fortress (Main Midground Massif) -->
+        <!-- 4. Monumental Mount Roraima Tabletop Fortress (Main Midground Massif) -->
         <g>
             <!-- Base dark vertical cliff citadel -->
-            <path d="M98,238 L114,176 L111,134 L115,92 L134,86 L158,88 L178,84 L196,89 L218,83 L256,84 L276,88 L298,82 L338,84 L356,88 L378,83 L418,85 L438,89 L443,128 L437,168 L454,238 Z" fill="url(#tepui-wall-base)"/>
+            <path d="M96,238 L108,192 L113,168 L110,132 L115,92 L126,88 L136,86 L154,88 L162,87 L178,84 L194,89 L208,86 L218,83 L242,83 L258,84 L268,88 L282,86 L298,82 L322,83 L340,84 L350,88 L364,86 L378,83 L402,84 L420,85 L438,89 L441,112 L444,132 L438,168 L446,204 L454,238 Z" fill="url(#tepui-wall-base)"/>
 
-            <!-- 3D Projecting Sunlit Quartzite Buttress Pillars (Left-lit by sun at x=86) -->
-            <!-- Buttress 1: Far-left Prow (x=104..152) -->
-            <path d="M115,92 L134,86 L152,88 L148,142 L150,218 L102,226 L114,176 L111,134 Z" fill="url(#tepui-buttress-lit)"/>
-            <path d="M115,92 L134,86 L131,144 L128,220 L102,226 L114,176 L111,134 Z" fill="#f0b08e" opacity="0.45"/>
+            <!-- 3D Projecting Sunlit Quartzite Buttress Pillars & Craggy Faces -->
+            <!-- Buttress 1: Far-left Prow (x=102..152) -->
+            <path d="M115,92 L134,86 L152,88 L149,134 L147,178 L149,218 L102,226 L108,192 L113,168 L110,132 Z" fill="url(#tepui-buttress-lit)"/>
+            <path d="M115,92 L134,86 L132,128 L128,172 L126,220 L102,226 L108,192 L113,168 L110,132 Z" fill="#f7ba94" opacity="0.52"/>
+            <path d="M134,86 L143,87 L140,132 L138,176 L139,218 L126,220 L128,172 L132,128 Z" fill="#d48362" opacity="0.45"/>
+            <!-- Craggy dihedral recess between Buttress 1 & 2 -->
+            <path d="M150,88 L160,88 L158,144 L156,222 L148,220 L147,178 L149,134 Z" fill="#3b1f1b"/>
 
             <!-- Buttress 2: Left-of-First-Fall Tower (x=158..193) -->
-            <path d="M160,88 L178,84 L193,89 L191,152 L190,224 L156,222 L158,146 Z" fill="url(#tepui-buttress-lit)"/>
-            <path d="M160,88 L174,85 L172,222 L156,222 L158,146 Z" fill="#edb08e" opacity="0.38"/>
+            <path d="M160,88 L178,84 L193,89 L191,148 L190,224 L156,222 L158,144 Z" fill="url(#tepui-buttress-lit)"/>
+            <path d="M160,88 L175,84.5 L173,138 L171,222 L156,222 L158,144 Z" fill="#f2b28d" opacity="0.46"/>
+            <path d="M175,84.5 L184,86.5 L182,144 L181,223 L171,222 L173,138 Z" fill="#b8684b" opacity="0.4"/>
 
-            <!-- Deep recessed canyon gorge behind Waterfall #1 (x=192..208) -->
-            <path d="M192,88 L208,86 L209,228 L190,228 Z" fill="#2b1816"/>
+            <!-- Deep recessed canyon amphitheater behind Waterfall #1 (x=191..209) -->
+            <path d="M191,88 L209,86 L210,152 L209,228 L189,228 L191,148 Z" fill="#241210"/>
+            <path d="M196,89 L204,88 L205,228 L194,228 Z" fill="#170b0a"/>
 
             <!-- Buttress 3: Central Cathedral Bastion (x=208..268) -->
-            <path d="M208,86 L218,83 L256,84 L268,87 L264,154 L266,226 L207,226 L209,150 Z" fill="url(#tepui-buttress-mid)"/>
-            <path d="M208,86 L218,83 L236,84 L233,152 L231,226 L207,226 Z" fill="#e39d7b" opacity="0.48"/>
+            <path d="M208,86 L218,83 L242,83 L258,84 L268,87 L265,138 L263,182 L266,226 L207,226 L209,150 Z" fill="url(#tepui-buttress-mid)"/>
+            <!-- Left sunlit facet of Cathedral Bastion -->
+            <path d="M208,86 L218,83 L234,83.5 L231,132 L229,178 L228,226 L207,226 L209,150 Z" fill="#eda47e" opacity="0.55"/>
+            <!-- Mid-facet step -->
+            <path d="M234,83.5 L248,83.8 L246,136 L244,180 L245,226 L228,226 L229,178 L231,132 Z" fill="#c77758" opacity="0.42"/>
+            <!-- Right shadow flank of Cathedral Bastion -->
+            <path d="M254,84 L268,87 L265,138 L263,182 L266,226 L250,226 L251,176 L253,134 Z" fill="#4a251e" opacity="0.65"/>
 
-            <!-- Deep vertical chimney fissure (x=266..282) -->
-            <path d="M266,87 L282,86 L280,226 L264,226 Z" fill="#331c19"/>
+            <!-- Deep vertical chimney gorge (La Grieta fissure, x=265..283) -->
+            <path d="M266,87 L283,86 L281,146 L280,226 L264,226 L263,182 L265,138 Z" fill="#291412"/>
+            <path d="M271,87 L278,86.5 L276,226 L269,226 Z" fill="#1a0c0b"/>
 
             <!-- Buttress 4: Right-Center Bastion (x=282..350) -->
-            <path d="M282,86 L298,82 L338,84 L350,87 L348,156 L347,226 L280,226 Z" fill="url(#tepui-buttress-mid)"/>
-            <path d="M282,86 L298,82 L316,83 L314,156 L312,226 L280,226 Z" fill="#d9906e" opacity="0.45"/>
+            <path d="M282,86 L298,82 L322,83 L338,84 L350,87 L348,144 L346,186 L347,226 L280,226 L281,146 Z" fill="url(#tepui-buttress-mid)"/>
+            <path d="M282,86 L298,82 L314,82.8 L311,136 L309,182 L308,226 L280,226 L281,146 Z" fill="#e39672" opacity="0.5"/>
+            <path d="M314,82.8 L330,83.6 L327,140 L326,184 L326,226 L308,226 L309,182 L311,136 Z" fill="#b36548" opacity="0.38"/>
+            <path d="M336,84 L350,87 L348,144 L346,186 L347,226 L332,226 L333,180 L335,138 Z" fill="#45221b" opacity="0.68"/>
 
-            <!-- Deep recessed canyon gorge behind Waterfall #2 (x=349..365) -->
-            <path d="M349,87 L365,86 L367,228 L347,228 Z" fill="#291614"/>
+            <!-- Deep recessed canyon gorge behind Waterfall #2 (x=348..366) -->
+            <path d="M349,87 L366,86 L367,154 L367,228 L347,228 L348,144 Z" fill="#21100e"/>
+            <path d="M353,87.5 L361,86.8 L362,228 L352,228 Z" fill="#140908"/>
 
-            <!-- Buttress 5: Far-Right Bastion (x=365..448) -->
-            <path d="M365,86 L378,83 L418,85 L438,89 L443,128 L437,168 L452,232 L366,228 Z" fill="#633a32"/>
-            <path d="M365,86 L378,83 L398,84 L395,156 L394,228 L366,228 Z" fill="#b86e52" opacity="0.55"/>
-            <path d="M418,85 L438,89 L443,128 L437,168 L452,232 L416,230 Z" fill="#3b211d" opacity="0.75"/>
+            <!-- Buttress 5: Far-Right Bastion (x=365..454) -->
+            <path d="M365,86 L378,83 L402,84 L420,85 L438,89 L441,112 L444,132 L438,168 L446,204 L452,232 L366,228 Z" fill="url(#tepui-buttress-right)"/>
+            <path d="M365,86 L378,83 L396,83.8 L393,138 L391,184 L392,228 L366,228 Z" fill="#d18260" opacity="0.52"/>
+            <path d="M396,83.8 L416,84.8 L414,138 L411,184 L413,229 L392,228 L391,184 L393,138 Z" fill="#7a402f" opacity="0.48"/>
+            <path d="M418,85 L438,89 L441,112 L444,132 L438,168 L446,204 L452,232 L416,230 L414,178 L417,134 Z" fill="#301714" opacity="0.82"/>
 
-            <!-- Stepped Horizontal Precambrian Quartzite Bedding Ledges & Overhangs -->
-            <!-- Dark under-ledge shadow bands broken across buttresses -->
-            <g fill="#2e1916" opacity="0.72">
-                <path d="M114,106 L152,103 L152,107 L114,110 Z M159,104 L192,102 L192,106 L159,108 Z M208,101 L266,103 L266,107 L208,105 Z M282,101 L349,103 L349,107 L282,105 Z M365,102 L440,106 L440,110 L365,106 Z"/>
-                <path d="M111,132 L150,129 L150,134 L111,137 Z M158,131 L191,129 L191,133 L158,135 Z M208,128 L265,130 L265,135 L208,133 Z M281,129 L348,131 L348,135 L281,133 Z M365,130 L442,134 L442,138 L365,134 Z"/>
-                <path d="M113,160 L149,157 L149,161 L113,164 Z M157,158 L191,156 L191,160 L157,162 Z M208,156 L265,158 L265,162 L208,160 Z M281,157 L348,159 L348,163 L281,161 Z M366,158 L438,162 L438,166 L366,162 Z"/>
-                <path d="M109,188 L149,185 L149,189 L109,192 Z M157,186 L190,184 L190,188 L157,190 Z M207,184 L265,186 L265,190 L207,188 Z M280,185 L347,187 L347,191 L280,189 Z M366,186 L442,190 L442,194 L366,190 Z"/>
-            </g>
-            <!-- Sunlit pink-ochre upper ledge rims -->
-            <g fill="none" stroke="#f5be9d" stroke-width="1" opacity="0.55">
-                <path d="M114,106 L152,103 M159,104 L192,102 M208,101 L252,102 M282,101 L332,102 M365,102 L412,104"/>
-                <path d="M111,132 L150,129 M158,131 L191,129 M208,128 L250,129 M281,129 L330,130 M365,130 L410,132"/>
-                <path d="M113,160 L149,157 M157,158 L191,156 M208,156 L248,157 M281,157 L328,158 M366,158 L408,160"/>
-                <path d="M109,188 L149,185 M157,186 L190,184 M207,184 L246,185 M280,185 L326,186"/>
-            </g>
+            <!-- Subtle Horizontal Rock Strata Texture Pattern Overlay (Clipped cleanly to cliff silhouette) -->
+            <rect x="96" y="80" width="360" height="158" fill="url(#tepui-strata-pat)" clip-path="url(#tepui-cliff-clip)"/>
 
-            <!-- Vertical tectonic fracture lines & diaclase clefts -->
-            <g stroke="#291513" stroke-width="1.2" opacity="0.68">
-                <line x1="132" y1="87" x2="128" y2="215"/>
-                <line x1="154" y1="88" x2="152" y2="218"/>
-                <line x1="175" y1="85" x2="173" y2="218"/>
-                <line x1="224" y1="84" x2="222" y2="220"/>
-                <line x1="244" y1="84" x2="242" y2="220"/>
-                <line x1="298" y1="82" x2="296" y2="220"/>
-                <line x1="322" y1="84" x2="321" y2="220"/>
-                <line x1="382" y1="84" x2="381" y2="220"/>
-                <line x1="406" y1="85" x2="405" y2="220"/>
-                <line x1="426" y1="87" x2="428" y2="220"/>
+            <!-- Craggy Stepped Precambrian Quartzite Bedding Ledges & Overhang Shadows -->
+            <g fill="#261210" opacity="0.78">
+                <!-- Upper strata ledge system (y~102..112) -->
+                <path d="M113,107 L132,103 L149,105 L149,109 L132,106 L113,111 Z M159,105 L174,101 L192,104 L192,108 L174,104 L159,108 Z M208,103 L231,100 L248,102 L266,105 L266,109 L248,105 L231,103 L208,107 Z M282,103 L311,99 L329,101 L349,105 L349,109 L329,104 L311,102 L282,107 Z M365,104 L393,101 L416,103 L441,108 L441,112 L416,106 L393,104 L365,108 Z"/>
+                <!-- Upper-mid strata ledge system (y~128..138) -->
+                <path d="M110,133 L131,128 L148,131 L148,135 L131,132 L110,137 Z M158,132 L173,128 L191,131 L191,135 L173,131 L158,135 Z M209,130 L230,126 L247,128 L265,132 L265,136 L247,132 L230,130 L209,134 Z M281,131 L310,127 L328,129 L348,133 L348,137 L328,132 L310,130 L281,135 Z M366,132 L392,128 L415,131 L443,135 L443,139 L415,134 L392,132 L366,136 Z"/>
+                <!-- Lower-mid strata ledge system (y~156..166) -->
+                <path d="M112,162 L129,157 L147,159 L147,163 L129,160 L112,166 Z M157,159 L172,155 L191,158 L191,162 L172,158 L157,163 Z M208,158 L229,154 L245,156 L264,160 L264,164 L245,159 L229,157 L208,162 Z M281,159 L309,155 L327,157 L347,161 L347,165 L327,160 L309,158 L281,163 Z M366,160 L391,156 L413,159 L439,163 L439,167 L413,162 L391,159 L366,164 Z"/>
+                <!-- Lower strata ledge system (y~182..194) -->
+                <path d="M108,190 L127,185 L148,187 L148,191 L127,188 L108,194 Z M157,187 L171,183 L190,186 L190,190 L171,186 L157,191 Z M208,186 L228,182 L244,184 L264,188 L264,192 L244,187 L228,185 L208,190 Z M280,187 L308,183 L326,185 L346,189 L346,193 L326,188 L308,186 L280,191 Z M366,188 L391,184 L412,187 L443,191 L443,195 L412,190 L391,187 L366,192 Z"/>
             </g>
 
-            <!-- Weather-blackened Cyanobacterial Crust along the Summit Rim & Overhangs -->
-            <path d="M115,92 L134,86 L158,88 L178,84 L196,89 L218,83 L256,84 L276,88 L298,82 L338,84 L356,88 L378,83 L418,85 L438,89 L439,97 L418,93 L378,91 L356,95 L338,91 L298,90 L276,95 L256,91 L218,90 L196,95 L178,91 L158,94 L134,92 L114,99 Z" fill="#2b2020" opacity="0.85"/>
+            <!-- Sunlit Pink-Gold Quartzite Upper Ledge Rims Catching Morning Sun -->
+            <g fill="none" stroke="#f7c4a2" stroke-width="0.95" opacity="0.62" stroke-linecap="round">
+                <path d="M113,107 L132,103 L148,105 M159,105 L174,101 L188,103 M208,103 L231,100 L248,102 M282,103 L311,99 L328,101 M365,104 L393,101 L412,103"/>
+                <path d="M110,133 L131,128 L147,131 M158,132 L173,128 L187,130 M209,130 L230,126 L246,128 M281,131 L310,127 L327,129 M366,132 L392,128 L410,130"/>
+                <path d="M112,162 L129,157 L146,159 M157,159 L172,155 L186,157 M208,158 L229,154 L244,156 M281,159 L309,155 L325,157 M366,160 L391,156 L408,158"/>
+                <path d="M108,190 L127,185 L146,187 M157,187 L171,183 L185,185 M208,186 L228,182 L243,184 M280,187 L308,183 L324,185 M366,188 L391,184 L406,186"/>
+            </g>
 
-            <!-- Emerald Summit Cushion-Plant & Bonnetia Crown Terraces -->
-            <g fill="#2d592e">
-                <path d="M122,89 C130,85 144,85 154,88 Z"/>
-                <path d="M164,87 C172,82 184,83 192,88 Z"/>
-                <path d="M210,85 C224,80 246,81 262,85 Z"/>
-                <path d="M290,84 C306,79 328,80 344,85 Z"/>
-                <path d="M372,85 C388,80 412,81 428,87 Z"/>
+            <!-- Natural Jagged Vertical Diaclase Fractures, Cracks & Eroded Chimneys -->
+            <g fill="none" stroke="#24110f" stroke-width="1.15" opacity="0.72" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M134,86 L132,103 L133,116 L131,128 L130,144 L129,157 L128,174 L127,185 L126,204"/>
+                <path d="M143,87 L141,104 L142,120 L140,134 L138,158 L139,186"/>
+                <path d="M175,85 L174,101 L175,115 L173,128 L174,142 L172,155 L171,183 L170,208"/>
+                <path d="M222,83 L221,101 L223,116 L220,128 L221,144 L219,156 L218,184 L217,210"/>
+                <path d="M234,83.5 L231,100 L232,115 L230,126 L231,142 L229,154 L228,182 L227,212"/>
+                <path d="M248,84 L248,102 L246,118 L247,128 L245,156 L244,184 L244,210"/>
+                <path d="M298,82 L297,100 L299,114 L296,128 L297,144 L295,156 L294,184 L293,210"/>
+                <path d="M314,83 L311,99 L312,114 L310,127 L311,142 L309,155 L308,183 L307,212"/>
+                <path d="M329,83.6 L329,101 L327,116 L328,129 L327,157 L326,185 L325,212"/>
+                <path d="M380,83 L379,102 L381,116 L378,130 L379,157 L377,185 L376,210"/>
+                <path d="M396,84 L393,101 L394,116 L392,128 L391,156 L391,184 L390,212"/>
+                <path d="M416,85 L416,103 L414,118 L415,131 L413,159 L412,187 L412,212"/>
+            </g>
+
+            <!-- Weather-blackened Cyanobacterial Crust & Overhanging Rim Cornice -->
+            <path d="M115,92 L126,88 L134,86 L152,88 L160,88 L178,84 L193,89 L208,86 L218,83 L242,83 L258,84 L268,87 L282,86 L298,82 L322,83 L338,84 L350,87 L365,86 L378,83 L402,84 L420,85 L438,89 L439,98 L428,94 L416,92 L402,91 L388,92 L378,90 L365,93 L350,95 L338,91 L320,90 L298,89 L282,94 L268,95 L256,91 L236,90 L218,90 L208,93 L193,96 L178,91 L160,94 L152,94 L134,92 L124,95 L114,99 Z" fill="#241818" opacity="0.88"/>
+
+            <!-- Emerald Summit Cushion-Plant & Bonnetia roraimae Crown Terraces -->
+            <g fill="#234724">
+                <path d="M119,89 C125,85 131,84 137,85 C142,84 148,85 153,88 C142,88 128,88 119,89 Z"/>
+                <path d="M162,87 C168,83 175,82 181,83 C186,83 190,85 193,88 C184,87 172,87 162,87 Z"/>
+                <path d="M210,85 C217,81 226,80 235,81 C244,80 256,81 264,86 C248,85 226,85 210,85 Z"/>
+                <path d="M286,85 C295,80 307,79 318,81 C328,80 339,81 347,86 C328,85 304,85 286,85 Z"/>
+                <path d="M369,85 C378,80 390,80 401,81 C412,81 424,83 433,88 C414,86 388,85 369,85 Z"/>
             </g>
             <g fill="#4c8544">
-                <path d="M124,88 C130,85 140,85 148,87 Z"/>
-                <path d="M166,86 C172,83 180,83 187,86 Z"/>
-                <path d="M214,84 C224,81 240,81 252,84 Z"/>
-                <path d="M294,83 C306,80 322,80 334,84 Z"/>
-                <path d="M376,84 C388,81 404,81 418,85 Z"/>
+                <path d="M122,88 C128,85 136,84 146,87 C138,87 129,87 122,88 Z"/>
+                <path d="M165,86 C171,83 179,83 186,86 C179,86 171,86 165,86 Z"/>
+                <path d="M214,84 C224,80 240,80 254,84 C240,84 225,84 214,84 Z"/>
+                <path d="M290,84 C302,79 320,80 336,84 C320,84 303,84 290,84 Z"/>
+                <path d="M373,84 C385,80 404,81 420,85 C404,85 386,84 373,84 Z"/>
+            </g>
+            <!-- Sunlit chartreuse highlights on summit cushion flora -->
+            <g fill="#7ab356" opacity="0.75">
+                <path d="M124,87.5 C129,85.2 135,85 141,86.5 Z"/>
+                <path d="M167,85.5 C171,83.5 176,83.5 181,85.2 Z"/>
+                <path d="M217,83.5 C225,81 235,81 244,83.2 Z"/>
+                <path d="M293,83.5 C302,80.5 314,80.8 324,83.2 Z"/>
+                <path d="M376,83.8 C385,81.2 396,81.5 406,83.8 Z"/>
             </g>
 
-            <!-- Sloping Talus Apron at Base of Tepui Cliff (y=188..248) -->
-            <path d="M92,242 L122,196 L158,212 L196,222 L238,202 L282,216 L324,200 L358,218 L398,198 L434,192 L458,242 Z" fill="url(#tepui-talus)"/>
-            <path d="M92,242 L122,196 L146,207 L128,242 Z" fill="#705246" opacity="0.45"/>
-            <path d="M212,214 L238,202 L262,210 L246,242 L208,242 Z" fill="#63483e" opacity="0.38"/>
-            <path d="M302,210 L324,200 L346,212 L332,242 L298,242 Z" fill="#594037" opacity="0.35"/>
+            <!-- Sloping Talus & Colluvial Debris Apron at Base of Tepui Cliff (y=184..244) -->
+            <path d="M90,242 L114,202 L126,192 L144,206 L158,214 L176,198 L194,220 L208,220 L226,204 L238,194 L258,208 L272,216 L296,202 L316,190 L338,206 L354,218 L368,216 L388,198 L404,190 L422,198 L436,188 L458,242 Z" fill="url(#tepui-talus)"/>
+            <!-- Sunlit talus scree cones & ridge facets -->
+            <path d="M90,242 L114,202 L126,192 L138,202 L124,242 Z" fill="#825e4e" opacity="0.48"/>
+            <path d="M158,214 L176,198 L188,212 L176,242 L154,242 Z" fill="#755547" opacity="0.42"/>
+            <path d="M208,220 L226,204 L238,194 L252,204 L238,242 L206,242 Z" fill="#6b4d41" opacity="0.45"/>
+            <path d="M282,212 L296,202 L316,190 L330,200 L316,242 L280,242 Z" fill="#61463b" opacity="0.42"/>
+            <path d="M368,216 L388,198 L404,190 L414,195 L398,242 L366,242 Z" fill="#543c33" opacity="0.38"/>
+            <!-- Talus forest colonization texture ridges -->
+            <path d="M110,214 C118,208 128,206 138,212 C146,208 156,210 164,216 C172,206 184,206 192,216 L192,232 L106,232 Z" fill="#21422c" opacity="0.65"/>
+            <path d="M214,214 C224,204 238,202 250,210 C260,206 272,208 280,216 C292,204 310,200 326,210 C336,206 346,210 354,218 L354,234 L210,234 Z" fill="#1d3b27" opacity="0.7"/>
         </g>
 
-        <!-- 4. Twin Plunging Horsetail Cataracts (Kukenán / Angel Falls Style) -->
+        <!-- 5. Twin Plunging Horsetail Cataracts (Angel Falls / Kukenán Style Atomizing into Mist) -->
         <!-- Cataract #1 (Left-Center Gorge, x=196) -->
         <g>
-            <!-- Outer wind-atomized spray halo -->
-            <path d="M192,89 C189,135 184,185 178,236 L216,236 C210,185 206,135 203,89 Z" fill="#dff2fa" opacity="0.28"/>
-            <!-- Main free-falling water veil -->
-            <path d="M194,88 C192,135 189,184 185,234 L209,234 C205,184 202,135 201,88 Z" fill="url(#tepui-fall)"/>
-            <!-- Turquoise brink lip at canyon notch -->
-            <path d="M194,88 C196,90 199,90 201,88 C201,93 199,96 197.5,96 C196,96 194,93 194,88 Z" fill="#68c8e6"/>
-            <!-- High-velocity white water core & feathery wind-blown spray plumes -->
-            <g fill="#ffffff" opacity="0.9">
-                <path d="M195.5,89 L193,188 L196,188 L197.5,89 Z"/>
-                <path d="M198.5,89 L198,204 L201,204 L200,89 Z"/>
-                <!-- Wind-blown lateral mist plumes -->
-                <path d="M193,122 C188,128 184,136 182,146 C186,140 190,134 193,128 Z" opacity="0.65"/>
-                <path d="M202,148 C207,155 211,164 213,174 C209,167 205,160 202,154 Z" opacity="0.6"/>
-                <path d="M191,168 C185,176 180,186 178,198 C183,190 188,182 191,175 Z" opacity="0.55"/>
+            <!-- Soft atomized alpenglow spray aura -->
+            <path d="M192,89 C189,124 183,164 173,212 C169,224 166,232 164,238 L220,238 C215,212 209,174 205,134 C203,114 202,98 202,89 Z" fill="#fce8dc" opacity="0.24"/>
+            <!-- Secondary billowy spray veil -->
+            <path d="M193.5,88.5 C191,126 186,168 179,216 L212,216 C207,170 203,128 201.5,88.5 Z" fill="url(#tepui-fall)"/>
+            <!-- Turquoise-amber brink rollover lip at canyon notch -->
+            <path d="M194,88 C196,90 199,90 201,88 C201,93 199.2,96 197.5,96 C195.8,96 194,93 194,88 Z" fill="#7ad0e6"/>
+            <path d="M194.5,88 C196.2,89.5 198.8,89.5 200.5,88" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+            <!-- Silky free-falling water streams & wind-sheared spray filaments (no sharp triangle spikes!) -->
+            <g fill="#ffffff">
+                <!-- Core high-velocity water column breaking into droplets -->
+                <path d="M195.2,89 C194.5,118 193,152 191,188 C192.2,196 193.5,196 194.5,186 C196,152 196.8,118 197.2,89 Z" opacity="0.92"/>
+                <path d="M198.2,89 C198,122 197.5,160 196.5,202 C197.8,208 199.2,206 200,198 C200.5,160 200.2,122 199.8,89 Z" opacity="0.88"/>
+                <!-- Delicate curving wind-blown mist wisps -->
+                <path d="M194.5,112 C191,122 186,132 181,142 C180,144 182,145 184,142 C188,135 192,126 194.5,118 Z" opacity="0.55"/>
+                <path d="M200.5,132 C204,142 208,154 212,164 C213,166 211,167 209,163 C206,155 202.5,145 200.2,138 Z" opacity="0.5"/>
+                <path d="M192.5,152 C188,164 182,176 176,188 C175,190 177,191 180,187 C185,178 189.5,168 192.5,159 Z" opacity="0.48"/>
+                <path d="M201,172 C205,182 209,194 213,204 C210,198 205,188 200.5,179 Z" opacity="0.42"/>
             </g>
+            <!-- Mid-air atomized mist cushions descending into valley -->
+            <ellipse cx="195" cy="198" rx="14" ry="18" fill="#fff6ee" opacity="0.35" filter="url(#tepui-mist-blur)"/>
         </g>
 
         <!-- Cataract #2 (Right-Center Gorge, x=356) -->
         <g>
-            <!-- Outer wind-atomized spray halo -->
-            <path d="M351,88 C348,135 344,185 338,236 L376,236 C370,185 366,135 363,88 Z" fill="#dff2fa" opacity="0.28"/>
+            <!-- Soft atomized alpenglow spray aura -->
+            <path d="M351,88 C348,124 342,164 333,212 C330,224 327,232 325,238 L379,238 C374,212 368,174 364,134 C362,114 361,98 361,88 Z" fill="#fce8dc" opacity="0.24"/>
             <!-- Main free-falling water veil -->
-            <path d="M353,87 C351,135 348,184 345,234 L369,234 C365,184 362,135 360,87 Z" fill="url(#tepui-fall)"/>
-            <!-- Turquoise brink lip -->
-            <path d="M353,87 C355,89 358,89 360,87 C360,92 358,95 356.5,95 C355,95 353,92 353,87 Z" fill="#68c8e6"/>
-            <!-- High-velocity white water filaments & spray plumes -->
-            <g fill="#ffffff" opacity="0.9">
-                <path d="M354.5,88 L352,192 L355,192 L356.5,88 Z"/>
-                <path d="M357.5,88 L357,208 L360,208 L359,88 Z"/>
-                <path d="M352,130 C347,137 343,146 341,156 C345,149 349,142 352,136 Z" opacity="0.6"/>
-                <path d="M361,158 C366,166 370,175 372,185 C368,178 364,170 361,164 Z" opacity="0.55"/>
+            <path d="M352.5,87.5 C350,126 345,168 339,216 L371,216 C366,170 362,128 360.5,87.5 Z" fill="url(#tepui-fall)"/>
+            <!-- Turquoise brink rollover lip -->
+            <path d="M353,87 C355,89 358,89 360,87 C360,92 358.2,95 356.5,95 C354.8,95 353,92 353,87 Z" fill="#7ad0e6"/>
+            <path d="M353.5,87 C355.2,88.5 357.8,88.5 359.5,87" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+            <!-- Silky water filaments & wind-blown mist plumes -->
+            <g fill="#ffffff">
+                <path d="M354.2,88 C353.5,118 352,154 350,190 C351.2,198 352.5,198 353.5,188 C355,154 355.8,118 356.2,88 Z" opacity="0.92"/>
+                <path d="M357.2,88 C357,122 356.5,162 355.5,204 C356.8,210 358.2,208 359,200 C359.5,162 359.2,122 358.8,88 Z" opacity="0.88"/>
+                <path d="M353.5,118 C350,128 345,138 340,148 C339,150 341,151 343,148 C347,140 351,131 353.5,124 Z" opacity="0.52"/>
+                <path d="M359.5,140 C363,150 367,162 371,172 C372,174 370,175 368,171 C365,163 361.5,153 359.2,146 Z" opacity="0.48"/>
+                <path d="M351.5,160 C347,172 341,184 336,196 C335,198 337,199 340,195 C345,186 348.5,176 351.5,167 Z" opacity="0.45"/>
             </g>
+            <ellipse cx="355" cy="200" rx="14" ry="18" fill="#fff6ee" opacity="0.35" filter="url(#tepui-mist-blur)"/>
         </g>
 
-        <!-- 5. Multi-Tiered Montane Cloud Forest & Billowing Sea of Mist -->
-        <!-- Upper valley mist veil (softly submerging the base of Kukenán & Roraima) -->
-        <rect x="0" y="198" width="480" height="72" fill="url(#tepui-mist-band)"/>
+        <!-- 6. Multi-Tiered Montane Cloud Forest & Billowing Sea of Mist (NO Lollipop Circles!) -->
+        <!-- Upper valley mist veil softly submerging the base of Kukenán & Roraima -->
+        <rect x="0" y="196" width="480" height="74" fill="url(#tepui-mist-band)"/>
 
-        <!-- Sculpted billowing cloud-sea cushions (Back Mist Layer) -->
-        <g fill="#fff8f0" opacity="0.78">
-            <path d="M-10,242 C8,224 38,220 64,228 C86,214 122,214 146,226 C172,210 212,208 238,224 C264,210 302,212 328,226 C354,210 392,210 418,224 C442,214 468,218 490,232 L490,260 L-10,260 Z"/>
-        </g>
-
-        <!-- Midground Cloud-Forest Canopy Ridges Emerging Through the Mist -->
-        <g fill="#193826">
-            <path d="M84,252 C92,234 110,226 128,230 C138,218 158,216 172,228 C184,224 198,230 204,244 L204,264 L84,264 Z"/>
-            <path d="M252,254 C260,236 278,228 296,232 C310,220 332,220 346,232 C360,222 382,222 396,234 C408,228 424,232 432,246 L432,266 L252,266 Z"/>
-        </g>
-        <!-- Sunlit moss-green upper tree crowns on midground ridges -->
-        <g fill="#2e5c3c">
-            <circle cx="114" cy="238" r="14"/><circle cx="132" cy="232" r="16"/><circle cx="152" cy="228" r="18"/><circle cx="172" cy="234" r="15"/><circle cx="188" cy="242" r="12"/>
-            <circle cx="278" cy="240" r="15"/><circle cx="298" cy="234" r="17"/><circle cx="322" cy="230" r="18"/><circle cx="344" cy="236" r="15"/><circle cx="368" cy="230" r="17"/><circle cx="390" cy="236" r="15"/><circle cx="410" cy="242" r="13"/>
-        </g>
-        <g fill="#497d53">
-            <circle cx="128" cy="229" r="10"/><circle cx="148" cy="224" r="12"/><circle cx="168" cy="230" r="10"/>
-            <circle cx="294" cy="231" r="11"/><circle cx="318" cy="226" r="12"/><circle cx="364" cy="226" r="12"/><circle cx="386" cy="232" r="10"/>
-        </g>
-
-        <!-- Foreground Swirling Mist Ribbons Weaving Between Canopy Crowns -->
-        <g fill="#eef6f2" opacity="0.72">
-            <path d="M168,248 C196,236 234,236 264,248 C236,256 196,256 168,248 Z"/>
-            <path d="M332,250 C368,240 412,240 448,250 C414,258 368,258 332,250 Z"/>
-            <path d="M42,244 C72,235 108,236 136,245 C106,252 72,252 42,244 Z"/>
-        </g>
-
-        <!-- Deep Emerald Cloud-Forest Valley Floor (Right & Center Bottom) -->
-        <path d="M0,256 C120,248 280,248 480,254 L480,300 L0,300 Z" fill="#12291b"/>
-        <g fill="#1d402a">
-            <circle cx="212" cy="262" r="18"/><circle cx="234" cy="258" r="20"/><circle cx="256" cy="264" r="17"/>
-            <circle cx="424" cy="256" r="19"/><circle cx="448" cy="252" r="22"/><circle cx="470" cy="258" r="18"/>
-        </g>
-        <g fill="#316140">
-            <circle cx="208" cy="258" r="11"/><circle cx="230" cy="253" r="13"/><circle cx="252" cy="260" r="10"/>
-            <circle cx="420" cy="252" r="12"/><circle cx="444" cy="247" r="14"/><circle cx="466" cy="254" r="11"/>
-        </g>
-
-        <!-- 6. Foreground Roraima Black-Quartzite Summit Terrace (Bottom-Left Promontory) -->
+        <!-- Sculpted billowing cloud-sea cushions (Back Mist Layer with warm alpenglow tops) -->
         <g>
-            <!-- Base dark charcoal-violet Precambrian rock terrace -->
-            <path d="M0,234 C48,233 98,236 142,244 C168,249 184,262 186,278 C188,288 182,295 174,300 L0,300 Z" fill="#2b2223"/>
-            <!-- Upper sunlit weathered quartzite slab facets -->
-            <path d="M0,234 C48,233 98,236 142,244 C156,247 166,253 172,260 L126,266 L62,262 L0,264 Z" fill="#524242"/>
-            <path d="M0,238 C42,237 88,240 128,247 L112,258 L44,255 L0,256 Z" fill="#6b5756"/>
-            <!-- Stepped rock fracture faces on the right edge of the ledge -->
-            <path d="M126,266 L172,260 C180,266 185,272 186,278 L142,284 L118,278 Z" fill="#3d3031"/>
-            <path d="M62,262 L126,266 L118,278 L48,276 Z" fill="#453738"/>
+            <path d="M-12,244 C6,226 36,220 64,228 C86,214 122,213 148,225 C174,209 214,207 240,223 C266,209 304,211 330,225 C356,209 394,209 420,223 C444,213 468,217 492,231 L492,262 L-12,262 Z" fill="#fff7ee" opacity="0.82"/>
+            <!-- Soft lavender-sage cloud belly shading -->
+            <path d="M-12,248 C12,234 42,230 68,236 C92,224 126,223 152,233 C178,220 214,219 242,232 C268,220 304,221 332,233 C358,220 394,220 422,232 C446,223 470,226 492,238 L492,262 L-12,262 Z" fill="#e2ebe6" opacity="0.65"/>
+        </g>
 
-            <!-- Roraima Quartz Crystal Cluster ("Valley of the Crystals" detail at x=154, y=262) -->
-            <g transform="translate(156, 260)">
-                <polygon points="-6,0 -4,-9 -1,-11 0,0" fill="#e6f4f8" opacity="0.85"/>
-                <polygon points="-1,0 1,-13 4,-10 3,0" fill="#ffffff" opacity="0.92"/>
-                <polygon points="2,0 5,-8 7,-6 5,0" fill="#cce6f0" opacity="0.8"/>
-                <polygon points="-8,0 -7,-6 -5,-7 -4,0" fill="#d4ebf2" opacity="0.75"/>
+        <!-- Midground Cloud-Forest Canopy Ridges Emerging Through the Mist (Organic Tropical Tree Crowns!) -->
+        <!-- Left Midground Canopy Ridge (x=82..212) -->
+        <g>
+            <!-- Deep forest shadow base -->
+            <path d="M82,254 C85,244 92,238 100,237 C104,229 113,225 122,227 C127,219 138,216 147,220 C153,214 165,214 172,221 C179,218 189,221 193,229 C200,229 207,235 210,244 L212,264 L80,264 Z" fill="url(#tepui-canopy-mid)"/>
+            <!-- Mid-tone irregular broadleaf & Podocarpus foliage clusters -->
+            <path d="M88,246 C91,239 98,235 105,237 C108,229 117,226 125,229 C130,220 141,217 150,222 C156,216 167,216 173,223 C180,221 188,224 191,231 C197,232 203,236 205,243 C196,241 188,242 182,246 C174,239 162,238 153,243 C144,236 130,236 121,243 C111,239 98,241 88,246 Z" fill="#2d5c3b"/>
+            <!-- Sunlit upper-left tree crown foliage puffs catching golden-green morning light -->
+            <path d="M103,234 C106,228 113,225 120,228 C116,231 110,233 103,234 Z M125,226 C129,219 139,216 147,221 C145,225 138,227 132,227 C129,227 127,227 125,226 Z M149,220 C155,215 164,215 170,221 C164,224 156,224 149,220 Z M172,223 C178,220 185,222 189,228 C183,229 177,227 172,223 Z" fill="#528a56"/>
+            <path d="M127,223 C131,218 138,217 144,220 C139,222 133,223 127,223 Z M151,218 C156,215 162,215 167,219 C162,220 156,220 151,218 Z" fill="#78ad68" opacity="0.85"/>
+            <!-- Emergent Cecropia / cloud-forest candelabra crown detail -->
+            <path d="M138,218 C134,214 128,214 124,217 C128,212 136,211 141,215 C146,211 154,212 157,217 C153,214 147,214 143,218 Z" fill="#5b945c"/>
+        </g>
+
+        <!-- Right Midground Canopy Ridge (x=250..438) -->
+        <g>
+            <path d="M250,256 C254,244 262,237 271,237 C276,228 286,224 296,227 C302,218 314,215 325,220 C332,214 344,215 351,223 C359,216 371,215 381,221 C388,216 399,218 406,226 C414,224 423,228 428,236 C434,238 438,244 440,254 L440,266 L250,266 Z" fill="url(#tepui-canopy-mid)"/>
+            <!-- Layered irregular foliage masses -->
+            <path d="M258,246 C262,239 270,235 278,237 C282,228 292,225 301,229 C307,219 319,217 329,223 C336,217 346,218 353,226 C360,218 372,217 382,223 C389,218 399,220 405,228 C412,226 420,229 425,236 C415,236 406,238 398,243 C388,236 374,236 364,243 C352,235 336,235 324,242 C312,235 296,236 285,243 C276,240 266,241 258,246 Z" fill="#2c5939"/>
+            <!-- Sunlit upper-left tree crown edges -->
+            <path d="M275,234 C279,227 288,224 296,228 C290,231 282,233 275,234 Z M300,226 C306,218 317,216 326,221 C322,226 314,228 306,227 C304,227 302,227 300,226 Z M328,221 C334,216 343,217 349,223 C342,226 334,225 328,221 Z M354,223 C361,216 372,216 380,222 C374,226 363,227 354,223 Z M382,222 C388,217 397,219 403,226 C396,227 388,226 382,222 Z" fill="#4f8754"/>
+            <path d="M303,223 C308,218 316,217 323,220 C317,223 309,223 303,223 Z M357,220 C363,216 371,216 377,220 C371,222 363,222 357,220 Z" fill="#74a864" opacity="0.8"/>
+        </g>
+
+        <!-- Foreground Swirling Mist Ribbons Weaving Through the Canopy -->
+        <g fill="#edf5f0" opacity="0.76">
+            <path d="M158,248 C184,238 218,236 248,244 C262,247 274,249 284,248 C256,256 218,257 186,253 C174,251 164,250 158,248 Z"/>
+            <path d="M324,250 C358,240 402,239 442,248 C454,251 464,252 474,251 C438,259 392,260 352,255 C340,253 330,252 324,250 Z"/>
+            <path d="M28,244 C58,235 96,235 128,243 C138,246 148,247 156,246 C124,253 84,253 52,249 C40,247 32,246 28,244 Z"/>
+        </g>
+
+        <!-- Deep Emerald Cloud-Forest Valley Floor (Foreground Canopy Layer — Organic Silhouettes, NO Circles!) -->
+        <path d="M0,256 C120,248 280,248 480,254 L480,300 L0,300 Z" fill="#0d2115"/>
+
+        <!-- Center-Bottom Foreground Rainforest Crowns (x=184..288) -->
+        <g>
+            <path d="M184,288 C186,272 194,260 205,258 C210,247 222,242 233,246 C240,238 254,238 262,246 C271,245 280,251 284,262 C290,266 293,276 294,288 Z" fill="url(#tepui-canopy-fg)"/>
+            <path d="M192,270 C195,260 203,254 212,256 C217,246 228,242 238,247 C245,240 257,241 264,249 C272,248 279,254 282,263 C272,260 262,261 253,267 C242,259 226,259 216,267 C207,264 198,266 192,270 Z" fill="#1e4229"/>
+            <!-- Sunlit foliage clusters on upper-left crowns -->
+            <path d="M204,256 C208,249 216,246 224,249 C218,253 211,255 204,256 Z M222,246 C228,240 239,239 247,245 C242,249 233,251 225,248 Z M245,244 C251,240 260,241 265,247 C259,250 251,249 245,244 Z M264,249 C270,247 277,250 280,256 C274,257 268,254 264,249 Z" fill="#376944"/>
+            <path d="M225,244 C230,240 238,240 244,243 C238,246 231,246 225,244 Z M247,243 C252,240 258,241 262,245 C257,246 251,245 247,243 Z" fill="#558c5c" opacity="0.8"/>
+        </g>
+
+        <!-- Far-Right Foreground Rainforest Crowns (x=392..485) -->
+        <g>
+            <path d="M392,286 C395,268 404,256 416,254 C422,242 435,236 447,241 C456,233 470,234 478,243 C484,243 488,248 490,258 L490,292 L392,292 Z" fill="url(#tepui-canopy-fg)"/>
+            <path d="M400,266 C404,256 413,250 422,252 C428,241 440,237 451,243 C459,236 472,237 479,246 C470,246 462,249 456,255 C444,247 428,248 418,257 C411,256 404,260 400,266 Z" fill="#1e4229"/>
+            <path d="M414,251 C419,244 427,241 435,244 C429,249 421,251 414,251 Z M434,241 C441,234 453,234 461,240 C455,245 445,246 437,243 Z M459,239 C466,235 474,236 480,243 C473,246 465,244 459,239 Z" fill="#376944"/>
+            <path d="M437,239 C443,235 451,235 457,238 C451,241 443,241 437,239 Z" fill="#558c5c" opacity="0.8"/>
+        </g>
+
+        <!-- Deep Valley Canopy Texture Fill Between Clusters -->
+        <path d="M284,274 C296,264 314,262 328,268 C342,258 364,258 378,266 C388,262 400,264 408,272 L408,300 L280,300 Z" fill="#12291b"/>
+        <path d="M294,270 C304,263 318,263 328,268 C340,260 358,260 370,267 C356,269 340,269 326,272 C314,269 302,269 294,270 Z" fill="#1c3d28" opacity="0.75"/>
+
+        <!-- 7. Foreground Roraima Black-Quartzite Summit Terrace (Bottom-Left Promontory) -->
+        <g>
+            <!-- Base dark charcoal-violet Precambrian rock terrace with craggy stepped perimeter -->
+            <path d="M0,233 L36,233 L74,235 L112,239 L144,244 L164,251 L176,259 L185,270 L188,280 L184,291 L176,300 L0,300 Z" fill="#231b1c"/>
+            <!-- Upper sunlit weathered quartzite slab facets & fracture planes -->
+            <path d="M0,233 L36,233 L74,235 L112,239 L144,244 L164,251 L173,258 L152,263 L124,266 L88,262 L54,263 L18,261 L0,263 Z" fill="url(#tepui-rock-fg)"/>
+            <path d="M0,236 L34,236 L70,238 L106,242 L134,247 L146,253 L116,258 L78,255 L40,256 L0,255 Z" fill="#6e5856"/>
+            <path d="M0,236 L34,236 L68,238 L98,242 L84,248 L38,247 L0,248 Z" fill="#876d6a" opacity="0.75"/>
+
+            <!-- Stepped rock fracture faces & vertical jointing on the terrace edge -->
+            <path d="M124,266 L152,263 L173,258 L185,270 L188,280 L166,284 L138,283 L118,278 Z" fill="#3a2d2e"/>
+            <path d="M152,263 L173,258 L185,270 L172,274 L148,271 Z" fill="#4f3e3f"/>
+            <path d="M54,263 L88,262 L124,266 L118,278 L82,276 L46,277 Z" fill="#453637"/>
+            <path d="M0,263 L18,261 L54,263 L46,277 L14,276 L0,278 Z" fill="#382c2d"/>
+
+            <!-- Crisp quartzite fracture cracks & sunlit rock bevel edges -->
+            <g fill="none" stroke="#140e0f" stroke-width="1" opacity="0.8">
+                <path d="M18,261 L42,256 L64,247 M88,262 L116,258 L134,247 M124,266 L148,271 L166,284"/>
+                <path d="M54,263 L46,277 L34,294 M118,278 L138,283 L148,298"/>
+            </g>
+            <g fill="none" stroke="#a68a84" stroke-width="0.75" opacity="0.55">
+                <path d="M0,236 L34,236 L70,238 L106,242 L134,247 M18,261 L54,263 L88,262 L124,266 L152,263"/>
             </g>
 
-            <!-- Wet Emerald Sphagnum & Bog Moss Cushions on the Quartzite Terrace -->
-            <ellipse cx="48" cy="276" rx="34" ry="8" fill="#2d4a22"/>
-            <ellipse cx="48" cy="275" rx="30" ry="6.5" fill="#3f662e"/>
-            <ellipse cx="106" cy="284" rx="38" ry="8.5" fill="#2d4a22"/>
-            <ellipse cx="106" cy="283" rx="34" ry="7" fill="#467033"/>
+            <!-- Shallow Rainwater Puddle in Quartzite Depression Reflecting the Alpenglow Sky (x=66..102, y=252) -->
+            <path d="M62,251 C70,249 84,249 96,251 C104,252 106,255 98,256 C88,257 72,257 62,255 C57,254 57,252 62,251 Z" fill="#1f1617"/>
+            <path d="M63,251.5 C71,249.8 84,249.8 95,251.5 C102,252.5 104,254.5 97,255.5 C87,256.5 72,256.5 63,254.8 C59,254 59,252.2 63,251.5 Z" fill="#d98e66" opacity="0.65"/>
+            <path d="M68,252.5 C76,251.5 86,251.8 93,253" stroke="#fae2c8" stroke-width="0.6" fill="none" opacity="0.7"/>
 
-            <!-- Endemic Brocchinia reducta (Tubular Yellow-Green Bromeliad at x=16, y=262) -->
+            <!-- Roraima Quartz Crystal Cluster ("Valley of the Crystals" detail at x=156, y=261) -->
+            <g transform="translate(156, 261)">
+                <!-- Rock socket shadow -->
+                <ellipse cx="0" cy="0.8" rx="9.5" ry="2.2" fill="#171112"/>
+                <!-- Back left crystal prism -->
+                <polygon points="-7.5,0 -6,-8.5 -3.5,-11 -1.5,-8 -1,0" fill="#b8dce8"/>
+                <polygon points="-7.5,0 -6,-8.5 -3.5,-11 -4.2,0" fill="#e8f7fc"/>
+                <!-- Tall central crystal prism with 3D hexagonal facets -->
+                <polygon points="-2.5,0 -1,-12.5 1.8,-15.5 4.2,-12 3.5,0" fill="#d4eef7"/>
+                <polygon points="-2.5,0 -1,-12.5 1.8,-15.5 0.5,-11.5 -0.2,0" fill="#ffffff"/>
+                <polygon points="1.8,-15.5 4.2,-12 3.5,0 0.5,0 0.5,-11.5" fill="#9ac6d9"/>
+                <!-- Right angled crystal prism -->
+                <polygon points="2.2,0 4.8,-9.5 7.5,-10.5 8.5,-7.5 6,0" fill="#c2e2f0"/>
+                <polygon points="2.2,0 4.8,-9.5 7.5,-10.5 5.6,-7 3.8,0" fill="#f2fbff"/>
+                <!-- Small foreground crystal point -->
+                <polygon points="-9,0.5 -8.5,-5.5 -6.5,-7 -5,-5 -5.2,0.5" fill="#d8eff7"/>
+                <polygon points="-9,0.5 -8.5,-5.5 -6.5,-7 -7,0.5" fill="#ffffff"/>
+                <!-- Warm sun glint on crystal apex -->
+                <circle cx="1.6" cy="-14.5" r="0.8" fill="#fffef4"/>
+            </g>
+
+            <!-- Sculpted Organic Wet Emerald Sphagnum & Bog Moss Cushions (Replacing Flat Ellipses!) -->
+            <!-- Moss Cushion #1 (around x=48, y=276) -->
+            <g>
+                <path d="M13,277 C12,272 20,268 30,268 C38,265 50,265 58,268 C68,267 78,270 82,275 C84,279 76,283 64,284 C50,286 32,286 20,283 C14,281 13,279 13,277 Z" fill="#1c3315"/>
+                <path d="M16,275.5 C16,271 23,268 32,268.5 C40,265.5 51,265.5 59,268.5 C68,267.5 76,270 79,274.5 C78,278.5 70,281 58,282 C44,283.5 28,283 19,279.5 C16,278 16,277 16,275.5 Z" fill="#2e5222"/>
+                <path d="M20,273.5 C24,269.5 33,268.5 41,270 C48,267 58,267.5 64,270.5 C70,270 75,272 76,275 C68,277.5 54,279 38,278.5 C27,278 21,276 20,273.5 Z" fill="#467533"/>
+                <path d="M24,272 C29,269.5 36,269.5 42,271 C48,268.5 56,269 61,271.5 C52,273.5 36,274 24,272 Z" fill="#639644" opacity="0.8"/>
+            </g>
+
+            <!-- Moss Cushion #2 (around x=106, y=284) -->
+            <g>
+                <path d="M66,285 C65,280 74,275 86,275 C96,272 110,272 120,275 C132,274 142,278 145,283 C147,288 138,292 124,293 C108,295 86,294 73,291 C67,289 66,287 66,285 Z" fill="#1c3315"/>
+                <path d="M69,283.5 C70,279 78,275.5 88,276 C98,273 111,273 120,276 C130,275.5 139,278 142,282.5 C140,286.5 132,289.5 118,290.5 C102,292 84,291 73,287.5 C69,286 69,285 69,283.5 Z" fill="#325925"/>
+                <path d="M74,281.5 C79,277 89,276 98,278 C106,275 117,275.5 124,278.5 C131,278 137,280 138,283 C128,286 112,287.5 94,286.5 C82,286 75,284 74,281.5 Z" fill="#4b7d37"/>
+                <path d="M79,280 C85,277.5 93,277.5 100,279 C107,276.5 116,277 122,279.5 C110,282 92,282 79,280 Z" fill="#6aa14a" opacity="0.82"/>
+            </g>
+
+            <!-- Endemic Brocchinia reducta (Tubular Yellow-Green Carnivorous Bromeliad at x=16, y=262) -->
             <g transform="translate(16, 262)">
-                <ellipse cx="0" cy="1" rx="9" ry="2.5" fill="#23381b"/>
-                <path d="M-4,0 C-5,-10 -6,-18 -4,-22 C-1,-23 2,-23 4,-22 C6,-18 5,-10 4,0 Z" fill="#8ca832"/>
-                <path d="M-2,0 C-3,-10 -3,-19 -1,-24 C1,-24 3,-20 2,0 Z" fill="#b5cf42"/>
-                <path d="M-4,0 C-7,-4 -11,-6 -14,-5 C-10,-2 -6,0 -4,1 Z" fill="#6d8724"/>
-                <path d="M4,0 C7,-4 11,-6 14,-5 C10,-2 6,0 4,1 Z" fill="#6d8724"/>
-                <!-- Stegolepis golden flower head -->
-                <line x1="0" y1="-22" x2="0" y2="-32" stroke="#7a3b24" stroke-width="1.1"/>
-                <circle cx="0" cy="-32" r="2.8" fill="#ffd426"/>
-                <circle cx="0" cy="-32" r="1.2" fill="#d97b16"/>
+                <path d="M-10,1 C-8,-1.5 8,-1.5 10,1 C8,3.2 -8,3.2 -10,1 Z" fill="#1b2b14"/>
+                <!-- Outer basal leaves -->
+                <path d="M-3,0 C-7,-4.5 -12,-6.5 -15,-5 C-11,-1.5 -6,0.5 -3,1.2 Z" fill="#5b731c"/>
+                <path d="M3,0 C7,-4.5 12,-6.5 15,-5 C11,-1.5 6,0.5 3,1.2 Z" fill="#4e6317"/>
+                <path d="M-2,0.5 C-6,-2 -10,-2.5 -13,-0.5 C-9,1 -5,1.8 -2,1.5 Z" fill="#738f24"/>
+                <path d="M2,0.5 C6,-2 10,-2.5 13,-0.5 C9,1 5,1.8 2,1.5 Z" fill="#637d1e"/>
+                <!-- Tightly overlapping tubular cylinder of yellow-green leaves -->
+                <path d="M-4.2,0 C-5.2,-10 -6,-18 -4.2,-22.5 C-1.5,-23.8 1.5,-23.8 4.2,-22.5 C6,-18 5.2,-10 4.2,0 Z" fill="#86a32e"/>
+                <!-- Individual overlapping leaf sheaths on cylinder -->
+                <path d="M-4.2,0 C-5,-9 -5.5,-17 -3.8,-22.2 C-1.5,-21 -0.5,-12 -0.5,0 Z" fill="#a4c23a"/>
+                <path d="M-1.8,0 C-2.5,-10 -2.5,-19 -0.8,-24.2 C1.2,-24.2 2.8,-20 2.2,0 Z" fill="#bed948"/>
+                <path d="M1.2,0 C2,-9 3.2,-17 4.2,-22.2 C5.5,-17 5,-9 4.2,0 Z" fill="#6d8722"/>
+                <ellipse cx="0" cy="-22.8" rx="3.8" ry="1.1" fill="#4f6614"/>
+                <!-- Associated Stegolepis guianensis golden flower scape -->
+                <path d="M0.5,-22 C0.8,-26 0.6,-30 0.2,-33" fill="none" stroke="#6e3520" stroke-width="1.15"/>
+                <g transform="translate(0.2, -33.5)">
+                    <ellipse cx="-2.4" cy="0" rx="1.6" ry="1.1" fill="#ffcc19"/>
+                    <ellipse cx="2.4" cy="0" rx="1.6" ry="1.1" fill="#f2b80c"/>
+                    <ellipse cx="0" cy="-2.2" rx="1.2" ry="1.5" fill="#ffe042"/>
+                    <ellipse cx="0" cy="2.0" rx="1.2" ry="1.4" fill="#e6a800"/>
+                    <circle cx="0" cy="0" r="1.3" fill="#b85d12"/>
+                </g>
             </g>
 
             <!-- Colony #1 of Carnivorous Sun-Pitchers (Heliamphora nutans, x=48, y=275) -->
             <g transform="translate(48, 275)">
-                <!-- Tall nodding flower scape with delicate blush-white bell blossoms -->
-                <path d="M2,-10 C4,-32 6,-50 0,-56 C-3,-59 -6,-56 -6,-51" fill="none" stroke="#8c262e" stroke-width="1.2" stroke-linecap="round"/>
+                <!-- Tall nodding crimson flower scape with delicate blush-white bell blossoms -->
+                <path d="M2,-10 C4,-32 6,-50 0,-56 C-3,-59 -6,-56 -6.5,-51" fill="none" stroke="#7d1d24" stroke-width="1.25" stroke-linecap="round"/>
+                <!-- Upper bract leaf on scape -->
+                <path d="M3.6,-36 C5.5,-38 6.5,-41 5,-43 C3.8,-41 3.5,-38 3.6,-36 Z" fill="#8c242b"/>
                 <!-- Nodding bell flower #1 -->
-                <g transform="translate(-6, -51) rotate(18)">
-                    <path d="M0,0 C-4,3 -5,8 -2,10 C0,11 3,9 4,5 C4,2 2,0 0,0 Z" fill="#fce8ec"/>
-                    <path d="M0,0 C2,1 4,4 3,8 C1,9 -1,7 -1,3 Z" fill="#ffffff"/>
-                    <path d="M-1,-1 L1,1" stroke="#8c262e" stroke-width="1.2"/>
+                <g transform="translate(-6.5, -51) rotate(18)">
+                    <path d="M-0.5,0 C-4.5,2.5 -5.8,8 -2.5,10.5 C-0.5,11.5 2.5,9.5 3.5,5.5 C3.8,2.2 1.8,0 -0.5,0 Z" fill="#f7d4dc"/>
+                    <path d="M0,0 C2.5,1.2 4.5,4.5 3.2,8.8 C1.2,9.8 -1.2,7.5 -1.2,3.2 Z" fill="#ffffff"/>
+                    <path d="M-1.5,0.5 C-3,3 -3.5,6.5 -1.8,8.8" stroke="#e8b0be" stroke-width="0.5" fill="none"/>
+                    <!-- Calyx base -->
+                    <path d="M-1.5,-0.5 L0,1.2 L1.5,-0.2 Z" fill="#7d1d24"/>
                 </g>
-                <!-- Pitchers in fan cluster -->
-                <use href="#tepui-heliamphora" transform="translate(-11, -1) rotate(-18) scale(0.92)"/>
-                <use href="#tepui-heliamphora" transform="translate(11, -1) rotate(16) scale(0.88)"/>
-                <use href="#tepui-heliamphora" transform="translate(-3, 1) rotate(-4) scale(1.05)"/>
-                <use href="#tepui-heliamphora" transform="translate(5, 2) rotate(7) scale(0.96)"/>
+                <!-- Pitchers in natural rosette cluster -->
+                <use href="#tepui-heliamphora" transform="translate(-11.5, -1) rotate(-18) scale(0.92)"/>
+                <use href="#tepui-heliamphora" transform="translate(11.5, -1) rotate(16) scale(0.88)"/>
+                <use href="#tepui-heliamphora" transform="translate(-3.2, 1) rotate(-4) scale(1.06)"/>
+                <use href="#tepui-heliamphora" transform="translate(5.2, 2) rotate(7) scale(0.96)"/>
             </g>
 
             <!-- Colony #2 of Carnivorous Sun-Pitchers (Heliamphora nutans, x=106, y=283) -->
             <g transform="translate(106, 283)">
                 <!-- Tall flower scape -->
-                <path d="M4,-8 C6,-28 8,-44 2,-50 C-1,-53 -4,-50 -4,-45" fill="none" stroke="#8c262e" stroke-width="1.2" stroke-linecap="round"/>
-                <g transform="translate(-4, -45) rotate(15)">
-                    <path d="M0,0 C-4,3 -5,8 -2,10 C0,11 3,9 4,5 C4,2 2,0 0,0 Z" fill="#fce8ec"/>
-                    <path d="M0,0 C2,1 4,4 3,8 C1,9 -1,7 -1,3 Z" fill="#ffffff"/>
+                <path d="M4,-8 C6,-28 8,-44 2,-50 C-1,-53 -4,-50 -4.5,-45" fill="none" stroke="#7d1d24" stroke-width="1.25" stroke-linecap="round"/>
+                <g transform="translate(-4.5, -45) rotate(15)">
+                    <path d="M-0.5,0 C-4.5,2.5 -5.8,8 -2.5,10.5 C-0.5,11.5 2.5,9.5 3.5,5.5 C3.8,2.2 1.8,0 -0.5,0 Z" fill="#f7d4dc"/>
+                    <path d="M0,0 C2.5,1.2 4.5,4.5 3.2,8.8 C1.2,9.8 -1.2,7.5 -1.2,3.2 Z" fill="#ffffff"/>
+                    <path d="M-1.5,-0.5 L0,1.2 L1.5,-0.2 Z" fill="#7d1d24"/>
                 </g>
-                <use href="#tepui-heliamphora" transform="translate(-18, -1) rotate(-20) scale(0.78)"/>
-                <use href="#tepui-heliamphora" transform="translate(-9, 0) rotate(-8) scale(0.86)"/>
-                <use href="#tepui-heliamphora" transform="translate(0, 1) rotate(3) scale(0.95)"/>
-                <use href="#tepui-heliamphora" transform="translate(10, 1) rotate(12) scale(0.88)"/>
-                <use href="#tepui-heliamphora" transform="translate(19, 0) rotate(22) scale(0.76)"/>
+                <use href="#tepui-heliamphora" transform="translate(-18.5, -1) rotate(-20) scale(0.78)"/>
+                <use href="#tepui-heliamphora" transform="translate(-9.2, 0) rotate(-8) scale(0.87)"/>
+                <use href="#tepui-heliamphora" transform="translate(0, 1) rotate(3) scale(0.96)"/>
+                <use href="#tepui-heliamphora" transform="translate(10.2, 1) rotate(12) scale(0.88)"/>
+                <use href="#tepui-heliamphora" transform="translate(19.2, 0) rotate(22) scale(0.76)"/>
             </g>
 
             <!-- Endemic Roraima Black Pebble Toad (Oreophrynella quelchii) at x=156, y=279 -->
             <g transform="translate(156, 279)">
-                <ellipse cx="0" cy="2.5" rx="10" ry="2.8" fill="#171212" opacity="0.6"/>
-                <!-- Squat, pebble-like warty black body -->
-                <path d="M-8,1 C-9,-5 -4,-8 2,-8 C7,-8 10,-5 9,1 C5,3 -4,3 -8,1 Z" fill="#211e1e"/>
-                <!-- Ochre-gold throat & ventral edge glimpse (characteristic of Oreophrynella quelchii) -->
-                <path d="M3,1 C6,1 8,0 9,-1 C8,2 5,2.5 2,2 Z" fill="#d99b26" opacity="0.85"/>
-                <!-- Foreleg & opposable-toed hindleg -->
-                <path d="M-6,0 C-8,1 -9,3 -7,3.5 C-5,3.5 -4,2 -4,1 Z" fill="#171515"/>
-                <path d="M4,1 C5,2.5 7,3.5 9,3.2 C8,1.5 6,1 4,1 Z" fill="#171515"/>
-                <!-- Warty dorsal tubercles -->
-                <g fill="#3b3535">
-                    <circle cx="-4" cy="-4" r="1.1"/><circle cx="-1" cy="-5.5" r="1.2"/><circle cx="2" cy="-4.5" r="1"/>
-                    <circle cx="-2" cy="-2.5" r="1.1"/><circle cx="1.5" cy="-2" r="0.9"/><circle cx="-5" cy="-1.5" r="0.9"/>
+                <ellipse cx="0" cy="2.6" rx="10.5" ry="2.8" fill="#120d0e" opacity="0.72"/>
+                <!-- Squat, pebble-like warty black body with subtle dorsal sheen -->
+                <path d="M-8.2,1 C-9.4,-4.8 -4.2,-8.4 2,-8.2 C7.2,-8 10.2,-4.8 9.2,1 C5.2,3.2 -4.2,3.2 -8.2,1 Z" fill="#1f1c1d"/>
+                <path d="M-6.5,-3 C-5,-6.5 -0.5,-7.8 4.5,-7.2 C7,-6.8 8.5,-5 8.5,-2.5 C4,-4 -2,-4 -6.5,-3 Z" fill="#332e30" opacity="0.65"/>
+                <!-- Ochre-gold throat & ventral marbeling (characteristic of Oreophrynella quelchii) -->
+                <path d="M2.5,1.2 C5.5,1.2 7.8,0.2 9,-0.8 C8.2,2 5.2,2.6 1.8,2.1 Z" fill="#e0a024" opacity="0.9"/>
+                <circle cx="0.2" cy="1.7" r="0.6" fill="#d4921c" opacity="0.8"/>
+                <!-- Crouched hindleg & opposable-toed foreleg -->
+                <path d="M-5.5,-0.5 C-8.2,0.2 -9.5,2.5 -7.5,3.6 C-5.2,3.8 -3.8,2.2 -3.8,0.8 Z" fill="#171415"/>
+                <path d="M-8,3.4 L-9.5,4.1 M-7,3.6 L-8,4.4 M-5.8,3.6 L-6.2,4.4" stroke="#292425" stroke-width="0.65" stroke-linecap="round"/>
+                <path d="M3.8,0.8 C4.8,2.4 6.8,3.6 9.2,3.3 C8.2,1.5 6.2,0.8 3.8,0.8 Z" fill="#171415"/>
+                <path d="M7.5,3.3 L9,4.1 M8.5,3.2 L10.2,3.7" stroke="#292425" stroke-width="0.65" stroke-linecap="round"/>
+                <!-- Warty dorsal tubercles with tiny specular highlights -->
+                <g fill="#3d3738">
+                    <circle cx="-4.2" cy="-4.2" r="1.15"/><circle cx="-1.2" cy="-5.8" r="1.25"/><circle cx="2.2" cy="-4.8" r="1.05"/>
+                    <circle cx="-2.2" cy="-2.5" r="1.1"/><circle cx="1.4" cy="-2.1" r="0.95"/><circle cx="-5.4" cy="-1.6" r="0.95"/>
+                    <circle cx="4.2" cy="-2.8" r="0.85"/><circle cx="-3.5" cy="-0.4" r="0.8"/>
                 </g>
-                <!-- Golden-amber eye -->
-                <circle cx="6.2" cy="-4.8" r="1.7" fill="#e6b022"/>
+                <g fill="#595052">
+                    <circle cx="-4.4" cy="-4.5" r="0.45"/><circle cx="-1.4" cy="-6.1" r="0.5"/><circle cx="2.0" cy="-5.1" r="0.4"/>
+                    <circle cx="-2.4" cy="-2.8" r="0.4"/>
+                </g>
+                <!-- Prominent brow ridge & golden-amber eye -->
+                <path d="M4.2,-5.6 C5.2,-6.8 7.2,-6.8 8,-5.4" fill="none" stroke="#2e292a" stroke-width="0.9" stroke-linecap="round"/>
+                <circle cx="6.2" cy="-4.8" r="1.55" fill="#e8b224"/>
                 <circle cx="6.4" cy="-4.8" r="0.85" fill="#111111"/>
                 <circle cx="6.7" cy="-5.1" r="0.35" fill="#ffffff"/>
             </g>
         </g>
 
-        <!-- 7. High-Altitude Soaring King Vulture / Tepui Raptor (x=254, y=48) -->
-        <g transform="translate(254, 48)">
-            <!-- Broadfingered thermal-soaring wings -->
-            <path d="M0,0 C-12,-4 -26,-5 -38,-2 L-33,0 L-39,2 L-32,3 L-36,5 C-24,5 -12,4 0,2 C12,4 24,5 36,5 L32,3 L39,2 L33,0 L38,-2 C26,-5 12,-4 0,0 Z" fill="#1c1818"/>
-            <!-- White underwing covert bands (King Vulture / Sarcoramphus papa pattern) -->
-            <path d="M-3,0 C-12,-2.5 -22,-2.5 -29,-0.5 C-21,1.5 -11,1.5 -3,0.8 Z" fill="#f5ede6"/>
-            <path d="M3,0 C12,-2.5 22,-2.5 29,-0.5 C21,1.5 11,1.5 3,0.8 Z" fill="#f5ede6"/>
-            <!-- Fan tail -->
-            <polygon points="-2.5,2 -5,7 0,6 5,7 2.5,2" fill="#1c1818"/>
-            <!-- White ruff & orange-red carunculated head -->
-            <ellipse cx="0" cy="-1" rx="2.4" ry="1.4" fill="#f5ede6"/>
-            <circle cx="0" cy="-2.6" r="1.5" fill="#d94b36"/>
+        <!-- 8. High-Altitude Soaring King Vultures (Sarcoramphus papa) in Natural Thermal Bank -->
+        <!-- Main Soaring King Vulture (Gracefully banked in 3/4 perspective at x=256, y=47) -->
+        <g transform="translate(256, 47) rotate(-6) scale(0.82)">
+            <!-- Left wing (extending forward/left in perspective) -->
+            <path d="M-2,0.5 C-9,-3.8 -19,-6.2 -29,-5.2 L-25.8,-3.5 L-31.5,-2.5 L-26.8,-1.1 L-31,0.3 L-25.8,1.2 L-28.5,2.5 C-20,3.6 -10,3.2 -1,1.8 Z" fill="#1a1616"/>
+            <!-- Right wing (extending back/right in perspective) -->
+            <path d="M2,0.5 C9,-3.5 18,-5.4 26,-4.2 L23,-2.5 L28.2,-1.5 L24,-0.2 L27.8,1.0 L23,1.8 L25.5,3.0 C17,3.8 9,3.2 1,1.8 Z" fill="#1a1616"/>
+            <!-- Creamy-white underwing coverts & flight feather linings (authentic King Vulture pattern) -->
+            <path d="M-2.2,0.3 C-9,-2.8 -17,-4.0 -23.5,-2.8 C-18.5,-0.2 -10.5,0.8 -2.2,0.8 Z" fill="#f7efe6"/>
+            <path d="M2.2,0.3 C8.5,-2.6 15.5,-3.6 21,-2.2 C16.5,0.2 9.5,0.8 2.2,0.8 Z" fill="#f2e6da"/>
+            <!-- Warm alpenglow rim light on leading edge of wings -->
+            <path d="M-2,0.2 C-9,-3.8 -19,-6.0 -28,-5.0" fill="none" stroke="#f5c09a" stroke-width="0.6" opacity="0.7"/>
+            <!-- Wedge tail & dark body fuselage -->
+            <polygon points="-2.0,1.8 -3.8,5.8 0,5.3 3.6,5.8 2.0,1.8" fill="#1a1616"/>
+            <ellipse cx="0" cy="0.8" rx="2.4" ry="1.6" fill="#241e1e"/>
+            <!-- Grey neck ruff & orange-crimson carunculated head -->
+            <ellipse cx="-0.2" cy="-0.8" rx="1.9" ry="1.1" fill="#e6ddd5"/>
+            <circle cx="-0.4" cy="-2.0" r="1.15" fill="#d94832"/>
+            <circle cx="-0.7" cy="-2.3" r="0.45" fill="#f59b2a"/>
+        </g>
+
+        <!-- Distant Second Raptor Soaring Near Left Tepui Edge (x=152, y=62) for Aerial Scale -->
+        <g transform="translate(152, 62) rotate(8) scale(0.42)" opacity="0.78">
+            <path d="M-2,0.5 C-11,-3.5 -22,-5.5 -32,-4.2 L-28,-2 L-34,-0.8 L-28,0.8 L-31,2.8 C-21,3.6 -11,3.2 -1,1.8 C9,3.2 19,3.6 28,2.8 L25,0.8 L31,-0.8 L25,-2 L29,-3.5 C19,-4.8 10,-3.2 2,0.5 Z" fill="#382824"/>
+            <path d="M-2,0.3 C-10,-2.4 -18,-3.2 -24,-1.8 C-18,0.5 -10,0.9 -2,0.8 Z M2,0.3 C9,-2.2 16,-2.8 22,-1.5 C17,0.6 9,0.9 2,0.8 Z" fill="#f2dfd0"/>
+            <polygon points="-2,1.8 -4,6 0,5.5 4,6 2,1.8" fill="#382824"/>
         </g>
     </g>
 </svg>

@@ -19,344 +19,478 @@
             <rect width="640" height="480" rx="40" />
         </clipPath>
         <clipPath id="skiCableClip">
-            <rect x="60" y="90" width="390" height="370" />
+            <rect x="74" y="106" width="368" height="332" />
         </clipPath>
         <linearGradient id="skiHeroSky" x1="0" y1="0" x2="0" y2="1">
-                            <stop offset="0%" stop-color="#07162c" />
-                            <stop offset="38%" stop-color="#133a6c" />
-                            <stop offset="72%" stop-color="#3b6ea5" />
-                            <stop offset="92%" stop-color="#e5b879" />
-                            <stop offset="100%" stop-color="#fdf4e3" />
-                        </linearGradient>
-                        <linearGradient id="skiPeakLit" x1="0" y1="0" x2="1" y2="1">
-                            <stop offset="0%" stop-color="#ffffff" />
-                            <stop offset="55%" stop-color="#e0f2fe" />
-                            <stop offset="100%" stop-color="#93c5fd" />
-                        </linearGradient>
-                        <linearGradient id="skiPeakShade" x1="0" y1="0" x2="0" y2="1">
-                            <stop offset="0%" stop-color="#25578a" />
-                            <stop offset="100%" stop-color="#0c2544" />
-                        </linearGradient>
-                        <linearGradient id="skiSlopeGrad" x1="0" y1="0" x2="0" y2="1">
-                            <stop offset="0%" stop-color="#f8fafc" />
-                            <stop offset="55%" stop-color="#dbeafe" />
-                            <stop offset="100%" stop-color="#93c5fd" />
-                        </linearGradient>
-                        <radialGradient id="skiSunGlow" cx="0.5" cy="0.5" r="0.5">
-                            <stop offset="0%" stop-color="#fef08a" stop-opacity="0.95" />
-                            <stop offset="45%" stop-color="#f59e0b" stop-opacity="0.45" />
-                            <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
-                        </radialGradient>
+            <stop offset="0%" stop-color="#051124" />
+            <stop offset="28%" stop-color="#0d284d" />
+            <stop offset="56%" stop-color="#1e497c" />
+            <stop offset="76%" stop-color="#4e79a8" />
+            <stop offset="90%" stop-color="#d8a26e" />
+            <stop offset="100%" stop-color="#fcecd2" />
+        </linearGradient>
+        <radialGradient id="skiSunGlow" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0%" stop-color="#fffbeb" stop-opacity="0.98" />
+            <stop offset="22%" stop-color="#fde68a" stop-opacity="0.72" />
+            <stop offset="52%" stop-color="#f59e0b" stop-opacity="0.32" />
+            <stop offset="100%" stop-color="#ea580c" stop-opacity="0" />
+        </radialGradient>
+        <linearGradient id="skiMist" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#93c5fd" stop-opacity="0" />
+            <stop offset="55%" stop-color="#bfdbfe" stop-opacity="0.28" />
+            <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.65" />
+        </linearGradient>
+        <linearGradient id="skiDistLit" x1="0.8" y1="0" x2="0.1" y2="1">
+            <stop offset="0%" stop-color="#fff1e0" />
+            <stop offset="35%" stop-color="#dbeafe" />
+            <stop offset="100%" stop-color="#6b96c3" />
+        </linearGradient>
+        <linearGradient id="skiDistShade" x1="0" y1="0" x2="0.5" y2="1">
+            <stop offset="0%" stop-color="#456e9c" />
+            <stop offset="60%" stop-color="#294c75" />
+            <stop offset="100%" stop-color="#193556" />
+        </linearGradient>
+        <linearGradient id="skiPeakLit" x1="0.7" y1="0" x2="0.1" y2="1">
+            <stop offset="0%" stop-color="#ffffff" />
+            <stop offset="28%" stop-color="#f0f9ff" />
+            <stop offset="68%" stop-color="#bae6fd" />
+            <stop offset="100%" stop-color="#7dd3fc" />
+        </linearGradient>
+        <linearGradient id="skiPeakWarmLit" x1="0.8" y1="0" x2="0.1" y2="1">
+            <stop offset="0%" stop-color="#fffdf7" />
+            <stop offset="30%" stop-color="#fef3c7" />
+            <stop offset="65%" stop-color="#dbeafe" />
+            <stop offset="100%" stop-color="#93c5fd" />
+        </linearGradient>
+        <linearGradient id="skiPeakShade" x1="0" y1="0" x2="0.3" y2="1">
+            <stop offset="0%" stop-color="#386796" />
+            <stop offset="48%" stop-color="#1d426b" />
+            <stop offset="100%" stop-color="#0d2340" />
+        </linearGradient>
+        <linearGradient id="skiRockLit" x1="0.5" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#436d98" />
+            <stop offset="50%" stop-color="#2b5078" />
+            <stop offset="100%" stop-color="#1a3657" />
+        </linearGradient>
+        <linearGradient id="skiRockShade" x1="0" y1="0" x2="0.2" y2="1">
+            <stop offset="0%" stop-color="#1e3c62" />
+            <stop offset="55%" stop-color="#112847" />
+            <stop offset="100%" stop-color="#08172b" />
+        </linearGradient>
+        <linearGradient id="skiSlopeGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#f8fafc" />
+            <stop offset="38%" stop-color="#e8f3fe" />
+            <stop offset="75%" stop-color="#cbd5e1" />
+            <stop offset="100%" stop-color="#94a3b8" />
+        </linearGradient>
+        <linearGradient id="skiSlopeMid" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#f1f5f9" />
+            <stop offset="55%" stop-color="#d8e6f6" />
+            <stop offset="100%" stop-color="#b6cce4" />
+        </linearGradient>
+        <linearGradient id="skiSlopeFore" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#e2e8f0" />
+            <stop offset="100%" stop-color="#bdcce0" />
+        </linearGradient>
+        <linearGradient id="skiWoodLit" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#7c4d2b" />
+            <stop offset="100%" stop-color="#4e2f18" />
+        </linearGradient>
+        <linearGradient id="skiWoodDark" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#5c381e" />
+            <stop offset="100%" stop-color="#38200f" />
+        </linearGradient>
+        <linearGradient id="skiWindowGlow" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#fffbeb" />
+            <stop offset="45%" stop-color="#fde047" />
+            <stop offset="100%" stop-color="#ea580c" />
+        </linearGradient>
+        <linearGradient id="skiPoolGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#7dd3fc" />
+            <stop offset="50%" stop-color="#0ea5e9" />
+            <stop offset="100%" stop-color="#0369a1" />
+        </linearGradient>
+        <g id="skiGondolaRed">
+            <rect x="-2.2" y="-1.8" width="4.4" height="3.2" rx="1" fill="#0f172a" />
+            <circle cx="-1.2" cy="-0.4" r="0.9" fill="#64748b" />
+            <circle cx="1.2" cy="-0.4" r="0.9" fill="#64748b" />
+            <path d="M0,1.2 L0,6.5 L-2.5,11.5 M0,6.5 L2.5,11.5" stroke="#1e293b" stroke-width="1.3" fill="none" stroke-linecap="round" />
+            <rect x="-6.5" y="10.2" width="13" height="1.8" rx="0.8" fill="#334155" />
+            <path d="M-9.5,12 L9.5,12 C11.5,12 12.5,14.5 12,18.5 L10.8,23.5 C10.4,25.2 9,26.2 7,26.2 L-7,26.2 C-9,26.2 -10.4,25.2 -10.8,23.5 L-12,18.5 C-12.5,14.5 -11.5,12 -9.5,12 Z" fill="#b91c1c" stroke="#f8fafc" stroke-width="0.9" />
+            <path d="M-9,12.5 L9,12.5 C10.5,12.5 11.2,14.2 11,17.2 L-11,17.2 C-11.2,14.2 -10.5,12.5 -9,12.5 Z" fill="#dc2626" />
+            <rect x="-8.8" y="14" width="5.2" height="6.8" rx="1.2" fill="#e0f2fe" stroke="#0f172a" stroke-width="0.6" />
+            <rect x="-2.6" y="14" width="5.2" height="6.8" rx="1.2" fill="#e0f2fe" stroke="#0f172a" stroke-width="0.6" />
+            <rect x="3.6" y="14" width="5.2" height="6.8" rx="1.2" fill="#bae6fd" stroke="#0f172a" stroke-width="0.6" />
+            <path d="M-8,14.5 L-5,14.5 L-7,20.2 L-8.5,20.2 Z" fill="#ffffff" opacity="0.55" />
+            <line x1="-10.8" y1="22.5" x2="10.8" y2="22.5" stroke="#fbbf24" stroke-width="1.1" />
+            <rect x="-13.2" y="15.5" width="1.2" height="7.5" rx="0.5" fill="#475569" />
+            <rect x="12" y="15.5" width="1.2" height="7.5" rx="0.5" fill="#475569" />
+        </g>
+        <g id="skiGondolaBlue">
+            <rect x="-1.8" y="-1.5" width="3.6" height="2.8" rx="0.8" fill="#0f172a" />
+            <path d="M0,1 L0,5.5 L-2,9.8 M0,5.5 L2,9.8" stroke="#1e293b" stroke-width="1.1" fill="none" stroke-linecap="round" />
+            <rect x="-5.2" y="8.8" width="10.4" height="1.5" rx="0.6" fill="#334155" />
+            <path d="M-7.8,10.2 L7.8,10.2 C9.4,10.2 10.2,12.2 9.8,15.5 L8.8,19.6 C8.4,21 7.2,21.8 5.6,21.8 L-5.6,21.8 C-7.2,21.8 -8.4,21 -8.8,19.6 L-9.8,15.5 C-10.2,12.2 -9.4,10.2 -7.8,10.2 Z" fill="#0f2c52" stroke="#fbbf24" stroke-width="0.8" />
+            <rect x="-7.2" y="11.8" width="4.2" height="5.4" rx="1" fill="#bae6fd" stroke="#091d36" stroke-width="0.5" />
+            <rect x="-2.1" y="11.8" width="4.2" height="5.4" rx="1" fill="#bae6fd" stroke="#091d36" stroke-width="0.5" />
+            <rect x="3" y="11.8" width="4.2" height="5.4" rx="1" fill="#7dd3fc" stroke="#091d36" stroke-width="0.5" />
+            <path d="M-6.6,12.2 L-4.2,12.2 L-5.8,16.8 L-7,16.8 Z" fill="#ffffff" opacity="0.5" />
+            <line x1="-8.8" y1="18.8" x2="8.8" y2="18.8" stroke="#38bdf8" stroke-width="0.9" />
+        </g>
+        <g id="skiConifer">
+            <ellipse cx="2.5" cy="0" rx="8.5" ry="2.4" fill="#09192c" opacity="0.32" />
+            <path d="M-1.2,0 L-0.8,-7 L0.8,-7 L1.2,0 Z" fill="#3e2412" />
+            <path d="M0,-18 L-10.5,-4.5 L-7.2,-5.2 L-8.8,-2.8 L-3.5,-4.2 L0,-2.2 L3.8,-4.2 L8.8,-2.8 L7.2,-5.2 L10.5,-4.5 Z" fill="#0a2e32" />
+            <path d="M0,-18 L-10.5,-4.5 L-7.2,-5.2 L-8.8,-2.8 L-3.5,-4.2 L0,-2.2 L0.8,-10 Z" fill="#134e4a" />
+            <path d="M0,-23 L-8.8,-10.2 L-5.8,-11 L-7.4,-8.8 L-2.8,-10 L0,-8.2 L3,-10 L7.4,-8.8 L5.8,-11 L8.8,-10.2 Z" fill="#0d3b3e" />
+            <path d="M0,-23 L-8.8,-10.2 L-5.8,-11 L-7.4,-8.8 L-2.8,-10 L0,-8.2 L0.6,-15 Z" fill="#16605a" />
+            <path d="M0,-27.5 L-7,-15.8 L-4.5,-16.5 L-5.8,-14.6 L-2.2,-15.5 L0,-14 L2.4,-15.5 L5.8,-14.6 L4.5,-16.5 L7,-15.8 Z" fill="#11484b" />
+            <path d="M0,-27.5 L-7,-15.8 L-4.5,-16.5 L-5.8,-14.6 L-2.2,-15.5 L0,-14 L0.5,-20.5 Z" fill="#1d726b" />
+            <path d="M0,-31.5 L-5.2,-21.2 L-3.2,-21.8 L-4.2,-20.2 L0,-19.5 L4.2,-20.2 L3.2,-21.8 L5.2,-21.2 Z" fill="#165b5d" />
+            <path d="M0,-31.5 L-5.2,-21.2 L-3.2,-21.8 L-4.2,-20.2 L0,-19.5 L0.4,-25.5 Z" fill="#25857c" />
+            <path d="M0,-34.5 L-2.6,-26.5 L0,-25.5 L2.6,-26.5 Z" fill="#1d726b" />
+            <path d="M0,-34.5 L-2.5,-27 C-1,-26.2 0.8,-26.5 2,-27.2 Z" fill="#f8fafc" opacity="0.95" />
+            <path d="M-0.5,-28.5 L-4.8,-21.5 C-3,-20.5 -0.8,-20.8 1.8,-21.5 C0.8,-23.5 -0.2,-26 -0.5,-28.5 Z" fill="#f0f9ff" opacity="0.92" />
+            <path d="M-5.5,-15.2 C-3.2,-14.2 0.5,-14.4 3.5,-15.4" fill="none" stroke="#e0f2fe" stroke-width="1.5" stroke-linecap="round" opacity="0.88" />
+            <path d="M-7.2,-9.5 C-4.2,-8.3 0.8,-8.5 4.8,-9.8" fill="none" stroke="#e0f2fe" stroke-width="1.6" stroke-linecap="round" opacity="0.85" />
+            <path d="M-8.5,-3.8 C-5,-2.6 0.5,-2.8 5.8,-4.2" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" opacity="0.8" />
+        </g>
     </defs>
     <g clip-path="url(#ski-clip)">
         <rect width="640" height="480" fill="url(#skiHeroSky)" />
-                    <g fill="#ffffff" opacity="0.8">
-                        <circle cx="64" cy="48" r="1.4" class="twinkle" />
-                        <circle cx="142" cy="34" r="1.8" class="twinkle" />
-                        <circle cx="235" cy="62" r="1.2" class="twinkle" />
-                        <circle cx="318" cy="28" r="1.6" class="twinkle" />
-                        <circle cx="412" cy="44" r="1.3" class="twinkle" />
-                        <circle cx="568" cy="52" r="1.7" class="twinkle" />
-                        <circle cx="515" cy="26" r="1.2" class="twinkle" />
-                    </g>
-                    <circle cx="485" cy="158" r="95" fill="url(#skiSunGlow)" />
-                    <circle cx="485" cy="158" r="28" fill="#fffbeb" opacity="0.95" />
-                    <path d="M-10,360 L5.3,332.8 L20.8,316 L36.7,285.8 L51.9,270.7 L67.7,234.4 L83.9,214.4 L99.5,193.6 L115,168 L117.9,194.3 L120.6,212.1 L122.4,241.7 L125.4,259.6 L127.9,293.2 L128.9,312.4 L130.9,334.5 L133.6,360 Z" fill="#4a78a6" />
-                    <path d="M115,168 L132,190.5 L148.5,213.5 L165,247.3 L182.2,260.5 L199.1,291.3 L215.9,306.1 L233,337.6 L250,360 L130.9,334.5 L128.9,312.4 L127.9,293.2 L125.4,259.6 L122.4,241.7 L120.6,212.1 L117.9,194.3 L115,168 Z" fill="#1e3f66" />
-                    <path d="M125.4,259.6 L151,265 L127.9,293.2 Z" fill="#1e3a5f" opacity="0.45" />
-                    <path d="M125.4,259.6 L99.7,267.5 L127.9,293.2 Z" fill="#1e3a5f" opacity="0.28" />
-                    <path d="M128.9,312.4 L168,314.6 L130.9,334.5 Z" fill="#1e3a5f" opacity="0.45" />
-                    <path d="M128.9,312.4 L91,317.7 L130.9,334.5 Z" fill="#1e3a5f" opacity="0.28" />
-                    <path d="M115,168 L99.5,193.6 L83.9,214.4 L67.7,234.4 L51.9,270.7 L64.2,279.7 L76.4,263.8 L88.6,277.3 L100.9,260.1 L113.1,275.2 L125.4,259.6 L122.4,241.7 L120.6,212.1 L117.9,194.3 L115,168 Z" fill="#f1f5f9" />
-                    <path d="M115,168 L117.9,194.3 L120.6,212.1 L122.4,241.7 L125.4,259.6 L134.9,268.9 L144.3,256.7 L153.8,270.5 L163.3,257 L172.7,272.9 L182.2,260.5 L165,247.3 L148.5,213.5 L132,190.5 L115,168 Z" fill="#93c5fd" />
-                    <path d="M115,168 L99.5,193.6 L83.9,214.4 L67.7,234.4 L51.9,270.7" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.88" />
-                    <path d="M115,168 L117.9,194.3 L120.6,212.1 L122.4,241.7 L125.4,259.6" fill="none" stroke="#ffffff" stroke-width="1.3" opacity="0.92" />
-                    <path d="M390,360 L408.4,332 L425.9,305.5 L443.6,287.5 L462.3,254 L480.1,234.8 L498,197 L516.7,179.6 L535,152 L535.8,179.9 L537.8,205 L540,225.2 L540.6,258.1 L542.1,279.1 L544,313.4 L544.4,332.2 L545.2,360 Z" fill="#4a78a6" />
-                    <path d="M535,152 L550.8,179.2 L567,198.7 L582.3,233.3 L597,260.7 L612.8,278.5 L628.6,309.1 L644.1,331.1 L660,360 L544.4,332.2 L544,313.4 L542.1,279.1 L540.6,258.1 L540,225.2 L537.8,205 L535.8,179.9 L535,152 Z" fill="#1b3a5c" />
-                    <path d="M540.6,258.1 L566,264.3 L542.1,279.1 Z" fill="#1e3a5f" opacity="0.45" />
-                    <path d="M540.6,258.1 L513.2,260.7 L542.1,279.1 Z" fill="#1e3a5f" opacity="0.28" />
-                    <path d="M544,313.4 L582.1,316.5 L544.4,332.2 Z" fill="#1e3a5f" opacity="0.45" />
-                    <path d="M544,313.4 L502.7,314.7 L544.4,332.2 Z" fill="#1e3a5f" opacity="0.28" />
-                    <path d="M535,152 L516.7,179.6 L498,197 L480.1,234.8 L462.3,254 L443.6,287.5 L460.1,296.2 L476.5,281.3 L492.9,296.1 L509.3,278.5 L525.7,291.1 L542.1,279.1 L540.6,258.1 L540,225.2 L537.8,205 L535.8,179.9 L535,152 Z" fill="#fff7ed" />
-                    <path d="M535,152 L535.8,179.9 L537.8,205 L540,225.2 L540.6,258.1 L542.1,279.1 L553.9,294.6 L565.6,275.5 L577.4,291.9 L589.2,275.3 L601,291 L612.8,278.5 L597,260.7 L582.3,233.3 L567,198.7 L550.8,179.2 L535,152 Z" fill="#93c5fd" />
-                    <path d="M535,152 L516.7,179.6 L498,197 L480.1,234.8 L462.3,254 L443.6,287.5" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.88" />
-                    <path d="M535,152 L535.8,179.9 L537.8,205 L540,225.2 L540.6,258.1 L542.1,279.1" fill="none" stroke="#ffffff" stroke-width="1.3" opacity="0.92" />
-                    <path d="M70,375 L94.4,338 L119,296.7 L143.3,266.8 L167.1,234 L191.5,177.5 L216.2,153.8 L240.6,110.6 L265,76 L268.3,112.9 L271.3,152.7 L274.2,184.1 L279.6,220.7 L284,272.1 L286,297.1 L289,339.3 L292,375 Z" fill="#2b5c8f" />
-                    <path d="M265,76 L291,107.7 L316.5,154.9 L342,185.9 L367.8,233.4 L393.2,261.2 L418.7,293 L444.4,340.8 L470,375 L289,339.3 L286,297.1 L284,272.1 L279.6,220.7 L274.2,184.1 L271.3,152.7 L268.3,112.9 L265,76 Z" fill="#0f2c52" />
-                    <path d="M279.6,220.7 L319.3,231.4 L284,272.1 Z" fill="#091d36" opacity="0.45" />
-                    <path d="M279.6,220.7 L240.2,229.3 L284,272.1 Z" fill="#091d36" opacity="0.28" />
-                    <path d="M286,297.1 L345.7,300.3 L289,339.3 Z" fill="#091d36" opacity="0.45" />
-                    <path d="M286,297.1 L227.5,301 L289,339.3 Z" fill="#091d36" opacity="0.28" />
-                    <path d="M265,76 L240.6,110.6 L216.2,153.8 L191.5,177.5 L167.1,234 L143.3,266.8 L166.8,282.7 L190.2,263.6 L213.7,284.3 L237.1,265.4 L260.5,292.5 L284,272.1 L279.6,220.7 L274.2,184.1 L271.3,152.7 L268.3,112.9 L265,76 Z" fill="url(#skiPeakLit)" />
-                    <path d="M265,76 L268.3,112.9 L271.3,152.7 L274.2,184.1 L279.6,220.7 L284,272.1 L302.2,286.2 L320.4,263.5 L338.6,285.6 L356.8,259.9 L375,284.6 L393.2,261.2 L367.8,233.4 L342,185.9 L316.5,154.9 L291,107.7 L265,76 Z" fill="url(#skiPeakShade)" />
-                    <path d="M265,76 L240.6,110.6 L216.2,153.8 L191.5,177.5 L167.1,234 L143.3,266.8" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.88" />
-                    <path d="M265,76 L268.3,112.9 L271.3,152.7 L274.2,184.1 L279.6,220.7 L284,272.1" fill="none" stroke="#ffffff" stroke-width="1.3" opacity="0.92" />
-                    <path d="M280,375 L299.9,339.7 L319.1,312.9 L339.1,271.5 L358.9,257.5 L377,212.9 L395.9,179.3 L415.6,150.2 L435,118 L438,153 L441.8,180.2 L444.9,218.9 L447.4,237.5 L452.7,281.5 L457.7,313.2 L460.8,342.5 L464.4,375 Z" fill="#31669d" />
-                    <path d="M435,118 L458.1,150 L482.1,176.1 L505,219.3 L527.9,243.1 L551.7,288.4 L574.4,303.9 L596.9,342.6 L620,375 L460.8,342.5 L457.7,313.2 L452.7,281.5 L447.4,237.5 L444.9,218.9 L441.8,180.2 L438,153 L435,118 Z" fill="#12325c" />
-                    <path d="M447.4,237.5 L483.6,245 L452.7,281.5 Z" fill="#0c2240" opacity="0.45" />
-                    <path d="M447.4,237.5 L416.5,248.5 L452.7,281.5 Z" fill="#0c2240" opacity="0.28" />
-                    <path d="M457.7,313.2 L510.2,314 L460.8,342.5 Z" fill="#0c2240" opacity="0.45" />
-                    <path d="M457.7,313.2 L409.2,317.1 L460.8,342.5 Z" fill="#0c2240" opacity="0.28" />
-                    <path d="M435,118 L415.6,150.2 L395.9,179.3 L377,212.9 L358.9,257.5 L339.1,271.5 L358,291.1 L377,270.6 L395.9,289.5 L414.8,273.9 L433.7,297.9 L452.7,281.5 L447.4,237.5 L444.9,218.9 L441.8,180.2 L438,153 L435,118 Z" fill="url(#skiPeakLit)" />
-                    <path d="M435,118 L438,153 L441.8,180.2 L444.9,218.9 L447.4,237.5 L452.7,281.5 L469.2,297.8 L485.7,279.5 L502.2,300.8 L518.7,281.8 L535.2,305.8 L551.7,288.4 L527.9,243.1 L505,219.3 L482.1,176.1 L458.1,150 L435,118 Z" fill="url(#skiPeakShade)" />
-                    <path d="M435,118 L415.6,150.2 L395.9,179.3 L377,212.9 L358.9,257.5 L339.1,271.5" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.88" />
-                    <path d="M435,118 L438,153 L441.8,180.2 L444.9,218.9 L447.4,237.5 L452.7,281.5" fill="none" stroke="#ffffff" stroke-width="1.3" opacity="0.92" />
-                    <g transform="translate(265, 76)">
-                        <rect x="-14" y="-4" width="28" height="6" rx="1.5" fill="#1e293b" stroke="#fbbf24" stroke-width="0.9" />
-                        <path d="M-10,-4 A10,9 0 0,1 10,-4 Z" fill="#38bdf8" stroke="#ffffff" stroke-width="1" />
-                        <line x1="0" y1="-13" x2="0" y2="-24" stroke="#fbbf24" stroke-width="1.6" />
-                        <circle cx="0" cy="-25" r="3" fill="#f97316" class="pulse" />
-                    </g>
-                    <g transform="translate(435, 118)">
-                        <ellipse cx="0" cy="0" rx="16" ry="4" fill="#0f172a" />
-                        <path d="M-13,-1 A13,11 0 0,1 13,-1 Z" fill="#7dd3fc" opacity="0.88" stroke="#fde68a" stroke-width="1" />
-                    </g>
-                    <path d="M0,345 Q165,318 335,342 T640,332 L640,480 L0,480 Z" fill="url(#skiSlopeGrad)" />
-                    <path d="M0,415 Q210,382 420,412 T640,398 L640,480 L0,480 Z" fill="#e2e8f0" opacity="0.85" />
-                    <path d="M0,468 Q260,442 640,465 L640,480 L0,480 Z" fill="#cbd5e1" opacity="0.7" />
-                    <path d="M265,86 C235,148 288,210 232,278 C182,339 225,365 195,385 C165,405 125,444 98,446" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity="0.78" />
-                    <path d="M265,86 C235,148 288,210 232,278 C182,339 225,365 195,385 C165,405 125,444 98,446" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="5 5" class="dash" />
-                    <path d="M435,124 C405,178 448,235 395,295 C345,352 418,405 375,462" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" opacity="0.72" />
-                    <path d="M435,124 C405,178 448,235 395,295 C345,352 418,405 375,462" fill="none" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="5 5" />
-                    <path d="M82,428 Q262,258 432,120" fill="none" stroke="#0f172a" stroke-width="1.6" opacity="0.8" />
-                    <path d="M82,432 Q262,262 432,124" fill="none" stroke="#334155" stroke-width="1.1" opacity="0.65" />
-                    <g stroke="#1e293b" stroke-width="1.6" fill="none">
-                        <line x1="224" y1="332" x2="228" y2="286" />
-                        <line x1="232" y1="332" x2="228" y2="286" />
-                        <line x1="218" y1="286" x2="238" y2="286" />
-                    </g>
-                    <g id="liftStationHouse">
-                        <!-- Foundation plinth & skier terrace -->
-                        <path d="M34,452 L110,452 L116,460 L28,460 Z" fill="#334155" stroke="#475569" stroke-width="1" />
-                        <polygon points="36,450 108,450 112,454 34,454" fill="#94a3b8" opacity="0.8" />
-                        <!-- Skier arrival apron where blue slope terminates -->
-                        <polygon points="94,444 116,444 122,454 94,454" fill="#cbd5e1" stroke="#94a3b8" stroke-width="0.8" opacity="0.9" />
-                        <line x1="104" y1="442" x2="104" y2="450" stroke="#ef4444" stroke-width="1" />
-                        <line x1="112" y1="442" x2="112" y2="450" stroke="#ef4444" stroke-width="1" />
-                        <circle cx="104" cy="442" r="1.2" fill="#ef4444" />
-                        <circle cx="112" cy="442" r="1.2" fill="#ef4444" />
-                        <line x1="102" y1="443" x2="114" y2="443" stroke="#ffffff" stroke-width="1" stroke-dasharray="2 2" />
-                        <!-- Alpine Chalet Station Lodge -->
-                        <rect x="42" y="416" width="34" height="36" rx="1" fill="#5c3a21" stroke="#3b2313" stroke-width="1" />
-                        <line x1="42" y1="428" x2="76" y2="428" stroke="#3b2313" stroke-width="0.7" />
-                        <line x1="42" y1="440" x2="76" y2="440" stroke="#3b2313" stroke-width="0.7" />
-                        <!-- Chimney -->
-                        <rect x="47" y="392" width="5" height="11" fill="#475569" stroke="#1e293b" stroke-width="0.8" />
-                        <rect x="46" y="391" width="7" height="2" rx="0.5" fill="#f8fafc" />
-                        <!-- Gabled alpine roof with snow mantle -->
-                        <polygon points="36,418 59,396 82,418" fill="#1e293b" stroke="#cbd5e1" stroke-width="1.2" />
-                        <path d="M34,417 L59,394 L84,417" fill="none" stroke="#f8fafc" stroke-width="2.6" stroke-linecap="round" />
-                        <!-- Warm glowing windows -->
-                        <rect x="56" y="403" width="6" height="6" rx="0.5" fill="#fde68a" stroke="#d97706" stroke-width="0.6" opacity="0.95" />
-                        <line x1="59" y1="403" x2="59" y2="409" stroke="#b45309" stroke-width="0.5" />
-                        <rect x="46" y="421" width="5" height="5" rx="0.5" fill="#fde68a" opacity="0.9" />
-                        <rect x="54" y="421" width="5" height="5" rx="0.5" fill="#fde68a" opacity="0.9" />
-                        <rect x="46" y="432" width="5" height="5" rx="0.5" fill="#fde68a" opacity="0.9" />
-                        <rect x="54" y="432" width="5" height="5" rx="0.5" fill="#fde68a" opacity="0.9" />
-                        <!-- Station entrance door -->
-                        <rect x="64" y="430" width="8" height="22" rx="1" fill="#3b2313" stroke="#b45309" stroke-width="0.8" />
-                        <rect x="65.5" y="433" width="5" height="7" rx="0.5" fill="#fde68a" opacity="0.8" />
-                        <circle cx="70.5" cy="442" r="0.7" fill="#fbbf24" />
-                        <!-- Lift Terminal Bay & Gantry (Cable Dock) -->
-                        <line x1="76" y1="452" x2="76" y2="424" stroke="#1e293b" stroke-width="2" />
-                        <line x1="96" y1="452" x2="96" y2="424" stroke="#1e293b" stroke-width="2" />
-                        <line x1="74" y1="424" x2="98" y2="424" stroke="#1e293b" stroke-width="1.8" />
-                        <!-- Terminal Canopy Roof -->
-                        <polygon points="78,424 98,424 104,432 78,432" fill="#0f2c52" stroke="#38bdf8" stroke-width="1" />
-                    </g>
-                    <g clip-path="url(#skiCableClip)">
-                        <g>
-                            <rect x="-2" y="-1.5" width="4" height="3" rx="1" fill="#0f172a" />
-                            <line x1="0" y1="0" x2="0" y2="12" stroke="#0f172a" stroke-width="1.5" />
-                            <rect x="-11" y="12" width="22" height="14" rx="4" fill="#c95a41" stroke="#ffffff" stroke-width="1" />
-                            <rect x="-7" y="15" width="14" height="6" rx="1.5" fill="#e0f2fe" />
-                            <animateMotion dur="24s" repeatCount="indefinite" path="M82,428 Q262,258 432,120" />
-                        </g>
-                        <g>
-                            <rect x="-2" y="-1.5" width="4" height="3" rx="1" fill="#0f172a" />
-                            <line x1="0" y1="0" x2="0" y2="12" stroke="#0f172a" stroke-width="1.5" />
-                            <rect x="-11" y="12" width="22" height="14" rx="4" fill="#c95a41" stroke="#ffffff" stroke-width="1" />
-                            <rect x="-7" y="15" width="14" height="6" rx="1.5" fill="#e0f2fe" />
-                            <animateMotion dur="24s" begin="-12s" repeatCount="indefinite" path="M82,428 Q262,258 432,120" />
-                        </g>
-                        <g>
-                            <rect x="-1.5" y="-1.5" width="3" height="3" rx="0.8" fill="#0f172a" />
-                            <line x1="0" y1="0" x2="0" y2="10" stroke="#0f172a" stroke-width="1.3" />
-                            <rect x="-9" y="10" width="18" height="12" rx="3.5" fill="#0f2c52" stroke="#fbbf24" stroke-width="1" />
-                            <rect x="-6" y="12.5" width="12" height="5" rx="1" fill="#bae6fd" />
-                            <animateMotion dur="24s" begin="-6s" repeatCount="indefinite" path="M432,124 Q262,262 82,432" />
-                        </g>
-                        <g>
-                            <rect x="-1.5" y="-1.5" width="3" height="3" rx="0.8" fill="#0f172a" />
-                            <line x1="0" y1="0" x2="0" y2="10" stroke="#0f172a" stroke-width="1.3" />
-                            <rect x="-9" y="10" width="18" height="12" rx="3.5" fill="#0f2c52" stroke="#fbbf24" stroke-width="1" />
-                            <rect x="-6" y="12.5" width="12" height="5" rx="1" fill="#bae6fd" />
-                            <animateMotion dur="24s" begin="-18s" repeatCount="indefinite" path="M432,124 Q262,262 82,432" />
-                        </g>
-                    </g>
-                    <g transform="translate(385, 388)">
-                        <path d="M-25,62 L185,62 L198,84 L-38,84 Z" fill="#475569" stroke="#94a3b8" stroke-width="1" />
-                        <polygon points="-18,66 115,66 122,79 -24,79" fill="#38bdf8" stroke="#e0f2fe" stroke-width="1.2" />
-                        <path d="M0,62 Q4,-8 0,-14 M28,62 Q32,4 28,-4 M58,62 Q62,2 58,-6 M88,62 Q92,6 88,-2" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.55" stroke-linecap="round" />
-                        <rect x="-8" y="22" width="52" height="40" fill="#5c3a21" stroke="#3b2313" stroke-width="1" />
-                        <polygon points="-14,24 18,-2 50,24" fill="#1e293b" stroke="#cbd5e1" stroke-width="1.2" />
-                        <path d="M-12,23 L18,0 L48,23" fill="none" stroke="#f8fafc" stroke-width="2.5" stroke-linecap="round" />
-                        <g fill="#fde68a" opacity="0.9">
-                            <rect x="0.2" y="30.2" width="5.6" height="4.9" rx="0.5" />
-                            <rect x="10.2" y="30.2" width="5.6" height="4.9" rx="0.5" />
-                            <rect x="20.2" y="30.2" width="5.6" height="4.9" rx="0.5" />
-                            <rect x="30.2" y="30.2" width="5.6" height="4.9" rx="0.5" />
-                            <rect x="0.2" y="39.6" width="5.6" height="4.9" rx="0.5" />
-                            <rect x="10.2" y="39.6" width="5.6" height="4.9" rx="0.5" />
-                            <rect x="20.2" y="39.6" width="5.6" height="4.9" rx="0.5" />
-                            <rect x="30.2" y="39.6" width="5.6" height="4.9" rx="0.5" />
-                            <rect x="0.2" y="48.9" width="5.6" height="4.9" rx="0.5" />
-                            <rect x="10.2" y="48.9" width="5.6" height="4.9" rx="0.5" />
-                            <rect x="20.2" y="48.9" width="5.6" height="4.9" rx="0.5" />
-                            <rect x="30.2" y="48.9" width="5.6" height="4.9" rx="0.5" />
-                        </g>
-                        <rect x="112" y="22" width="52" height="40" fill="#5c3a21" stroke="#3b2313" stroke-width="1" />
-                        <polygon points="106,24 138,-2 170,24" fill="#1e293b" stroke="#cbd5e1" stroke-width="1.2" />
-                        <path d="M108,23 L138,0 L168,23" fill="none" stroke="#f8fafc" stroke-width="2.5" stroke-linecap="round" />
-                        <g fill="#fde68a" opacity="0.9">
-                            <rect x="120.2" y="30.2" width="5.6" height="4.9" rx="0.5" />
-                            <rect x="130.2" y="30.2" width="5.6" height="4.9" rx="0.5" />
-                            <rect x="140.2" y="30.2" width="5.6" height="4.9" rx="0.5" />
-                            <rect x="150.2" y="30.2" width="5.6" height="4.9" rx="0.5" />
-                            <rect x="120.2" y="39.6" width="5.6" height="4.9" rx="0.5" />
-                            <rect x="130.2" y="39.6" width="5.6" height="4.9" rx="0.5" />
-                            <rect x="140.2" y="39.6" width="5.6" height="4.9" rx="0.5" />
-                            <rect x="150.2" y="39.6" width="5.6" height="4.9" rx="0.5" />
-                            <rect x="120.2" y="48.9" width="5.6" height="4.9" rx="0.5" />
-                            <rect x="130.2" y="48.9" width="5.6" height="4.9" rx="0.5" />
-                            <rect x="140.2" y="48.9" width="5.6" height="4.9" rx="0.5" />
-                            <rect x="150.2" y="48.9" width="5.6" height="4.9" rx="0.5" />
-                        </g>
-                        <rect x="38" y="8" width="80" height="54" fill="#6b4423" stroke="#3b2313" stroke-width="1.2" />
-                        <polygon points="30,12 78,-26 126,12" fill="#0f172a" stroke="#e2e8f0" stroke-width="1.4" />
-                        <path d="M32,11 L78,-24 L124,11" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
-                        <path d="M58,62 L58,24 A20,18 0 0,1 98,24 L98,62 Z" fill="#fef08a" stroke="#d97706" stroke-width="1.2" />
-                        <line x1="78" y1="6" x2="78" y2="62" stroke="#b45309" stroke-width="1.2" />
-                        <line x1="58" y1="34" x2="98" y2="34" stroke="#b45309" stroke-width="1.2" />
-                        <line x1="58" y1="48" x2="98" y2="48" stroke="#b45309" stroke-width="1.2" />
-                        <g fill="#fde68a" opacity="0.9">
-                            <rect x="43.3" y="18.3" width="3.4" height="4.9" rx="0.5" />
-                            <rect x="49.3" y="18.3" width="3.4" height="4.9" rx="0.5" />
-                            <rect x="43.3" y="27.8" width="3.4" height="4.9" rx="0.5" />
-                            <rect x="49.3" y="27.8" width="3.4" height="4.9" rx="0.5" />
-                            <rect x="43.3" y="37.3" width="3.4" height="4.9" rx="0.5" />
-                            <rect x="49.3" y="37.3" width="3.4" height="4.9" rx="0.5" />
-                            <rect x="43.3" y="46.8" width="3.4" height="4.9" rx="0.5" />
-                            <rect x="49.3" y="46.8" width="3.4" height="4.9" rx="0.5" />
-                        </g>
-                        <g fill="#fde68a" opacity="0.9">
-                            <rect x="103.3" y="18.3" width="3.4" height="4.9" rx="0.5" />
-                            <rect x="109.3" y="18.3" width="3.4" height="4.9" rx="0.5" />
-                            <rect x="103.3" y="27.8" width="3.4" height="4.9" rx="0.5" />
-                            <rect x="109.3" y="27.8" width="3.4" height="4.9" rx="0.5" />
-                            <rect x="103.3" y="37.3" width="3.4" height="4.9" rx="0.5" />
-                            <rect x="109.3" y="37.3" width="3.4" height="4.9" rx="0.5" />
-                            <rect x="103.3" y="46.8" width="3.4" height="4.9" rx="0.5" />
-                            <rect x="109.3" y="46.8" width="3.4" height="4.9" rx="0.5" />
-                        </g>
-                    </g>
-                    <ellipse cx="43.5" cy="389" rx="6" ry="1.9" fill="#09192c" opacity="0.32" />
-                    <rect x="41.2" y="384.6" width="1.5" height="4.1" fill="#4a2c18" />
-                    <path d="M42,374.5 L35.4,386.5 Q42,388.7 48.6,386.5 Z" fill="#0d3b3e" />
-                    <path d="M42,370.8 L36.7,381.3 Q42,383.1 47.3,381.3 Z" fill="#145354" />
-                    <path d="M42,367.8 L38.2,376.4 Q42,377.9 45.8,376.4 Z" fill="#1d6e6a" />
-                    <path d="M42,367.8 L39,375.3 Q41.5,376.6 43.7,374.5 Z" fill="#f0f9ff" opacity="0.92" />
-                    <path d="M37.9,380.5 Q40.7,381.6 44,380.1" fill="none" stroke="#e0f2fe" stroke-width="1.1" stroke-linecap="round" opacity="0.8" />
-                    <ellipse cx="69.9" cy="397" rx="7.4" ry="2.3" fill="#09192c" opacity="0.32" />
-                    <rect x="67.1" y="391.8" width="1.9" height="5.1" fill="#4a2c18" />
-                    <path d="M68,379.4 L59.8,394.2 Q68,396.9 76.2,394.2 Z" fill="#0d3b3e" />
-                    <path d="M68,374.7 L61.4,387.7 Q68,390 74.6,387.7 Z" fill="#145354" />
-                    <path d="M68,371.1 L63.2,381.7 Q68,383.5 72.8,381.7 Z" fill="#1d6e6a" />
-                    <path d="M68,371.1 L64.3,380.3 Q67.3,381.9 70,379.4 Z" fill="#f0f9ff" opacity="0.92" />
-                    <path d="M62.9,386.8 Q66.4,388.1 70.5,386.3" fill="none" stroke="#e0f2fe" stroke-width="1.4" stroke-linecap="round" opacity="0.8" />
-                    <ellipse cx="97.6" cy="393" rx="6.3" ry="2" fill="#09192c" opacity="0.32" />
-                    <rect x="95.2" y="388.4" width="1.6" height="4.4" fill="#4a2c18" />
-                    <path d="M96,377.7 L89,390.4 Q96,392.8 103,390.4 Z" fill="#0d3b3e" />
-                    <path d="M96,373.8 L90.4,384.9 Q96,386.9 101.6,384.9 Z" fill="#145354" />
-                    <path d="M96,370.6 L91.9,379.7 Q96,381.3 100.1,379.7 Z" fill="#1d6e6a" />
-                    <path d="M96,370.6 L92.8,378.5 Q95.4,379.9 97.8,377.7 Z" fill="#f0f9ff" opacity="0.92" />
-                    <path d="M91.6,384.1 Q94.6,385.3 98.1,383.7" fill="none" stroke="#e0f2fe" stroke-width="1.2" stroke-linecap="round" opacity="0.8" />
-                    <ellipse cx="130.1" cy="405" rx="8.1" ry="2.5" fill="#09192c" opacity="0.32" />
-                    <rect x="127" y="399.4" width="2.1" height="5.6" fill="#4a2c18" />
-                    <path d="M128,385.8 L119,402 Q128,405 137,402 Z" fill="#0d3b3e" />
-                    <path d="M128,380.7 L120.8,394.9 Q128,397.4 135.2,394.9 Z" fill="#145354" />
-                    <path d="M128,376.7 L122.8,388.3 Q128,390.3 133.2,388.3 Z" fill="#1d6e6a" />
-                    <path d="M128,376.7 L124,386.8 Q127.3,388.6 130.2,385.8 Z" fill="#f0f9ff" opacity="0.92" />
-                    <path d="M122.4,393.9 Q126.2,395.4 130.7,393.4" fill="none" stroke="#e0f2fe" stroke-width="1.5" stroke-linecap="round" opacity="0.8" />
-                    <ellipse cx="157.7" cy="399" rx="6.7" ry="2.1" fill="#09192c" opacity="0.32" />
-                    <rect x="155.1" y="394.2" width="1.7" height="4.6" fill="#4a2c18" />
-                    <path d="M156,383 L148.6,396.3 Q156,398.8 163.4,396.3 Z" fill="#0d3b3e" />
-                    <path d="M156,378.8 L150.1,390.5 Q156,392.6 161.9,390.5 Z" fill="#145354" />
-                    <path d="M156,375.4 L151.7,385 Q156,386.7 160.3,385 Z" fill="#1d6e6a" />
-                    <path d="M156,375.4 L152.7,383.8 Q155.4,385.3 157.9,383 Z" fill="#f0f9ff" opacity="0.92" />
-                    <path d="M151.4,389.6 Q154.5,390.9 158.2,389.2" fill="none" stroke="#e0f2fe" stroke-width="1.2" stroke-linecap="round" opacity="0.8" />
-                    <ellipse cx="293.6" cy="413" rx="6.3" ry="2" fill="#09192c" opacity="0.32" />
-                    <rect x="291.2" y="408.4" width="1.6" height="4.4" fill="#4a2c18" />
-                    <path d="M292,397.7 L285,410.4 Q292,412.8 299,410.4 Z" fill="#0d3b3e" />
-                    <path d="M292,393.8 L286.4,404.9 Q292,406.9 297.6,404.9 Z" fill="#145354" />
-                    <path d="M292,390.6 L287.9,399.7 Q292,401.3 296.1,399.7 Z" fill="#1d6e6a" />
-                    <path d="M292,390.6 L288.8,398.5 Q291.4,399.9 293.8,397.7 Z" fill="#f0f9ff" opacity="0.92" />
-                    <path d="M287.6,404.1 Q290.6,405.3 294.1,403.7" fill="none" stroke="#e0f2fe" stroke-width="1.2" stroke-linecap="round" opacity="0.8" />
-                    <ellipse cx="324" cy="419" rx="7.7" ry="2.4" fill="#09192c" opacity="0.32" />
-                    <rect x="321" y="413.6" width="2" height="5.3" fill="#4a2c18" />
-                    <path d="M322,400.6 L313.4,416.1 Q322,419 330.6,416.1 Z" fill="#0d3b3e" />
-                    <path d="M322,395.7 L315.1,409.3 Q322,411.7 328.9,409.3 Z" fill="#145354" />
-                    <path d="M322,391.9 L317,403 Q322,404.9 327,403 Z" fill="#1d6e6a" />
-                    <path d="M322,391.9 L318.1,401.5 Q321.3,403.2 324.1,400.6 Z" fill="#f0f9ff" opacity="0.92" />
-                    <path d="M316.7,408.3 Q320.3,409.8 324.6,407.8" fill="none" stroke="#e0f2fe" stroke-width="1.4" stroke-linecap="round" opacity="0.8" />
-                    <ellipse cx="349.5" cy="415" rx="6" ry="1.9" fill="#09192c" opacity="0.32" />
-                    <rect x="347.2" y="410.6" width="1.5" height="4.1" fill="#4a2c18" />
-                    <path d="M348,400.5 L341.4,412.5 Q348,414.7 354.6,412.5 Z" fill="#0d3b3e" />
-                    <path d="M348,396.8 L342.7,407.3 Q348,409.1 353.3,407.3 Z" fill="#145354" />
-                    <path d="M348,393.8 L344.2,402.4 Q348,403.9 351.8,402.4 Z" fill="#1d6e6a" />
-                    <path d="M348,393.8 L345,401.3 Q347.5,402.6 349.7,400.5 Z" fill="#f0f9ff" opacity="0.92" />
-                    <path d="M343.9,406.5 Q346.7,407.6 350,406.1" fill="none" stroke="#e0f2fe" stroke-width="1.1" stroke-linecap="round" opacity="0.8" />
-                    <ellipse cx="579.8" cy="403" rx="7" ry="2.2" fill="#09192c" opacity="0.32" />
-                    <rect x="577.1" y="398" width="1.8" height="4.8" fill="#4a2c18" />
-                    <path d="M578,386.2 L570.2,400.2 Q578,402.9 585.8,400.2 Z" fill="#0d3b3e" />
-                    <path d="M578,381.8 L571.8,394.1 Q578,396.3 584.2,394.1 Z" fill="#145354" />
-                    <path d="M578,378.2 L573.5,388.4 Q578,390.1 582.5,388.4 Z" fill="#1d6e6a" />
-                    <path d="M578,378.2 L574.5,387 Q577.4,388.6 580,386.2 Z" fill="#f0f9ff" opacity="0.92" />
-                    <path d="M573.2,393.2 Q576.4,394.5 580.3,392.8" fill="none" stroke="#e0f2fe" stroke-width="1.3" stroke-linecap="round" opacity="0.8" />
-                    <ellipse cx="608.2" cy="413" rx="8.4" ry="2.6" fill="#09192c" opacity="0.32" />
-                    <rect x="604.9" y="407.2" width="2.2" height="5.8" fill="#4a2c18" />
-                    <path d="M606,393 L596.6,409.9 Q606,413.1 615.4,409.9 Z" fill="#0d3b3e" />
-                    <path d="M606,387.7 L598.5,402.5 Q606,405.1 613.5,402.5 Z" fill="#145354" />
-                    <path d="M606,383.5 L600.6,395.6 Q606,397.7 611.4,395.6 Z" fill="#1d6e6a" />
-                    <path d="M606,383.5 L601.8,394 Q605.3,395.9 608.3,393 Z" fill="#f0f9ff" opacity="0.92" />
-                    <path d="M600.2,401.4 Q604.1,403 608.8,400.9" fill="none" stroke="#e0f2fe" stroke-width="1.6" stroke-linecap="round" opacity="0.8" />
-                    <ellipse cx="30.4" cy="466" rx="9.5" ry="2.9" fill="#09192c" opacity="0.32" />
-                    <rect x="26.8" y="459.7" width="2.4" height="6.5" fill="#4a2c18" />
-                    <path d="M28,443.6 L17.5,462.6 Q28,466.2 38.5,462.6 Z" fill="#0d3b3e" />
-                    <path d="M28,437.7 L19.6,454.3 Q28,457.3 36.4,454.3 Z" fill="#145354" />
-                    <path d="M28,432.9 L21.9,446.6 Q28,449 34.1,446.6 Z" fill="#1d6e6a" />
-                    <path d="M28,432.9 L23.3,444.8 Q27.2,446.9 30.6,443.6 Z" fill="#f0f9ff" opacity="0.92" />
-                    <path d="M21.5,453.1 Q25.9,454.9 31.2,452.5" fill="none" stroke="#e0f2fe" stroke-width="1.8" stroke-linecap="round" opacity="0.8" />
-                    <ellipse cx="64.7" cy="479" rx="10.5" ry="3.3" fill="#09192c" opacity="0.32" />
-                    <rect x="60.6" y="472.1" width="2.7" height="7.3" fill="#4a2c18" />
-                    <path d="M62,454.2 L50.3,475.4 Q62,479.3 73.7,475.4 Z" fill="#0d3b3e" />
-                    <path d="M62,447.6 L52.6,466.1 Q62,469.4 71.4,466.1 Z" fill="#145354" />
-                    <path d="M62,442.4 L55.2,457.5 Q62,460.2 68.8,457.5 Z" fill="#1d6e6a" />
-                    <path d="M62,442.4 L56.7,455.6 Q61.1,457.9 64.9,454.2 Z" fill="#f0f9ff" opacity="0.92" />
-                    <path d="M54.7,464.8 Q59.7,466.8 65.5,464.1" fill="none" stroke="#e0f2fe" stroke-width="2" stroke-linecap="round" opacity="0.8" />
-                    <ellipse cx="107.2" cy="473" rx="8.8" ry="2.7" fill="#09192c" opacity="0.32" />
-                    <rect x="103.9" y="467.1" width="2.2" height="6" fill="#4a2c18" />
-                    <path d="M105,452.2 L95.2,469.8 Q105,473.1 114.8,469.8 Z" fill="#0d3b3e" />
-                    <path d="M105,446.7 L97.2,462.1 Q105,464.9 112.8,462.1 Z" fill="#145354" />
-                    <path d="M105,442.3 L99.3,454.9 Q105,457.1 110.7,454.9 Z" fill="#1d6e6a" />
-                    <path d="M105,442.3 L100.6,453.3 Q104.2,455.2 107.4,452.2 Z" fill="#f0f9ff" opacity="0.92" />
-                    <path d="M99,461 Q103,462.6 107.9,460.4" fill="none" stroke="#e0f2fe" stroke-width="1.6" stroke-linecap="round" opacity="0.8" />
-                    <ellipse cx="597.5" cy="476" rx="9.8" ry="3.1" fill="#09192c" opacity="0.32" />
-                    <rect x="593.7" y="469.5" width="2.5" height="6.8" fill="#4a2c18" />
-                    <path d="M595,452.8 L584.1,472.5 Q595,476.2 605.9,472.5 Z" fill="#0d3b3e" />
-                    <path d="M595,446.7 L586.3,463.9 Q595,467 603.7,463.9 Z" fill="#145354" />
-                    <path d="M595,441.7 L588.7,455.9 Q595,458.4 601.3,455.9 Z" fill="#1d6e6a" />
-                    <path d="M595,441.7 L590.1,454.1 Q594.1,456.2 597.7,452.8 Z" fill="#f0f9ff" opacity="0.92" />
-                    <path d="M588.2,462.7 Q592.8,464.5 598.3,462.1" fill="none" stroke="#e0f2fe" stroke-width="1.8" stroke-linecap="round" opacity="0.8" />
+        <path d="M-20,95 Q140,42 310,78 T660,52 L660,155 Q490,115 310,138 T-20,145 Z" fill="#38bdf8" opacity="0.07" />
+        <g fill="#ffffff" opacity="0.85">
+            <circle cx="64" cy="48" r="1.4" class="twinkle" />
+            <circle cx="142" cy="34" r="1.8" class="twinkle" />
+            <circle cx="235" cy="62" r="1.2" class="twinkle" />
+            <circle cx="318" cy="28" r="1.6" class="twinkle" />
+            <circle cx="412" cy="44" r="1.3" class="twinkle" />
+            <circle cx="568" cy="52" r="1.7" class="twinkle" />
+            <circle cx="515" cy="26" r="1.2" class="twinkle" />
+            <circle cx="96" cy="82" r="1.0" class="twinkle" />
+            <circle cx="195" cy="24" r="1.1" class="twinkle" />
+            <circle cx="364" cy="58" r="1.0" class="twinkle" />
+            <circle cx="605" cy="32" r="1.3" class="twinkle" />
+        </g>
+        <circle cx="485" cy="158" r="118" fill="url(#skiSunGlow)" />
+        <circle cx="485" cy="158" r="46" fill="#fef3c7" opacity="0.35" />
+        <circle cx="485" cy="158" r="28" fill="#fffbeb" opacity="0.96" />
+        <g opacity="0.72">
+            <path d="M-20,350 L18,286 L42,265 L68,224 L94,252 L135,198 L178,242 L205,212 L245,256 L310,185 L356,228 L392,194 L445,248 L488,204 L528,236 L586,184 L624,225 L660,260 L660,360 L-20,360 Z" fill="#2c527d" />
+            <path d="M68,224 L52,248 L64,254 L76,244 L94,252 Z M135,198 L112,228 L128,236 L142,222 L162,238 L135,198 Z M310,185 L284,216 L302,224 L318,208 L338,225 L310,185 Z M586,184 L562,212 L578,220 L595,206 L610,222 L586,184 Z" fill="#93c5fd" opacity="0.45" />
+        </g>
+        <g id="skiFarLeftPeak">
+            <path d="M-15,360 L2,331 L19,312 L34,284 L52,266 L69,232 L85,212 L101,191 L115,168 L121,196 L124,218 L128,244 L132,268 L135,298 L138,328 L142,360 Z" fill="url(#skiDistLit)" />
+            <path d="M115,168 L133,191 L149,214 L167,245 L184,262 L202,292 L219,310 L238,338 L254,360 L142,360 L138,328 L135,298 L132,268 L128,244 L124,218 L121,196 Z" fill="url(#skiDistShade)" />
+            <path d="M115,168 L101,191 L85,212 L69,232 L52,266 L64,276 L72,258 L84,272 L95,248 L106,268 L116,252 L128,266 L132,268 L128,244 L124,218 L121,196 Z" fill="#f1f5f9" opacity="0.92" />
+            <path d="M115,168 L121,196 L124,218 L128,244 L132,268 L143,276 L151,258 L163,273 L172,256 L184,262 L167,245 L149,214 L133,191 Z" fill="#93c5fd" opacity="0.78" />
+            <path d="M52,266 L34,284 L48,302 L68,288 L82,312 L98,292 L114,318 L132,294 L135,298 L132,268 L116,252 L106,268 L95,248 L84,272 L72,258 L64,276 Z" fill="#3b6694" opacity="0.65" />
+            <path d="M132,268 L148,295 L164,282 L182,308 L196,294 L219,310 L202,292 L184,262 L172,256 L163,273 L151,258 L143,276 Z" fill="#183456" opacity="0.7" />
+            <path d="M95,248 L86,296 L78,335 M69,232 L54,288 L38,332 M124,218 L116,278 L110,330" stroke="#e0f2fe" stroke-width="0.9" fill="none" opacity="0.5" />
+            <path d="M115,168 L101,191 L85,212 L69,232 L52,266 M115,168 L121,196 L124,218 L128,244 L132,268" stroke="#ffffff" stroke-width="1.2" fill="none" opacity="0.85" />
+        </g>
+        <g id="skiFarRightPeak">
+            <path d="M390,360 L409,330 L427,304 L445,284 L463,252 L481,232 L499,196 L517,178 L535,152 L538,180 L541,208 L544,234 L546,264 L549,292 L552,326 L555,360 Z" fill="url(#skiDistLit)" />
+            <path d="M535,152 L552,179 L568,199 L584,232 L599,259 L615,278 L630,308 L646,332 L660,360 L555,360 L552,326 L549,292 L546,264 L544,234 L541,208 L538,180 Z" fill="url(#skiDistShade)" />
+            <path d="M535,152 L517,178 L499,196 L481,232 L463,252 L445,284 L461,294 L475,274 L489,292 L505,268 L519,286 L533,269 L546,282 L546,264 L544,234 L541,208 L538,180 Z" fill="url(#skiPeakWarmLit)" />
+            <path d="M535,152 L538,180 L541,208 L544,234 L546,264 L558,285 L569,268 L581,288 L593,271 L606,286 L615,278 L599,259 L584,232 L568,199 L552,179 Z" fill="#7dd3fc" opacity="0.72" />
+            <path d="M481,232 L496,246 L505,268 L489,292 L475,274 L463,252 Z" fill="#60a5fa" opacity="0.35" />
+            <path d="M546,264 L564,302 L578,288 L596,318 L612,302 L630,308 L615,278 L606,286 L593,271 L581,288 L569,268 L558,285 Z" fill="#152e4d" opacity="0.75" />
+            <path d="M505,268 L492,308 L480,342 M475,274 L458,314 L444,346 M533,269 L526,312 L520,348" stroke="#fef3c7" stroke-width="0.9" fill="none" opacity="0.55" />
+            <path d="M535,152 L517,178 L499,196 L481,232 L463,252 L445,284" stroke="#fef08a" stroke-width="1.5" fill="none" opacity="0.92" />
+            <path d="M535,152 L538,180 L541,208 L544,234 L546,264" stroke="#ffffff" stroke-width="1.2" fill="none" opacity="0.88" />
+        </g>
+        <rect x="0" y="265" width="640" height="85" fill="url(#skiMist)" opacity="0.45" />
+        <g id="skiMainLeftPeak">
+            <path d="M68,375 L94,336 L118,296 L143,265 L167,232 L191,178 L216,152 L240,110 L265,76 L270,114 L274,154 L278,188 L283,226 L288,274 L291,308 L295,342 L298,375 Z" fill="url(#skiRockLit)" />
+            <path d="M265,76 L291,108 L316,154 L342,186 L368,233 L393,261 L419,294 L445,340 L470,375 L298,375 L295,342 L291,308 L288,274 L283,226 L278,188 L274,154 L270,114 Z" fill="url(#skiRockShade)" />
+            <path d="M191,178 L208,196 L224,182 L238,208 L254,192 L274,218 L278,188 L274,154 L252,138 L240,110 L216,152 Z" fill="#1e3f66" opacity="0.45" />
+            <path d="M143,265 L166,284 L188,262 L212,286 L236,264 L261,292 L288,274 L291,308 L266,328 L242,304 L218,332 L192,308 L168,336 L142,314 L118,342 L94,336 L118,296 Z" fill="#1c3b5e" opacity="0.72" />
+            <path d="M167,232 L182,248 L198,235 L215,254 L232,238 L248,258 L266,242 L283,226 L261,292 L236,264 L212,286 L188,262 L166,284 L143,265 Z" fill="#284f7a" opacity="0.6" />
+            <path d="M283,226 L306,246 L324,232 L346,258 L368,233 L393,261 L374,285 L354,262 L336,286 L318,264 L301,286 L288,274 Z" fill="#09192e" opacity="0.65" />
+            <path d="M288,274 L308,308 L332,292 L356,322 L378,302 L404,332 L419,294 L393,261 L374,285 L354,262 L336,286 L318,264 L301,286 Z" fill="#061224" opacity="0.7" />
+            <path d="M265,76 L240,110 L216,152 L191,178 L167,232 L143,265 L158,278 L172,256 L188,274 L201,246 L216,272 L229,242 L244,268 L258,248 L272,276 L288,274 L283,226 L278,188 L274,154 L270,114 Z" fill="url(#skiPeakLit)" />
+            <polygon points="218,168 206,192 222,188 228,176" fill="#254973" />
+            <polygon points="228,176 222,188 232,194 236,182" fill="#132a47" />
+            <polygon points="186,212 174,234 190,231 196,218" fill="#254973" />
+            <polygon points="196,218 190,231 201,236 204,224" fill="#132a47" />
+            <polygon points="246,198 236,222 250,218 256,206" fill="#254973" />
+            <polygon points="256,206 250,218 261,225 264,212" fill="#132a47" />
+            <path d="M265,76 L270,114 L274,154 L278,188 L283,226 L288,274 L301,286 L318,264 L336,286 L354,262 L374,285 L393,261 L368,233 L342,186 L316,154 L291,108 Z" fill="url(#skiPeakShade)" />
+            <polygon points="306,158 298,182 314,178 322,166" fill="#0d213b" />
+            <polygon points="332,202 322,228 339,224 348,210" fill="#0d213b" />
+            <path d="M172,256 L154,298 L138,332 L148,334 L166,296 L188,274 Z" fill="#bae6fd" opacity="0.7" />
+            <path d="M216,272 L202,318 L192,348 L204,348 L216,315 L229,242 Z" fill="#93c5fd" opacity="0.65" />
+            <path d="M258,248 L252,304 L246,345 L258,345 L265,302 L272,276 Z" fill="#7dd3fc" opacity="0.6" />
+            <path d="M318,264 L328,312 L338,345 L328,345 L316,308 L301,286 Z" fill="#1e4675" opacity="0.65" />
+            <path d="M265,76 L240,110 L216,152 L191,178 L167,232 L143,265" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.92" />
+            <path d="M265,76 L270,114 L274,154 L278,188 L283,226 L288,274" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0.95" />
+            <path d="M118,296 L146,308 L174,292 M168,336 L198,322 L228,338 M236,264 L252,292 L278,284 M294,296 L326,282 L352,304 M346,258 L372,274 L398,268" stroke="#60a5fa" stroke-width="0.7" fill="none" opacity="0.35" />
+        </g>
+        <g id="skiMainRightPeak">
+            <path d="M278,375 L299,339 L319,312 L339,271 L359,256 L377,212 L396,179 L416,150 L435,118 L439,153 L443,182 L447,219 L450,242 L455,282 L459,314 L462,344 L465,375 Z" fill="url(#skiRockLit)" />
+            <path d="M435,118 L458,150 L482,176 L505,219 L528,243 L552,288 L574,304 L597,342 L620,375 L465,375 L462,344 L459,314 L455,282 L450,242 L447,182 L439,153 Z" fill="url(#skiRockShade)" />
+            <path d="M339,271 L358,291 L377,270 L396,289 L415,274 L434,298 L455,282 L459,314 L432,334 L408,312 L384,336 L358,315 L334,342 L310,324 L299,339 L319,312 Z" fill="#1a385a" opacity="0.75" />
+            <path d="M455,282 L472,298 L488,279 L504,301 L520,282 L536,306 L552,288 L574,304 L554,332 L528,314 L504,338 L478,318 L459,314 Z" fill="#071529" opacity="0.72" />
+            <path d="M435,118 L416,150 L396,179 L377,212 L359,256 L339,271 L358,291 L371,266 L385,285 L398,258 L414,282 L426,256 L439,288 L455,282 L450,242 L447,219 L443,182 L439,153 Z" fill="url(#skiPeakWarmLit)" />
+            <polygon points="398,188 386,212 401,208 408,196" fill="#254973" />
+            <polygon points="408,196 401,208 411,214 415,202" fill="#132a47" />
+            <polygon points="374,228 363,250 378,246 384,235" fill="#254973" />
+            <polygon points="421,216 412,238 425,234 431,222" fill="#254973" />
+            <path d="M435,118 L439,153 L443,182 L447,219 L450,242 L455,282 L472,298 L488,279 L504,301 L520,282 L536,306 L552,288 L528,243 L505,219 L482,176 L458,150 Z" fill="url(#skiPeakShade)" />
+            <polygon points="472,186 464,208 479,204 486,194" fill="#0c2038" />
+            <polygon points="498,226 488,250 504,246 512,234" fill="#0c2038" />
+            <path d="M385,285 L370,324 L356,354 L366,354 L382,322 L398,258 Z" fill="#bae6fd" opacity="0.65" />
+            <path d="M426,256 L418,308 L412,348 L422,348 L431,306 L439,288 Z" fill="#93c5fd" opacity="0.6" />
+            <path d="M488,279 L498,322 L506,352 L496,352 L485,318 L472,298 Z" fill="#1e4675" opacity="0.6" />
+            <path d="M435,118 L416,150 L396,179 L377,212 L359,256 L339,271" fill="none" stroke="#fef9c3" stroke-width="1.5" opacity="0.92" />
+            <path d="M435,118 L439,153 L443,182 L447,219 L450,242 L455,282" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.94" />
+            <path d="M334,342 L362,328 L392,344 M468,318 L496,306 L524,326" stroke="#60a5fa" stroke-width="0.7" fill="none" opacity="0.35" />
+        </g>
+        <g id="skiSummitObservatory" transform="translate(265, 76)">
+            <polygon points="-20,6 -16,-2 16,-2 20,6 12,12 -12,12" fill="#334155" stroke="#1e293b" stroke-width="0.8" />
+            <polygon points="-16,-2 0,-2 0,10 -12,12" fill="#475569" />
+            <path d="M-12,2 V10 M-6,2 V10 M6,2 V10 M12,2 V10" stroke="#1e293b" stroke-width="1" />
+            <rect x="-24" y="-4" width="48" height="2.5" rx="0.6" fill="#64748b" stroke="#0f172a" stroke-width="0.6" />
+            <path d="M-22,-1.5 L-16,4 M22,-1.5 L16,4" stroke="#475569" stroke-width="1.2" />
+            <line x1="-23" y1="-6.5" x2="23" y2="-6.5" stroke="#cbd5e1" stroke-width="0.7" />
+            <path d="M-23,-4 V-6.5 M-18,-4 V-6.5 M-13,-4 V-6.5 M13,-4 V-6.5 M18,-4 V-6.5 M23,-4 V-6.5" stroke="#94a3b8" stroke-width="0.6" />
+            <polygon points="-15,-4 -13,-12 13,-12 15,-4" fill="#1e293b" stroke="#334155" stroke-width="0.8" />
+            <polygon points="-12.5,-5 -11,-10.5 -4.5,-10.5 -4.5,-5" fill="url(#skiWindowGlow)" />
+            <polygon points="-3,-5 -3,-10.5 3,-10.5 3,-5" fill="url(#skiWindowGlow)" />
+            <polygon points="4.5,-5 4.5,-10.5 11,-10.5 12.5,-5" fill="#fde047" opacity="0.85" />
+            <path d="M-8,-10.5 L-8.5,-5 M0,-10.5 V-5 M8,-10.5 L8.5,-5" stroke="#1e293b" stroke-width="0.5" />
+            <polygon points="-18,-11.5 -14,-15 14,-15 18,-11.5" fill="#0f172a" stroke="#475569" stroke-width="0.6" />
+            <path d="M-17,-12 L-13.5,-15 L13.5,-15 L17,-12" fill="none" stroke="#f8fafc" stroke-width="1.6" stroke-linecap="round" />
+            <path d="M-2.2,-15 L-0.8,-29 L0.8,-29 L2.2,-15 Z" fill="none" stroke="#94a3b8" stroke-width="0.8" />
+            <path d="M-1.8,-18 L1.6,-21 M1.8,-18 L-1.6,-21 M-1.4,-22 L1.2,-25 M1.4,-22 L-1.2,-25" stroke="#64748b" stroke-width="0.6" />
+            <line x1="-4.5" y1="-23" x2="4.5" y2="-23" stroke="#cbd5e1" stroke-width="0.8" />
+            <circle cx="-4.5" cy="-23" r="0.9" fill="#38bdf8" />
+            <circle cx="4.5" cy="-23" r="0.9" fill="#38bdf8" />
+            <circle cx="0" cy="-30" r="3.2" fill="#f97316" class="pulse" />
+            <circle cx="0" cy="-30" r="1.6" fill="#fef08a" />
+        </g>
+        <g id="skiTopGondolaTerminal" transform="translate(435, 118)">
+            <polygon points="-22,8 -18,0 16,0 20,8 10,14 -14,14" fill="#1e293b" stroke="#334155" stroke-width="0.8" />
+            <polygon points="-18,0 -2,0 -2,12 -14,14" fill="#334155" />
+            <path d="M-14,2 V11 M-8,2 V11 M4,2 V11 M11,2 V11" stroke="#0f172a" stroke-width="1.1" />
+            <rect x="-24" y="-2.5" width="44" height="3" rx="0.6" fill="#475569" stroke="#94a3b8" stroke-width="0.6" />
+            <ellipse cx="-14" cy="1.5" rx="7" ry="2.2" fill="#0f172a" stroke="#f59e0b" stroke-width="0.9" />
+            <ellipse cx="-14" cy="1.5" rx="3" ry="1" fill="#475569" />
+            <polygon points="-20,-2.5 -16,-11.5 14,-11.5 18,-2.5" fill="#0f2c52" stroke="#64748b" stroke-width="0.8" />
+            <polygon points="-17,-3.5 -14.5,-9.8 -6,-9.8 -6,-3.5" fill="#7dd3fc" opacity="0.9" />
+            <polygon points="-4.5,-3.5 -4.5,-9.8 4.5,-9.8 4.5,-3.5" fill="url(#skiWindowGlow)" opacity="0.92" />
+            <polygon points="6,-3.5 6,-9.8 13,-9.8 15.5,-3.5" fill="#38bdf8" opacity="0.8" />
+            <polygon points="-23,-10.5 -17,-14 16,-14 21,-10.5" fill="#1e293b" stroke="#cbd5e1" stroke-width="0.7" />
+            <path d="M-22,-11 L-16.5,-14 L15.5,-14 L20,-11" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" />
+            <path d="M16,-5 H24 M20,-2.5 V-5 M23.5,-2.5 V-5" stroke="#cbd5e1" stroke-width="0.6" />
+        </g>
+        <g id="skiSnowSlopes">
+            <path d="M0,345 Q165,318 335,342 T640,332 L640,480 L0,480 Z" fill="url(#skiSlopeGrad)" />
+            <path d="M0,345 Q110,330 215,334 Q165,358 85,375 L0,382 Z" fill="#ffffff" opacity="0.55" />
+            <path d="M215,334 Q285,338 335,342 Q410,350 475,342 Q390,378 275,392 Q235,365 215,334 Z" fill="#93c5fd" opacity="0.22" />
+            <path d="M475,342 Q565,336 640,332 L640,385 Q545,372 475,342 Z" fill="#fef3c7" opacity="0.25" />
+            <path d="M0,415 Q210,382 420,412 T640,398 L640,480 L0,480 Z" fill="url(#skiSlopeMid)" opacity="0.92" />
+            <path d="M0,415 Q210,382 420,412 T640,398" fill="none" stroke="#ffffff" stroke-width="1.4" opacity="0.8" />
+            <path d="M0,468 Q260,442 640,465 L640,480 L0,480 Z" fill="url(#skiSlopeFore)" opacity="0.85" />
+            <path d="M0,468 Q260,442 640,465" fill="none" stroke="#f8fafc" stroke-width="1.2" opacity="0.75" />
+        </g>
+        <g id="skiPisteRuns">
+            <path d="M265,86 C235,148 288,210 232,278 C182,339 225,365 195,385 C165,405 125,444 98,446" fill="none" stroke="#cbd5e1" stroke-width="10" stroke-linecap="round" opacity="0.45" />
+            <path d="M265,86 C235,148 288,210 232,278 C182,339 225,365 195,385 C165,405 125,444 98,446" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity="0.88" />
+            <path d="M265,86 C235,148 288,210 232,278 C182,339 225,365 195,385 C165,405 125,444 98,446" fill="none" stroke="#0284c7" stroke-width="1.8" stroke-dasharray="5 5" class="dash" />
+            <path d="M435,124 C405,178 448,235 395,295 C345,352 418,405 375,462" fill="none" stroke="#cbd5e1" stroke-width="8.5" stroke-linecap="round" opacity="0.45" />
+            <path d="M435,124 C405,178 448,235 395,295 C345,352 418,405 375,462" fill="none" stroke="#ffffff" stroke-width="5.8" stroke-linecap="round" opacity="0.85" />
+            <path d="M435,124 C405,178 448,235 395,295 C345,352 418,405 375,462" fill="none" stroke="#ef4444" stroke-width="1.6" stroke-dasharray="5 5" class="dash" />
+            <path d="M222,292 Q195,335 212,368 T145,428" fill="none" stroke="#94a3b8" stroke-width="0.8" opacity="0.55" />
+            <path d="M225,294 Q198,337 215,370 T148,430" fill="none" stroke="#ffffff" stroke-width="0.8" opacity="0.7" />
+        </g>
+        <g id="skiLiftPylons">
+            <g transform="translate(228, 286)">
+                <polygon points="-6,47 6,47 7.5,51 -7.5,51" fill="#64748b" stroke="#1e293b" stroke-width="0.7" />
+                <path d="M-4.5,47 L-1.2,0 M4.5,47 L1.2,0" stroke="#0f172a" stroke-width="1.6" />
+                <path d="M-4.2,42 L3.8,34 M4.2,42 L-3.8,34 M-3.7,34 L3.3,26 M3.7,34 L-3.3,26 M-3.2,26 L2.8,18 M3.2,26 L-2.8,18 M-2.6,18 L2.2,10 M2.6,18 L-2.2,10 M-2,10 L1.5,2 M2,10 L-1.5,2" stroke="#334155" stroke-width="0.9" />
+                <line x1="-11" y1="0" x2="11" y2="0" stroke="#0f172a" stroke-width="2" />
+                <path d="M-9,0 L-2,6.5 M9,0 L2,6.5" stroke="#1e293b" stroke-width="1.1" />
+                <line x1="0" y1="-3.5" x2="0" y2="3" stroke="#1e293b" stroke-width="1.2" />
+                <rect x="-11" y="-2" width="6.5" height="2.4" rx="0.8" fill="#475569" stroke="#cbd5e1" stroke-width="0.5" />
+                <rect x="4.5" y="2" width="6.5" height="2.4" rx="0.8" fill="#475569" stroke="#cbd5e1" stroke-width="0.5" />
+            </g>
+            <path d="M82,428 Q262,258 432,120" fill="none" stroke="#0f172a" stroke-width="1.6" opacity="0.88" />
+            <path d="M82,432 Q262,262 432,124" fill="none" stroke="#334155" stroke-width="1.2" opacity="0.72" />
+        </g>
+        <g id="liftStationHouse">
+            <ellipse cx="76" cy="458" rx="54" ry="7" fill="#0f172a" opacity="0.22" />
+            <path d="M32,450 L114,450 L120,460 L26,460 Z" fill="#334155" stroke="#1e293b" stroke-width="1" />
+            <path d="M32,450 L78,450 L78,460 L26,460 Z" fill="#475569" />
+            <path d="M40,455 H112 M48,450 V460 M64,450 V460 M82,450 V460 M98,450 V460" stroke="#1e293b" stroke-width="0.6" opacity="0.6" />
+            <polygon points="34,448 112,448 116,452 30,452" fill="#cbd5e1" />
+            <polygon points="94,442 120,442 126,452 94,452" fill="#e2e8f0" stroke="#94a3b8" stroke-width="0.8" />
+            <path d="M102,439 V449 M110,439 V449 M118,439 V449" stroke="#dc2626" stroke-width="1.1" />
+            <path d="M102,441 H118 M102,444 H118 M102,447 H118" stroke="#f97316" stroke-width="0.8" stroke-dasharray="2 1" />
+            <rect x="38" y="414" width="40" height="36" rx="1" fill="url(#skiWoodLit)" stroke="#2b180a" stroke-width="1" />
+            <path d="M38,420 H78 M38,426 H78 M38,432 H78 M38,438 H78 M38,444 H78" stroke="#2b180a" stroke-width="0.6" opacity="0.65" />
+            <rect x="38" y="414" width="3" height="36" fill="#3b2313" />
+            <rect x="75" y="414" width="3" height="36" fill="#3b2313" />
+            <rect x="40" y="427" width="36" height="2.2" fill="#3b2313" stroke="#1e293b" stroke-width="0.4" />
+            <rect x="44" y="389" width="6.5" height="14" fill="#475569" stroke="#1e293b" stroke-width="0.8" />
+            <path d="M44,394 H50.5 M44,398 H50.5" stroke="#1e293b" stroke-width="0.6" />
+            <rect x="43" y="387.5" width="8.5" height="2.2" rx="0.6" fill="#f8fafc" />
+            <polygon points="32,417 58,393 84,417" fill="#0f172a" stroke="#475569" stroke-width="1" />
+            <path d="M32,417 L58,393 L84,417" fill="none" stroke="#94a3b8" stroke-width="1.4" />
+            <path d="M31,415.5 Q45,402 58,391 Q71,402 85,415.5" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" />
+            <rect x="54.5" y="401" width="7" height="7" rx="0.6" fill="url(#skiWindowGlow)" stroke="#3b2313" stroke-width="0.7" />
+            <path d="M58,401 V408 M54.5,404.5 H61.5" stroke="#4e2f18" stroke-width="0.6" />
+            <rect x="43" y="418" width="6.5" height="6.5" rx="0.5" fill="url(#skiWindowGlow)" stroke="#2b180a" stroke-width="0.6" />
+            <rect x="52.5" y="418" width="6.5" height="6.5" rx="0.5" fill="url(#skiWindowGlow)" stroke="#2b180a" stroke-width="0.6" />
+            <rect x="62" y="418" width="6.5" height="6.5" rx="0.5" fill="url(#skiWindowGlow)" stroke="#2b180a" stroke-width="0.6" />
+            <path d="M46.2,418 V424.5 M43,421.2 H49.5 M55.7,418 V424.5 M52.5,421.2 H59 M65.2,418 V424.5 M62,421.2 H68.5" stroke="#4e2f18" stroke-width="0.5" />
+            <rect x="43" y="432" width="6.5" height="7" rx="0.5" fill="url(#skiWindowGlow)" stroke="#2b180a" stroke-width="0.6" />
+            <rect x="52.5" y="432" width="6.5" height="7" rx="0.5" fill="url(#skiWindowGlow)" stroke="#2b180a" stroke-width="0.6" />
+            <rect x="63" y="431" width="9" height="19" rx="1" fill="#2b180a" stroke="#92400e" stroke-width="0.8" />
+            <rect x="64.8" y="433.5" width="5.4" height="7.5" rx="0.5" fill="url(#skiWindowGlow)" />
+            <circle cx="70.5" cy="442.5" r="0.8" fill="#fbbf24" />
+            <rect x="78" y="424" width="24" height="26" fill="#1e293b" opacity="0.35" />
+            <path d="M78,450 V422 M101,450 V422" stroke="#0f172a" stroke-width="2.4" />
+            <line x1="90" y1="450" x2="90" y2="422" stroke="#1e293b" stroke-width="1.8" />
+            <ellipse cx="90" cy="427" rx="9" ry="2.5" fill="#334155" stroke="#fbbf24" stroke-width="1" />
+            <polygon points="75,422 104,422 109,430 75,430" fill="#0f2c52" stroke="#38bdf8" stroke-width="1" />
+            <polygon points="77,424 102,424 105,428 77,428" fill="#7dd3fc" opacity="0.45" />
+            <path d="M75,421.5 L104,421.5" stroke="#f8fafc" stroke-width="2" stroke-linecap="round" />
+        </g>
+        <g clip-path="url(#skiCableClip)">
+            <g>
+                <use href="#skiGondolaRed" />
+                <animateMotion dur="24s" repeatCount="indefinite" path="M82,428 Q262,258 432,120" />
+            </g>
+            <g>
+                <use href="#skiGondolaRed" />
+                <animateMotion dur="24s" begin="-12s" repeatCount="indefinite" path="M82,428 Q262,258 432,120" />
+            </g>
+            <g>
+                <use href="#skiGondolaBlue" />
+                <animateMotion dur="24s" begin="-6s" repeatCount="indefinite" path="M432,124 Q262,262 82,432" />
+            </g>
+            <g>
+                <use href="#skiGondolaBlue" />
+                <animateMotion dur="24s" begin="-18s" repeatCount="indefinite" path="M432,124 Q262,262 82,432" />
+            </g>
+        </g>
+        <g id="skiGrandAlpineLodge" transform="translate(385, 388)">
+            <ellipse cx="78" cy="76" rx="126" ry="12" fill="#09192c" opacity="0.28" />
+            <path d="M-26,60 L186,60 L200,84 L-40,84 Z" fill="#334155" stroke="#64748b" stroke-width="1" />
+            <path d="M-38,80 L198,80 L200,84 L-40,84 Z" fill="#1e293b" />
+            <path d="M-24,62 L184,62 L194,78 L-34,78 Z" fill="#475569" />
+            <polygon points="-18,65 116,65 123,78 -25,78" fill="url(#skiPoolGrad)" stroke="#e0f2fe" stroke-width="1.3" />
+            <polygon points="-15,67 113,67 117,73 -19,73" fill="#bae6fd" opacity="0.38" />
+            <line x1="-21" y1="74" x2="119" y2="74" stroke="#ffffff" stroke-width="0.7" opacity="0.6" />
+            <rect x="130" y="65" width="16" height="4" rx="1" fill="#64748b" stroke="#94a3b8" stroke-width="0.5" />
+            <rect x="152" y="65" width="16" height="4" rx="1" fill="#64748b" stroke="#94a3b8" stroke-width="0.5" />
+            <circle cx="-20" cy="63" r="1.5" fill="#fde047" />
+            <circle cx="122" cy="63" r="1.5" fill="#fde047" />
+            <circle cx="176" cy="63" r="1.5" fill="#fde047" />
+            <path d="M-4,66 Q2,46 -2,32 M18,68 Q24,44 19,28 M42,66 Q48,42 43,26 M68,68 Q74,45 69,30 M94,66 Q100,46 95,32" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0.48" stroke-linecap="round" />
+            <path d="M8,70 Q13,52 9,38 M55,70 Q60,50 56,36 M82,70 Q87,52 83,38" fill="none" stroke="#e0f2fe" stroke-width="1.2" opacity="0.35" stroke-linecap="round" />
+
+            <rect x="-10" y="20" width="52" height="41" fill="url(#skiWoodDark)" stroke="#2b180a" stroke-width="1" />
+            <rect x="-10" y="48" width="52" height="13" fill="#334155" stroke="#1e293b" stroke-width="0.8" />
+            <path d="M-10,27 H42 M-10,36 H42 M-10,45 H42" stroke="#1e1108" stroke-width="0.8" />
+            <rect x="-11" y="36.5" width="54" height="2" fill="#3b2313" stroke="#92400e" stroke-width="0.4" />
+            <rect x="-11" y="46.5" width="54" height="2" fill="#3b2313" stroke="#92400e" stroke-width="0.4" />
+            <rect x="-2" y="-1" width="6" height="15" fill="#475569" stroke="#1e293b" stroke-width="0.8" />
+            <rect x="-3" y="-2.5" width="8" height="2" rx="0.5" fill="#f8fafc" />
+            <polygon points="-16,23 16,-4 48,23" fill="#0f172a" stroke="#475569" stroke-width="1" />
+            <path d="M16,-4 L16,23 M2,9 L30,9" stroke="#3b2313" stroke-width="0.9" opacity="0.7" />
+            <path d="M-15,21.5 L16,-3.5 L47,21.5" fill="none" stroke="#f8fafc" stroke-width="2.8" stroke-linecap="round" />
+            <g fill="url(#skiWindowGlow)" stroke="#2b180a" stroke-width="0.5">
+                <rect x="-3" y="28" width="6.5" height="6" rx="0.5" />
+                <rect x="7" y="28" width="6.5" height="6" rx="0.5" />
+                <rect x="17" y="28" width="6.5" height="6" rx="0.5" />
+                <rect x="27" y="28" width="6.5" height="6" rx="0.5" />
+                <rect x="-3" y="38.5" width="6.5" height="6" rx="0.5" />
+                <rect x="7" y="38.5" width="6.5" height="6" rx="0.5" />
+                <rect x="17" y="38.5" width="6.5" height="6" rx="0.5" />
+                <rect x="27" y="38.5" width="6.5" height="6" rx="0.5" />
+                <rect x="-3" y="50" width="6.5" height="7" rx="0.5" />
+                <rect x="7" y="50" width="6.5" height="7" rx="0.5" />
+                <rect x="17" y="50" width="6.5" height="7" rx="0.5" />
+                <rect x="27" y="50" width="6.5" height="7" rx="0.5" />
+            </g>
+
+            <rect x="114" y="20" width="52" height="41" fill="url(#skiWoodDark)" stroke="#2b180a" stroke-width="1" />
+            <rect x="114" y="48" width="52" height="13" fill="#334155" stroke="#1e293b" stroke-width="0.8" />
+            <path d="M114,27 H166 M114,36 H166 M114,45 H166" stroke="#1e1108" stroke-width="0.8" />
+            <rect x="113" y="36.5" width="54" height="2" fill="#3b2313" stroke="#92400e" stroke-width="0.4" />
+            <rect x="113" y="46.5" width="54" height="2" fill="#3b2313" stroke="#92400e" stroke-width="0.4" />
+            <rect x="152" y="-1" width="6" height="15" fill="#475569" stroke="#1e293b" stroke-width="0.8" />
+            <rect x="151" y="-2.5" width="8" height="2" rx="0.5" fill="#f8fafc" />
+            <polygon points="108,23 140,-4 172,23" fill="#0f172a" stroke="#475569" stroke-width="1" />
+            <path d="M140,-4 L140,23 M126,9 L154,9" stroke="#3b2313" stroke-width="0.9" opacity="0.7" />
+            <path d="M109,21.5 L140,-3.5 L171,21.5" fill="none" stroke="#f8fafc" stroke-width="2.8" stroke-linecap="round" />
+            <g fill="url(#skiWindowGlow)" stroke="#2b180a" stroke-width="0.5">
+                <rect x="122" y="28" width="6.5" height="6" rx="0.5" />
+                <rect x="132" y="28" width="6.5" height="6" rx="0.5" />
+                <rect x="142" y="28" width="6.5" height="6" rx="0.5" />
+                <rect x="152" y="28" width="6.5" height="6" rx="0.5" />
+                <rect x="122" y="38.5" width="6.5" height="6" rx="0.5" />
+                <rect x="132" y="38.5" width="6.5" height="6" rx="0.5" />
+                <rect x="142" y="38.5" width="6.5" height="6" rx="0.5" />
+                <rect x="152" y="38.5" width="6.5" height="6" rx="0.5" />
+                <rect x="122" y="50" width="6.5" height="7" rx="0.5" />
+                <rect x="132" y="50" width="6.5" height="7" rx="0.5" />
+                <rect x="142" y="50" width="6.5" height="7" rx="0.5" />
+                <rect x="152" y="50" width="6.5" height="7" rx="0.5" />
+            </g>
+
+            <rect x="38" y="6" width="80" height="55" fill="url(#skiWoodLit)" stroke="#2b180a" stroke-width="1.2" />
+            <rect x="38" y="46" width="80" height="15" fill="#475569" stroke="#1e293b" stroke-width="0.9" />
+            <rect x="38" y="6" width="4.5" height="55" fill="#334155" stroke="#1e293b" stroke-width="0.6" />
+            <rect x="113.5" y="6" width="4.5" height="55" fill="#334155" stroke="#1e293b" stroke-width="0.6" />
+            <polygon points="28,11 78,-28 128,11" fill="#091526" stroke="#64748b" stroke-width="1.2" />
+            <path d="M78,-28 L78,11 M56,-11 L100,-11 M64,-18 L78,-6 L92,-18" stroke="#78350f" stroke-width="1.3" fill="none" />
+            <path d="M29,9.5 L78,-27 L127,9.5" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round" />
+            <path d="M56,61 L56,22 A22,20 0 0,1 100,22 L100,61 Z" fill="url(#skiWindowGlow)" stroke="#78350f" stroke-width="1.5" />
+            <circle cx="78" cy="18" r="5" fill="#ffffff" opacity="0.7" />
+            <circle cx="78" cy="18" r="2.2" fill="#fef08a" />
+            <line x1="78" y1="2" x2="78" y2="61" stroke="#78350f" stroke-width="1.4" />
+            <path d="M67,6 V61 M89,6 V61" stroke="#92400e" stroke-width="0.9" />
+            <path d="M56,22 H100 M56,35 H100 M56,48 H100" stroke="#78350f" stroke-width="1.2" />
+            <g fill="url(#skiWindowGlow)" stroke="#2b180a" stroke-width="0.5">
+                <rect x="44.5" y="15" width="4" height="5.5" rx="0.5" />
+                <rect x="50" y="15" width="4" height="5.5" rx="0.5" />
+                <rect x="44.5" y="25" width="4" height="5.5" rx="0.5" />
+                <rect x="50" y="25" width="4" height="5.5" rx="0.5" />
+                <rect x="44.5" y="35" width="4" height="5.5" rx="0.5" />
+                <rect x="50" y="35" width="4" height="5.5" rx="0.5" />
+                <rect x="44.5" y="48" width="4" height="7" rx="0.5" />
+                <rect x="50" y="48" width="4" height="7" rx="0.5" />
+                <rect x="102" y="15" width="4" height="5.5" rx="0.5" />
+                <rect x="107.5" y="15" width="4" height="5.5" rx="0.5" />
+                <rect x="102" y="25" width="4" height="5.5" rx="0.5" />
+                <rect x="107.5" y="25" width="4" height="5.5" rx="0.5" />
+                <rect x="102" y="35" width="4" height="5.5" rx="0.5" />
+                <rect x="107.5" y="35" width="4" height="5.5" rx="0.5" />
+                <rect x="102" y="48" width="4" height="7" rx="0.5" />
+                <rect x="107.5" y="48" width="4" height="7" rx="0.5" />
+            </g>
+        </g>
+        <g id="skiAlpineConifers">
+            <use href="#skiConifer" transform="translate(42,389) scale(0.78)" />
+            <use href="#skiConifer" transform="translate(68,397) scale(0.95)" />
+            <use href="#skiConifer" transform="translate(96,393) scale(0.82)" />
+            <use href="#skiConifer" transform="translate(128,405) scale(1.05)" />
+            <use href="#skiConifer" transform="translate(156,399) scale(0.86)" />
+            <use href="#skiConifer" transform="translate(182,412) scale(0.72)" />
+            <use href="#skiConifer" transform="translate(292,413) scale(0.82)" />
+            <use href="#skiConifer" transform="translate(322,419) scale(0.98)" />
+            <use href="#skiConifer" transform="translate(348,415) scale(0.78)" />
+            <use href="#skiConifer" transform="translate(578,403) scale(0.90)" />
+            <use href="#skiConifer" transform="translate(606,413) scale(1.08)" />
+            <use href="#skiConifer" transform="translate(626,406) scale(0.76)" />
+            <use href="#skiConifer" transform="translate(28,466) scale(1.22)" />
+            <use href="#skiConifer" transform="translate(62,479) scale(1.35)" />
+            <use href="#skiConifer" transform="translate(105,473) scale(1.14)" />
+            <use href="#skiConifer" transform="translate(595,476) scale(1.28)" />
+        </g>
     </g>
 </svg>
