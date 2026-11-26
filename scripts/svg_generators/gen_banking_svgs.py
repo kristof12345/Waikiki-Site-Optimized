@@ -38,9 +38,6 @@ def build_network_svg(locale: str) -> str:
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" class="ill" viewBox="0 0 1160 520">
     <defs>
-        <clipPath id="bkn-clip1">
-            <rect width="1160" height="520" rx="20" />
-        </clipPath>
         <linearGradient id="bkn-bg" x1="0%" y1="0%" x2="100%" y2="100%">
             <stop offset="0%" stop-color="#021014" />
             <stop offset="50%" stop-color="#041920" />
@@ -96,9 +93,6 @@ def build_network_svg(locale: str) -> str:
             <stop offset="0%" stop-color="#523912" />
             <stop offset="100%" stop-color="#211504" />
         </linearGradient>
-        <filter id="bkn-shadow" x="-12%" y="-12%" width="124%" height="132%">
-            <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#000508" flood-opacity="0.65" />
-        </filter>
         <style>
             @keyframes illPulse {{ 0% {{ transform: scale(0.6); opacity: 0.9; }} 70% {{ transform: scale(1.6); opacity: 0; }} 100% {{ opacity: 0; }} }}
             @keyframes illDash {{ to {{ stroke-dashoffset: -28; }} }}
@@ -113,7 +107,7 @@ def build_network_svg(locale: str) -> str:
             .currency-mark {{ font-family: "Fraunces", Georgia, serif; }}
         </style>
     </defs>
-    <g clip-path="url(#bkn-clip1)">
+    <g>
         <!-- Deep Atmospheric Canvas & Telemetry Grid -->
         <rect width="1160" height="520" fill="url(#bkn-bg)" />
         <rect width="1160" height="520" fill="url(#bkn-ambience)" />
@@ -180,8 +174,8 @@ def build_network_svg(locale: str) -> str:
             <!-- Outer pulsing aura & precision dial ticks -->
             <circle class="pulse-slow" cx="0" cy="0" r="86" fill="none" stroke="rgba(223, 186, 118, 0.35)" stroke-width="1.5" />
             <circle cx="0" cy="0" r="79" fill="none" stroke="rgba(223, 186, 118, 0.25)" stroke-width="1" stroke-dasharray="2 6" />
-            <!-- Main Vault Housing with Drop Shadow -->
-            <circle cx="0" cy="0" r="72" fill="url(#bkn-teal)" stroke="url(#bkn-gold-rim)" stroke-width="2.8" filter="url(#bkn-shadow)" />
+            <!-- Main Vault Housing -->
+            <circle cx="0" cy="0" r="72" fill="url(#bkn-teal)" stroke="url(#bkn-gold-rim)" stroke-width="2.8" />
             <circle cx="0" cy="0" r="66" fill="none" stroke="rgba(252, 237, 199, 0.2)" stroke-width="1" />
             <!-- Rotating Vault Gear Teeth & Locking Bolts -->
             <g class="spin">
@@ -208,12 +202,12 @@ def build_network_svg(locale: str) -> str:
             <!-- WUD Currency Emblem -->
             <text x="0" y="10" fill="#021326" class="currency-mark" font-size="28" font-weight="800" text-anchor="middle">₩</text>
             <!-- Badges -->
-            <g filter="url(#bkn-shadow)">
+            <g>
                 <rect x="-165" y="-96" width="330" height="32" rx="16" fill="url(#bkn-pill)" stroke="url(#bkn-gold-rim)" stroke-width="1.5" />
                 <line x1="-145" y1="-95" x2="145" y2="-95" stroke="rgba(255, 248, 227, 0.25)" stroke-width="1" />
                 <text x="0" y="-75" fill="#fcedc7" font-size="13.5" font-weight="800" text-anchor="middle" letter-spacing="1.2">{apex_title}</text>
             </g>
-            <g filter="url(#bkn-shadow)">
+            <g>
                 <rect x="-135" y="80" width="270" height="30" rx="15" fill="url(#bkn-pill)" stroke="#6BA4D9" stroke-width="1.5" />
                 <line x1="-115" y1="81" x2="115" y2="81" stroke="rgba(163, 210, 255, 0.25)" stroke-width="1" />
                 <text x="0" y="100" fill="#82bdf0" font-size="12.5" font-weight="800" text-anchor="middle" letter-spacing="{apex_badge_letter_spacing}">{apex_badge}</text>
@@ -222,7 +216,7 @@ def build_network_svg(locale: str) -> str:
 
         <!-- 2. PILLAR II: KERESKEDELMI BANKOK / COMMERCIAL BANKS (LEFT) -->
         <g transform="translate(210, 336)">
-            <rect x="-150" y="-68" width="300" height="136" rx="16" fill="url(#bkn-card-bg)" stroke="#2368b5" stroke-width="2" filter="url(#bkn-shadow)" />
+            <rect x="-150" y="-68" width="300" height="136" rx="16" fill="url(#bkn-card-bg)" stroke="#2368b5" stroke-width="2" />
             <rect x="-148" y="-66" width="296" height="78" rx="14" fill="url(#bkn-card-hdr-blue)" />
             <line x1="-134" y1="-67" x2="134" y2="-67" stroke="rgba(130, 189, 240, 0.35)" stroke-width="1" />
             <!-- Architectural Classical Bank Portico & Shield Emblem -->
@@ -256,7 +250,7 @@ def build_network_svg(locale: str) -> str:
 
         <!-- 3. PILLAR III: BEFEKTETÉSI ALAPOK / INVESTMENT FUNDS (RIGHT) -->
         <g transform="translate(950, 336)">
-            <rect x="-150" y="-68" width="300" height="136" rx="16" fill="url(#bkn-card-bg)" stroke="#c29a57" stroke-width="2" filter="url(#bkn-shadow)" />
+            <rect x="-150" y="-68" width="300" height="136" rx="16" fill="url(#bkn-card-bg)" stroke="#c29a57" stroke-width="2" />
             <rect x="-148" y="-66" width="296" height="78" rx="14" fill="url(#bkn-card-hdr-gold)" />
             <line x1="-134" y1="-67" x2="134" y2="-67" stroke="rgba(252, 237, 199, 0.3)" stroke-width="1" />
             <!-- Capital Markets Candlestick Bars & Ascending Yield Curve Icon -->
@@ -284,7 +278,7 @@ def build_network_svg(locale: str) -> str:
 
         <!-- 4. BOTTOM BASE: CITIZEN AND ENTERPRISE DIRECT ACCOUNTS -->
         <g transform="translate(580, 430)">
-            <rect x="-205" y="-42" width="410" height="84" rx="18" fill="url(#bkn-card-bg)" stroke="#6BA4D9" stroke-width="2.2" filter="url(#bkn-shadow)" />
+            <rect x="-205" y="-42" width="410" height="84" rx="18" fill="url(#bkn-card-bg)" stroke="#6BA4D9" stroke-width="2.2" />
             <rect x="-203" y="-40" width="406" height="42" rx="16" fill="url(#bkn-card-hdr-blue)" />
             <line x1="-185" y1="-41" x2="185" y2="-41" stroke="rgba(163, 210, 255, 0.35)" stroke-width="1" />
             <!-- Citizen & Digital Smart Card / EMV Identity Medallion -->
@@ -304,7 +298,7 @@ def build_network_svg(locale: str) -> str:
         </g>
 
         <!-- Top HUD Policy Badges -->
-        <g filter="url(#bkn-shadow)">
+        <g>
             <rect x="40" y="22" width="280" height="38" rx="19" fill="url(#bkn-pill)" stroke="#2368b5" stroke-width="1.5" />
             <line x1="60" y1="23" x2="300" y2="23" stroke="rgba(107, 164, 217, 0.25)" stroke-width="1" />
             <circle cx="64" cy="41" r="6" fill="#2ecc71" class="pulse" />
@@ -403,9 +397,6 @@ def build_rates_svg(locale: str) -> str:
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" class="ill" viewBox="0 0 1160 440">
     <defs>
-        <clipPath id="bkr-clip">
-            <rect width="1160" height="440" rx="20" />
-        </clipPath>
         <linearGradient id="bkr-bg" x1="0%" y1="0%" x2="100%" y2="100%">
             <stop offset="0%" stop-color="#021014" />
             <stop offset="50%" stop-color="#041920" />
@@ -451,9 +442,6 @@ def build_rates_svg(locale: str) -> str:
             <stop offset="0%" stop-color="#061f1e" />
             <stop offset="100%" stop-color="#031110" />
         </linearGradient>
-        <filter id="bkr-shadow" x="-12%" y="-12%" width="124%" height="132%">
-            <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#000508" flood-opacity="0.65" />
-        </filter>
         <style>
             @keyframes illPulse {{ 0% {{ transform: scale(0.6); opacity: 0.9; }} 70% {{ transform: scale(1.6); opacity: 0; }} 100% {{ opacity: 0; }} }}
             @keyframes illDash {{ to {{ stroke-dashoffset: -28; }} }}
@@ -467,7 +455,7 @@ def build_rates_svg(locale: str) -> str:
             text {{ font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }}
         </style>
     </defs>
-    <g clip-path="url(#bkr-clip)">
+    <g>
         <!-- Deep Canvas & Telemetry Grid -->
         <rect width="1160" height="440" fill="url(#bkr-bg)" />
         <rect width="1160" height="440" fill="url(#bkr-ambience)" />
@@ -507,7 +495,7 @@ def build_rates_svg(locale: str) -> str:
 
         <!-- LEFT PANEL: NATIONAL GOLD ANCHOR -->
         <g transform="translate(185, 168)">
-            <rect x="-145" y="-128" width="290" height="256" rx="16" fill="url(#bkr-panel-bg)" stroke="#dfba76" stroke-width="2" filter="url(#bkr-shadow)" />
+            <rect x="-145" y="-128" width="290" height="256" rx="16" fill="url(#bkr-panel-bg)" stroke="#dfba76" stroke-width="2" />
             <rect x="-143" y="-126" width="286" height="36" rx="14" fill="url(#bkr-hdr-gold)" />
             <line x1="-130" y1="-90" x2="130" y2="-90" stroke="rgba(223, 186, 118, 0.25)" stroke-width="1" />
             <text x="0" y="-104" fill="#fcedc7" font-size="14.5" font-weight="800" text-anchor="middle" letter-spacing="1.2">{gold_title}</text>
@@ -525,7 +513,7 @@ def build_rates_svg(locale: str) -> str:
 
         <!-- CENTER PANEL: 0% RETROACTIVE INFLATION TARGET -->
         <g transform="translate(590, 168)">
-            <rect x="-192" y="-128" width="384" height="256" rx="16" fill="url(#bkr-panel-bg)" stroke="#2368b5" stroke-width="2" filter="url(#bkr-shadow)" />
+            <rect x="-192" y="-128" width="384" height="256" rx="16" fill="url(#bkr-panel-bg)" stroke="#2368b5" stroke-width="2" />
             <rect x="-190" y="-126" width="380" height="36" rx="14" fill="url(#bkr-hdr-blue)" />
             <line x1="-175" y1="-90" x2="175" y2="-90" stroke="rgba(107, 164, 217, 0.25)" stroke-width="1" />
             <text x="0" y="-104" fill="#fcedc7" font-size="14.5" font-weight="800" text-anchor="middle" letter-spacing="1.2">{target_title}</text>
@@ -577,7 +565,7 @@ def build_rates_svg(locale: str) -> str:
         <g transform="translate(975, 168)">
             <!-- Upper Card: Deposit Base Rate -->
             <g transform="translate(0, -63)">
-                <rect x="-155" y="-55" width="310" height="110" rx="14" fill="url(#bkr-panel-bg)" stroke="#2ecc71" stroke-width="2" filter="url(#bkr-shadow)" />
+                <rect x="-155" y="-55" width="310" height="110" rx="14" fill="url(#bkr-panel-bg)" stroke="#2ecc71" stroke-width="2" />
                 <line x1="-140" y1="-54" x2="140" y2="-54" stroke="rgba(168, 230, 207, 0.35)" stroke-width="1" />
                 <g transform="translate(-115, -20)">
                     <circle cx="0" cy="0" r="22" fill="#07332c" stroke="#2ecc71" stroke-width="1.6" />
@@ -592,7 +580,7 @@ def build_rates_svg(locale: str) -> str:
             </g>
             <!-- Lower Card: Lending Base Rate -->
             <g transform="translate(0, 63)">
-                <rect x="-155" y="-55" width="310" height="110" rx="14" fill="url(#bkr-panel-bg)" stroke="#dfba76" stroke-width="2" filter="url(#bkr-shadow)" />
+                <rect x="-155" y="-55" width="310" height="110" rx="14" fill="url(#bkr-panel-bg)" stroke="#dfba76" stroke-width="2" />
                 <line x1="-140" y1="-54" x2="140" y2="-54" stroke="rgba(252, 237, 199, 0.3)" stroke-width="1" />
                 <!-- Detailed Corporate Headquarters & Enterprise Charter Icon -->
                 <g transform="translate(-115, -20)">
@@ -617,13 +605,13 @@ def build_rates_svg(locale: str) -> str:
         </g>
 
         <!-- Bottom Policy Telemetry Bars -->
-        <g filter="url(#bkr-shadow)">
+        <g>
             <rect x="40" y="348" width="380" height="52" rx="12" fill="url(#bkr-subbox)" stroke="rgba(223, 186, 118, 0.45)" stroke-width="1.4" />
             <circle cx="54" cy="366" r="3.5" fill="#f5c46e" />
             <text x="66" y="371" fill="#f5c46e" font-size="14" font-weight="800" letter-spacing="1">{council_title}</text>
             <text x="66" y="389" fill="#bedbd6" font-size="12.5" font-weight="600">{council_sub}</text>
         </g>
-        <g filter="url(#bkr-shadow)">
+        <g>
             <rect x="740" y="348" width="380" height="52" rx="12" fill="url(#bkr-subbox)" stroke="rgba(107, 164, 217, 0.45)" stroke-width="1.4" />
             <circle cx="1106" cy="366" r="3.5" fill="#7fc0f7" />
             <text x="1094" y="371" fill="#7fc0f7" font-size="14" font-weight="800" letter-spacing="1" text-anchor="end">{dual_title}</text>

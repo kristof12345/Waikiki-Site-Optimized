@@ -71,9 +71,6 @@ def build_offices_svg(locale: str) -> str:
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" class="ill" viewBox="0 0 1160 520">
     <defs>
-        <clipPath id="ct-clip">
-            <rect width="1160" height="520" rx="18" />
-        </clipPath>
         <linearGradient id="ct-bg" x1="0%" y1="0%" x2="100%" y2="100%">
             <stop offset="0%" stop-color="#020b14" />
             <stop offset="50%" stop-color="#041524" />
@@ -139,9 +136,6 @@ def build_offices_svg(locale: str) -> str:
             <stop offset="50%" stop-color="#2d1440" />
             <stop offset="100%" stop-color="#190924" />
         </linearGradient>
-        <filter id="ct-shadow" x="-10%" y="-10%" width="120%" height="128%">
-            <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#000408" flood-opacity="0.65" />
-        </filter>
         <style>
             @keyframes illPulse {{ 0% {{ transform: scale(0.65); opacity: 0.9; }} 75% {{ transform: scale(1.48); opacity: 0; }} 100% {{ opacity: 0; }} }}
             @keyframes illPulseSlow {{ 0% {{ transform: scale(0.88); opacity: 0.75; }} 75% {{ transform: scale(1.32); opacity: 0; }} 100% {{ opacity: 0; }} }}
@@ -174,7 +168,7 @@ def build_offices_svg(locale: str) -> str:
         </style>
     </defs>
 
-    <g clip-path="url(#ct-clip)">
+    <g>
         <!-- Deep Canvas & Subtle Structural Orbital Rings -->
         <rect width="1160" height="520" fill="url(#ct-bg)" />
         <rect width="1160" height="520" fill="url(#ct-ambience)" />
@@ -195,7 +189,7 @@ def build_offices_svg(locale: str) -> str:
         </g>
 
         <!-- TOP HUD STATUS PILLS -->
-        <g filter="url(#ct-shadow)">
+        <g>
             <rect x="40" y="18" width="290" height="34" rx="17" fill="#041824" stroke="#1A528F" stroke-width="1.4" />
             <line x1="60" y1="19" x2="310" y2="19" stroke="rgba(116, 185, 255, 0.25)" stroke-width="1" />
             <circle cx="62" cy="35" r="5.5" fill="#2ecc71" class="pulse" />
@@ -262,7 +256,7 @@ def build_offices_svg(locale: str) -> str:
         <g transform="translate(580, 118)">
             <!-- Pulsing Sovereign Aura -->
             <circle class="pulse-slow" cx="0" cy="0" r="68" fill="none" stroke="rgba(223, 186, 118, 0.35)" stroke-width="1.5" />
-            <circle cx="0" cy="0" r="56" fill="url(#ct-sapphire)" stroke="#dfba76" stroke-width="2.2" filter="url(#ct-shadow)" />
+            <circle cx="0" cy="0" r="56" fill="url(#ct-sapphire)" stroke="#dfba76" stroke-width="2.2" />
             <circle cx="0" cy="0" r="51" fill="none" stroke="rgba(252, 237, 199, 0.22)" stroke-width="0.9" />
             <!-- Counter-Rotating Segmented Rings -->
             <g class="spin">
@@ -281,16 +275,16 @@ def build_offices_svg(locale: str) -> str:
             <polygon points="0,-14 1.2,-11.5 3.8,-11.5 1.7,-10 2.5,-7.5 0,-9 -2.5,-7.5 -1.7,-10 -3.8,-11.5 -1.2,-11.5" fill="#02101e" />
 
             <!-- Top & Bottom Clean Pill Badges -->
-            <rect x="-105" y="-90" width="210" height="28" rx="14" fill="#041824" stroke="#dfba76" stroke-width="1.5" filter="url(#ct-shadow)" />
+            <rect x="-105" y="-90" width="210" height="28" rx="14" fill="#041824" stroke="#dfba76" stroke-width="1.5" />
             <text x="0" y="-71.5" fill="#fcedc7" font-size="13" font-weight="800" text-anchor="middle" letter-spacing="1.2">{hos_top}</text>
 
-            <rect x="-105" y="60" width="210" height="24" rx="12" fill="#041824" stroke="#6BA4D9" stroke-width="1.4" filter="url(#ct-shadow)" />
+            <rect x="-105" y="60" width="210" height="24" rx="12" fill="#041824" stroke="#6BA4D9" stroke-width="1.4" />
             <text x="0" y="75.5" fill="#7fc0f7" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="0.8">{hos_bot}</text>
         </g>
 
         <!-- 2. TOP LEFT WING: DICTATOR -->
         <g transform="translate(200, 128)">
-            <rect x="-160" y="-52" width="320" height="104" rx="16" fill="url(#ct-card-red)" stroke="#d63031" stroke-width="2" filter="url(#ct-shadow)" />
+            <rect x="-160" y="-52" width="320" height="104" rx="16" fill="url(#ct-card-red)" stroke="#d63031" stroke-width="2" />
             <line x1="-142" y1="-51" x2="142" y2="-51" stroke="rgba(255, 118, 117, 0.35)" stroke-width="1" />
             <!-- Kinetic Command Rotor & Sovereign Shield Star -->
             <g transform="translate(-105, 0)">
@@ -313,7 +307,7 @@ def build_offices_svg(locale: str) -> str:
 
         <!-- 3. TOP RIGHT WING: CHANCELLOR -->
         <g transform="translate(960, 128)">
-            <rect x="-160" y="-52" width="320" height="104" rx="16" fill="url(#ct-card-amber)" stroke="#f39c12" stroke-width="2" filter="url(#ct-shadow)" />
+            <rect x="-160" y="-52" width="320" height="104" rx="16" fill="url(#ct-card-amber)" stroke="#f39c12" stroke-width="2" />
             <line x1="-142" y1="-51" x2="142" y2="-51" stroke="rgba(243, 156, 18, 0.35)" stroke-width="1" />
             <!-- Kinetic Fiscal Rotor & Chancellery Seal Ledger -->
             <g transform="translate(-105, 0)">
@@ -337,7 +331,7 @@ def build_offices_svg(locale: str) -> str:
 
         <!-- 4. LOWER LEFT PILLAR: PARLIAMENT (HEMICYCLE CHAMBER DIAGRAM) -->
         <g transform="translate(200, 352)">
-            <rect x="-160" y="-102" width="320" height="204" rx="16" fill="url(#ct-card-green)" stroke="#2ecc71" stroke-width="2" filter="url(#ct-shadow)" />
+            <rect x="-160" y="-102" width="320" height="204" rx="16" fill="url(#ct-card-green)" stroke="#2ecc71" stroke-width="2" />
             <line x1="-142" y1="-101" x2="142" y2="-101" stroke="rgba(46, 204, 113, 0.35)" stroke-width="1" />
             <!-- Header & Seat Count Pill -->
             <text x="-136" y="-71" fill="#fbf7f0" font-size="15" font-weight="800" letter-spacing="0.6">{par_title}</text>
@@ -382,7 +376,7 @@ def build_offices_svg(locale: str) -> str:
 
         <!-- 5. PRESIDENT NODE -->
         <g transform="translate(580, 294)">
-            <rect x="-155" y="-44" width="310" height="88" rx="16" fill="url(#ct-card-blue)" stroke="#0984e3" stroke-width="2" filter="url(#ct-shadow)" />
+            <rect x="-155" y="-44" width="310" height="88" rx="16" fill="url(#ct-card-blue)" stroke="#0984e3" stroke-width="2" />
             <line x1="-138" y1="-43" x2="138" y2="-43" stroke="rgba(116, 185, 255, 0.35)" stroke-width="1" />
             <!-- Kinetic Compass Rose & Executive Dome Core -->
             <g transform="translate(-105, 0)">
@@ -402,7 +396,7 @@ def build_offices_svg(locale: str) -> str:
 
         <!-- 6. MINISTERS (CABINET) NODE -->
         <g transform="translate(580, 410)">
-            <rect x="-155" y="-44" width="310" height="88" rx="16" fill="url(#ct-card-teal)" stroke="#00cec9" stroke-width="2" filter="url(#ct-shadow)" />
+            <rect x="-155" y="-44" width="310" height="88" rx="16" fill="url(#ct-card-teal)" stroke="#00cec9" stroke-width="2" />
             <line x1="-138" y1="-43" x2="138" y2="-43" stroke="rgba(0, 206, 201, 0.35)" stroke-width="1" />
             <!-- Kinetic 4-Node Cabinet Portfolio Matrix -->
             <g transform="translate(-105, 0)">
@@ -424,7 +418,7 @@ def build_offices_svg(locale: str) -> str:
 
         <!-- 7. LOWER RIGHT PILLAR: COURTS (4-TIER PYRAMID & PRECISION BALANCE) -->
         <g transform="translate(960, 352)">
-            <rect x="-160" y="-102" width="320" height="204" rx="16" fill="url(#ct-card-violet)" stroke="#9b59b6" stroke-width="2" filter="url(#ct-shadow)" />
+            <rect x="-160" y="-102" width="320" height="204" rx="16" fill="url(#ct-card-violet)" stroke="#9b59b6" stroke-width="2" />
             <line x1="-142" y1="-101" x2="142" y2="-101" stroke="rgba(162, 155, 254, 0.35)" stroke-width="1" />
             <!-- Header & Independence Pill -->
             <text x="-136" y="-71" fill="#fbf7f0" font-size="15" font-weight="800" letter-spacing="0.6">{crt_title}</text>
@@ -572,10 +566,9 @@ def build_governance_offices_svg(locale: str) -> str:
     <linearGradient id="gco-amber" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#4f3a14"/><stop offset="1" stop-color="#271c07"/></linearGradient>
     <linearGradient id="gco-violet" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3d2d63"/><stop offset="1" stop-color="#1f1738"/></linearGradient>
     <linearGradient id="gco-gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff6d9"/><stop offset=".45" stop-color="#dfba76"/><stop offset="1" stop-color="#8c6422"/></linearGradient>
-    <filter id="gco-sh" x="-10%" y="-10%" width="120%" height="128%"><feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#00060c" flood-opacity=".6"/></filter>
     <style>text{{font-family:Manrope,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-anchor:middle}}.k{{font-size:{k_size};font-weight:800;letter-spacing:{k_space};fill:#a9dfe4}}.t{{font-size:17px;font-weight:800;letter-spacing:{t_space};fill:#fff9e9}}.b{{font-size:{b_size};font-weight:600;fill:#d0e5e6}}.f{{font-size:{f_size};font-weight:700;fill:#a7ced3}}.n{{font-size:{n_size};font-weight:800;letter-spacing:{n_space};fill:#f5dca6}}</style>
   </defs>
-  <rect width="1160" height="720" rx="24" fill="url(#gco-bg)"/><rect width="1160" height="720" rx="24" fill="url(#gco-amb)"/>
+  <rect width="1160" height="720" fill="url(#gco-bg)"/><rect width="1160" height="720" fill="url(#gco-amb)"/>
   <g opacity=".14" stroke="#84cbd8" stroke-width=".7" stroke-dasharray="3 8"><path d="M45 72H1115M45 175H1115M45 310H1115M45 445H1115M45 585H1115M45 675H1115"/><path d="M55 28V688M290 28V688M580 28V688M870 28V688M1105 28V688"/></g>
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
     <path d="M580 147V170H205V195M580 147V195M580 147V170H955V195" stroke="rgba(223,186,118,.15)" stroke-width="7"/>
@@ -598,16 +591,16 @@ def build_governance_offices_svg(locale: str) -> str:
     <rect x="760" y="370" width="195" height="20" rx="10" stroke="#dfba76"/>
   </g>
   <g class="n"><text x="205" y="172.5">{lbl_deputy}</text><text x="580" y="172.5">{lbl_exec_m}</text><text x="955" y="172.5">{lbl_leg_a}</text><text x="385" y="353.5">{lbl_elects}</text><text x="775" y="331.5">{lbl_confirms}</text><text x="857.5" y="383.5">{lbl_rec}</text></g>
-  <g transform="translate(580 87)" filter="url(#gco-sh)"><rect x="-170" y="-60" width="340" height="120" rx="22" fill="url(#gco-apex)" stroke="#dfba76" stroke-width="2.4"/><line x1="-148" y1="-58.5" x2="148" y2="-58.5" stroke="rgba(255,248,224,.35)" stroke-width="1"/><circle cy="-36" r="18" fill="#061c2e" stroke="#dfba76" stroke-width="1.2"/><path d="M-12-26h24M-9-26v-9h18v9M-5.5-35v-7h11v7M-2-42v-5h4v5" fill="url(#gco-gold)" stroke="#fff6d9" stroke-width=".8"/><text class="k" y="-4">{dic_k}</text><text class="t" y="21">{dic_t}</text><text class="b" y="42">{dic_b}</text></g>
-  <g transform="translate(205 245)" filter="url(#gco-sh)"><rect x="-150" y="-50" width="300" height="100" rx="18" fill="url(#gco-teal)" stroke="#75c9d7" stroke-width="1.8"/><line x1="-132" y1="-48.5" x2="132" y2="-48.5" stroke="rgba(169,223,228,.3)" stroke-width="1"/><g transform="translate(-124 -24)" fill="none" stroke="#75c9d7" stroke-width="1.3"><polygon points="0,-9 8,-4.5 8,4.5 0,9 -8,4.5 -8,-4.5" fill="#07222b"/><line x1="0" y1="-5" x2="0" y2="5" stroke="#fff9e9" stroke-width="1.6"/></g><text class="k" y="-19">{ch_k}</text><text class="t" y="5">{ch_t}</text><text class="b" y="27">{ch_b}</text><text class="f" y="42">{ch_f}</text></g>
-  <g transform="translate(580 245)" filter="url(#gco-sh)"><rect x="-150" y="-50" width="300" height="100" rx="18" fill="url(#gco-exec)" stroke="#70d2d1" stroke-width="2"/><line x1="-132" y1="-48.5" x2="132" y2="-48.5" stroke="rgba(169,223,228,.35)" stroke-width="1"/><g transform="translate(-124 -24)"><circle r="9" fill="#06262e" stroke="#70d2d1" stroke-width="1.2"/><polygon points="0,-6 2,-2 6,0 2,2 0,6 -2,2 -6,0 -2,-2" fill="#dfba76"/></g><text class="k" y="-19">{pr_k}</text><text class="t" y="5">{pr_t}</text><text class="b" y="27">{pr_b}</text><text class="f" y="42">{pr_f}</text></g>
-  <g transform="translate(955 245)" filter="url(#gco-sh)"><rect x="-150" y="-50" width="300" height="100" rx="18" fill="url(#gco-amber)" stroke="#dfba76" stroke-width="1.8"/><line x1="-132" y1="-48.5" x2="132" y2="-48.5" stroke="rgba(255,246,217,.3)" stroke-width="1"/><g transform="translate(-124 -22)" fill="none" stroke="#dfba76"><path d="M-9 3 A9 9 0 0 1 9 3" stroke-width="2.2" stroke-dasharray="3 1.5"/><path d="M-5 3 A5 5 0 0 1 5 3" stroke="#70d2d1" stroke-width="2" stroke-dasharray="2.5 1.2"/></g><text class="k" y="-19" fill="#f3dba6">{pa_k}</text><text class="t" y="5">{pa_t}</text><text class="b" y="27">{pa_b}</text><text class="f" y="42">{pa_f}</text></g>
-  <g transform="translate(580 378)" filter="url(#gco-sh)"><rect x="-150" y="-48" width="300" height="96" rx="18" fill="url(#gco-teal)" stroke="#70d2d1" stroke-width="1.9"/><line x1="-132" y1="-46.5" x2="132" y2="-46.5" stroke="rgba(169,223,228,.3)" stroke-width="1"/><g transform="translate(-124 -22)" fill="#70d2d1"><rect x="-6" y="-6" width="5" height="5" rx="1"/><rect x="1" y="-6" width="5" height="5" rx="1" fill="#dfba76"/><rect x="-6" y="1" width="5" height="5" rx="1" fill="#dfba76"/><rect x="1" y="1" width="5" height="5" rx="1"/></g><text class="k" y="-18">{mi_k}</text><text class="t" y="4">{mi_t}</text><text class="b" y="25">{mi_b}</text><text class="f" y="40">{mi_f}</text></g>
-  <g transform="translate(205 455)" filter="url(#gco-sh)"><rect x="-150" y="-45" width="300" height="90" rx="17" fill="url(#gco-amber)" stroke="#d7b369" stroke-width="1.6"/><line x1="-132" y1="-43.5" x2="132" y2="-43.5" stroke="rgba(255,246,217,.25)" stroke-width="1"/><text class="k" y="-15" fill="#f3dba6">{co_k}</text><text class="t" y="5">{co_t}</text><text class="b" y="27">{co_b}</text><text class="f" y="42">{co_f}</text></g>
-  <g transform="translate(955 455)" filter="url(#gco-sh)"><rect x="-150" y="-45" width="300" height="90" rx="17" fill="url(#gco-amber)" stroke="#d7b369" stroke-width="1.6"/><line x1="-132" y1="-43.5" x2="132" y2="-43.5" stroke="rgba(255,246,217,.25)" stroke-width="1"/><text class="k" y="-15" fill="#f3dba6">{se_k}</text><text class="t" y="5">{se_t}</text><text class="b" y="27">{se_b}</text><text class="f" y="42">{se_f}</text></g>
-  <g transform="translate(580 510)" filter="url(#gco-sh)"><rect x="-150" y="-45" width="300" height="90" rx="18" fill="url(#gco-teal)" stroke="#70d2d1" stroke-width="1.7"/><line x1="-132" y1="-43.5" x2="132" y2="-43.5" stroke="rgba(169,223,228,.25)" stroke-width="1"/><text class="k" y="-15">{mp_k}</text><text class="b" y="7">{mp_b}</text><text class="f" y="28">{mp_f}</text></g>
-  <g transform="translate(580 625)" filter="url(#gco-sh)"><rect x="-150" y="-40" width="300" height="80" rx="17" fill="url(#gco-violet)" stroke="#baa7eb" stroke-width="1.9"/><line x1="-132" y1="-38.5" x2="132" y2="-38.5" stroke="rgba(222,212,255,.3)" stroke-width="1"/><g transform="translate(-124 -16)" stroke="#dfba76" stroke-width="1.2" fill="none"><line x1="-7" y1="-2" x2="7" y2="-2"/><line x1="0" y1="-5" x2="0" y2="5"/><path d="M-9 3 L-7 -2 L-5 3 Z M5 3 L7 -2 L9 3 Z" fill="#dfba76"/></g><text class="k" y="-12" fill="#ded4ff">{sc_k}</text><text x="0" y="14"{sc_t_attr}>{sc_t}</text><text class="f" y="30">{sc_f}</text></g>
-  <g transform="translate(915 625)" filter="url(#gco-sh)"><rect x="-150" y="-40" width="300" height="80" rx="17" fill="url(#gco-violet)" stroke="#a995df" stroke-width="1.5"/><line x1="-132" y1="-38.5" x2="132" y2="-38.5" stroke="rgba(222,212,255,.25)" stroke-width="1"/><text class="k" y="-12" fill="#ded4ff">{ju_k}</text><text class="b" y="11">{ju_b}</text><text class="f" y="28">{ju_f}</text></g>
+  <g transform="translate(580 87)"><rect x="-170" y="-60" width="340" height="120" rx="22" fill="url(#gco-apex)" stroke="#dfba76" stroke-width="2.4"/><line x1="-148" y1="-58.5" x2="148" y2="-58.5" stroke="rgba(255,248,224,.35)" stroke-width="1"/><circle cy="-36" r="18" fill="#061c2e" stroke="#dfba76" stroke-width="1.2"/><path d="M-12-26h24M-9-26v-9h18v9M-5.5-35v-7h11v7M-2-42v-5h4v5" fill="url(#gco-gold)" stroke="#fff6d9" stroke-width=".8"/><text class="k" y="-4">{dic_k}</text><text class="t" y="21">{dic_t}</text><text class="b" y="42">{dic_b}</text></g>
+  <g transform="translate(205 245)"><rect x="-150" y="-50" width="300" height="100" rx="18" fill="url(#gco-teal)" stroke="#75c9d7" stroke-width="1.8"/><line x1="-132" y1="-48.5" x2="132" y2="-48.5" stroke="rgba(169,223,228,.3)" stroke-width="1"/><g transform="translate(-124 -24)" fill="none" stroke="#75c9d7" stroke-width="1.3"><polygon points="0,-9 8,-4.5 8,4.5 0,9 -8,4.5 -8,-4.5" fill="#07222b"/><line x1="0" y1="-5" x2="0" y2="5" stroke="#fff9e9" stroke-width="1.6"/></g><text class="k" y="-19">{ch_k}</text><text class="t" y="5">{ch_t}</text><text class="b" y="27">{ch_b}</text><text class="f" y="42">{ch_f}</text></g>
+  <g transform="translate(580 245)"><rect x="-150" y="-50" width="300" height="100" rx="18" fill="url(#gco-exec)" stroke="#70d2d1" stroke-width="2"/><line x1="-132" y1="-48.5" x2="132" y2="-48.5" stroke="rgba(169,223,228,.35)" stroke-width="1"/><g transform="translate(-124 -24)"><circle r="9" fill="#06262e" stroke="#70d2d1" stroke-width="1.2"/><polygon points="0,-6 2,-2 6,0 2,2 0,6 -2,2 -6,0 -2,-2" fill="#dfba76"/></g><text class="k" y="-19">{pr_k}</text><text class="t" y="5">{pr_t}</text><text class="b" y="27">{pr_b}</text><text class="f" y="42">{pr_f}</text></g>
+  <g transform="translate(955 245)"><rect x="-150" y="-50" width="300" height="100" rx="18" fill="url(#gco-amber)" stroke="#dfba76" stroke-width="1.8"/><line x1="-132" y1="-48.5" x2="132" y2="-48.5" stroke="rgba(255,246,217,.3)" stroke-width="1"/><g transform="translate(-124 -22)" fill="none" stroke="#dfba76"><path d="M-9 3 A9 9 0 0 1 9 3" stroke-width="2.2" stroke-dasharray="3 1.5"/><path d="M-5 3 A5 5 0 0 1 5 3" stroke="#70d2d1" stroke-width="2" stroke-dasharray="2.5 1.2"/></g><text class="k" y="-19" fill="#f3dba6">{pa_k}</text><text class="t" y="5">{pa_t}</text><text class="b" y="27">{pa_b}</text><text class="f" y="42">{pa_f}</text></g>
+  <g transform="translate(580 378)"><rect x="-150" y="-48" width="300" height="96" rx="18" fill="url(#gco-teal)" stroke="#70d2d1" stroke-width="1.9"/><line x1="-132" y1="-46.5" x2="132" y2="-46.5" stroke="rgba(169,223,228,.3)" stroke-width="1"/><g transform="translate(-124 -22)" fill="#70d2d1"><rect x="-6" y="-6" width="5" height="5" rx="1"/><rect x="1" y="-6" width="5" height="5" rx="1" fill="#dfba76"/><rect x="-6" y="1" width="5" height="5" rx="1" fill="#dfba76"/><rect x="1" y="1" width="5" height="5" rx="1"/></g><text class="k" y="-18">{mi_k}</text><text class="t" y="4">{mi_t}</text><text class="b" y="25">{mi_b}</text><text class="f" y="40">{mi_f}</text></g>
+  <g transform="translate(205 455)"><rect x="-150" y="-45" width="300" height="90" rx="17" fill="url(#gco-amber)" stroke="#d7b369" stroke-width="1.6"/><line x1="-132" y1="-43.5" x2="132" y2="-43.5" stroke="rgba(255,246,217,.25)" stroke-width="1"/><text class="k" y="-15" fill="#f3dba6">{co_k}</text><text class="t" y="5">{co_t}</text><text class="b" y="27">{co_b}</text><text class="f" y="42">{co_f}</text></g>
+  <g transform="translate(955 455)"><rect x="-150" y="-45" width="300" height="90" rx="17" fill="url(#gco-amber)" stroke="#d7b369" stroke-width="1.6"/><line x1="-132" y1="-43.5" x2="132" y2="-43.5" stroke="rgba(255,246,217,.25)" stroke-width="1"/><text class="k" y="-15" fill="#f3dba6">{se_k}</text><text class="t" y="5">{se_t}</text><text class="b" y="27">{se_b}</text><text class="f" y="42">{se_f}</text></g>
+  <g transform="translate(580 510)"><rect x="-150" y="-45" width="300" height="90" rx="18" fill="url(#gco-teal)" stroke="#70d2d1" stroke-width="1.7"/><line x1="-132" y1="-43.5" x2="132" y2="-43.5" stroke="rgba(169,223,228,.25)" stroke-width="1"/><text class="k" y="-15">{mp_k}</text><text class="b" y="7">{mp_b}</text><text class="f" y="28">{mp_f}</text></g>
+  <g transform="translate(580 625)"><rect x="-150" y="-40" width="300" height="80" rx="17" fill="url(#gco-violet)" stroke="#baa7eb" stroke-width="1.9"/><line x1="-132" y1="-38.5" x2="132" y2="-38.5" stroke="rgba(222,212,255,.3)" stroke-width="1"/><g transform="translate(-124 -16)" stroke="#dfba76" stroke-width="1.2" fill="none"><line x1="-7" y1="-2" x2="7" y2="-2"/><line x1="0" y1="-5" x2="0" y2="5"/><path d="M-9 3 L-7 -2 L-5 3 Z M5 3 L7 -2 L9 3 Z" fill="#dfba76"/></g><text class="k" y="-12" fill="#ded4ff">{sc_k}</text><text x="0" y="14"{sc_t_attr}>{sc_t}</text><text class="f" y="30">{sc_f}</text></g>
+  <g transform="translate(915 625)"><rect x="-150" y="-40" width="300" height="80" rx="17" fill="url(#gco-violet)" stroke="#a995df" stroke-width="1.5"/><line x1="-132" y1="-38.5" x2="132" y2="-38.5" stroke="rgba(222,212,255,.25)" stroke-width="1"/><text class="k" y="-12" fill="#ded4ff">{ju_k}</text><text class="b" y="11">{ju_b}</text><text class="f" y="28">{ju_f}</text></g>
 </svg>"""
 
 

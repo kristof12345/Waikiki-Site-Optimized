@@ -1,8 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="ill" viewBox="0 0 1160 520">
 <defs>
-<clipPath id="ct-clip">
-<rect width="1160" height="520" rx="18" />
-</clipPath>
 <linearGradient id="ct-bg" x1="0%" y1="0%" x2="100%" y2="100%">
 <stop offset="0%" stop-color="#020b14" />
 <stop offset="50%" stop-color="#041524" />
@@ -68,9 +65,6 @@
 <stop offset="50%" stop-color="#2d1440" />
 <stop offset="100%" stop-color="#190924" />
 </linearGradient>
-<filter id="ct-shadow" x="-10%" y="-10%" width="120%" height="128%">
-<feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#000408" flood-opacity="0.65" />
-</filter>
 <style>
 @keyframes illPulse { 0% { transform: scale(0.65); opacity: 0.9; } 75% { transform: scale(1.48); opacity: 0; } 100% { opacity: 0; } }
 @keyframes illPulseSlow { 0% { transform: scale(0.88); opacity: 0.75; } 75% { transform: scale(1.32); opacity: 0; } 100% { opacity: 0; } }
@@ -102,7 +96,7 @@ animation: none !important;
 text { font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 </style>
 </defs>
-<g clip-path="url(#ct-clip)">
+<g>
 <rect width="1160" height="520" fill="url(#ct-bg)" />
 <rect width="1160" height="520" fill="url(#ct-ambience)" />
 <g fill="none" stroke="rgba(107, 164, 217, 0.07)" stroke-width="1">
@@ -118,7 +112,7 @@ text { font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Ro
 <path d="M24 482 L24 498 L40 498" />
 <path d="M1136 482 L1136 498 L1120 498" />
 </g>
-<g filter="url(#ct-shadow)">
+<g>
 <rect x="40" y="18" width="290" height="34" rx="17" fill="#041824" stroke="#1A528F" stroke-width="1.4" />
 <line x1="60" y1="19" x2="310" y2="19" stroke="rgba(116, 185, 255, 0.25)" stroke-width="1" />
 <circle cx="62" cy="35" r="5.5" fill="#2ecc71" class="pulse" />
@@ -166,7 +160,7 @@ text { font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Ro
 <circle r="4" fill="#a29bfe"><animateMotion dur="5.2s" repeatCount="indefinite"><mpath href="#ct-crt-par" /></animateMotion></circle>
 <g transform="translate(580, 118)">
 <circle class="pulse-slow" cx="0" cy="0" r="68" fill="none" stroke="rgba(223, 186, 118, 0.35)" stroke-width="1.5" />
-<circle cx="0" cy="0" r="56" fill="url(#ct-sapphire)" stroke="#dfba76" stroke-width="2.2" filter="url(#ct-shadow)" />
+<circle cx="0" cy="0" r="56" fill="url(#ct-sapphire)" stroke="#dfba76" stroke-width="2.2" />
 <circle cx="0" cy="0" r="51" fill="none" stroke="rgba(252, 237, 199, 0.22)" stroke-width="0.9" />
 <g class="spin">
 <circle cx="0" cy="0" r="45" fill="none" stroke="url(#ct-gold)" stroke-width="5" stroke-dasharray="14 10" />
@@ -180,13 +174,13 @@ text { font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Ro
 <polygon points="0,-9 11,7 0,7" fill="#0d2c4d" />
 <polygon points="-4.5,7 0,0 4.5,7" fill="url(#ct-gold)" />
 <polygon points="0,-14 1.2,-11.5 3.8,-11.5 1.7,-10 2.5,-7.5 0,-9 -2.5,-7.5 -1.7,-10 -3.8,-11.5 -1.2,-11.5" fill="#02101e" />
-<rect x="-105" y="-90" width="210" height="28" rx="14" fill="#041824" stroke="#dfba76" stroke-width="1.5" filter="url(#ct-shadow)" />
+<rect x="-105" y="-90" width="210" height="28" rx="14" fill="#041824" stroke="#dfba76" stroke-width="1.5" />
 <text x="0" y="-71.5" fill="#fcedc7" font-size="13" font-weight="800" text-anchor="middle" letter-spacing="1.2">ÁLLAMFŐ</text>
-<rect x="-105" y="60" width="210" height="24" rx="12" fill="#041824" stroke="#6BA4D9" stroke-width="1.4" filter="url(#ct-shadow)" />
+<rect x="-105" y="60" width="210" height="24" rx="12" fill="#041824" stroke="#6BA4D9" stroke-width="1.4" />
 <text x="0" y="75.5" fill="#7fc0f7" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="0.8">NEMZETI EGYSÉG</text>
 </g>
 <g transform="translate(200, 128)">
-<rect x="-160" y="-52" width="320" height="104" rx="16" fill="url(#ct-card-red)" stroke="#d63031" stroke-width="2" filter="url(#ct-shadow)" />
+<rect x="-160" y="-52" width="320" height="104" rx="16" fill="url(#ct-card-red)" stroke="#d63031" stroke-width="2" />
 <line x1="-142" y1="-51" x2="142" y2="-51" stroke="rgba(255, 118, 117, 0.35)" stroke-width="1" />
 <g transform="translate(-105, 0)">
 <circle class="pulse" cx="0" cy="0" r="32" fill="none" stroke="rgba(255, 118, 117, 0.45)" stroke-width="1.4" />
@@ -204,7 +198,7 @@ text { font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Ro
 <text x="-60" y="36" fill="#bed5e8" font-size="10.5" font-weight="600">HATÁROZATLAN MANDÁTUM</text>
 </g>
 <g transform="translate(960, 128)">
-<rect x="-160" y="-52" width="320" height="104" rx="16" fill="url(#ct-card-amber)" stroke="#f39c12" stroke-width="2" filter="url(#ct-shadow)" />
+<rect x="-160" y="-52" width="320" height="104" rx="16" fill="url(#ct-card-amber)" stroke="#f39c12" stroke-width="2" />
 <line x1="-142" y1="-51" x2="142" y2="-51" stroke="rgba(243, 156, 18, 0.35)" stroke-width="1" />
 <g transform="translate(-105, 0)">
 <circle class="pulse" cx="0" cy="0" r="32" fill="none" stroke="rgba(243, 156, 18, 0.45)" stroke-width="1.4" />
@@ -223,7 +217,7 @@ text { font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Ro
 <text x="-60" y="36" fill="#bed5e8" font-size="10.5" font-weight="600">DIKTÁTORI HELYETTES</text>
 </g>
 <g transform="translate(200, 352)">
-<rect x="-160" y="-102" width="320" height="204" rx="16" fill="url(#ct-card-green)" stroke="#2ecc71" stroke-width="2" filter="url(#ct-shadow)" />
+<rect x="-160" y="-102" width="320" height="204" rx="16" fill="url(#ct-card-green)" stroke="#2ecc71" stroke-width="2" />
 <line x1="-142" y1="-101" x2="142" y2="-101" stroke="rgba(46, 204, 113, 0.35)" stroke-width="1" />
 <text x="-136" y="-71" fill="#fbf7f0" font-size="15" font-weight="800" letter-spacing="0.6">PARLAMENT</text>
 <rect x="26" y="-87" width="114" height="22" rx="11" fill="#092c1c" stroke="#2ecc71" stroke-width="1.2" />
@@ -252,7 +246,7 @@ text { font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Ro
 <text x="72" y="79" fill="#bed5e8" font-size="10" font-weight="600" text-anchor="middle">KINEVEZÉS · BÍRÁK</text>
 </g>
 <g transform="translate(580, 294)">
-<rect x="-155" y="-44" width="310" height="88" rx="16" fill="url(#ct-card-blue)" stroke="#0984e3" stroke-width="2" filter="url(#ct-shadow)" />
+<rect x="-155" y="-44" width="310" height="88" rx="16" fill="url(#ct-card-blue)" stroke="#0984e3" stroke-width="2" />
 <line x1="-138" y1="-43" x2="138" y2="-43" stroke="rgba(116, 185, 255, 0.35)" stroke-width="1" />
 <g transform="translate(-105, 0)">
 <circle class="pulse" cx="0" cy="0" r="28" fill="none" stroke="rgba(116, 185, 255, 0.45)" stroke-width="1.3" />
@@ -268,7 +262,7 @@ text { font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Ro
 <text x="-60" y="28" fill="#7fc0f7" font-size="10" font-weight="600">KÖZIGAZGATÁS</text>
 </g>
 <g transform="translate(580, 410)">
-<rect x="-155" y="-44" width="310" height="88" rx="16" fill="url(#ct-card-teal)" stroke="#00cec9" stroke-width="2" filter="url(#ct-shadow)" />
+<rect x="-155" y="-44" width="310" height="88" rx="16" fill="url(#ct-card-teal)" stroke="#00cec9" stroke-width="2" />
 <line x1="-138" y1="-43" x2="138" y2="-43" stroke="rgba(0, 206, 201, 0.35)" stroke-width="1" />
 <g transform="translate(-105, 0)">
 <circle cx="0" cy="0" r="24" fill="#023230" stroke="#00cec9" stroke-width="1.6" />
@@ -286,7 +280,7 @@ text { font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Ro
 <text x="-60" y="28" fill="#81ecec" font-size="10" font-weight="600">KONGRESSZUSI KONTROLL</text>
 </g>
 <g transform="translate(960, 352)">
-<rect x="-160" y="-102" width="320" height="204" rx="16" fill="url(#ct-card-violet)" stroke="#9b59b6" stroke-width="2" filter="url(#ct-shadow)" />
+<rect x="-160" y="-102" width="320" height="204" rx="16" fill="url(#ct-card-violet)" stroke="#9b59b6" stroke-width="2" />
 <line x1="-142" y1="-101" x2="142" y2="-101" stroke="rgba(162, 155, 254, 0.35)" stroke-width="1" />
 <text x="-136" y="-71" fill="#fbf7f0" font-size="15" font-weight="800" letter-spacing="0.6">BÍRÓSÁGOK</text>
 <rect x="32" y="-87" width="108" height="22" rx="11" fill="#251034" stroke="#9b59b6" stroke-width="1.2" />

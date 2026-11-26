@@ -1,8 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="ill" viewBox="0 0 1160 440">
 <defs>
-<clipPath id="bkr-clip">
-<rect width="1160" height="440" rx="20" />
-</clipPath>
 <linearGradient id="bkr-bg" x1="0%" y1="0%" x2="100%" y2="100%">
 <stop offset="0%" stop-color="#021014" />
 <stop offset="50%" stop-color="#041920" />
@@ -48,9 +45,6 @@
 <stop offset="0%" stop-color="#061f1e" />
 <stop offset="100%" stop-color="#031110" />
 </linearGradient>
-<filter id="bkr-shadow" x="-12%" y="-12%" width="124%" height="132%">
-<feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#000508" flood-opacity="0.65" />
-</filter>
 <style>
 @keyframes illPulse { 0% { transform: scale(0.6); opacity: 0.9; } 70% { transform: scale(1.6); opacity: 0; } 100% { opacity: 0; } }
 @keyframes illDash { to { stroke-dashoffset: -28; } }
@@ -64,7 +58,7 @@
 text { font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 </style>
 </defs>
-<g clip-path="url(#bkr-clip)">
+<g>
 <rect width="1160" height="440" fill="url(#bkr-bg)" />
 <rect width="1160" height="440" fill="url(#bkr-ambience)" />
 <g fill="none" stroke="rgba(107, 164, 217, 0.05)" stroke-width="1">
@@ -97,7 +91,7 @@ text { font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Ro
 <circle cx="820" cy="231" r="3.8" fill="#041615" stroke="#dfba76" stroke-width="1.6" />
 </g>
 <g transform="translate(185, 168)">
-<rect x="-145" y="-128" width="290" height="256" rx="16" fill="url(#bkr-panel-bg)" stroke="#dfba76" stroke-width="2" filter="url(#bkr-shadow)" />
+<rect x="-145" y="-128" width="290" height="256" rx="16" fill="url(#bkr-panel-bg)" stroke="#dfba76" stroke-width="2" />
 <rect x="-143" y="-126" width="286" height="36" rx="14" fill="url(#bkr-hdr-gold)" />
 <line x1="-130" y1="-90" x2="130" y2="-90" stroke="rgba(223, 186, 118, 0.25)" stroke-width="1" />
 <text x="0" y="-104" fill="#fcedc7" font-size="14.5" font-weight="800" text-anchor="middle" letter-spacing="1.2">NATIONAL GOLD ANCHOR</text>
@@ -121,7 +115,7 @@ text { font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Ro
 <text x="0" y="102" fill="#dfba76" font-size="13.5" font-weight="700" text-anchor="middle">100% INDEPENDENT MONETARY BASE</text>
 </g>
 <g transform="translate(590, 168)">
-<rect x="-192" y="-128" width="384" height="256" rx="16" fill="url(#bkr-panel-bg)" stroke="#2368b5" stroke-width="2" filter="url(#bkr-shadow)" />
+<rect x="-192" y="-128" width="384" height="256" rx="16" fill="url(#bkr-panel-bg)" stroke="#2368b5" stroke-width="2" />
 <rect x="-190" y="-126" width="380" height="36" rx="14" fill="url(#bkr-hdr-blue)" />
 <line x1="-175" y1="-90" x2="175" y2="-90" stroke="rgba(107, 164, 217, 0.25)" stroke-width="1" />
 <text x="0" y="-104" fill="#fcedc7" font-size="14.5" font-weight="800" text-anchor="middle" letter-spacing="1.2">0% RETROACTIVE INFLATION TARGET</text>
@@ -164,7 +158,7 @@ text { font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Ro
 </g>
 <g transform="translate(975, 168)">
 <g transform="translate(0, -63)">
-<rect x="-155" y="-55" width="310" height="110" rx="14" fill="url(#bkr-panel-bg)" stroke="#2ecc71" stroke-width="2" filter="url(#bkr-shadow)" />
+<rect x="-155" y="-55" width="310" height="110" rx="14" fill="url(#bkr-panel-bg)" stroke="#2ecc71" stroke-width="2" />
 <line x1="-140" y1="-54" x2="140" y2="-54" stroke="rgba(168, 230, 207, 0.35)" stroke-width="1" />
 <g transform="translate(-115, -20)">
 <circle cx="0" cy="0" r="22" fill="#07332c" stroke="#2ecc71" stroke-width="1.6" />
@@ -178,7 +172,7 @@ text { font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Ro
 <text x="0" y="44" fill="#fcedc7" font-size="12" font-weight="700" text-anchor="middle">Zero Counterparty Risk · State Guarantee</text>
 </g>
 <g transform="translate(0, 63)">
-<rect x="-155" y="-55" width="310" height="110" rx="14" fill="url(#bkr-panel-bg)" stroke="#dfba76" stroke-width="2" filter="url(#bkr-shadow)" />
+<rect x="-155" y="-55" width="310" height="110" rx="14" fill="url(#bkr-panel-bg)" stroke="#dfba76" stroke-width="2" />
 <line x1="-140" y1="-54" x2="140" y2="-54" stroke="rgba(252, 237, 199, 0.3)" stroke-width="1" />
 <g transform="translate(-115, -20)">
 <circle cx="0" cy="0" r="22" fill="#2e200a" stroke="#dfba76" stroke-width="1.6" />
@@ -198,13 +192,13 @@ text { font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Ro
 <text x="0" y="44" fill="#fcedc7" font-size="12" font-weight="700" text-anchor="middle">5-Tier ESG, Solvency, and Innovation Matrix</text>
 </g>
 </g>
-<g filter="url(#bkr-shadow)">
+<g>
 <rect x="40" y="348" width="380" height="52" rx="12" fill="url(#bkr-subbox)" stroke="rgba(223, 186, 118, 0.45)" stroke-width="1.4" />
 <circle cx="54" cy="366" r="3.5" fill="#f5c46e" />
 <text x="66" y="371" fill="#f5c46e" font-size="14" font-weight="800" letter-spacing="1">MONETARY COUNCIL REGIME</text>
 <text x="66" y="389" fill="#bedbd6" font-size="12.5" font-weight="600">MONTHLY LIQUIDITY VALVE · CASHLESS WUD</text>
 </g>
-<g filter="url(#bkr-shadow)">
+<g>
 <rect x="740" y="348" width="380" height="52" rx="12" fill="url(#bkr-subbox)" stroke="rgba(107, 164, 217, 0.45)" stroke-width="1.4" />
 <circle cx="1106" cy="366" r="3.5" fill="#7fc0f7" />
 <text x="1094" y="371" fill="#7fc0f7" font-size="14" font-weight="800" letter-spacing="1" text-anchor="end">DUAL TRANSMISSION BENCHMARKS</text>
