@@ -1,1 +1,479 @@
-<svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><clipPath id="a"><path d="m0 0h480v300h-480z"/></clipPath><linearGradient id="b" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#1558a8"/><stop offset=".38" stop-color="#3f95d6"/><stop offset=".76" stop-color="#92cef0"/><stop offset="1" stop-color="#e4f5fc"/></linearGradient><radialGradient id="c" cx="86" cy="46" gradientUnits="userSpaceOnUse" r="115"><stop offset="0" stop-color="#fff" stop-opacity=".98"/><stop offset=".14" stop-color="#fffce6" stop-opacity=".85"/><stop offset=".35" stop-color="#fff2be" stop-opacity=".42"/><stop offset=".68" stop-color="#dcf2fc" stop-opacity=".12"/><stop offset="1" stop-color="#dcf2fc" stop-opacity="0"/></radialGradient><linearGradient id="d" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#0d5e82"/><stop offset=".55" stop-color="#1b82a4"/><stop offset="1" stop-color="#48b6cc"/></linearGradient><linearGradient id="e" x1=".2" x2=".8" y1="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#faf5e8"/><stop offset="1" stop-color="#eadfc8"/></linearGradient><linearGradient id="f" x1="0" x2="1" y1="0" y2=".9"><stop offset="0" stop-color="#dcd0b8"/><stop offset=".55" stop-color="#c6b89c"/><stop offset="1" stop-color="#b0a082"/></linearGradient><linearGradient id="g" x1=".15" x2=".75" y1="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#fcf8ee"/><stop offset="1" stop-color="#ede2ca"/></linearGradient><linearGradient id="h" x1="0" x2="1" y1="0" y2=".85"><stop offset="0" stop-color="#d6c8ae"/><stop offset=".5" stop-color="#beae90"/><stop offset="1" stop-color="#a29072"/></linearGradient><linearGradient id="i" x1=".1" x2=".65" y1="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#fdfbf4"/><stop offset="1" stop-color="#efe5ce"/></linearGradient><linearGradient id="j" x1="0" x2=".9" y1="0" y2="1"><stop offset="0" stop-color="#d0c2a6"/><stop offset=".55" stop-color="#b5a486"/><stop offset="1" stop-color="#968466"/></linearGradient><linearGradient id="k" x1="0" x2=".15" y1="0" y2="1"><stop offset="0" stop-color="#98faf0"/><stop offset=".2" stop-color="#3ce2d4"/><stop offset=".55" stop-color="#0eaab6"/><stop offset=".85" stop-color="#07708a"/><stop offset="1" stop-color="#044c66"/></linearGradient><linearGradient id="l" x1="0" x2=".1" y1="0" y2="1"><stop offset="0" stop-color="#9ef8dc"/><stop offset=".22" stop-color="#32d8b4"/><stop offset=".58" stop-color="#0c9e8c"/><stop offset=".88" stop-color="#066866"/><stop offset="1" stop-color="#044448"/></linearGradient><linearGradient id="m" x1="0" x2=".08" y1="0" y2="1"><stop offset="0" stop-color="#8ef8ee"/><stop offset=".16" stop-color="#2cd8ce"/><stop offset=".48" stop-color="#0a9eb0"/><stop offset=".78" stop-color="#056886"/><stop offset="1" stop-color="#033e58"/></linearGradient><linearGradient id="n" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".68" stop-color="#f5f9fc"/><stop offset="1" stop-color="#dae7f4"/></linearGradient><g clip-path="url(#a)"><path d="m0 0h480v126h-480z" fill="url(#b)"/><circle cx="86" cy="46" fill="url(#c)" r="115"/><circle cx="86" cy="46" fill="#fffbe0" opacity=".42" r="22"/><circle cx="86" cy="46" fill="#fff" opacity=".98" r="13.5"/><g opacity=".92"><path d="m242 59c-8 0-10-6-3-9 4-2 9-1 13-5 5-6 14-9 22-6 5-9 17-15 29-12 7-8 22-10 32-3 9-3 21 2 25 11 9-1 18 4 20 11 7 1 11 6 8 10-3 3-16 4-34 4h-95c-10 0-14-1-17-1z" fill="url(#n)"/><path d="m254 46c8-6 18-6 24-1 6-10 20-14 29-7 9-10 24-10 32-1 9-4 20 0 24 8 8-1 15 3 17 8-14-2-34-3-64-3s-52 2-68 4c1-4 3-6 6-8z" fill="#fff" opacity=".88"/><path d="m239 56c19-3 49-4 79-4s54 2 69 4c-3 3-17 4-38 4h-87c-16 0-22-2-23-4z" fill="#c5d8ec" opacity=".65"/></g><g opacity=".84"><path d="m108 71c-6 0-8-4-3-7 4-2 8-2 12-6 5-6 14-8 21-5 6-8 18-10 27-4 7-3 17 1 20 8 7 0 13 4 12 9-1 4-11 5-25 5h-52c-7 0-10 0-12 0z" fill="url(#n)"/><path d="m105 68c17-3 41-3 63-3 14 0 24 1 28 3-3 2-12 3-26 3h-52c-9 0-12-1-13-3z" fill="#c8daec" opacity=".58"/></g><path d="m392 78c-5 0-6-4-1-6s10-6 17-7c6-6 17-7 24-2 7-2 16 1 19 7 6 1 10 4 8 7-2 2-13 2-27 2h-32z" fill="url(#n)" opacity=".74"/><path d="m0 114h480v14h-480z" fill="url(#d)"/><path d="m0 114.8h480" opacity=".7" stroke="#88ecfa" stroke-width=".8"/><path d="m28 118h107m60-.5h120m50 1h93" opacity=".6" stroke="#fff" stroke-linecap="round" stroke-width=".7"/><path d="m0 122q120-1.5 240 0t240-.5" fill="none" opacity=".75" stroke="#fff" stroke-width="1.1"/><path d="m362 123c22-4 56-5 90-3.5 14 .5 23 1.5 28 2.5v4h-118z" fill="#2d5e4a"/><path d="m370 123c18-3 46-3.5 76-2.5v3h-76z" fill="#467e62" opacity=".75"/><path d="m0 122h480v178h-480z" fill="#f4ecda"/><path d="m-10 144c28-5 58-22 86-24 18 7 16 22 38 46h-124z" fill="url(#e)"/><path d="m76 120c42 2 78 18 102 46h-64c-22-24-20-39-38-46z" fill="url(#f)"/><path d="m76 120c18 7 16 22 38 46" fill="none" opacity=".88" stroke="#fff"/><path d="m142 146c40-7 76-26 106-28 20 8 16 25 40 50h-146z" fill="url(#e)"/><path d="m248 118c46 2 88 20 114 50h-74c-24-25-20-42-40-50z" fill="url(#f)"/><path d="m248 118c20 8 16 25 40 50" fill="none" opacity=".88" stroke="#fff"/><path d="m324 145c38-7 72-24 100-26 18 8 14 24 36 49h-136z" fill="url(#e)"/><path d="m424 119c30 2 50 17 66 49h-30c-22-25-18-41-36-49z" fill="url(#f)"/><path d="m424 119c18 8 14 24 36 49" fill="none" opacity=".88" stroke="#fff"/><path d="m44 151c20-7 64-10 104-8 34 2 56 7 60 14s-20 15-62 16-88-3-104-10c-10-5-10-8 2-12z" fill="#d8c69c"/><path d="m48 152.5c20-6.5 62-9.5 100-7.5 32 1.5 52 6 56 12.5s-20 13.5-60 14.5-84-3-98-9.5c-10-4.5-10-6.5 2-10z" fill="url(#k)"/><path d="m52 151.5c30-6.5 82-7.5 130-3.5" fill="none" opacity=".75" stroke="#cbfcf8" stroke-width=".9"/><path d="m84 154q22-1.5 44 0m8 3q20-1.5 40 0" fill="none" opacity=".6" stroke="#fff" stroke-linecap="round" stroke-width=".75"/><path d="m222 150c24-7 72-10 114-8 36 2 60 8 64 15s-22 15-66 16-96-3-114-11c-10-5-10-8 2-12z" fill="#d8c69c"/><path d="m226 151.5c24-6.5 70-9.5 110-7.5 34 1.5 56 7 60 13.5s-22 13.5-64 14.5-92-3-108-10.5c-10-4.5-10-6.5 2-10z" fill="url(#l)"/><path d="m230 150.5c36-6.5 92-7.5 144-2.5" fill="none" opacity=".75" stroke="#ccf8ea" stroke-width=".9"/><path d="m268 153q24-1.5 48 0m8 3q22-1.5 44 0" fill="none" opacity=".6" stroke="#fff" stroke-linecap="round" stroke-width=".75"/><path d="m-15 190c43-10 83-42 119-46 22 14 14 40 44 84h-163z" fill="url(#g)"/><path d="m104 144c52 4 98 34 128 84h-84c-30-44-22-70-44-84z" fill="url(#h)"/><path d="m104 144c22 14 14 40 44 84" fill="none" opacity=".92" stroke="#fff" stroke-width="1.2"/><path d="m204 194c50-10 94-46 132-50 24 16 14 44 46 88h-178z" fill="url(#g)"/><path d="m336 144c52 4 100 36 130 88h-84c-32-44-22-72-46-88z" fill="url(#h)"/><path d="m336 144c24 16 14 44 46 88" fill="none" opacity=".92" stroke="#fff" stroke-width="1.2"/><path d="m398 192c34-8 60-34 84-37h8v77h-92z" fill="url(#g)"/><path d="m78 194c20-14 70-22 124-20s96 12 106 26c8 12-16 28-66 32s-120 0-152-14c-22-9-26-15-12-24z" fill="#cbb68c"/><path d="m82 195.5c20-13.5 68-21 120-19s92 11.5 101 24.5c7 11-15 25.5-63 29s-116 0-146-13c-21-9-25-13-12-21.5z" fill="#e6d4a6"/><path d="m87 197c20-12.5 66-19.5 115-17.5s87 10.5 96 22.5c7 10-14 23-60 26.5s-111 0-140-12.5c-20-8.5-24-11-11-19z" fill="url(#l)"/><path d="m104 188c30-7 72-7 96 0 16 5 2 16-32 18s-70-3-76-10c-4-4 0-6 12-8z" fill="#82f0d8" opacity=".5"/><path d="m158 190c44-4 96 1 118 11 14 7-4 19-44 22s-88-2-102-12c-10-8 0-18 28-21z" fill="#033a3e" opacity=".42"/><path d="m88 196.5c28-13.5 80-19.5 136-16 40 2.5 66 10.5 73 20.5" fill="none" opacity=".82" stroke="#dcfff6" stroke-width="1.1"/><path d="m124 195q22-2 44 0m16-2q26-2 52 0m-88 10q30-2 60 0m14-2q24-1.5 48 0m-158 5q20-1.5 40 0m24 5q30-2 60 0" fill="none" opacity=".62" stroke="#fff" stroke-linecap="round" stroke-width=".9"/><path d="m332 194c18-11 60-15 100-12 32 2 52 10 54 22s-22 24-60 26-80-3-96-14c-12-8-12-14 2-22z" fill="#cbb68c"/><path d="m336 196c18-10.5 58-14.5 96-11.5 30 2 48 9.5 50 20.5s-21 21.5-58 23.5-76-3-90-13.5c-11-7.5-11-11.5 2-19z" fill="url(#k)"/><path d="m362 194c32-5 74-3 96 6 12 5-2 17-34 20s-68-2-78-11c-6-6-2-12 16-15z" fill="#044258" opacity=".38"/><path d="m338 195c26-10 70-13 114-8" fill="none" opacity=".78" stroke="#d0fcf8"/><path d="m364 199q22-1.5 44 0m6 5q22-1.5 44 0m-102 4q22-1.5 44 0" fill="none" opacity=".6" stroke="#fff" stroke-linecap="round" stroke-width=".85"/><path d="m-15 248c47-12 97-56 141-62 30 22 16 62 56 118h-197z" fill="url(#i)"/><path d="m126 186c68 7 128 56 166 118h-110c-40-56-26-96-56-118z" fill="url(#j)"/><g fill="none"><path d="m126 186c30 22 16 62 56 118" opacity=".96" stroke="#fff" stroke-width="1.5"/><g opacity=".8" stroke="#ded0b2" stroke-linecap="round" stroke-width=".95"><path d="m4 254c24-6 50-5 74 1"/><path d="m14 245c26-6 52-5 76 1"/><path d="m26 236c26-6 52-5 76 1"/><path d="m38 227c26-6 52-5 74 1"/><path d="m52 218c24-5 48-4 68 1"/><path d="m68 209c20-4 40-3 58 1"/><path d="m84 200c18-3 34-2 48 1"/><path d="m0 264c30-6 62-4 92 2"/><path d="m8 275c34-7 68-5 100 2"/><path d="m18 286c36-7 74-5 110 3"/><path d="m30 296c38-6 78-4 116 3"/></g><g opacity=".72" stroke="#fff" stroke-linecap="round" stroke-width=".7"><path d="m4 253c24-6 50-5 74 1"/><path d="m14 244c26-6 52-5 76 1"/><path d="m26 235c26-6 52-5 76 1"/><path d="m38 226c26-6 52-5 74 1"/><path d="m52 217c24-5 48-4 68 1"/><path d="m0 263c30-6 62-4 92 2"/><path d="m8 274c34-7 68-5 100 2"/></g></g><path d="m196 244c52-12 100-48 142-54 26 18 16 50 50 94h-192z" fill="url(#g)"/><path d="m338 190c56 6 108 44 140 94h-90c-34-44-24-76-50-94z" fill="url(#h)"/><path d="m338 190c26 18 16 50 50 94" fill="none" opacity=".92" stroke="#fff" stroke-width="1.3"/><path d="m132 250c24-16 86-24 154-22s136 12 162 26c22 12 14 32-22 40s-114 10-184 8-110-14-122-30c-8-11-6-12 12-22z" fill="#c2ab7e"/><path d="m136 252c24-15.5 84-23 150-21s132 11.5 157 25c21 11 13 29-21 36.5s-112 9.5-180 7.5-106-13.5-117-28.5c-8-10.5-6-10.5 11-19.5z" fill="#e8d6a6"/><path d="m141 254c24-14.5 82-22 145-20s127 11 151 24c20 10.5 13 26-20 33s-109 9-175 7-102-13-112-27c-8-10-6-9 11-17z" fill="url(#m)"/><path d="m148 255c34-12 90-16 124-9 26 5 14 18-24 22s-86 1-104-6c-8-4-6-4 4-7z" fill="#82faef" opacity=".54"/><path d="m336 246c38-1 78 5 94 14 12 7-2 16-34 17s-68-6-76-15c-6-7-2-15 16-16z" fill="#82faef" opacity=".44"/><path d="m216 252c56-5 130-1 172 10 30 8 22 22-22 27s-128 4-174-5c-36-7-22-28 24-32z" fill="#02344d" opacity=".48"/><g fill="none" opacity=".45" stroke="#74f6ec" stroke-linecap="round" stroke-width=".9"><path d="m166 258c26-4 54-3 80 1 26-4 52-3 78 1"/><path d="m182 265c28-4 58-3 86 1 28-4 56-3 84 1"/><path d="m156 272c32-4 66-3 98 1 32-4 64-3 96 1"/><path d="m204 279c36-4 72-3 108 1 32-4 64-3 94 1"/><path d="m238 286c36-4 74-3 110 1"/></g><path d="m142 253.5c30-15 92-22 160-19 62 2.5 114 11.5 137 24" fill="none" opacity=".88" stroke="#e8fffb" stroke-width="1.25"/><g fill="none" opacity=".78" stroke="#fff" stroke-linecap="round"><path d="m174 250q9-1 18 0t18 0"/><path d="m226 246q12-1 24 0t24 0"/><path d="m292 248q10-1 20 0t20 0"/><path d="m192 258q13-1 26 0t26 0"/><path d="m266 257q15-1 30 0t30 0"/><path d="m348 256q11-1 22 0t22 0"/><path d="m162 266q10-1 20 0t20 0"/><path d="m232 267q16-1 32 0t32 0"/><path d="m320 265q13-1 26 0t26 0"/><path d="m388 265q9-1 18 0t18 0"/><path d="m202 275q12-1 24 0t24 0"/><path d="m278 276q17-1 34 0t34 0"/><path d="m362 274q12-1 24 0t24 0"/><path d="m242 284q14-1 28 0t28 0"/><path d="m326 283q11-1 22 0t22 0"/></g><path d="m72 304c40-12 76-28 104-30 20 8 32 18 48 30z" fill="url(#i)"/><path d="m176 274c20 8 32 18 48 30" fill="none" opacity=".9" stroke="#fff" stroke-width="1.2"/><path d="m298 304c56-16 106-66 144-74 20 20 12 48 34 74z" fill="url(#i)"/><path d="m442 230c26 5 42 28 50 74h-16c-22-26-14-54-34-74z" fill="url(#j)"/><path d="m442 230c20 20 12 48 34 74" fill="none" opacity=".95" stroke="#fff" stroke-width="1.4"/><g fill="none" opacity=".8" stroke="#ded0b2" stroke-linecap="round" stroke-width=".9"><path d="m336 294c26-7 52-6 78 0"/><path d="m354 283c24-7 50-6 72 0"/><path d="m372 272c22-7 46-6 66 0"/><path d="m390 261c20-6 40-5 56 0"/><path d="m408 250c16-5 30-4 44 0"/></g><g fill="none" stroke="#4e7342" stroke-linecap="round" stroke-width="1.15"><path d="m118 274q-7-12-14-17m15 17q-1-14-4-21m5 21q5-12 11-17m-13 17q-10-7-18-9"/><path d="m128 281q-6-10-12-14m13 14q0-12-1-18m2 18q6-9 12-14"/><path d="m96 285q-7-10-14-15m15 15q-1-12-3-18m4 18q6-10 12-15"/></g><g fill="#d82e3f"><path d="m196 82c4-4.5 9-3.5 12.5 1 3.5-4.5 8.5-5.5 12.5-1-4.5-1.8-9-.8-12.5 3.2-3.5-4-8-5-12.5-3.2z"/><path d="m222 74c3.5-4 8-3 11 1 3-4 7.5-5 11-1-4-1.5-8-.7-11 2.8-3-3.5-7-4.3-11-2.8z"/><path d="m246 81c3-3.5 7-2.5 9.5.8 2.5-3.3 6.5-4.3 9.5-.8-3.5-1.3-7-.5-9.5 2.5-2.5-3-6-3.8-9.5-2.5z"/><path d="m268 71c2.8-3 6-2.2 8.5.6 2.5-2.8 5.7-3.6 8.5-.6-3-1.2-6-.5-8.5 2.2-2.5-2.7-5.5-3.4-8.5-2.2z"/><path d="m289 77c2.5-2.5 5.2-1.8 7.2.5 2-2.3 4.8-3 7.3-.5-2.7-1-5.3-.4-7.3 1.8-2-2.2-4.6-2.8-7.2-1.8z"/></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" class="illustration" viewBox="0 0 480 300">
+    <defs>
+        <clipPath id="lencois-vp">
+            <rect width="480" height="300"/>
+        </clipPath>
+        <linearGradient id="lencois-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#114b96"/>
+            <stop offset="0.34" stop-color="#2e82c9"/>
+            <stop offset="0.68" stop-color="#7bc2eb"/>
+            <stop offset="0.9" stop-color="#cbeafa"/>
+            <stop offset="1" stop-color="#edf8fd"/>
+        </linearGradient>
+        <radialGradient id="lencois-sun-glow" cx="86" cy="46" r="125" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset="0.13" stop-color="#fffde8" stop-opacity="0.9"/>
+            <stop offset="0.34" stop-color="#fff2c2" stop-opacity="0.46"/>
+            <stop offset="0.68" stop-color="#dcf2fc" stop-opacity="0.14"/>
+            <stop offset="1" stop-color="#dcf2fc" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="lencois-sea" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#0b5073"/>
+            <stop offset="0.45" stop-color="#167699"/>
+            <stop offset="0.82" stop-color="#38a6bf"/>
+            <stop offset="1" stop-color="#7ad4e0"/>
+        </linearGradient>
+        <linearGradient id="lencois-dune-lit-1" x1="0.15" y1="0" x2="0.85" y2="1">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset="0.48" stop-color="#faf5e8"/>
+            <stop offset="1" stop-color="#e8dec6"/>
+        </linearGradient>
+        <linearGradient id="lencois-dune-shd-1" x1="0" y1="0" x2="1" y2="0.85">
+            <stop offset="0" stop-color="#d8ccb4"/>
+            <stop offset="0.48" stop-color="#c2b396"/>
+            <stop offset="0.82" stop-color="#b3a384"/>
+            <stop offset="1" stop-color="#c4b598"/>
+        </linearGradient>
+        <linearGradient id="lencois-dune-lit-2" x1="0.12" y1="0" x2="0.78" y2="1">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset="0.45" stop-color="#fcf8ee"/>
+            <stop offset="0.8" stop-color="#f2e8d2"/>
+            <stop offset="1" stop-color="#e4d6ba"/>
+        </linearGradient>
+        <linearGradient id="lencois-dune-shd-2" x1="0" y1="0" x2="1" y2="0.85">
+            <stop offset="0" stop-color="#d2c3a8"/>
+            <stop offset="0.45" stop-color="#b8a788"/>
+            <stop offset="0.78" stop-color="#a29070"/>
+            <stop offset="1" stop-color="#b8a88a"/>
+        </linearGradient>
+        <linearGradient id="lencois-dune-lit-3" x1="0.08" y1="0" x2="0.72" y2="1">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset="0.42" stop-color="#fdfbf4"/>
+            <stop offset="0.78" stop-color="#f3ead4"/>
+            <stop offset="1" stop-color="#e3d5b8"/>
+        </linearGradient>
+        <linearGradient id="lencois-dune-shd-3" x1="0" y1="0" x2="0.92" y2="0.95">
+            <stop offset="0" stop-color="#ccc0a4"/>
+            <stop offset="0.42" stop-color="#b09e7e"/>
+            <stop offset="0.76" stop-color="#968363"/>
+            <stop offset="1" stop-color="#ad9c7c"/>
+        </linearGradient>
+        <linearGradient id="lencois-lag-turq" x1="0" y1="0" x2="0.12" y2="1">
+            <stop offset="0" stop-color="#a8fcf2"/>
+            <stop offset="0.18" stop-color="#45e3d6"/>
+            <stop offset="0.52" stop-color="#12aeb8"/>
+            <stop offset="0.82" stop-color="#07738c"/>
+            <stop offset="1" stop-color="#044c66"/>
+        </linearGradient>
+        <linearGradient id="lencois-lag-em" x1="0" y1="0" x2="0.1" y2="1">
+            <stop offset="0" stop-color="#aefae0"/>
+            <stop offset="0.18" stop-color="#3be0bc"/>
+            <stop offset="0.52" stop-color="#0ea692"/>
+            <stop offset="0.82" stop-color="#066e6a"/>
+            <stop offset="1" stop-color="#034246"/>
+        </linearGradient>
+        <linearGradient id="lencois-lag-fg" x1="0" y1="0" x2="0.08" y2="1">
+            <stop offset="0" stop-color="#a4fcf2"/>
+            <stop offset="0.15" stop-color="#36e0d4"/>
+            <stop offset="0.44" stop-color="#0ca8b8"/>
+            <stop offset="0.74" stop-color="#06708e"/>
+            <stop offset="1" stop-color="#023c57"/>
+        </linearGradient>
+        <linearGradient id="lencois-cloud-top" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset="0.62" stop-color="#f4f9fd"/>
+            <stop offset="1" stop-color="#d2e3f3"/>
+        </linearGradient>
+        <linearGradient id="lencois-cloud-shd" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#d4e4f4" stop-opacity="0.4"/>
+            <stop offset="0.55" stop-color="#b8cfe6" stop-opacity="0.78"/>
+            <stop offset="1" stop-color="#9fbcd9" stop-opacity="0.88"/>
+        </linearGradient>
+        <pattern id="lencois-sand-pat" width="32" height="12" patternUnits="userSpaceOnUse">
+            <path d="M0,4 Q8,2.8 16,4 T32,4 M0,9 Q8,7.8 16,9 T32,9" stroke="#dccdb0" stroke-width="0.5" fill="none" opacity="0.38"/>
+            <path d="M0,3.4 Q8,2.2 16,3.4 T32,3.4" stroke="#ffffff" stroke-width="0.4" fill="none" opacity="0.45"/>
+        </pattern>
+        <pattern id="lencois-caustic-pat" width="36" height="14" patternUnits="userSpaceOnUse">
+            <path d="M0,4 C6,2 12,2 18,4 C24,6 30,6 36,4 M0,10 C6,8 12,8 18,10 C24,12 30,12 36,10" stroke="#96fcf4" stroke-width="0.6" fill="none" opacity="0.32"/>
+            <path d="M9,2 C13,4 15,6 18,4 M27,8 C31,10 33,12 36,10" stroke="#ffffff" stroke-width="0.45" fill="none" opacity="0.28"/>
+        </pattern>
+    </defs>
+
+    <g clip-path="url(#lencois-vp)">
+        <!-- 1. Equatorial Trade-Wind Sky & Solar Corona -->
+        <rect width="480" height="126" fill="url(#lencois-sky)"/>
+        <circle cx="86" cy="46" r="125" fill="url(#lencois-sun-glow)"/>
+        <circle cx="86" cy="46" r="24" fill="#fffce0" opacity="0.46"/>
+        <circle cx="86" cy="46" r="14" fill="#ffffff" opacity="0.98"/>
+
+        <!-- Distant Horizon Cumulus Humilis Cloud Street (Aerial Perspective) -->
+        <g opacity="0.58">
+            <path d="M12,99 C18,95 28,94 36,97 C42,93 52,93 58,97 C64,95 72,96 76,99 Z" fill="#f0f8fc"/>
+            <path d="M188,97 C196,93 208,92 218,95 C226,91 238,91 246,95 C254,93 264,94 270,97 Z" fill="#f0f8fc"/>
+            <path d="M318,98 C326,94 338,94 346,97 C354,94 364,94 372,98 Z" fill="#f0f8fc"/>
+        </g>
+
+        <!-- Sculpted Trade-Wind Cumulus Clouds -->
+        <!-- Main Center-Right Cumulus Bank -->
+        <g opacity="0.95">
+            <path d="M238,59 C231,59 229,53 236,50 C240,48 245,48 249,44 C254,38 264,35 272,38 C278,28 290,23 302,26 C310,17 325,15 336,23 C345,19 357,24 362,34 C371,33 380,38 382,45 C389,46 393,51 390,55 C387,58 374,60 356,60 L256,60 C246,60 241,59 238,59 Z" fill="url(#lencois-cloud-top)"/>
+            <!-- Crisp sunlit upper cauliflower turrets facing left sun -->
+            <path d="M251,45 C257,38 267,37 274,42 C280,31 294,27 304,34 C312,23 328,22 337,32 C346,27 358,31 362,40 C370,39 378,43 380,49 C372,45 362,45 354,48 C344,39 328,39 318,47 C306,40 290,41 280,49 C269,45 258,47 248,52 C249,49 250,47 251,45 Z" fill="#ffffff"/>
+            <!-- Volumetric internal cloud billow shadows -->
+            <path d="M258,52 C266,47 278,46 288,50 C298,42 314,41 326,48 C338,43 352,44 362,50 C370,49 378,51 384,54 C374,56 352,57 318,57 C284,57 264,55 258,52 Z" fill="#dbe8f5" opacity="0.75"/>
+            <!-- Flat trade-wind inversion base shadow -->
+            <path d="M235,55.5 C254,52.5 286,51.5 318,51.5 C350,51.5 375,53.5 389,55.5 C386,58.8 372,60 350,60 L260,60 C243,60 236,58 235,55.5 Z" fill="url(#lencois-cloud-shd)"/>
+        </g>
+
+        <!-- Mid-Left Cumulus Cloud (Bathed in warm near-sun glow) -->
+        <g opacity="0.88">
+            <path d="M106,71 C100,71 98,67 103,64 C107,62 112,61 116,57 C121,51 130,49 138,52 C144,44 156,42 165,48 C173,45 183,49 186,56 C193,56 199,60 198,65 C197,69 187,71 173,71 L118,71 C111,71 108,71 106,71 Z" fill="url(#lencois-cloud-top)"/>
+            <path d="M117,57 C122,51 131,50 138,53 C144,45 156,43 165,49 C172,47 180,50 184,56 C174,53 162,54 153,59 C142,53 128,55 118,62 C112,61 107,63 104,66 C107,62 112,60 117,57 Z" fill="#fffef8"/>
+            <path d="M103,67.5 C120,64.5 145,64 168,64.5 C183,64.5 193,65.5 197,67.5 C194,69.8 185,71 171,71 L116,71 C107,71 104,69.8 103,67.5 Z" fill="url(#lencois-cloud-shd)"/>
+        </g>
+
+        <!-- Far-Right Horizon Cloud -->
+        <g opacity="0.78">
+            <path d="M390,78 C385,78 384,74 389,72 C394,70 399,66 407,64 C413,58 424,57 432,62 C439,60 448,63 452,69 C458,70 462,73 460,76 C458,78.5 447,79 433,79 L398,79 Z" fill="url(#lencois-cloud-top)"/>
+            <path d="M388,76 C402,73.5 424,73.5 444,74 C452,74.2 457,75 459,76.5 C456,78.2 446,79 432,79 L398,79 C391,79 389,77.8 388,76 Z" fill="url(#lencois-cloud-shd)"/>
+        </g>
+
+        <!-- 2. Atlantic Ocean Horizon, Surf Line & Caburé Restinga Oasis -->
+        <rect x="0" y="113" width="480" height="15" fill="url(#lencois-sea)"/>
+        <!-- Distant horizon shimmer & trade-wind ocean swells -->
+        <path d="M0,113.8 L480,113.8" stroke="#9cf2fc" stroke-width="0.8" opacity="0.75"/>
+        <path d="M18,116.5 L142,116.5 M184,116 L326,116 M358,117 L466,117" stroke="#c8f8ff" stroke-width="0.65" opacity="0.65" stroke-linecap="round"/>
+        <path d="M46,119 L174,119 M218,118.8 L348,118.8" stroke="#ffffff" stroke-width="0.8" opacity="0.75" stroke-linecap="round"/>
+        <!-- Foaming Atlantic surf rollers breaking onto the outer coastal sandbar -->
+        <path d="M0,121.5 C64,120.2 128,122.2 192,121.2 C256,120.2 320,122.2 384,121.2 C420,120.8 452,121.5 480,121.8" stroke="#ffffff" stroke-width="1.2" fill="none" opacity="0.85"/>
+
+        <!-- Distant Caburé Restinga Mangrove & Buriti-Palm Oasis on Right Horizon (x=348..480) -->
+        <g>
+            <path d="M348,123.5 C364,120.5 382,118.8 402,118.4 C414,117.5 428,117.5 442,118.4 C458,118.8 470,119.8 480,121.2 L480,126.5 L348,126.5 Z" fill="#234d3c"/>
+            <path d="M356,123 C374,120.2 402,118.8 432,119 C452,119.2 468,120.4 478,121.5 C454,122.2 422,122.5 388,122.8 Z" fill="#3b7056"/>
+            <path d="M364,122 C382,119.8 408,119.2 434,119.8 C412,120.8 386,121.2 364,122 Z" fill="#589472" opacity="0.8"/>
+            <!-- Delicate irregular restinga canopy & buriti-palm crown ridge along oasis horizon -->
+            <path d="M376,119.5 C379,117.8 384,117.6 387,119.2 C391,117.5 397,117.4 401,118.9 C406,117.2 413,117.2 418,118.8 C423,117.4 430,117.5 435,119 C440,117.8 446,118 450,119.5 Z" fill="#1b3d2f" opacity="0.85"/>
+        </g>
+
+        <!-- Base White-Quartz Coastal Sand Sheet -->
+        <rect x="0" y="122" width="480" height="178" fill="#f5eddc"/>
+
+        <!-- ============================================================== -->
+        <!-- TIER 1: Distant Horizon Barchanoid Ridges & Far Trough Lagoons -->
+        <!-- ============================================================== -->
+        <!-- Far Left-Center Sinuous Barchanoid Ridge -->
+        <path d="M-12,145 C8,142 28,134 46,126 C58,121 68,119 77,119.5 C86,123 91,132 97,143 C103,152 110,160 118,167 L-12,167 Z" fill="url(#lencois-dune-lit-1)"/>
+        <path d="M77,119.5 C98,120.5 122,128 144,141 C158,149 170,158 180,167 L118,167 C110,160 103,152 97,143 C91,132 86,123 77,119.5 Z" fill="url(#lencois-dune-shd-1)"/>
+        <!-- Secondary windward sand shoulder -->
+        <path d="M-12,145 C14,142 36,136 56,129 C44,137 26,144 4,149 L-12,151 Z" fill="#ffffff" opacity="0.65"/>
+        <!-- Soft sunlit crest highlight -->
+        <path d="M77,119.5 C86,123 91,132 97,143 C103,152 110,160 118,167" stroke="#ffffff" stroke-width="0.9" fill="none" opacity="0.85"/>
+
+        <!-- Far Center-Right Sinuous Barchanoid Ridge -->
+        <path d="M138,147 C164,142 188,132 212,124 C226,119 238,117.5 248,118 C258,122 263,132 270,144 C276,154 283,161 292,168 L138,168 Z" fill="url(#lencois-dune-lit-1)"/>
+        <path d="M248,118 C274,119.5 302,128 328,143 C344,152 356,160 366,168 L292,168 C283,161 276,154 270,144 C263,132 258,122 248,118 Z" fill="url(#lencois-dune-shd-1)"/>
+        <path d="M158,144 C184,138 208,128 228,122 C214,131 192,140 168,146 Z" fill="#ffffff" opacity="0.6"/>
+        <path d="M248,118 C258,122 263,132 270,144 C276,154 283,161 292,168" stroke="#ffffff" stroke-width="0.9" fill="none" opacity="0.85"/>
+
+        <!-- Far Right Barchanoid Ridge -->
+        <path d="M322,146 C348,141 372,131 394,124 C406,120 416,118.5 424,119 C434,123 439,133 446,144 C452,154 458,161 466,168 L322,168 Z" fill="url(#lencois-dune-lit-1)"/>
+        <path d="M424,119 C446,120.5 466,131 486,154 L490,168 L466,168 C458,161 452,154 446,144 C439,133 434,123 424,119 Z" fill="url(#lencois-dune-shd-1)"/>
+        <path d="M424,119 C434,123 439,133 446,144 C452,154 458,161 466,168" stroke="#ffffff" stroke-width="0.9" fill="none" opacity="0.85"/>
+
+        <!-- Far Interdune Lagoon 1 (Organically nested in trough at foot of Far Left-Center slip-face) -->
+        <g>
+            <!-- Gentle outer damp-sand gradient margin (thin and natural, not a thick uniform donut!) -->
+            <path d="M42,151.5 C64,144.5 106,141.5 148,143.5 C180,145 202,149.5 207,156.5 C210,163 186,171 144,172 C102,173 58,169 42,162 C33,157.5 33,154.5 42,151.5 Z" fill="#dccba4"/>
+            <!-- Shallow golden submerged sand shelf -->
+            <path d="M45,152.2 C66,145.5 108,142.5 148,144.2 C178,145.5 199,150 204,156.8 C207,163 184,170.5 144,171.5 C104,172.5 60,168.5 44,161.8 C36,157.8 36,155 45,152.2 Z" fill="#eadab2"/>
+            <!-- Main turquoise water basin -->
+            <path d="M48,153 C70,146.5 110,143.8 148,145.2 C176,146.4 196,150.8 201,157 C204,163 182,170 144,171 C106,172 62,168 47,161.5 C39,157.8 39,155.8 48,153 Z" fill="url(#lencois-lag-turq)"/>
+            <!-- Submerged slip-face sand fan & deep trough shadow -->
+            <path d="M68,149 C96,144.8 134,144.8 158,148.5 C172,150.5 162,156 134,157.5 C106,159 74,156.5 64,152.5 C60,150.8 61,150 68,149 Z" fill="#8cf8ee" opacity="0.48"/>
+            <path d="M98,152 C132,149.5 170,151.5 186,156.5 C196,159.8 180,166 146,167.5 C112,169 78,166 72,160.5 C68,156.5 76,153.5 98,152 Z" fill="#043f58" opacity="0.38"/>
+            <!-- Delicate foam waterline & wind glints -->
+            <path d="M50,152.5 C78,146 128,144.2 178,148" stroke="#d8fcf8" stroke-width="0.75" fill="none" opacity="0.8"/>
+            <path d="M82,154.5 Q104,153.2 126,154.5 M136,157.2 Q156,156 176,157.2" stroke="#ffffff" stroke-width="0.65" fill="none" opacity="0.6" stroke-linecap="round"/>
+        </g>
+
+        <!-- Far Interdune Lagoon 2 (Nested in trough at foot of Far Center-Right slip-face) -->
+        <g>
+            <path d="M220,150.5 C244,143.5 292,140.5 336,142.5 C370,144 394,149.5 399,156.5 C402,163 376,171 332,172 C288,173 238,169 220,161.5 C211,157 211,153.5 220,150.5 Z" fill="#dccba4"/>
+            <path d="M223,151.2 C247,144.5 294,141.5 336,143.2 C368,144.5 391,150 396,156.8 C399,163 374,170.5 332,171.5 C290,172.5 240,168.5 223,161.2 C214,157 214,154 223,151.2 Z" fill="#eadab2"/>
+            <path d="M226,152 C250,145.5 296,142.8 336,144.2 C366,145.4 388,150.5 393,157 C396,163 372,170 332,171 C292,172 242,168 225,161 C217,157.2 217,154.8 226,152 Z" fill="url(#lencois-lag-em)"/>
+            <path d="M248,148 C278,143.8 318,144 344,147.8 C358,150 348,155.5 318,157 C288,158.5 254,155.8 244,151.8 C239,150 241,149 248,148 Z" fill="#92f8dc" opacity="0.48"/>
+            <path d="M278,151 C314,148.5 356,150.8 374,156 C384,159.5 368,166 332,167.5 C296,169 258,165.8 250,160 C245,156 254,152.8 278,151 Z" fill="#03383c" opacity="0.38"/>
+            <path d="M228,151.5 C262,145 318,143.2 372,147.8" stroke="#d6fcee" stroke-width="0.75" fill="none" opacity="0.8"/>
+            <path d="M266,153.5 Q290,152.2 314,153.5 M324,156.2 Q346,155 368,156.2" stroke="#ffffff" stroke-width="0.65" fill="none" opacity="0.6" stroke-linecap="round"/>
+        </g>
+
+        <!-- ============================================================== -->
+        <!-- TIER 2: Midground Sweeping Barchan Ridges & Lunate Lagoons     -->
+        <!-- ============================================================== -->
+        <!-- Mid Left Sinuous Barchan Dune (rises in front of Far Lagoon 1, overlapping its front shore) -->
+        <g>
+            <path d="M-15,191 C14,185 42,172 68,158 C82,150 94,144.5 104,144 C117,151 121,166 128,184 C134,199 142,214 152,228 L-15,228 Z" fill="url(#lencois-dune-lit-2)"/>
+            <!-- Subtle aeolian sand texture on midground windward slope -->
+            <path d="M-15,191 C14,185 42,172 68,158 C82,150 94,144.5 104,144 C117,151 121,166 128,184 L54,212 L-15,212 Z" fill="url(#lencois-sand-pat)" opacity="0.55"/>
+            <!-- Leeward slip-face in warm shadow -->
+            <path d="M104,144 C134,146 168,160 198,184 C214,197 226,212 236,228 L152,228 C142,214 134,199 128,184 C121,166 117,151 104,144 Z" fill="url(#lencois-dune-shd-2)"/>
+            <!-- Warm reflected sand bounce-light on lower slip-face -->
+            <path d="M122,170 C148,176 176,190 202,212 L152,228 C142,214 134,199 128,184 Z" fill="#d9c8a9" opacity="0.38"/>
+            <!-- Sinuous barchan crest highlight & wind-blown sand wisp -->
+            <path d="M104,144 C117,151 121,166 128,184 C134,199 142,214 152,228" stroke="#ffffff" stroke-width="1.1" fill="none" opacity="0.9"/>
+            <path d="M104,144 C112,143.5 120,145 126,148 C118,146.5 110,145.5 104,144 Z" fill="#ffffff" opacity="0.55"/>
+        </g>
+
+        <!-- Mid Center-Right Sinuous Barchan Dune (rises in front of Far Lagoon 2) -->
+        <g>
+            <path d="M198,195 C232,188 264,172 294,157 C310,149 324,144.5 336,144 C350,152 353,168 360,186 C366,202 375,217 386,232 L198,232 Z" fill="url(#lencois-dune-lit-2)"/>
+            <path d="M198,195 C232,188 264,172 294,157 C310,149 324,144.5 336,144 C350,152 353,168 360,186 L278,216 L198,216 Z" fill="url(#lencois-sand-pat)" opacity="0.55"/>
+            <path d="M336,144 C368,146 402,162 434,188 C448,200 460,215 470,232 L386,232 C375,217 366,202 360,186 C353,168 350,152 336,144 Z" fill="url(#lencois-dune-shd-2)"/>
+            <path d="M336,144 C350,152 353,168 360,186 C366,202 375,217 386,232" stroke="#ffffff" stroke-width="1.1" fill="none" opacity="0.9"/>
+        </g>
+
+        <!-- Mid Far-Right Shoulder Dune -->
+        <path d="M396,193 C424,186 448,168 472,157 C478,154 484,153 490,153 L490,232 L396,232 Z" fill="url(#lencois-dune-lit-2)"/>
+
+        <!-- Midground Emerald Lagoon (Lagoa Bonita) — Sinuous Lunate Basin Nestled Against Slip-Face -->
+        <g>
+            <!-- Subtle damp sand waterline along shallow outer rim (tapered, natural) -->
+            <path d="M78,194 C98,180.5 146,173 200,175 C254,177 296,186.5 306,200 C314,212 290,228 240,232 C190,236 122,232 90,218 C68,209 65,203 78,194 Z" fill="#d1be94"/>
+            <!-- Shallow golden-cream submerged beach shelf -->
+            <path d="M81,195 C101,181.8 148,174.5 200,176.5 C252,178.5 293,187.8 302,200.8 C309,212 287,226.8 239,230.5 C191,234 124,230 93,217 C72,208 68,203.5 81,195 Z" fill="#e8d8ad"/>
+            <!-- Main emerald-jade lagoon water body -->
+            <path d="M85,196.2 C105,183.5 151,176.5 201,178.5 C250,180.5 289,189.2 298,201.5 C305,211.8 284,225.5 238,229 C192,232.5 126,228.5 96,216 C76,207.5 72,204.2 85,196.2 Z" fill="url(#lencois-lag-em)"/>
+            <!-- Submerged slip-face sand tongues shelving from left dune into water -->
+            <path d="M98,189 C126,180.5 172,179.5 202,185.5 C222,189.5 212,199 178,202 C144,205 104,202 92,195.5 C86,192.5 88,191.5 98,189 Z" fill="#8ef6de" opacity="0.52"/>
+            <path d="M114,185 C138,180 174,180 194,184.5 C206,187.2 198,193.5 172,195 C146,196.5 116,193.5 108,189 C104,187 106,186.5 114,185 Z" fill="#c8fcee" opacity="0.45"/>
+            <!-- Deep emerald-jade central channel & slip-face reflection -->
+            <path d="M154,189 C198,185 252,190 276,200 C291,206.5 274,219.5 234,223 C194,226.5 142,221.5 126,211 C115,203.5 125,192 154,189 Z" fill="#03383c" opacity="0.44"/>
+            <!-- Caustic light mesh overlay on Lagoa Bonita -->
+            <path d="M85,196.2 C105,183.5 151,176.5 201,178.5 C250,180.5 289,189.2 298,201.5 C305,211.8 284,225.5 238,229 C192,232.5 126,228.5 96,216 Z" fill="url(#lencois-caustic-pat)" opacity="0.7"/>
+            <!-- Crisp foam waterline along upper shore -->
+            <path d="M86,195.8 C114,182.5 166,176.2 222,179.5 C262,182 289,190 297,200.5" stroke="#e2fff7" stroke-width="0.95" fill="none" opacity="0.86"/>
+            <!-- Specular wind ripples -->
+            <g stroke="#ffffff" stroke-width="0.8" fill="none" opacity="0.65" stroke-linecap="round">
+                <path d="M122,194 Q144,192.2 166,194 M182,192 Q208,190.2 234,192"/>
+                <path d="M146,202 Q176,200.2 206,202 M220,200 Q244,198.5 268,200"/>
+                <path d="M110,205 Q130,203.5 150,205 M174,210 Q204,208.2 234,210"/>
+            </g>
+        </g>
+
+        <!-- Midground Right Lagoon — Nested behind Foreground Right Dune -->
+        <g>
+            <path d="M332,194 C350,183.5 390,179.5 430,182.5 C462,184.5 482,192.5 485,204 C487,216 463,228 425,230 C387,232 346,227 330,216 C319,208 319,202 332,194 Z" fill="#d1be94"/>
+            <path d="M335,195.2 C353,184.8 392,181 430,183.8 C460,185.8 479,193.5 481,204.5 C483,215.5 460,226.5 424,228.5 C387,230.5 348,225.5 333,215 C323,207.5 323,203 335,195.2 Z" fill="#e8d8ad"/>
+            <path d="M338,196.2 C356,186 394,182.2 431,185 C460,187 477,194.5 479,205 C481,215.5 459,226 423,228 C387,230 349,225 335,214.8 C325,207.5 325,203.5 338,196.2 Z" fill="url(#lencois-lag-turq)"/>
+            <path d="M352,191 C376,185 412,185 434,190 C448,193 438,200 412,202 C386,204 354,200 346,195 C342,192.5 344,192 352,191 Z" fill="#92faf0" opacity="0.48"/>
+            <path d="M364,194 C396,189 436,191 458,200 C470,205 456,217 424,220 C392,223 356,218 346,209 C340,203 344,197 364,194 Z" fill="#044056" opacity="0.4"/>
+            <path d="M339,195.5 C365,185.5 408,182.5 452,187.2" stroke="#d8fcf8" stroke-width="0.9" fill="none" opacity="0.82"/>
+            <path d="M364,199 Q386,197.5 408,199 M414,204 Q436,202.5 458,204 M356,208 Q378,206.5 400,208" stroke="#ffffff" stroke-width="0.75" fill="none" opacity="0.62" stroke-linecap="round"/>
+        </g>
+
+        <!-- ============================================================== -->
+        <!-- TIER 3: Monumental Foreground Dunes Occluding Mid Lagoons      -->
+        <!--         & Framing the Grand Foreground Lagoa Azul              -->
+        <!-- ============================================================== -->
+        <!-- Foreground Left Sweeping Barchan Dune (rises in front of Lagoa Bonita, naturally occluding its lower left shore) -->
+        <g>
+            <path d="M-15,248 C18,240 52,222 84,204 C102,194 116,187 126,186 C143,198 146,220 154,246 C161,267 171,286 184,304 L-15,304 Z" fill="url(#lencois-dune-lit-3)"/>
+            <!-- Subtle secondary windward sand Undulation -->
+            <path d="M-15,248 C18,240 52,222 84,204 C102,194 116,187 126,186 C135,192 139,202 143,215 C112,228 64,246 12,262 L-15,268 Z" fill="#ffffff" opacity="0.5"/>
+            <!-- Steep leeward slip-face plunging directly toward Lagoa Azul -->
+            <path d="M126,186 C166,190 212,212 252,248 C268,263 282,282 294,304 L184,304 C171,286 161,267 154,246 C146,220 143,198 126,186 Z" fill="url(#lencois-dune-shd-3)"/>
+            <!-- Warm golden bounce light reflected onto the slip-face from the adjacent sunlit dune -->
+            <path d="M144,218 C178,226 214,246 246,278 L184,304 C171,286 161,267 154,246 Z" fill="#cfbda0" opacity="0.42"/>
+            <!-- Razor-sharp wind-sculpted barchan crest & blowing sand drift -->
+            <path d="M126,186 C143,198 146,220 154,246 C161,267 171,286 184,304" stroke="#ffffff" stroke-width="1.35" fill="none" opacity="0.96"/>
+            <path d="M126,186 C136,185.5 146,187.5 154,191 C144,189 134,187.5 126,186 Z" fill="#ffffff" opacity="0.5"/>
+        </g>
+
+        <!-- Wind-sculpted Aeolian Ripples on Foreground Left Sunlit Slope (Dual-tone shadow & highlight crests) -->
+        <g stroke="#d8c8a8" stroke-width="0.9" fill="none" opacity="0.82" stroke-linecap="round">
+            <path d="M98,201 C110,198.5 122,199.2 134,202"/>
+            <path d="M82,210 C98,206.5 114,207.5 129,211"/>
+            <path d="M66,219 C86,214.5 106,215.5 124,220"/>
+            <path d="M50,228 C72,222.5 94,223.5 116,229"/>
+            <path d="M34,237 C58,230.5 82,231.5 106,238"/>
+            <path d="M18,246 C44,239.5 70,240.5 96,247"/>
+            <path d="M4,254 C28,247.5 56,248.5 82,255"/>
+            <path d="M-2,264 C28,257.5 62,259.5 94,266"/>
+            <path d="M6,275 C40,267.5 76,269.5 110,277"/>
+            <path d="M16,286 C52,278.5 92,280.5 130,289"/>
+            <path d="M28,296 C66,289.5 108,291.5 148,299"/>
+        </g>
+        <g stroke="#ffffff" stroke-width="0.7" fill="none" opacity="0.8" stroke-linecap="round">
+            <path d="M98,200.1 C110,197.6 122,198.3 134,201.1"/>
+            <path d="M82,209.1 C98,205.6 114,206.6 129,210.1"/>
+            <path d="M66,218.1 C86,213.6 106,214.6 124,219.1"/>
+            <path d="M50,227.1 C72,221.6 94,222.6 116,228.1"/>
+            <path d="M34,236.1 C58,229.6 82,230.6 106,237.1"/>
+            <path d="M18,245.1 C44,238.6 70,239.6 96,246.1"/>
+            <path d="M4,253.1 C28,246.6 56,247.6 82,254.1"/>
+            <path d="M-2,263.1 C28,256.6 62,258.6 94,265.1"/>
+            <path d="M6,274.1 C40,266.6 76,268.6 110,276.1"/>
+            <path d="M16,285.1 C52,277.6 92,279.6 130,288.1"/>
+        </g>
+
+        <!-- Foreground Center-Right Dune Ridge (separating Midground Lagoons from Grand Foreground Lagoon) -->
+        <g>
+            <path d="M192,245 C228,237 264,218 298,202 C314,194 328,190.5 338,190 C353,200 356,218 364,239 C371,256 380,271 391,286 L192,286 Z" fill="url(#lencois-dune-lit-2)"/>
+            <path d="M192,245 C228,237 264,218 298,202 C314,194 328,190.5 338,190 C353,200 356,218 364,239 L276,264 L192,264 Z" fill="url(#lencois-sand-pat)" opacity="0.6"/>
+            <path d="M338,190 C374,193 414,214 448,246 C462,259 472,272 482,286 L391,286 C380,271 371,256 364,239 C356,218 353,200 338,190 Z" fill="url(#lencois-dune-shd-2)"/>
+            <path d="M338,190 C353,200 356,218 364,239 C371,256 380,271 391,286" stroke="#ffffff" stroke-width="1.2" fill="none" opacity="0.92"/>
+        </g>
+
+        <!-- Grand Foreground Lagoon (Lagoa Azul) — Sinuous Lunate Basin Nested in Foreground Trough -->
+        <g>
+            <!-- Subtle damp golden-sand shoreline bevel (thin & realistic) -->
+            <path d="M132,250 C156,234.5 216,227 284,229 C352,231 420,240.5 446,254.5 C468,266.5 460,286 424,294 C388,302 310,304 240,302 C170,300 131,288 119,272 C111,261 114,260 132,250 Z" fill="#cbb68a"/>
+            <!-- Shallow golden-quartz submerged beach shelf -->
+            <path d="M135,251.5 C159,236.2 218,229 284,231 C350,233 416,242.2 442,255.8 C463,266.8 455,285 421,292.5 C387,300 309,302 241,300 C173,298 135,286.5 123,271.5 C116,261 118,260.5 135,251.5 Z" fill="#ead8aa"/>
+            <!-- Luminous turquoise-to-sapphire water body -->
+            <path d="M139,253 C163,238.5 221,231.5 285,233.5 C348,235.5 412,244.5 437,257.5 C457,268 450,284 417,291 C384,298 308,300 242,298 C176,296 139,285 128,271 C121,261 122,261 139,253 Z" fill="url(#lencois-lag-fg)"/>
+
+            <!-- Multi-tiered shallow aquamarine sandbars shelving from the dune bases into crystal water -->
+            <path d="M144,254.5 C178,241.5 236,237.5 274,244.5 C302,249.5 290,263.5 250,268 C210,272.5 160,269.5 140,262 C131,258.5 134,257.8 144,254.5 Z" fill="#88fcf0" opacity="0.56"/>
+            <path d="M156,251 C186,241 232,238.5 262,243.5 C282,247 272,256.5 240,259.5 C208,262.5 168,260 152,255 C146,253 148,252.5 156,251 Z" fill="#c8fff8" opacity="0.46"/>
+            <path d="M332,245 C372,244 414,250 430,259.5 C442,266.5 428,276 394,277 C360,278 324,271 316,261.5 C310,254.5 314,246 332,245 Z" fill="#88fcf0" opacity="0.46"/>
+
+            <!-- Deep sapphire-cobalt trench in heart of lagoon -->
+            <path d="M214,251.5 C270,246.5 346,250.5 388,261.5 C418,269.5 410,284 366,289 C322,294 236,293 190,284 C154,277 168,255.5 214,251.5 Z" fill="#02324a" opacity="0.5"/>
+            <path d="M244,258 C288,254.5 346,258 376,266.5 C398,272.5 390,283 354,286.5 C318,290 256,289 222,282 C196,276.5 208,261 244,258 Z" fill="#012236" opacity="0.35"/>
+
+            <!-- Sub-surface Caustic Pattern & Submerged Sand Ripples -->
+            <path d="M139,253 C163,238.5 221,231.5 285,233.5 C348,235.5 412,244.5 437,257.5 C457,268 450,284 417,291 C384,298 308,300 242,298 C176,296 139,285 128,271 Z" fill="url(#lencois-caustic-pat)"/>
+            <g stroke="#7cf8ee" stroke-width="0.85" fill="none" opacity="0.46" stroke-linecap="round">
+                <path d="M164,258 C190,254 218,255 244,259 C270,255 296,256 322,260"/>
+                <path d="M180,265 C208,261 238,262 266,266 C294,262 322,263 350,267"/>
+                <path d="M154,272 C186,268 220,269 252,273 C284,269 316,270 348,274"/>
+                <path d="M202,279 C238,275 274,276 310,280 C342,276 374,277 404,281"/>
+                <path d="M236,286 C272,282 310,283 346,287"/>
+            </g>
+
+            <!-- Crisp White Foam Waterline & Double Shore Ripple Along Upper Beach -->
+            <path d="M140,252.5 C170,237.8 232,231 300,234 C362,236.5 415,245.5 438,258" stroke="#ebfffc" stroke-width="1.15" fill="none" opacity="0.9"/>
+            <path d="M146,254.2 C176,240.2 236,233.5 300,236.2 C358,238.5 408,247 432,258.8" stroke="#aefcf4" stroke-width="0.65" fill="none" opacity="0.65"/>
+
+            <!-- Specular Sun Glints & Wind Ripples -->
+            <g stroke="#ffffff" stroke-width="0.9" fill="none" opacity="0.78" stroke-linecap="round">
+                <path d="M174,250 q9,-1 18,0 t18,0"/>
+                <path d="M226,246 q12,-1 24,0 t24,0"/>
+                <path d="M292,248 q10,-1 20,0 t20,0"/>
+                <path d="M192,258 q13,-1 26,0 t26,0"/>
+                <path d="M266,257 q15,-1 30,0 t30,0"/>
+                <path d="M348,256 q11,-1 22,0 t22,0"/>
+                <path d="M162,266 q10,-1 20,0 t20,0"/>
+                <path d="M232,267 q16,-1 32,0 t32,0"/>
+                <path d="M320,265 q13,-1 26,0 t26,0"/>
+                <path d="M388,265 q9,-1 18,0 t18,0"/>
+                <path d="M202,275 q12,-1 24,0 t24,0"/>
+                <path d="M278,276 q17,-1 34,0 t34,0"/>
+                <path d="M362,274 q12,-1 24,0 t24,0"/>
+                <path d="M242,284 q14,-1 28,0 t28,0"/>
+                <path d="M326,283 q11,-1 22,0 t22,0"/>
+            </g>
+        </g>
+
+        <!-- Foreground Bottom-Left & Bottom-Right Dune Ridges Partially Occluding Front of Lagoa Azul -->
+        <!-- Bottom-Left Dune Horn -->
+        <g>
+            <path d="M68,304 C104,293 138,278 168,274 C174,273.2 178,273.5 182,275 C196,281 208,291 224,304 Z" fill="url(#lencois-dune-lit-3)"/>
+            <path d="M178,273.8 C196,281 208,291 224,304 L204,304 C192,292 184,282 178,273.8 Z" fill="url(#lencois-dune-shd-3)" opacity="0.65"/>
+            <path d="M176,273.8 C194,281 207,291 224,304" stroke="#ffffff" stroke-width="1.15" fill="none" opacity="0.92"/>
+        </g>
+
+        <!-- Bottom-Right Sweeping Barchan Dune -->
+        <g>
+            <path d="M294,304 C338,291 382,258 418,238 C428,232.5 436,230 442,230 C456,243 458,264 466,284 C470,292 474,298 478,304 L294,304 Z" fill="url(#lencois-dune-lit-3)"/>
+            <path d="M442,230 C464,234 482,256 492,304 L478,304 C474,298 470,292 466,284 C458,264 456,243 442,230 Z" fill="url(#lencois-dune-shd-3)"/>
+            <path d="M442,230 C456,243 458,264 466,284 C470,292 474,298 478,304" stroke="#ffffff" stroke-width="1.3" fill="none" opacity="0.95"/>
+        </g>
+
+        <!-- Wind-sculpted Aeolian Ripples on Foreground Right Dune (Dual-tone shadow & highlight) -->
+        <g stroke="#d8c8a8" stroke-width="0.85" fill="none" opacity="0.82" stroke-linecap="round">
+            <path d="M416,250 C428,246.5 440,247.2 452,250"/>
+            <path d="M398,261 C414,256.5 432,257.2 447,261"/>
+            <path d="M380,272 C400,266.5 420,267.2 440,272"/>
+            <path d="M360,283 C382,276.5 406,277.5 428,283"/>
+            <path d="M338,294 C362,287.5 390,288.5 416,294"/>
+        </g>
+        <g stroke="#ffffff" stroke-width="0.65" fill="none" opacity="0.78" stroke-linecap="round">
+            <path d="M416,249.1 C428,245.6 440,246.3 452,249.1"/>
+            <path d="M398,260.1 C414,255.6 432,256.3 447,260.1"/>
+            <path d="M380,271.1 C400,265.6 420,266.3 440,271.1"/>
+            <path d="M360,282.1 C382,275.6 406,276.6 428,282.1"/>
+            <path d="M338,293.1 C362,286.6 390,287.6 416,293.1"/>
+        </g>
+
+        <!-- 6. Coastal Sedge (Cyperus) & Restinga Grass Tufts at Left Lagoon Margin -->
+        <g>
+            <!-- Soft warm sand shadows cast to the right by the grass tufts -->
+            <g stroke="#c4b28e" stroke-width="1.2" fill="none" opacity="0.6" stroke-linecap="round">
+                <path d="M119,274 Q128,271 137,272 M119,274 Q130,274 139,276"/>
+                <path d="M129,281 Q138,279 146,280 M129,281 Q139,282 145,284"/>
+                <path d="M97,285 Q106,282 115,283 M97,285 Q108,285 116,287"/>
+            </g>
+            <!-- Deep olive-green shaded grass blades -->
+            <g stroke="#38572e" stroke-width="1.2" fill="none" stroke-linecap="round">
+                <path d="M118,274 Q111,262 103,256 M119,274 Q117,260 114,252 M120,274 Q125,262 132,256 M118,274 Q107,267 99,265"/>
+                <path d="M128,281 Q122,271 115,266 M129,281 Q129,269 127,262 M130,281 Q136,272 143,267"/>
+                <path d="M96,285 Q89,275 81,269 M97,285 Q96,273 93,266 M98,285 Q104,275 111,270"/>
+            </g>
+            <!-- Sunlit yellow-green grass blades -->
+            <g stroke="#68944c" stroke-width="0.9" fill="none" stroke-linecap="round">
+                <path d="M118.5,274 Q114,261 108,254 M119.5,274 Q121,261 124,254"/>
+                <path d="M128.5,281 Q125,270 121,264 M129.5,281 Q133,270 137,265"/>
+                <path d="M96.5,285 Q92,274 87,268 M97.5,285 Q100,274 104,268"/>
+            </g>
+            <!-- Golden-ochre Cyperus sedge inflorescence spikelets at blade tips -->
+            <g fill="#c99e48">
+                <ellipse cx="114" cy="251.5" rx="1.4" ry="0.8" transform="rotate(-15 114 251.5)"/>
+                <ellipse cx="108" cy="253.5" rx="1.3" ry="0.7" transform="rotate(-25 108 253.5)"/>
+                <ellipse cx="127" cy="261.5" rx="1.3" ry="0.7" transform="rotate(-5 127 261.5)"/>
+                <ellipse cx="93" cy="265.5" rx="1.3" ry="0.7" transform="rotate(-12 93 265.5)"/>
+            </g>
+        </g>
+
+        <!-- 7. Flock of Scarlet Ibis (Eudocimus ruber) Gliding Across the Sky -->
+        <!-- Authentic anatomy: outstretched neck, slender downcurved bill, scarlet plumage & black primary wingtips -->
+        <g>
+            <!-- Bird 1 (Lead left-low, x=208, y=82) -->
+            <g transform="translate(208, 82)">
+                <path d="M-12,-0.5 C-8,-5 -3.5,-4.2 0,0.5 C3.5,-4.2 8,-5 12,-0.5 C8,-2.2 3.5,-1.2 0,2.8 C-3.5,-1.2 -8,-2.2 -12,-0.5 Z" fill="#d92638"/>
+                <path d="M-9.5,-2.2 C-6.5,-4.5 -3,-3.8 0,0.2 C3,-3.8 6.5,-4.5 9.5,-2.2 C6.5,-3.2 3,-2.2 0,1.2 C-3,-2.2 -6.5,-3.2 -9.5,-2.2 Z" fill="#ff5462"/>
+                <!-- Black primary wingtips -->
+                <path d="M-12,-0.5 C-10.8,-1.8 -9.5,-2.4 -8.2,-2.5 L-9.2,-1.3 Z M12,-0.5 C10.8,-1.8 9.5,-2.4 8.2,-2.5 L9.2,-1.3 Z" fill="#1c181a"/>
+                <!-- Outstretched neck & downcurved ibis bill -->
+                <path d="M-0.5,0.8 L-2.8,-0.5 C-4.2,-1.2 -5.5,-1.0 -6.4,-0.2" stroke="#b81d2c" stroke-width="0.75" fill="none" stroke-linecap="round"/>
+            </g>
+            <!-- Bird 2 (Upper mid-left, x=233, y=74) -->
+            <g transform="translate(233, 74) scale(0.92)">
+                <path d="M-12,-0.5 C-8,-5 -3.5,-4.2 0,0.5 C3.5,-4.2 8,-5 12,-0.5 C8,-2.2 3.5,-1.2 0,2.8 C-3.5,-1.2 -8,-2.2 -12,-0.5 Z" fill="#d92638"/>
+                <path d="M-9.5,-2.2 C-6.5,-4.5 -3,-3.8 0,0.2 C3,-3.8 6.5,-4.5 9.5,-2.2 C6.5,-3.2 3,-2.2 0,1.2 C-3,-2.2 -6.5,-3.2 -9.5,-2.2 Z" fill="#ff5462"/>
+                <path d="M-12,-0.5 C-10.8,-1.8 -9.5,-2.4 -8.2,-2.5 L-9.2,-1.3 Z M12,-0.5 C10.8,-1.8 9.5,-2.4 8.2,-2.5 L9.2,-1.3 Z" fill="#1c181a"/>
+                <path d="M-0.5,0.8 L-2.8,-0.5 C-4.2,-1.2 -5.5,-1.0 -6.4,-0.2" stroke="#b81d2c" stroke-width="0.75" fill="none" stroke-linecap="round"/>
+            </g>
+            <!-- Bird 3 (Center, x=256, y=81) -->
+            <g transform="translate(256, 81) scale(0.84)">
+                <path d="M-12,-0.5 C-8,-5 -3.5,-4.2 0,0.5 C3.5,-4.2 8,-5 12,-0.5 C8,-2.2 3.5,-1.2 0,2.8 C-3.5,-1.2 -8,-2.2 -12,-0.5 Z" fill="#d92638"/>
+                <path d="M-9.5,-2.2 C-6.5,-4.5 -3,-3.8 0,0.2 C3,-3.8 6.5,-4.5 9.5,-2.2 C6.5,-3.2 3,-2.2 0,1.2 C-3,-2.2 -6.5,-3.2 -9.5,-2.2 Z" fill="#ff5462"/>
+                <path d="M-12,-0.5 C-10.8,-1.8 -9.5,-2.4 -8.2,-2.5 L-9.2,-1.3 Z M12,-0.5 C10.8,-1.8 9.5,-2.4 8.2,-2.5 L9.2,-1.3 Z" fill="#1c181a"/>
+                <path d="M-0.5,0.8 L-2.8,-0.5 C-4.2,-1.2 -5.5,-1.0 -6.4,-0.2" stroke="#b81d2c" stroke-width="0.75" fill="none" stroke-linecap="round"/>
+            </g>
+            <!-- Bird 4 (Upper right, x=277, y=71) -->
+            <g transform="translate(277, 71) scale(0.75)">
+                <path d="M-12,-0.5 C-8,-5 -3.5,-4.2 0,0.5 C3.5,-4.2 8,-5 12,-0.5 C8,-2.2 3.5,-1.2 0,2.8 C-3.5,-1.2 -8,-2.2 -12,-0.5 Z" fill="#d92638"/>
+                <path d="M-9.5,-2.2 C-6.5,-4.5 -3,-3.8 0,0.2 C3,-3.8 6.5,-4.5 9.5,-2.2 C6.5,-3.2 3,-2.2 0,1.2 C-3,-2.2 -6.5,-3.2 -9.5,-2.2 Z" fill="#ff5462"/>
+                <path d="M-12,-0.5 C-10.8,-1.8 -9.5,-2.4 -8.2,-2.5 L-9.2,-1.3 Z M12,-0.5 C10.8,-1.8 9.5,-2.4 8.2,-2.5 L9.2,-1.3 Z" fill="#1c181a"/>
+            </g>
+            <!-- Bird 5 (Trailing right, x=296, y=77) -->
+            <g transform="translate(296, 77) scale(0.66)">
+                <path d="M-12,-0.5 C-8,-5 -3.5,-4.2 0,0.5 C3.5,-4.2 8,-5 12,-0.5 C8,-2.2 3.5,-1.2 0,2.8 C-3.5,-1.2 -8,-2.2 -12,-0.5 Z" fill="#d92638"/>
+                <path d="M-9.5,-2.2 C-6.5,-4.5 -3,-3.8 0,0.2 C3,-3.8 6.5,-4.5 9.5,-2.2 C6.5,-3.2 3,-2.2 0,1.2 C-3,-2.2 -6.5,-3.2 -9.5,-2.2 Z" fill="#ff5462"/>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,1 +1,692 @@
-<svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><clipPath id="a"><path d="m0 0h480v300h-480z"/></clipPath><linearGradient id="b" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#437bb2"/><stop offset=".38" stop-color="#7fa8cb"/><stop offset=".72" stop-color="#d8cca8"/><stop offset="1" stop-color="#f5d9aa"/></linearGradient><radialGradient id="c" cx="394" cy="58" gradientUnits="userSpaceOnUse" r="145"><stop offset="0" stop-color="#fff"/><stop offset=".12" stop-color="#fff9db" stop-opacity=".95"/><stop offset=".32" stop-color="#ffe194" stop-opacity=".55"/><stop offset=".65" stop-color="#f7c873" stop-opacity=".18"/><stop offset="1" stop-color="#f7c873" stop-opacity="0"/></radialGradient><linearGradient id="d" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#d8b692"/><stop offset=".5" stop-color="#b8926c"/><stop offset="1" stop-color="#8c6849"/></linearGradient><linearGradient id="e" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#826248"/><stop offset="1" stop-color="#563e2c"/></linearGradient><linearGradient id="f" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d99a64"/><stop offset=".5" stop-color="#b87343"/><stop offset="1" stop-color="#8c522c"/></linearGradient><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d6ad7c"/><stop offset="1" stop-color="#b58352"/></linearGradient><linearGradient id="h" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#c48e5a"/><stop offset=".55" stop-color="#a66f3e"/><stop offset="1" stop-color="#825128"/></linearGradient><clipPath id="i"><path d="m18 178c10-42 38-82 80-86 38-2 66 30 84 86z"/></clipPath><g clip-path="url(#a)"><path d="m0 0h480v300h-480z" fill="url(#b)"/><circle cx="394" cy="58" fill="url(#c)" r="145"/><circle cx="394" cy="58" fill="#fffef6" r="22"/><g fill="#fff8e8" opacity=".42"><path d="m42 44c36-5 82-3 120 1-34 3-80 2-120-1z"/><path d="m88 56c30-3 66-2 96 1-32 2-68 2-96-1z"/><path d="m245 34c31-3 67-2 93 1-30 2-64 2-93-1z"/></g><path d="m0 174v-26c28-6 54-16 82-12 36 4 74 18 116 16 44-2 86-26 134-30 50-4 102 10 148 18v38z" fill="#c9a988" opacity=".55"/><path d="m18 178c10-42 38-82 80-86 38-2 66 30 84 86z" fill="url(#d)"/><g clip-path="url(#i)"><path d="m18 178c10-42 38-82 80-86-22 16-36 46-42 86z" fill="url(#e)" opacity=".82"/><path d="m98 92c14 16 20 46 16 86h-58c6-40 20-70 42-86z" fill="#9c7858" opacity=".55"/><path d="m98 92c38-2 66 30 84 86h-50c2-36-10-68-34-86z" fill="#e6c8a4" opacity=".65"/><g fill="#523b2a" opacity=".32"><path d="m86 95c2 23 1 49-1 77h4c1-28 2-54-1-77z"/><path d="m104 93c3 27 4 53 3 81h5c0-28-1-54-5-81z"/><path d="m124 100c4 24 6 48 5 74h4c0-26-2-50-7-74z"/><path d="m68 108c-2 22-4 44-5 66h4c1-22 3-44 4-66z"/></g><g fill="none"><path d="m36 142q62-36 126-4m-134 20q74-36 144-4m-124-30q50-26 100-4" opacity=".5" stroke="#5a402c" stroke-width="1.1"/><path d="m37 143q61-36 125-4m-133 20q73-36 143-4" opacity=".45" stroke="#f0d8b8" stroke-width=".8"/></g></g><path d="m154 178c6-26 20-42 38-43 16 1 28 17 34 43z" fill="#b58d67"/><path d="m154 178c6-26 20-42 38-43-12 11-18 25-20 43z" fill="#6e5038" opacity=".75"/><path d="m192 135c16 1 28 17 34 43h-24c0-20-4-34-10-43z" fill="#dfc09c" opacity=".6"/><path d="m236 178 18-36 24-8 40-2 28-18 50-2 32 12 34 2 18 10v42z" fill="url(#f)"/><path d="m236 178 18-36 24-8-10 44z" fill="#7d4725" opacity=".7"/><path d="m318 132 28-18-4 64h-30z" fill="#754120" opacity=".65"/><path d="m396 112 32 12-10 54h-26z" fill="#824a26" opacity=".55"/><path d="m346 114 50-2-4 66h-50z" fill="#ebaf78" opacity=".45"/><path d="m278 134 40-2-6 46h-44z" fill="#e3a56e" opacity=".4"/><g fill="none" opacity=".55" stroke="#63361a" stroke-width="1.1"><path d="m250 150 66-4 29-18 50-2 31 10 50 4"/><path d="m244 162 70-4 30-16 50-2 30 10 56 4"/></g><g fill="none" opacity=".5" stroke="#f7cba0" stroke-width=".9"><path d="m250 151.2 66-4 29-18 50-2 31 10 50 4"/><path d="m244 163.2 70-4 30-16 50-2 30 10 56 4"/></g><path d="m0 172c58-8 114-10 174-4 58 6 112-4 174-8 54-3 96 3 132 8v64h-480z" fill="url(#g)"/><path d="m0 174c58-8 114-10 174-4-42 3-106 6-174 12z" fill="#e6c396" opacity=".5"/><path d="m250 169c54-6 114-11 180-5-52 4-118 8-180 5z" fill="#e6c396" opacity=".5"/><g fill="#8c7d68" opacity=".55"><ellipse cx="42" cy="172" rx="8" ry="3"/><ellipse cx="54" cy="173" rx="6" ry="2.5"/><ellipse cx="128" cy="168" rx="9" ry="3.2"/><ellipse cx="142" cy="169" rx="7" ry="2.5"/><ellipse cx="264" cy="168" rx="8" ry="2.8"/><ellipse cx="322" cy="163" rx="10" ry="3.2"/><ellipse cx="412" cy="165" rx="8" ry="2.8"/></g><path d="m0 218c82-6 176-10 268-6 86 3 156 6 212 10v78h-480z" fill="url(#h)"/><path d="m158 211c14 13 40 25 36 43s-42 32-62 46h96c8-16 20-34 10-52-10-16-46-26-64-37z" fill="#8f5d34" opacity=".7"/><path d="m163 211c13 13 39 25 35 43s-40 32-60 46h80c10-16 22-34 12-52-10-16-42-26-60-37z" fill="#d4aa7d" opacity=".65"/><g style="fill:none;stroke:#5c381c;stroke-width:.95;stroke-linecap:round;stroke-linejoin:round;opacity:.62"><path d="m168 256 16-4 14 6-6 10-18-2z"/><path d="m184 252 8-10 16 4-10 12"/><path d="m198 258 18 2-4 12-20-4"/><path d="m174 266-8 12 20 4 6-14"/><path d="m186 282 20 2 6-12"/><path d="m154 284 12-6m20 4-6 13m26-11 8 12"/><path d="m52 276 20-3 14 6-10 8-20-3z"/><path d="m72 273 10-7 16 4-12 9"/><path d="m286 282 22-4 14 7-16 7-18-3z"/></g><g fill="none" opacity=".5" stroke="#e8c396" stroke-width=".6"><path d="m169 257 15-4 13 6m1 0 17 2m-40 6 16 2"/><path d="m53 277 19-3 13 6m202 3 21-4 13 7"/></g><ellipse cx="196" cy="222" fill="#4a2c14" opacity=".28" rx="22" ry="3.2"/><path d="m186 222c5-3 7-8 8-20h5c1 12 4 17 9 20-6-1-10-2-12-1-2-1-6 0-10 1z" fill="#7d7062"/><path d="m195 205c-3-11-19-17-35-22m36 21c-2-13-12-22-20-28m21 28c3-13 15-22 27-26m-26 27c8-10 22-15 36-20m-58 2c-6-5-12-8-20-9m56 7c6-5 14-7 20-8" fill="none" stroke="#7d7062" stroke-linecap="round" stroke-width="2.4"/><path d="m197 220c1-8 1-16 8-26m-8 9c4-12 15-20 26-24m-28 25c-3-11-18-17-33-21" fill="none" stroke="#b8ab99" stroke-linecap="round"/><g fill="#596145"><ellipse cx="160" cy="182" rx="14" ry="4.5"/><ellipse cx="178" cy="176" rx="16" ry="5"/><ellipse cx="200" cy="174" rx="17" ry="5.2"/><ellipse cx="222" cy="178" rx="15" ry="4.8"/><ellipse cx="234" cy="184" rx="12" ry="4"/></g><g fill="#7d8762"><ellipse cx="162" cy="180.5" rx="12" ry="3.8"/><ellipse cx="180" cy="174.5" rx="14" ry="4.2"/><ellipse cx="202" cy="172.5" rx="15" ry="4.5"/><ellipse cx="224" cy="176.5" rx="13" ry="4"/><ellipse cx="235" cy="182.5" rx="10" ry="3.2"/></g><g fill="#a3ad84"><ellipse cx="165" cy="179.5" rx="8" ry="2.4"/><ellipse cx="183" cy="173.2" rx="10" ry="2.8"/><ellipse cx="205" cy="171.2" rx="11" ry="3"/><ellipse cx="226" cy="175.2" rx="9" ry="2.6"/></g><ellipse cx="364" cy="218" fill="#4a2c14" opacity=".26" rx="16" ry="2.5"/><path d="m358 218c3-6 3-14 1-23h4c2 9 3 17 7 23z" fill="#75685a"/><path d="m360 198c-6-8-18-13-28-16m29 15c-3-10-9-17-15-22m16 22c4-10 12-17 22-21m-21 22c7-7 17-11 27-14" fill="none" stroke="#75685a" stroke-linecap="round" stroke-width="2"/><path d="m362 216c1-8 1-18 8-28m-8 9c4-10 12-17 21-21" fill="none" stroke="#b2a492" stroke-linecap="round" stroke-width=".9"/><g fill="#5c6347"><ellipse cx="333" cy="181" rx="12" ry="3.8"/><ellipse cx="348" cy="175" rx="14" ry="4.4"/><ellipse cx="367" cy="174" rx="15" ry="4.6"/><ellipse cx="384" cy="177" rx="13" ry="4.2"/><ellipse cx="392" cy="183" rx="10" ry="3.4"/></g><g fill="#848f68"><ellipse cx="335" cy="179.8" rx="10" ry="3"/><ellipse cx="350" cy="173.8" rx="12" ry="3.6"/><ellipse cx="369" cy="172.8" rx="13" ry="3.8"/><ellipse cx="386" cy="175.8" rx="11" ry="3.4"/></g><g fill="#abb58c"><ellipse cx="352" cy="172.8" rx="8" ry="2.2"/><ellipse cx="371" cy="171.8" rx="9" ry="2.4"/><ellipse cx="387" cy="174.8" rx="7" ry="2"/></g><g transform="translate(28 244)"><ellipse cy="2" fill="#422610" opacity=".25" rx="13" ry="2.4"/><path d="m0 1c-3-7-9-11-15-13m15 13c-1-9-4-15-7-19m7 19c2-9 6-15 10-18m-10 18c4-6 10-10 16-12" fill="none" stroke="#695846" stroke-linecap="round" stroke-width="1.4"/><g fill="#7d8758"><circle cx="-15" cy="-12" r="3.2"/><circle cx="-10" cy="-14" r="3.6"/><circle cx="-6" cy="-18" r="3.8"/><circle cy="-16" r="4"/><circle cx="6" cy="-17" r="3.8"/><circle cx="11" cy="-15" r="3.5"/><circle cx="16" cy="-11" r="3"/></g><g fill="#a4b078"><circle cx="-9" cy="-15" r="2.2"/><circle cx="-5" cy="-19" r="2.4"/><circle cx="1" cy="-17" r="2.5"/><circle cx="7" cy="-18" r="2.4"/><circle cx="12" cy="-16" r="2"/></g></g><g transform="translate(152 232)"><ellipse cy="2" fill="#422610" opacity=".25" rx="11" ry="2"/><path d="m0 1c-2-6-7-10-12-11m12 11c-1-8-3-13-5-16m5 16c2-8 5-13 8-15m-8 15c3-6 8-9 13-10" fill="none" stroke="#695846" stroke-linecap="round" stroke-width="1.2"/><g fill="#7d8758"><circle cx="-12" cy="-10" r="2.8"/><circle cx="-5" cy="-15" r="3.4"/><circle cx="1" cy="-14" r="3.5"/><circle cx="8" cy="-14" r="3.2"/><circle cx="13" cy="-9" r="2.6"/></g><g fill="#a4b078"><circle cx="-4" cy="-16" r="2"/><circle cx="2" cy="-15" r="2.2"/><circle cx="9" cy="-15" r="2"/></g></g><g transform="translate(262 238)"><ellipse cy="2" fill="#422610" opacity=".25" rx="12" ry="2.2"/><path d="m0 1c-3-6-8-10-14-12m14 12c-1-8-4-14-6-17m6 17c2-8 5-14 9-16m-9 16c4-6 9-9 14-11" fill="none" stroke="#695846" stroke-linecap="round" stroke-width="1.3"/><g fill="#7d8758"><circle cx="-14" cy="-11" r="3"/><circle cx="-6" cy="-16" r="3.6"/><circle cx="1" cy="-15" r="3.8"/><circle cx="9" cy="-15" r="3.4"/><circle cx="14" cy="-10" r="2.8"/></g><g fill="#a4b078"><circle cx="-5" cy="-17" r="2.2"/><circle cx="2" cy="-16" r="2.4"/><circle cx="10" cy="-16" r="2.1"/></g></g><ellipse cx="42" cy="289" fill="#3d220e" opacity=".35" rx="22" ry="4"/><path d="m22 289c1-12 10-18 22-17 10 1 17 7 18 17z" fill="#8c735b"/><path d="m22 289c1-12 10-18 22-17-8 5-12 11-13 17z" fill="#5e4b3b"/><path d="m44 272c10 1 17 7 18 17h-16c1-8 0-14-2-17z" fill="#b89c80"/><ellipse cx="242" cy="287" fill="#3d220e" opacity=".35" rx="34" ry="5.5"/><path d="m208 286c4-12 18-17 38-16 18 1 27 7 30 16-14 3-52 3-68 0z" fill="#9c8268"/><path d="m208 286c4-12 18-17 38-16-14 5-22 10-26 17z" fill="#6b5643"/><path d="m246 270c18 1 27 7 30 16-12 2-26 2-38 1 4-7 7-13 8-17z" fill="#bfa386"/><g transform="translate(232 275)"><ellipse cy="2" fill="#3a2412" opacity=".4" rx="10" ry="2.5"/><path d="m-9 1c-1-9 3-15 9-15s10 6 9 15c-4 2-14 2-18 0z" fill="#3d733b"/><path d="m-9 1c-1-9 3-15 9-15-3 3-5 9-4 16z" fill="#295228"/><path d="m0-14c6 0 10 6 9 15l-6 1c1-7 0-13-3-16z" fill="#54944e"/><path d="m-5 1c-1-7 2-13 5-15m0 16v-16m5 15c1-7-2-13-5-15" fill="none" stroke="#224521" stroke-width=".7"/><g stroke="#e8dec0" stroke-linecap="round" stroke-width=".6"><path d="m-6-4-3-2m3 2-3 2m4-6-3-2m3 2-3 1"/><path d="m0-4-2-2m2 2 2-2m-2-3-2-2m2 2 2-2"/><path d="m6-4 3-2m-3 2 3 2m-4-6 3-2m-3 2 3 1"/></g><path d="m-4.5-13c-.3-5 1.7-7 4.5-7s4.8 2 4.5 7c-2.5 1-6.5 1-9 0z" fill="#f0e6dc"/><path d="m-4.2-14c-.2-4 1.7-5.8 4.2-5.8s4.4 1.8 4.2 5.8z" fill="#d13b30"/><path d="m-3-15.5h6m-5.5-2h5" stroke="#f7efe6" stroke-dasharray="1 1.5" stroke-width=".8"/><circle cx="-1.2" cy="-20.2" fill="#ff6b8b" r="1.1"/><circle cx="1.5" cy="-19.8" fill="#ff85a1" r="1"/></g><g transform="matrix(.76 0 0 .76 254 279)"><ellipse cy="2" fill="#3a2412" opacity=".4" rx="9" ry="2.2"/><path d="m-9 1c-1-9 3-15 9-15s10 6 9 15c-4 2-14 2-18 0z" fill="#3d733b"/><path d="m0-14c6 0 10 6 9 15l-6 1c1-7 0-13-3-16z" fill="#54944e"/><path d="m-5 1c-1-7 2-13 5-15m0 16v-16m5 15c1-7-2-13-5-15" fill="none" stroke="#224521" stroke-width=".7"/><path d="m-4.2-13c-.2-4.5 1.7-6 4.2-6s4.4 1.5 4.2 6z" fill="#d13b30"/><circle cx=".5" cy="-19.3" fill="#ff6b8b" r="1.1"/></g><ellipse cx="384" cy="284" fill="#3d220e" opacity=".35" rx="42" ry="6.5"/><path d="m342 283c6-15 24-21 48-20 22 1 32 9 36 20-20 4-62 4-84 0z" fill="#947a61"/><path d="m342 283c6-15 24-21 48-20-16 6-26 12-32 21z" fill="#63503e"/><path d="m390 263c22 1 32 9 36 20-16 3-32 3-48 2 6-9 10-16 12-22z" fill="#ba9e82"/><g transform="translate(358 276)"><path d="m0 0c-6-4-14-5-20-2 7 1 14 2 20 4z" fill="#8c3b2b"/><path d="m0 0c-5-7-11-11-17-11 6 4 12 8 17 12z" fill="#6e8236"/><path d="m0 0c-2-9-5-15-9-18 4 6 7 12 9 18z" fill="#829942"/><path d="m0 0c1-9 4-16 8-19-3 7-6 13-8 19z" fill="#96b04d"/><path d="m0 0c5-7 11-11 17-11-6 4-12 8-17 12z" fill="#788f3b"/><path d="m0 0c6-4 14-5 20-2-7 1-14 2-20 4z" fill="#9e4332"/></g><g transform="translate(392 270)"><path d="m0 0c-12 0-18-6-18-18v-14c0-3 4-3 4 0v14c0 9 4 14 14 14z" fill="#3b7a62"/><path d="m0 0c12 0 18-6 18-18v-12c0-3-4-3-4 0v12c0 9-4 14-14 14z" fill="#4d9478"/><path d="m0-6c-8 0-11-5-11-14v-18c0-3 4-3 4 0v18c0 7 2 11 7 11z" fill="#45876d"/><path d="m0-6c8 0 11-5 11-14v-16c0-3-4-3-4 0v16c0 7-2 11-7 11z" fill="#58a386"/><path d="m-2.5 2v-46c0-3 5-3 5 0v46z" fill="#4d9478"/><g fill="#f5efe0" opacity=".85"><circle cy="-42" r="1.2"/><circle cy="-34" r="1"/><circle cy="-26" r="1"/><circle cy="-18" r="1"/><circle cx="-9" cy="-36" r="1.1"/><circle cx="-9" cy="-28" r="1"/><circle cx="9" cy="-34" r="1.1"/><circle cx="9" cy="-26" r="1"/><circle cx="-16" cy="-30" r="1.1"/><circle cx="-16" cy="-22" r="1"/><circle cx="16" cy="-28" r="1.1"/><circle cx="16" cy="-20" r="1"/></g></g><g transform="translate(122 272)"><ellipse cy="3" fill="#3d220e" opacity=".32" rx="14" ry="2.8"/><ellipse cx="-9" cy="-10" fill="#3b6e38" rx="6.5" ry="9" transform="matrix(.8480481 -.52991926 .52991926 .8480481 3.931626 -6.288792)"/><ellipse cx="-8" cy="-10.5" fill="#4d8748" rx="5.2" ry="7.8" transform="matrix(.8480481 -.52991926 .52991926 .8480481 4.348537 -5.834849)"/><ellipse cx="9" cy="-11" fill="#488043" rx="6.5" ry="9.5" transform="matrix(.88294759 .46947156 -.46947156 .88294759 -4.110716 -5.512821)"/><ellipse cx="10" cy="-11.5" fill="#5c9c56" rx="5" ry="8" transform="matrix(.88294759 .46947156 -.46947156 .88294759 -4.228399 -6.040818)"/><ellipse cy="-6" fill="#346331" rx="7.5" ry="9.5"/><ellipse cx="1" cy="-6.5" fill="#488043" rx="6" ry="8.2"/><ellipse cx="-1" cy="-20" fill="#488043" rx="5.8" ry="8" transform="matrix(.99026807 -.1391731 .1391731 .99026807 2.77373 -.333812)"/><ellipse cy="-20.5" fill="#5c9c56" rx="4.5" ry="6.8" transform="matrix(.99026807 -.1391731 .1391731 .99026807 2.853049 -.199505)"/><g fill="#f0e4c8"><circle cx="-1" cy="-6" r=".8"/><circle cx="2" cy="-10" r=".8"/><circle cx="-2" cy="-11" r=".8"/><circle cx="-9" cy="-11" r=".8"/><circle cx="-11" cy="-15" r=".8"/><circle cx="9" cy="-12" r=".8"/><circle cx="11" cy="-16" r=".8"/><circle cx="-1" cy="-20" r=".8"/><circle cx="1" cy="-24" r=".8"/></g><ellipse cx="-5" cy="-27" fill="#e04826" rx="2.2" ry="3" transform="matrix(.95105652 -.30901699 .30901699 .95105652 8.098741 -2.866559)"/><g fill="#f05a28"><ellipse cx="2" cy="-28" rx="2.2" ry="3" transform="matrix(.9781476 .20791169 -.20791169 .9781476 -5.777823 -1.027691)"/><ellipse cx="14" cy="-19" rx="2" ry="2.8" transform="matrix(.8480481 .52991926 -.52991926 .8480481 -7.941139 -10.305956)"/></g></g><g transform="translate(78 268)"><ellipse cy="3" fill="#361e0c" opacity=".35" rx="20" ry="4.2"/><path d="m-4-34c-18 0-24-8-24-24v-38c0-6 10-6 10 0v38c0 10 4 14 14 14z" fill="#35663b"/><path d="m-4-38c-15 0-19-6-19-20v-38c0-3 5-3 5 0v38c0 10 4 14 14 14z" fill="#4f8754"/><path d="m-4-68c-11 0-14-6-14-18v-30c0-5 8-5 8 0v30c0 8 2 11 6 11z" fill="#3b7041"/><path d="m-4-71c-9 0-10-5-10-15v-30c0-3 4-3 4 0v30c0 8 2 11 6 11z" fill="#548f5a"/><path d="m4-50c16 0 22-8 22-24v-36c0-6-10-6-10 0v36c0 10-4 14-12 14z" fill="#35663b"/><path d="m4-53c14 0 19-7 19-21v-36c0-4-4-4-4 0v36c0 11-5 16-15 16z" fill="#59965e"/><path d="m-6.5 2v-132c0-8 13-8 13 0v132c-3.5 2-9.5 2-13 0z" fill="#2c5731"/><path d="m-2.5 2v-134c0-4 9-4 9 2v132z" fill="#48804d"/><path d="m1.5 2v-133c0-3 4-3 4 2v131z" fill="#62a167"/><path d="m-2.5 2v-134m4.5 134v-134" fill="none" stroke="#1f4223" stroke-width=".8"/><path d="m-23-96v40c0 11 5 17 17 17m27-71v38c0 11-5 17-15 17" fill="none" stroke="#1f4223" stroke-width=".7"/><g stroke="#f2ead2" stroke-linecap="round" stroke-width=".75"><path d="m-2.5-18-3-2m3 2 3-2m1.5 2-3-2m3 2 3-2"/><path d="m-2.5-34-3-2m3 2 3-2m1.5 2-3-2m3 2 3-2"/><path d="m-2.5-50-3-2m3 2 3-2m1.5 2-3-2m3 2 3-2"/><path d="m-2.5-66-3-2m3 2 3-2m1.5 2-3-2m3 2 3-2"/><path d="m-2.5-82-3-2m3 2 3-2m1.5 2-3-2m3 2 3-2"/><path d="m-2.5-98-3-2m3 2 3-2m1.5 2-3-2m3 2 3-2"/><path d="m-2.5-114-3-2m3 2 3-2m1.5 2-3-2m3 2 3-2"/><path d="m-23-86-3-2m3 2 3-2m-3 18-3-2m3 2 3-2"/><path d="m21-98-3-2m3 2 3-2m-3 18-3-2m3 2 3-2"/></g></g><g transform="translate(302 264)"><ellipse cy="4" fill="#361e0c" opacity=".38" rx="25" ry="5"/><path d="m-5-42c-23 0-31-10-31-30v-44c0-7 11-7 11 0v44c0 13 5 19 20 19z" fill="#315e36"/><path d="m-5-46c-19 0-25-8-25-26v-44c0-4 5-4 5 0v44c0 13 5 19 20 19z" fill="#4d8553"/><path d="m-5-84c-14 0-18-8-18-24v-32c0-6 10-6 10 0v32c0 11 3 15 8 15z" fill="#386b3e"/><path d="m-5-88c-11 0-13-6-13-20v-32c0-4 5-4 5 0v32c0 11 3 15 8 15z" fill="#57945d"/><path d="m5-56c21 0 29-10 29-30v-42c0-7-11-7-11 0v42c0 13-5 19-18 19z" fill="#35663b"/><path d="m5-60c18 0 25-8 25-26v-42c0-5-5-5-5 0v42c0 14-6 21-20 21z" fill="#5e9c64"/><path d="m5-94c12 0 16-8 16-22v-28c0-6-9-6-9 0v28c0 10-3 14-7 14z" fill="#3b7041"/><path d="m5-97c10 0 13-7 13-19v-28c0-4-4-4-4 0v28c0 10-4 15-9 15z" fill="#64a36a"/><path d="m-8 2v-158c0-10 16-10 16 0v158c-4 3-12 3-16 0z" fill="#29522e"/><path d="m-3 2v-161c0-5 11-5 11 3v158z" fill="#48804d"/><path d="m2 2v-160c0-4 4.8-4 4.8 3v157z" fill="#64a36a"/><path d="m-3 2v-160m5.5 160v-160" fill="none" stroke="#1c3d20" stroke-width=".9"/><path d="m-30-116v44c0 15 6 23 22 23m37-79v42c0 15-7 24-21 24" fill="none" stroke="#1c3d20" stroke-width=".8"/><g stroke="#f2ead2" stroke-linecap="round" stroke-width=".8"><path d="m-3-18-3.5-2m3.5 2 3.5-2m2 2-3.5-2m3.5 2 3.5-2"/><path d="m-3-36-3.5-2m3.5 2 3.5-2m2 2-3.5-2m3.5 2 3.5-2"/><path d="m-3-54-3.5-2m3.5 2 3.5-2m2 2-3.5-2m3.5 2 3.5-2"/><path d="m-3-72-3.5-2m3.5 2 3.5-2m2 2-3.5-2m3.5 2 3.5-2"/><path d="m-3-90-3.5-2m3.5 2 3.5-2m2 2-3.5-2m3.5 2 3.5-2"/><path d="m-3-108-3.5-2m3.5 2 3.5-2m2 2-3.5-2m3.5 2 3.5-2"/><path d="m-3-126-3.5-2m3.5 2 3.5-2m2 2-3.5-2m3.5 2 3.5-2"/><path d="m-3-144-3.5-2m3.5 2 3.5-2m2 2-3.5-2m3.5 2 3.5-2"/><path d="m-30-104-3-2m3 2 3-2m-3 20-3-2m3 2 3-2"/><path d="m29-114-3-2m3 2 3-2m-3 20-3-2m3 2 3-2"/></g><ellipse cx="19" cy="-146" fill="#d92b4b" rx="3.2" ry="4.2" transform="matrix(.95105652 .30901699 -.30901699 .95105652 -44.186555 -13.017072)"/><ellipse cx="20" cy="-146.5" fill="#f25270" rx="2" ry="3" transform="matrix(.95105652 .30901699 -.30901699 .95105652 -44.29212 -13.35056)"/></g><g transform="matrix(.76 0 0 .76 446 252)"><ellipse cy="3" fill="#361e0c" opacity=".32" rx="18" ry="3.8"/><path d="m-4-36c-16 0-22-8-22-24v-36c0-6 9-6 9 0v36c0 10 4 14 13 14z" fill="#35663b"/><path d="m-4-40c-14 0-18-6-18-20v-36c0-3 5-3 5 0v36c0 10 4 14 13 14z" fill="#528c57"/><path d="m4-52c14 0 20-8 20-22v-34c0-6-9-6-9 0v34c0 10-4 14-11 14z" fill="#35663b"/><path d="m4-55c12 0 17-7 17-19v-34c0-4-4-4-4 0v34c0 11-4 16-13 16z" fill="#5c9961"/><path d="m-6 2v-128c0-8 12-8 12 0v128z" fill="#2c5731"/><path d="m-2 2v-130c0-4 8-4 8 2v128z" fill="#4f8754"/><path d="m-2 2v-130m4 130v-130" fill="none" stroke="#1f4223" stroke-width=".8"/></g><g fill="none" stroke="#d4b07b" stroke-linecap="round"><path d="m104 254c-3-6-7-9-10-10m10 10c-1-7-2-11-3-14m3 14c2-7 5-10 8-12"/><path d="m214 250c-3-5-6-8-9-9m9 9c0-6-1-10-2-12m2 12c2-6 5-9 8-10"/><path d="m336 258c-3-6-7-9-10-10m10 10c-1-7-1-11-2-13m2 13c2-6 5-10 8-11"/><path d="m418 246c-3-5-6-8-9-9m9 9c0-6-1-10-2-12m2 12c2-6 5-9 8-10"/></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" class="illustration" viewBox="0 0 480 300">
+    <defs>
+        <clipPath id="caat-vp">
+            <rect width="480" height="300"/>
+        </clipPath>
+        <!-- Scorched Sertão Sky & Atmospheric Haze -->
+        <linearGradient id="caat-sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#35689e"/>
+            <stop offset="0.32" stop-color="#6898c2"/>
+            <stop offset="0.62" stop-color="#b8c4be"/>
+            <stop offset="0.84" stop-color="#e5cda2"/>
+            <stop offset="1" stop-color="#f7dca8"/>
+        </linearGradient>
+        <radialGradient id="caat-sun" cx="394" cy="58" r="155" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset="0.11" stop-color="#fffbe6" stop-opacity="0.96"/>
+            <stop offset="0.28" stop-color="#ffe49e" stop-opacity="0.62"/>
+            <stop offset="0.58" stop-color="#f5c676" stop-opacity="0.24"/>
+            <stop offset="1" stop-color="#f5c676" stop-opacity="0"/>
+        </radialGradient>
+        <!-- Distant Serra Aerial Perspective -->
+        <linearGradient id="caat-far-serra" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#b8a89e"/>
+            <stop offset="0.55" stop-color="#cbb298"/>
+            <stop offset="1" stop-color="#dfc4a2"/>
+        </linearGradient>
+        <!-- Precambrian Granite Inselberg Gradients -->
+        <linearGradient id="caat-insel-base" x1="0.85" y1="0.1" x2="0.15" y2="0.9">
+            <stop offset="0" stop-color="#DFC09C"/>
+            <stop offset="0.38" stop-color="#B8916B"/>
+            <stop offset="0.72" stop-color="#8A6648"/>
+            <stop offset="1" stop-color="#5E432E"/>
+        </linearGradient>
+        <linearGradient id="caat-insel-shd" x1="0" y1="0" x2="1" y2="0.6">
+            <stop offset="0" stop-color="#4A3423"/>
+            <stop offset="0.55" stop-color="#694B35"/>
+            <stop offset="1" stop-color="#8C6749" stop-opacity="0.2"/>
+        </linearGradient>
+        <linearGradient id="caat-insel-sun" x1="1" y1="0" x2="0" y2="0.8">
+            <stop offset="0" stop-color="#F2D7B4"/>
+            <stop offset="0.5" stop-color="#D9B38A"/>
+            <stop offset="1" stop-color="#B08963" stop-opacity="0"/>
+        </linearGradient>
+        <clipPath id="caat-dome-clip">
+            <path d="M12,178 L18,161 L27,144 L36,126 L49,111 L63,99 L79,91 L95,88 L111,90 L124,96 L138,108 L151,121 L163,137 L175,156 L186,178 Z"/>
+        </clipPath>
+        <!-- Raso da Catarina Sandstone Cuesta Gradients -->
+        <linearGradient id="caat-cuesta-lit" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#E8AB74"/>
+            <stop offset="0.35" stop-color="#CF864E"/>
+            <stop offset="0.72" stop-color="#AE6332"/>
+            <stop offset="1" stop-color="#874822"/>
+        </linearGradient>
+        <linearGradient id="caat-cuesta-shd" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#96542B"/>
+            <stop offset="0.5" stop-color="#733B1A"/>
+            <stop offset="1" stop-color="#522810"/>
+        </linearGradient>
+        <!-- Sertão Ground Gradients -->
+        <linearGradient id="caat-midground" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#DFBA8A"/>
+            <stop offset="0.45" stop-color="#C89864"/>
+            <stop offset="1" stop-color="#A87442"/>
+        </linearGradient>
+        <linearGradient id="caat-foreground" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#C9925B"/>
+            <stop offset="0.48" stop-color="#AD7440"/>
+            <stop offset="1" stop-color="#7D4C24"/>
+        </linearGradient>
+        <linearGradient id="caat-riverbed" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#C49A6C"/>
+            <stop offset="0.5" stop-color="#B08152"/>
+            <stop offset="1" stop-color="#8F6239"/>
+        </linearGradient>
+        <linearGradient id="caat-cactus-stem" x1="1" y1="0" x2="0" y2="0">
+            <stop offset="0" stop-color="#68A86C"/>
+            <stop offset="0.32" stop-color="#4A8550"/>
+            <stop offset="0.68" stop-color="#316137"/>
+            <stop offset="1" stop-color="#1E4223"/>
+        </linearGradient>
+        <linearGradient id="caat-rock-lit" x1="0.8" y1="0" x2="0.2" y2="1">
+            <stop offset="0" stop-color="#C9AF93"/>
+            <stop offset="0.5" stop-color="#9E8368"/>
+            <stop offset="1" stop-color="#6B5542"/>
+        </linearGradient>
+        <!-- Nocturnal White Mandacaru Blossom -->
+        <g id="caat-blossom">
+            <path d="M-1,2 C-2,-1 -4,-4 -6,-6 L-2,-7 C-1,-4 0,-1 1,2 Z" fill="#4f7536"/>
+            <path d="M-1,-5 C-5,-4 -9,-5 -11,-7 C-8,-9 -4,-9 -1,-6 Z" fill="#dde3d0"/>
+            <path d="M1,-5 C5,-4 9,-5 11,-7 C8,-9 4,-9 1,-6 Z" fill="#e6ebd8"/>
+            <path d="M-1,-6 C-5,-7 -8,-9 -9,-12 C-5,-12 -2,-10 0,-7 Z" fill="#f5f7ef"/>
+            <path d="M1,-6 C5,-7 8,-9 9,-12 C5,-12 2,-10 0,-7 Z" fill="#ffffff"/>
+            <path d="M0,-6 C-3,-10 -3,-13 0,-15 C3,-13 3,-10 0,-6 Z" fill="#ffffff"/>
+            <ellipse cx="0" cy="-7.2" rx="2.7" ry="2.1" fill="#f7c838"/>
+            <ellipse cx="0" cy="-7.2" rx="1.3" ry="1" fill="#d48210"/>
+            <g stroke="#fff6b8" stroke-width="0.45">
+                <line x1="0" y1="-7.2" x2="-2" y2="-9"/>
+                <line x1="0" y1="-7.2" x2="0" y2="-9.6"/>
+                <line x1="0" y1="-7.2" x2="2" y2="-9"/>
+            </g>
+        </g>
+        <!-- Lear's Macaw (Anodorhynchus leari) in Flight -->
+        <g id="caat-macaw">
+            <!-- Long graduated tail feathers with underside shadow -->
+            <path d="M-11,2 L-52,15 L-47,11 L-9,-1 Z" fill="#0d2c66"/>
+            <path d="M-11,3.2 L-58,19 L-52,14.5 L-10,1.2 Z" fill="#174496"/>
+            <path d="M-10,1.8 L-44,12.5 L-41,9.5 L-9,0.5 Z" fill="#255ec2"/>
+            <!-- Far wing (upstroke) with layered primaries and coverts -->
+            <path d="M-2,-2 C-9,-19 -21,-32 -36,-37 C-33,-30 -28,-22 -21,-14 C-15,-8 -9,-3 -5,0 Z" fill="#0e3170"/>
+            <path d="M-3,-3 C-10,-17 -20,-28 -32,-33 C-26,-22 -17,-11 -6,-1 Z" fill="#1c4fa8"/>
+            <path d="M-4,-3 C-9,-13 -16,-20 -24,-24 C-18,-15 -11,-7 -4,-1 Z" fill="#2b67cc"/>
+            <!--Feather notch details on far wingtip -->
+            <path d="M-36,-37 L-30,-31 M-33,-34 L-27,-28 M-30,-30 L-24,-25" stroke="#09214f" stroke-width="0.7"/>
+            <!-- Sculpted torso & breast -->
+            <path d="M-16,2.5 C-8,-3.5 4,-4.5 14,-0.5 C20,1.8 21.5,5.8 15.5,8.8 C6,11 -6,9 -16,2.5 Z" fill="#1b4ea6"/>
+            <path d="M-13,4.2 C-4,8.8 6,9.8 14.5,7 C8,4.8 -2,3.8 -13,4.2 Z" fill="#113678"/>
+            <path d="M-8,-0.8 C0,-3.2 8,-2.8 13,0.2 C7,1.2 -1,0.8 -8,-0.8 Z" fill="#3272db"/>
+            <!-- Near wing (swept downstroke) -->
+            <path d="M0,1.5 C-7,14 -18,25 -32,32 C-27,24 -21,16 -13,9 C-7,5 -1,2.5 5,2.5 Z" fill="#123a82"/>
+            <path d="M-1,2.2 C-8,13 -17,22 -27,27 C-20,17 -10,8 3,3.2 Z" fill="#235ec2"/>
+            <path d="M0,2.5 C-5,9 -11,15 -18,18 C-12,11 -5,6 3,3.2 Z" fill="#387ae6"/>
+            <!-- Head, nape & neck -->
+            <path d="M11,-1.5 C13,-5.5 18,-6 20.5,-3 C22.5,-0.5 21,3.5 17.5,4.5 C14,5 11,2.5 11,-1.5 Z" fill="#235ec2"/>
+            <path d="M12.5,-3.5 C15,-5.5 18.5,-5.2 20,-3 C17.5,-2.5 14.5,-2.5 12.5,-3.5 Z" fill="#3b7ae8"/>
+            <!-- Bare yellow skin patch at base of mandible & eye ring -->
+            <path d="M16.8,-1.2 C18.8,-2.2 20.8,-0.5 20.2,1.6 C19.5,3.4 16.8,3.4 16.2,1.5 C15.9,0.4 16.2,-0.6 16.8,-1.2 Z" fill="#ffcf26"/>
+            <circle cx="17.8" cy="-1.6" r="1.35" fill="#f7c216"/>
+            <circle cx="17.8" cy="-1.6" r="0.95" fill="#171717"/>
+            <circle cx="18.1" cy="-1.9" r="0.32" fill="#ffffff"/>
+            <!-- Heavy curved maxilla & lower mandible -->
+            <path d="M19.8,-4.2 C24.8,-4.4 28.2,-1.5 27.4,2.8 C25.6,0.8 22.8,-0.4 19.6,-1.2 Z" fill="#1e2229"/>
+            <path d="M20.4,-3.6 C23.8,-3.5 26.2,-1.6 26.4,0.8 C24.5,-0.4 22.2,-1.2 20.2,-1.6 Z" fill="#3a414d"/>
+            <path d="M19.2,-0.2 C22.2,-0.2 24.2,1.6 23.2,3.8 C21,3.8 19.2,2.2 19.2,-0.2 Z" fill="#2a303a"/>
+        </g>
+    </defs>
+
+    <g clip-path="url(#caat-vp)">
+        <!-- 1. Scorched Sertão Sky & Blazing Sun -->
+        <rect width="480" height="300" fill="url(#caat-sky)"/>
+        <circle cx="394" cy="58" r="155" fill="url(#caat-sun)"/>
+        <circle cx="394" cy="58" r="32" fill="#fff9de" opacity="0.45"/>
+        <circle cx="394" cy="58" r="20" fill="#fffef8"/>
+
+        <!-- Subtle High-Altitude Heat-Haze Cirrus Streaks -->
+        <g fill="#fff8ea" opacity="0.38">
+            <path d="M28,42 C68,37 118,38 168,42 C142,45 92,46 52,44 C38,43 32,43 28,42 Z"/>
+            <path d="M76,53 C112,49 152,50 188,54 C158,56 116,56 76,53 Z"/>
+            <path d="M228,32 C266,28 308,29 342,33 C312,35 268,35 228,32 Z"/>
+        </g>
+
+        <!-- 2. Distant Aerial-Perspective Serra Ranges -->
+        <path d="M0,174 L0,144 C18,140 36,131 56,129 C78,127 98,136 122,140 C148,144 176,149 204,146 C232,143 258,126 288,119 C318,112 348,110 378,115 C412,120 448,128 480,134 L480,178 Z" fill="url(#caat-far-serra)" opacity="0.68"/>
+        <!-- Secondary mid-distant ridge on left & center -->
+        <path d="M0,176 L0,154 C24,149 48,144 74,147 C104,150 138,158 172,157 C206,156 236,144 268,142 L268,178 Z" fill="#c79f79" opacity="0.65"/>
+
+        <!-- 3. Left Precambrian Granite Inselberg Monolith (Quixadá / Pedra da Galinha Choca) -->
+        <!-- Main craggy weathered granite monolith silhouette -->
+        <path d="M12,178 L18,161 L27,144 L36,126 L49,111 L63,99 L79,91 L95,88 L111,90 L124,96 L138,108 L151,121 L163,137 L175,156 L186,178 Z" fill="url(#caat-insel-base)"/>
+        <g clip-path="url(#caat-dome-clip)">
+            <!-- Deep shadowed left-hand granite flank & couloirs -->
+            <path d="M12,178 L12,105 L79,91 L72,110 L62,128 L55,149 L44,178 Z" fill="url(#caat-insel-shd)"/>
+            <path d="M79,91 L95,88 L91,108 L96,129 L88,152 L82,178 L44,178 L55,149 L62,128 L72,110 Z" fill="#6b4d35" opacity="0.68"/>
+            <!-- Sculpted mid-dome granite buttresses & fracture facets -->
+            <path d="M95,88 L111,90 L118,112 L112,136 L119,158 L114,178 L82,178 L88,152 L96,129 L91,108 Z" fill="#9c7554" opacity="0.65"/>
+            <!-- Sun-drenched right-hand granite slab faces -->
+            <path d="M111,90 L124,96 L138,108 L151,121 L163,137 L175,156 L186,178 L114,178 L119,158 L112,136 L118,112 Z" fill="url(#caat-insel-sun)" opacity="0.88"/>
+            <path d="M124,96 L138,108 L151,121 L146,142 L156,162 L152,178 L130,178 L134,150 L126,124 Z" fill="#f7dfc2" opacity="0.52"/>
+            <!-- Recessed shadowed rock crevices & exfoliation scar steps -->
+            <path d="M62,128 L96,129 L112,136 L108,141 L92,134 L59,134 Z" fill="#4a3321" opacity="0.58"/>
+            <path d="M91,108 L118,112 L136,121 L133,125 L115,116 L89,112 Z" fill="#4a3321" opacity="0.52"/>
+            <path d="M88,152 L119,158 L146,142 L144,147 L117,162 L85,156 Z" fill="#4a3321" opacity="0.48"/>
+            <!-- Subtle natural mineral weathering streaks (soft, tapered, non-grid) -->
+            <g fill="#3d2a1b" opacity="0.18">
+                <path d="M94,89 C96,108 95,128 92,150 L95,150 C98,128 98,108 95,89 Z"/>
+                <path d="M113,92 C116,112 117,134 115,156 L118,156 C120,134 118,112 114,92 Z"/>
+                <path d="M132,104 C135,122 136,142 135,164 L137.5,164 C138.5,142 137,122 133.5,104 Z"/>
+            </g>
+            <!-- Crisp sunlit granite fracture highlights -->
+            <path d="M95,88 L91,108 L96,129 L88,152 M111,90 L118,112 L112,136 L119,158 M118,112 L136,121 M96,129 L112,136" fill="none" stroke="#fae4c8" stroke-width="0.75" opacity="0.6"/>
+        </g>
+
+        <!-- Secondary flanked granite tor & boulder talus apron at base of inselberg -->
+        <path d="M148,178 L154,160 L164,145 L176,136 L189,133 L201,137 L214,151 L226,178 Z" fill="url(#caat-insel-base)"/>
+        <path d="M148,178 L154,160 L164,145 L176,136 L189,133 L183,148 L178,162 L173,178 Z" fill="#5e432e" opacity="0.82"/>
+        <path d="M189,133 L201,137 L214,151 L226,178 L196,178 L198,158 L192,144 Z" fill="#ebcfa8" opacity="0.68"/>
+        <path d="M176,136 L189,133 L192,144 L198,158 L178,162 L183,148 Z" fill="#b8906a" opacity="0.6"/>
+        <!-- Talus boulders at inselberg base -->
+        <g fill="#7a583d">
+            <path d="M26,172 C30,166 39,165 45,171 L47,176 L24,176 Z"/>
+            <path d="M132,169 C137,163 147,163 153,169 L156,176 L130,176 Z"/>
+            <path d="M140,165 C145,165 150,167 153,172 L142,173 Z" fill="#d9b68f"/>
+        </g>
+
+        <!-- 4. Right Raso da Catarina Stratified Sandstone Cuesta Cliffs & Canyon Escarpments -->
+        <!-- Base sandstone massif -->
+        <path d="M232,178 L244,154 L253,140 L268,135 L284,133 L314,131 L326,122 L344,112 L372,110 L398,111 L414,119 L432,122 L456,124 L472,131 L480,135 L480,178 Z" fill="url(#caat-cuesta-lit)"/>
+
+        <!-- Deep shadowed canyon amphitheaters, recessed couloirs &西/left-facing cliff walls -->
+        <path d="M232,178 L244,154 L253,140 L268,135 L264,154 L258,178 Z" fill="url(#caat-cuesta-shd)" opacity="0.88"/>
+        <path d="M284,133 L292,148 L289,178 L278,178 L280,150 Z" fill="#693518" opacity="0.72"/>
+        <path d="M314,131 L326,122 L344,112 L341,144 L336,178 L308,178 L311,152 Z" fill="url(#caat-cuesta-shd)" opacity="0.85"/>
+        <path d="M372,110 L378,134 L375,178 L366,178 L368,136 Z" fill="#6e3819" opacity="0.65"/>
+        <path d="M398,111 L414,119 L432,122 L426,152 L422,178 L392,178 L395,142 Z" fill="url(#caat-cuesta-shd)" opacity="0.78"/>
+        <path d="M456,124 L472,131 L480,135 L480,178 L452,178 L454,148 Z" fill="#783e1d" opacity="0.7"/>
+
+        <!-- Bright sunlit sandstone cliff buttresses (facing upper-right sun) -->
+        <path d="M268,135 L284,133 L280,152 L278,178 L258,178 L264,154 Z" fill="#f0b67f" opacity="0.5"/>
+        <path d="M284,133 L314,131 L311,152 L308,178 L289,178 L292,148 Z" fill="#e8a972" opacity="0.45"/>
+        <path d="M344,112 L372,110 L368,136 L366,178 L336,178 L341,144 Z" fill="#f7c08a" opacity="0.55"/>
+        <path d="M372,110 L398,111 L395,142 L392,178 L375,178 L378,134 Z" fill="#f2b880" opacity="0.5"/>
+        <path d="M432,122 L456,124 L454,148 L452,178 L422,178 L426,152 Z" fill="#eba970" opacity="0.48"/>
+
+        <!-- Multi-layered horizontal sedimentary strata bands & cliff benches -->
+        <g fill="none" stroke-linecap="round">
+            <!-- Upper caprock stratum -->
+            <path d="M324,124 L344,115 L372,113 L398,114 L413,122" stroke="#592b11" stroke-width="1.2" opacity="0.65"/>
+            <path d="M324,125.2 L344,116.2 L372,114.2 L398,115.2 L413,123.2" stroke="#fad1a5" stroke-width="0.9" opacity="0.6"/>
+            <!-- Mid-upper terracotta band -->
+            <path d="M251,143 L268,138 L314,135 L343,122 L371,120 L397,121 L414,128 L456,129 L478,138" stroke="#5e2e13" stroke-width="1.3" opacity="0.62"/>
+            <path d="M251,144.3 L268,139.3 L314,136.3 L343,123.3 L371,121.3 L397,122.3 L414,129.3 L456,130.3 L478,139.3" stroke="#f7caa0" stroke-width="0.9" opacity="0.55"/>
+            <!-- Middle sandstone bench -->
+            <path d="M245,154 L266,149 L312,146 L342,134 L370,132 L396,133 L418,140 L455,141 L480,149" stroke="#54270e" stroke-width="1.4" opacity="0.6"/>
+            <path d="M245,155.4 L266,150.4 L312,147.4 L342,135.4 L370,133.4 L396,134.4 L418,141.4 L455,142.4 L480,150.4" stroke="#f5c496" stroke-width="0.9" opacity="0.5"/>
+            <!-- Lower cliff stratum -->
+            <path d="M240,164 L264,159 L310,156 L340,146 L369,144 L395,145 L422,152 L454,153 L480,159" stroke="#4f240c" stroke-width="1.1" opacity="0.52"/>
+        </g>
+
+        <!-- Conical eroded talus aprons along base of sandstone cliffs -->
+        <path d="M254,174 L268,156 L282,174 Z M302,172 L318,152 L338,172 Z M356,169 L374,149 L392,169 Z M414,171 L430,153 L448,171 Z" fill="#9c5a30" opacity="0.65"/>
+        <path d="M268,156 L282,174 L270,174 Z M318,152 L338,172 L322,172 Z M374,149 L392,169 L376,169 Z M430,153 L448,171 L432,171 Z" fill="#d9935e" opacity="0.55"/>
+
+        <!-- 5. Midground Undulating Sertão Hills & Dry Thorn-Scrub Savanna -->
+        <path d="M0,172 C58,164 114,162 174,168 C232,174 286,164 348,160 C402,157 444,163 480,168 L480,232 L0,232 Z" fill="url(#caat-midground)"/>
+        <!-- Sunlit sandy ridges & dry wash swales on midground hills -->
+        <path d="M0,173 C58,165 114,163 174,169 C134,173 72,176 0,183 Z" fill="#ebd0a7" opacity="0.55"/>
+        <path d="M244,169 C300,163 360,157 432,163 C382,168 314,172 244,169 Z" fill="#ebd0a7" opacity="0.55"/>
+        <path d="M88,186 C138,183 188,187 236,192 C192,195 136,193 88,186 Z" fill="#9e6d3e" opacity="0.35"/>
+        <path d="M312,182 C368,178 424,181 480,188 L480,196 C422,190 364,187 312,182 Z" fill="#9e6d3e" opacity="0.32"/>
+
+        <!-- Distant organic xerophytic scrub patches along midground ridge (no plain ellipses!) -->
+        <g fill="#736a52" opacity="0.68">
+            <path d="M32,173 C33,170 36,169 39,170 C41,168 45,168 47,170 C50,169 53,171 52,173 Z"/>
+            <path d="M54,174 C55,171 58,170 61,171 C63,170 66,171 66,174 Z"/>
+            <path d="M118,169 C120,166 124,165 127,166 C130,164 134,165 136,167 C139,166 142,168 141,170 Z"/>
+            <path d="M143,170 C145,167 148,167 151,168 C153,167 156,168 156,170 Z"/>
+            <path d="M254,169 C256,166 260,165 263,167 C266,165 270,166 272,169 Z"/>
+            <path d="M314,164 C316,161 320,160 324,161 C327,159 332,160 334,163 C337,162 339,164 338,165 Z"/>
+            <path d="M404,165 C406,162 410,161 413,163 C416,161 420,162 422,165 Z"/>
+        </g>
+        <g fill="#998f73" opacity="0.55">
+            <path d="M36,171 C39,168 44,168 48,171 Z M122,167 C126,164 132,164 136,167 Z M318,162 C322,159 329,159 334,162 Z"/>
+        </g>
+
+        <!-- 6. Foreground Sun-Baked Sertão Floor & Cracked Dry Riverbed (Riacho Seco) -->
+        <path d="M0,218 C82,212 176,208 268,212 C354,215 424,218 480,222 L480,300 L0,300 Z" fill="url(#caat-foreground)"/>
+        <!-- Subtle sandy soil undulations & sun-bleached patches -->
+        <path d="M0,222 C64,217 128,215 162,218 C124,224 58,228 0,234 Z" fill="#dfB482" opacity="0.38"/>
+        <path d="M242,216 C318,217 398,221 480,228 L480,240 C396,232 314,226 242,216 Z" fill="#dfB482" opacity="0.32"/>
+
+        <!-- Recessed Dry Seasonal Riverbed (Riacho Seco) with eroded terraced banks -->
+        <!-- Outer shadowed bank cut -->
+        <path d="M154,211 C168,224 194,236 190,254 C186,272 146,286 124,300 L234,300 C242,284 254,266 244,248 C234,232 196,222 176,211 Z" fill="#6e4220" opacity="0.82"/>
+        <!-- Sunlit right-hand inner bank wall & shadowed left-hand bank wall -->
+        <path d="M158,211 C172,224 198,236 194,254 C190,272 152,286 130,300 L142,300 C162,286 196,272 200,254 C204,236 178,224 164,211 Z" fill="#543015" opacity="0.85"/>
+        <path d="M170,211 C190,222 226,232 236,248 C246,266 234,284 226,300 L234,300 C242,284 254,266 244,248 C234,232 196,222 176,211 Z" fill="#e3b888" opacity="0.7"/>
+        <!-- Parched silt riverbed floor -->
+        <path d="M163,211 C176,224 202,236 198,254 C194,272 158,286 138,300 L226,300 C234,284 246,266 236,248 C226,232 188,222 170,211 Z" fill="url(#caat-riverbed)"/>
+        <!-- Central dried thalweg channel silt shading -->
+        <path d="M166,211 C180,224 208,236 206,254 C204,272 172,286 156,300 L198,300 C210,284 222,266 216,248 C208,232 182,222 168,211 Z" fill="#9c6d43" opacity="0.45"/>
+
+        <!-- Riverbed cobbles, gravel bars & organic polygonal mud desiccation cracks -->
+        <g fill="#78563c" opacity="0.75">
+            <ellipse cx="198" cy="236" rx="3.2" ry="1.6"/>
+            <ellipse cx="204" cy="238" rx="2.1" ry="1.1"/>
+            <ellipse cx="162" cy="288" rx="3.8" ry="1.8"/>
+            <ellipse cx="169" cy="290" rx="2.4" ry="1.2"/>
+            <ellipse cx="218" cy="276" rx="3" ry="1.4"/>
+        </g>
+        <!-- Naturalistic desiccation mud polygons inside riverbed & parched flats -->
+        <g fill="none" stroke="#4f2d14" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" opacity="0.68">
+            <path d="M196,242 L207,239 L218,244 L215,253 L201,252 Z"/>
+            <path d="M201,252 L215,253 L222,261 L212,269 L197,266 L193,257 Z"/>
+            <path d="M215,253 L228,251 L234,259 L222,261"/>
+            <path d="M197,266 L212,269 L214,279 L198,282 L186,275 L191,268 Z"/>
+            <path d="M212,269 L226,268 L230,277 L214,279"/>
+            <path d="M186,275 L198,282 L195,293 L177,292 L171,284 Z"/>
+            <path d="M198,282 L214,279 L219,289 L208,297 L195,293"/>
+            <path d="M171,284 L156,289 L148,298 M177,292 L172,299 M219,289 L227,295"/>
+            <!-- Smaller secondary cracks -->
+            <path d="M54,276 L67,274 L76,278 L71,284 L57,282 Z M67,274 L75,269 L85,273 L76,278" stroke-width="0.65" opacity="0.75"/>
+            <path d="M292,283 L306,280 L315,285 L304,290 L293,288 Z" stroke-width="0.65" opacity="0.75"/>
+        </g>
+        <!-- Sunlit mud polygon curl highlights -->
+        <g fill="none" stroke="#ebcba0" stroke-width="0.55" stroke-linecap="round" opacity="0.55">
+            <path d="M197,242.8 L207,239.8 L217,244.6 M201,252.8 L214,253.8 L221,261.5 M197,266.8 L211,269.8 L213,278.5 M187,275.8 L197,282.5"/>
+        </g>
+
+        <!-- 7. Gnarled Silvery Umbuzeiro & Catingueira Trees (Midground) — Organic Irregular Canopies! -->
+        <!-- Left-Center Umbuzeiro Tree (Spondias tuberosa) -->
+        <g>
+            <ellipse cx="196" cy="222" rx="25" ry="3.6" fill="#42250e" opacity="0.32"/>
+            <!-- Gnarled trunk with swollen basal root flare (xylopodium) & twisting limbs -->
+            <path d="M182,223 C187,221 191,217 192.5,209 C193.5,203 193,198 191,194 L196,193 C197.5,198 198,203 199,209 C200.5,216 204,220 210,222.5 C204,221.5 200,220.5 196.5,221.8 C193,220.5 188,221.5 182,223 Z" fill="#6b5e50"/>
+            <path d="M195,221.5 C196.5,215 197,207 196,196 L198.8,195 C199.5,206 201,215 207,221.8 Z" fill="#9e907e"/>
+            <!-- Primary & secondary contorted branches -->
+            <g fill="none" stroke="#6b5e50" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M193,198 C186,191 174,187 158,183 C152,181 146,180 142,179" stroke-width="2.6"/>
+                <path d="M174,188 C168,183 162,179 154,177" stroke-width="1.7"/>
+                <path d="M194,196 C190,187 183,180 175,174 C170,171 165,170 160,170" stroke-width="2.3"/>
+                <path d="M184,182 C186,177 190,173 195,171" stroke-width="1.6"/>
+                <path d="M196,196 C199,186 206,179 216,174 C221,172 226,171 231,172" stroke-width="2.4"/>
+                <path d="M206,181 C203,176 200,173 196,171" stroke-width="1.5"/>
+                <path d="M197,198 C206,192 218,188 232,184 C237,183 242,182 246,182" stroke-width="2.2"/>
+                <path d="M218,188 C224,183 230,180 237,178" stroke-width="1.5"/>
+            </g>
+            <!-- Silvery sunlit bark highlights on upper-right surfaces of branches -->
+            <g fill="none" stroke="#b8ab98" stroke-width="0.9" stroke-linecap="round">
+                <path d="M196.5,196 C200,186 207,179 217,174 M197.5,197.5 C206,192 218,188 232,184 M193.5,196 C190,187 183,180 176,175 M192.5,197.5 C185,191 174,187 160,183"/>
+            </g>
+            <!-- Organic irregular multi-layered xerophytic canopy masses (replacing cartoon ellipses!) -->
+            <!-- Deep under-canopy shadow layer -->
+            <path d="M135,182 C133,179 138,176 145,176 C149,173 156,173 162,175 C166,171 174,169 182,170 C188,167 198,167 205,169 C212,168 221,169 227,173 C233,172 240,174 243,177 C248,178 251,181 248,184 C244,186 236,187 229,185 C223,183 216,182 210,180 C202,181 192,181 184,179 C177,181 169,182 162,183 C154,185 140,185 135,182 Z" fill="#464f36"/>
+            <!-- Mid-tone olive-sage foliage clusters -->
+            <path d="M137,180.5 C136,177.5 142,175 148,175.5 C153,173 160,173 165,175.5 C169,177 166,180 160,181 C152,182.5 139,182.5 137,180.5 Z" fill="#636e4c"/>
+            <path d="M158,174.5 C157,171 164,168.5 172,169 C178,166.5 187,166.5 193,169 C198,171 196,175 189,176.5 C180,178 162,178 158,174.5 Z" fill="#687350"/>
+            <path d="M188,173 C187,169.5 194,167 202,167.5 C209,165.5 218,166.5 223,169.5 C228,171.5 226,175 219,176 C210,177.5 192,176.5 188,173 Z" fill="#6e7a55"/>
+            <path d="M214,177 C213,174 219,171.5 226,172 C232,170.5 239,171.5 243,174.5 C248,175.5 249,179 245,181 C239,183 220,181.5 214,177 Z" fill="#687350"/>
+            <!-- Sunlit upper-right crown foliage highlights -->
+            <path d="M144,178 C146,175.5 152,174.5 158,175.5 C162,176 162,178.5 157,179 C151,179.5 145,179 144,178 Z" fill="#89946b"/>
+            <path d="M167,172 C170,169 178,168 186,169 C191,169.5 193,172 188,173.5 C181,175 170,174.5 167,172 Z" fill="#8f9c70"/>
+            <path d="M196,170.5 C200,167.5 209,167 217,168.5 C222,169.5 223,172 218,173.5 C211,174.5 199,173.5 196,170.5 Z" fill="#98a677"/>
+            <path d="M222,175 C225,172.5 233,172 240,173.5 C244,174.5 245,177 240,178 C234,179 225,178 222,175 Z" fill="#929f72"/>
+            <!-- Crisp top leaf-cluster accents -->
+            <path d="M174,170 C178,168 184,168 188,170 C184,171.5 178,171.5 174,170 Z M203,168.8 C208,167 215,167.2 219,169.5 C214,171 207,170.8 203,168.8 Z M228,173.5 C232,172 238,172.2 241,174.2 C237,175.5 231,175 228,173.5 Z" fill="#b2bf8e"/>
+        </g>
+
+        <!-- Right-Center Catingueira Tree (Cenostigma pyramidale) -->
+        <g>
+            <ellipse cx="364" cy="218" rx="19" ry="2.8" fill="#42250e" opacity="0.28"/>
+            <path d="M355,219 C359,216 360.5,210 360,202 C359.5,197 358.5,193 357,190 L361.5,189.5 C362.5,194 363.5,199 364,204 C364.5,211 367,216 372,218.5 C367,217.8 364,217.2 362,218.2 C359.5,217.2 357,218 355,219 Z" fill="#695c4e"/>
+            <path d="M361.5,217.8 C362.5,211 362.5,202 360.5,191 L362.5,190.5 C364,201 365,211 369.5,218 Z" fill="#a39584"/>
+            <g fill="none" stroke="#695c4e" stroke-linecap="round">
+                <path d="M359,195 C352,188 341,184 328,180" stroke-width="2.1"/>
+                <path d="M344,185 C339,181 334,178 327,176" stroke-width="1.4"/>
+                <path d="M360,193 C356,185 350,179 343,174" stroke-width="1.9"/>
+                <path d="M361,192 C365,184 373,178 383,174" stroke-width="2"/>
+                <path d="M372,180 C368,176 364,173 359,172" stroke-width="1.4"/>
+                <path d="M362,194 C370,189 381,185 393,182" stroke-width="1.9"/>
+            </g>
+            <g fill="none" stroke="#b5a795" stroke-width="0.8" stroke-linecap="round">
+                <path d="M361.5,192 C365.5,184 373.5,178 383,174 M362.5,194 C370.5,189 381,185 392,182"/>
+            </g>
+            <!-- Organic layered Catingueira canopy -->
+            <path d="M318,181 C316,178 321,175 327,175.5 C331,173 338,172.5 343,174 C348,170.5 356,169 364,170.5 C370,168.5 379,169 385,172 C390,171.5 396,173.5 398,176.5 C402,178 403,181.5 399,183.5 C394,185.5 386,185 380,183 C373,181 365,180.5 357,180 C349,181.5 341,182 334,182.5 C327,183.5 320,183 318,181 Z" fill="#495238"/>
+            <path d="M320,179.5 C320,176.5 326,174.5 333,175 C338,173 345,173.5 348,176 C344,179 326,181.5 320,179.5 Z" fill="#68734f"/>
+            <path d="M341,174 C341,170.5 349,168.5 357,169.5 C364,167.5 373,168.5 377,171.5 C380,174 375,177 367,177.5 C358,178 343,177 341,174 Z" fill="#6f7a55"/>
+            <path d="M372,176.5 C372,173.5 378,171.5 385,172.5 C391,171.5 398,173 400,176 C402,178.5 397,181 390,181 C382,181 374,179 372,176.5 Z" fill="#6b7552"/>
+            <!-- Sunlit upper canopy pads -->
+            <path d="M326,177 C329,175 336,174.5 342,176 C338,178 330,178.5 326,177 Z M348,171.5 C353,169 363,168.5 371,170.5 C375,171.5 374,174 368,174.5 C360,175 351,174 348,171.5 Z M378,174.5 C382,172.5 390,172.5 396,174.5 C398,176 395,178 389,178 C383,178 379,176.5 378,174.5 Z" fill="#939f72"/>
+            <path d="M355,170.2 C360,168.5 367,168.8 371,170.8 C366,172 359,171.8 355,170.2 Z M383,173.5 C387,172.2 392,172.5 395,174.2 C391,175.2 386,175 383,173.5 Z" fill="#b4c291"/>
+        </g>
+
+        <!-- 8. Dry Thorny Caatinga Shrubs (Jurema-Preta & Marmeleiro) — Natural Irregular Foliage Clusters! -->
+        <!-- Left shrub (x=28, y=244) -->
+        <g transform="translate(28, 244)">
+            <ellipse cx="0" cy="2" rx="15" ry="2.6" fill="#3d220c" opacity="0.28"/>
+            <path d="M-1,1.5 C-3,-4 -8,-8 -15,-11 M-0.5,1.5 C-2,-6 -5,-12 -8,-16 M0,1.5 C1,-6 4,-12 8,-16 M0.5,1.5 C4,-4 9,-8 15,-10 M-5,-8 L-11,-13 M4,-8 L11,-12" fill="none" stroke="#63513f" stroke-width="1.35" stroke-linecap="round"/>
+            <path d="M-19,-10 C-20,-12.5 -16,-14.5 -12,-14 C-10,-17.5 -5,-19.5 0,-18.5 C4,-20 10,-18.5 12,-15 C16,-14.5 19,-12 17,-9.5 C14,-7.5 8,-8.5 4,-10.5 C0,-9.5 -5,-9.5 -9,-10.5 C-13,-8.5 -18,-8 -19,-10 Z" fill="#545e3d"/>
+            <path d="M-16,-11.5 C-14,-14 -9,-14.5 -6,-13 C-4,-17 2,-18 6,-15.5 C10,-16.5 15,-14.5 15,-11.5 C11,-10 5,-11 1,-12.5 C-4,-11.5 -12,-10 -16,-11.5 Z" fill="#7c8759"/>
+            <path d="M-9,-15 C-6,-17.5 0,-18 4,-16 C2,-14.5 -5,-14 -9,-15 Z M5,-14 C8,-15.5 12,-15 14,-13 C11,-12 7,-12.5 5,-14 Z" fill="#a5b27c"/>
+        </g>
+        <!-- Mid-left shrub (x=148, y=232) -->
+        <g transform="translate(148, 232)">
+            <ellipse cx="0" cy="2" rx="12" ry="2.1" fill="#3d220c" opacity="0.26"/>
+            <path d="M-0.5,1.5 C-3,-4 -7,-7 -12,-9 M0,1.5 C-1,-5 -3,-10 -6,-14 M0.5,1.5 C2,-5 5,-10 8,-13 M1,1.5 C4,-3 8,-6 12,-8" fill="none" stroke="#63513f" stroke-width="1.2" stroke-linecap="round"/>
+            <path d="M-15,-8.5 C-16,-11 -12,-13 -8,-12.5 C-6,-15.5 -1,-16.5 3,-15 C7,-16 12,-14.5 13,-11.5 C16,-10.5 16,-8 13,-7 C9,-6.5 4,-8 0,-9 C-5,-8 -13,-6.5 -15,-8.5 Z" fill="#545e3d"/>
+            <path d="M-12,-10 C-9,-12.5 -4,-15 2,-14.5 C6,-15 11,-13.5 12,-10.5 C7,-9.5 -6,-9 -12,-10 Z" fill="#7c8759"/>
+            <path d="M-5,-13.5 C-1,-15.5 5,-15 9,-12.5 C4,-11.5 -2,-12 -5,-13.5 Z" fill="#a5b27c"/>
+        </g>
+        <!-- Mid-right shrub (x=262, y=238) -->
+        <g transform="translate(262, 238)">
+            <ellipse cx="0" cy="2" rx="13" ry="2.3" fill="#3d220c" opacity="0.26"/>
+            <path d="M-0.5,1.5 C-3,-4 -8,-8 -13,-10 M0,1.5 C-1,-6 -4,-11 -6,-15 M0.5,1.5 C2,-6 5,-11 9,-14 M1,1.5 C4,-4 9,-7 14,-9" fill="none" stroke="#63513f" stroke-width="1.25" stroke-linecap="round"/>
+            <path d="M-16,-9.5 C-17,-12 -13,-14 -9,-13.5 C-7,-16.5 -1,-17.5 3,-16 C7,-17 12,-15.5 14,-12 C17,-11 17,-8.5 14,-7.5 C10,-7 4,-8.5 0,-9.5 C-5,-8.5 -14,-7.5 -16,-9.5 Z" fill="#545e3d"/>
+            <path d="M-13,-11 C-10,-13.5 -4,-16 2,-15.5 C7,-16 12,-14 13,-11 C8,-10 -7,-9.5 -13,-11 Z" fill="#7c8759"/>
+            <path d="M-6,-14.5 C-1,-16.5 6,-16 10,-13.5 C5,-12 -2,-12.5 -6,-14.5 Z" fill="#a5b27c"/>
+        </g>
+
+        <!-- 9. Foreground Granite Lajedo Rock Outcrops, Macambira Bromeliads, Xique-Xique & Melocactus -->
+        <!-- Left foreground faceted granite boulder cluster -->
+        <g>
+            <ellipse cx="42" cy="289" rx="24" ry="4.2" fill="#361d0a" opacity="0.38"/>
+            <path d="M19,289 L22,279 L31,272 L43,270 L55,273 L62,280 L65,289 C48,290.5 32,290.5 19,289 Z" fill="url(#caat-rock-lit)"/>
+            <path d="M19,289 L22,279 L31,272 L43,270 L37,277 L34,289 Z" fill="#544232"/>
+            <path d="M43,270 L55,273 L62,280 L65,289 L47,289 L49,278 Z" fill="#c9ae92"/>
+            <path d="M31,272 L43,270 L49,278 L37,277 Z" fill="#dec5aa"/>
+            <path d="M37,277 L49,278 L42,283 M24,283 L35,281" fill="none" stroke="#3d2f23" stroke-width="0.7" opacity="0.6"/>
+        </g>
+
+        <!-- Center-right Granite Lajedo Slab with Melocactus zehntneri (Coroa-de-Frade) -->
+        <g>
+            <ellipse cx="242" cy="287" rx="36" ry="5.5" fill="#361d0a" opacity="0.38"/>
+            <path d="M206,286 L211,277 L224,271 L245,269 L264,271 L274,277 L278,286 C258,289.5 226,289.5 206,286 Z" fill="url(#caat-rock-lit)"/>
+            <path d="M206,286 L211,277 L224,271 L245,269 L234,276 L225,287 Z" fill="#5c4938"/>
+            <path d="M245,269 L264,271 L274,277 L278,286 C266,288 252,288.5 240,287.5 L246,277 Z" fill="#c7ab8e"/>
+            <path d="M224,271 L245,269 L264,271 L252,276 L234,276 Z" fill="#dec4a8"/>
+            <path d="M218,281 L234,276 L252,276 L268,281" fill="none" stroke="#473729" stroke-width="0.75" opacity="0.55"/>
+
+            <!-- Melocactus zehntneri #1 (Coroa-de-Frade) — Sculpted multi-ribbed barrel cactus -->
+            <g transform="translate(232, 275)">
+                <ellipse cx="0" cy="2" rx="11" ry="2.6" fill="#2e1b0d" opacity="0.45"/>
+                <!-- Globular 10-ribbed body with 3D shading -->
+                <path d="M-9.5,1 C-11,-7 -7.5,-14.5 0,-14.5 C7.5,-14.5 11,-7 9.5,1 C5,3 -5,3 -9.5,1 Z" fill="#386e36"/>
+                <!-- Shadowed left ribs -->
+                <path d="M-9.5,1 C-11,-7 -7.5,-14.5 0,-14.5 C-4.5,-12 -6.8,-5.5 -5.5,1.8 Z" fill="#234a22"/>
+                <path d="M-5.5,1.8 C-6.8,-5.5 -4.5,-12 0,-14.5 C-2,-11.5 -3,-5 -2.2,2.2 Z" fill="#2f5e2d"/>
+                <!-- Sunlit right ribs -->
+                <path d="M0,-14.5 C4.5,-12 6.8,-5.5 5.5,1.8 L2.2,2.2 C3,-5 2,-11.5 0,-14.5 Z" fill="#4e8c4a"/>
+                <path d="M0,-14.5 C7.5,-14.5 11,-7 9.5,1 L5.5,1.8 C6.8,-5.5 4.5,-12 0,-14.5 Z" fill="#63a35d"/>
+                <!-- Crisp rib flutes -->
+                <path d="M-5.5,1.6 C-6.8,-5.5 -4.5,-12 0,-14.5 M-2.2,2 C-3,-5 -2,-11.5 0,-14.5 M2.2,2 C3,-5 2,-11.5 0,-14.5 M5.5,1.6 C6.8,-5.5 4.5,-12 0,-14.5" fill="none" stroke="#1b3b1a" stroke-width="0.65"/>
+                <!-- Curving radial golden-bone spines along rib crests -->
+                <g stroke="#ebdcb9" stroke-width="0.55" stroke-linecap="round">
+                    <path d="M-8,-3 L-11,-4.5 M-8,-3 L-11,-1.5 M-7.5,-7.5 L-10.5,-9.5 M-7.5,-7.5 L-10.5,-6.5 M-6,-11 L-8.5,-13"/>
+                    <path d="M-3.8,-3.5 L-6,-5 M-3.8,-3.5 L-1.8,-5 M-3.5,-8.5 L-5.8,-10 M-3.5,-8.5 L-1.5,-10"/>
+                    <path d="M0,-4 L-2,-5.8 M0,-4 L2,-5.8 M0,-9 L-2,-10.8 M0,-9 L2,-10.8"/>
+                    <path d="M3.8,-3.5 L1.8,-5 M3.8,-3.5 L6,-5 M3.5,-8.5 L1.5,-10 M3.5,-8.5 L5.8,-10"/>
+                    <path d="M8,-3 L11,-4.5 M8,-3 L11,-1.5 M7.5,-7.5 L10.5,-9.5 M7.5,-7.5 L10.5,-6.5 M6,-11 L8.5,-13"/>
+                </g>
+                <!-- Cylindrical woolly cephalium ("frade" cap) with white wool base and terracotta bristles -->
+                <path d="M-5,-13 C-5,-14.5 5,-14.5 5,-13 C5.2,-11.8 -5.2,-11.8 -5,-13 Z" fill="#f2e9df"/>
+                <path d="M-4.6,-13.2 C-4.8,-18.2 -3,-20.5 0,-20.5 C3,-20.5 4.8,-18.2 4.6,-13.2 C2,-12.4 -2,-12.4 -4.6,-13.2 Z" fill="#c9382c"/>
+                <path d="M-4.6,-13.2 C-4.8,-18.2 -3,-20.5 0,-20.5 C-1.5,-19 -2.2,-16 -2,-12.8 Z" fill="#99241b"/>
+                <path d="M0,-20.5 C3,-20.5 4.8,-18.2 4.6,-13.2 L1.5,-12.8 C2,-16 1.5,-19 0,-20.5 Z" fill="#e34e40"/>
+                <!-- Woolly fleecy texture on cephalium -->
+                <path d="M-3.2,-15 L3.2,-15 M-2.8,-17 L2.8,-17 M-2,-19 L2,-19" stroke="#f7efe6" stroke-width="0.7" stroke-dasharray="0.8 1.4" stroke-linecap="round"/>
+                <!-- Tiny carmine-pink flowers emerging from top of cephalium -->
+                <circle cx="-1.3" cy="-20.6" r="1.2" fill="#ff6688"/>
+                <circle cx="-1.3" cy="-20.6" r="0.45" fill="#fff0b8"/>
+                <circle cx="1.6" cy="-20.2" r="1.05" fill="#ff809d"/>
+                <circle cx="1.6" cy="-20.2" r="0.4" fill="#fff0b8"/>
+            </g>
+
+            <!-- Melocactus zehntneri #2 — Smaller companion -->
+            <g transform="translate(255, 279) scale(0.75)">
+                <ellipse cx="0" cy="2" rx="10" ry="2.4" fill="#2e1b0d" opacity="0.42"/>
+                <path d="M-9,1 C-10.5,-7 -7,-14 0,-14 C7,-14 10.5,-7 9,1 C5,3 -5,3 -9,1 Z" fill="#386e36"/>
+                <path d="M-9,1 C-10.5,-7 -7,-14 0,-14 C-4,-11.5 -6,-5 -5,1.8 Z" fill="#234a22"/>
+                <path d="M0,-14 C7,-14 10.5,-7 9,1 L4,1.8 C5.5,-5 3.5,-11.5 0,-14 Z" fill="#5da157"/>
+                <path d="M-5,1.5 C-6,-5.5 -4,-11.5 0,-14 M0,2 L0,-14 M5,1.5 C6,-5.5 4,-11.5 0,-14" fill="none" stroke="#1b3b1a" stroke-width="0.65"/>
+                <g stroke="#ebdcb9" stroke-width="0.55" stroke-linecap="round">
+                    <path d="M-7.5,-4 L-10.5,-5.5 M-7,-8.5 L-10,-10 M0,-5 L-2,-6.8 M0,-5 L2,-6.8 M7.5,-4 L10.5,-5.5 M7,-8.5 L10,-10"/>
+                </g>
+                <path d="M-4.6,-12.8 C-4.6,-14 4.6,-14 4.6,-12.8 Z" fill="#f2e9df"/>
+                <path d="M-4.3,-13 C-4.5,-17.5 -2.6,-19.5 0,-19.5 C2.6,-19.5 4.5,-17.5 4.3,-13 Z" fill="#c9382c"/>
+                <path d="M0,-19.5 C2.6,-19.5 4.5,-17.5 4.3,-13 L1.2,-13 C1.6,-16 1.2,-18 0,-19.5 Z" fill="#e34e40"/>
+                <circle cx="0.6" cy="-19.8" r="1.2" fill="#ff6688"/>
+            </g>
+        </g>
+
+        <!-- Right Foreground Lajedo Outcrop with Xique-Xique Candelabra Cactus & Macambira Bromeliads -->
+        <g>
+            <ellipse cx="384" cy="284" rx="44" ry="6.5" fill="#361d0a" opacity="0.38"/>
+            <path d="M340,283 L346,271 L362,263 L389,261 L412,264 L423,272 L428,283 C408,287.5 362,287.5 340,283 Z" fill="url(#caat-rock-lit)"/>
+            <path d="M340,283 L346,271 L362,263 L389,261 L374,270 L362,285 Z" fill="#594736"/>
+            <path d="M389,261 L412,264 L423,272 L428,283 C412,286.5 394,287 378,286 L386,272 Z" fill="#c7ab8e"/>
+            <path d="M362,263 L389,261 L412,264 L398,270 L374,270 Z" fill="#dfc6aa"/>
+            <path d="M349,276 L374,270 L398,270 L420,277" fill="none" stroke="#473729" stroke-width="0.8" opacity="0.55"/>
+
+            <!-- Macambira Bromeliad Rosettes (Encholirium spectabile) on rock crevice -->
+            <g transform="translate(358, 276)">
+                <ellipse cx="0" cy="1.5" rx="14" ry="2.5" fill="#2e190b" opacity="0.38"/>
+                <!-- Outer recurved reddish-bronze spiny leaves -->
+                <path d="M0,1 C-7,-2 -15,-2.5 -22,1 C-15,0.5 -7,1 0,2.5 Z" fill="#7d3222"/>
+                <path d="M0,1 C7,-2 15,-2.5 22,1 C15,0.5 7,1 0,2.5 Z" fill="#943b28"/>
+                <path d="M0,0.5 C-6,-5 -13,-8 -20,-7 C-13,-4.5 -6,-1.5 0,1.5 Z" fill="#8f4c2b"/>
+                <path d="M0,0.5 C6,-5 13,-8 20,-7 C13,-4.5 6,-1.5 0,1.5 Z" fill="#a35832"/>
+                <!-- Mid-tier arching silvery-olive spiny blades -->
+                <path d="M0,0 C-5,-7 -11,-12 -17,-13 C-11,-9 -5,-4 0,1 Z" fill="#6b8034"/>
+                <path d="M0,0 C5,-7 11,-12 17,-13 C11,-9 5,-4 0,1 Z" fill="#7c943d"/>
+                <path d="M0,0 C-3,-9 -7,-16 -12,-19 C-7,-13 -3,-6 0,0.5 Z" fill="#829942"/>
+                <path d="M0,0 C3,-9 7,-16 12,-19 C7,-13 3,-6 0,0.5 Z" fill="#95b04d"/>
+                <!-- Inner erect silvery-green blades -->
+                <path d="M0,0 C-1.5,-10 -3,-18 -5,-22 C-2,-15 -0.5,-7 0.5,0 Z" fill="#9eb856"/>
+                <path d="M0,0 C1.5,-10 3,-18 5,-22 C2,-15 0.5,-7 -0.5,0 Z" fill="#b0cc64"/>
+                <path d="M0,0 L0,-24 C1,-16 1,-8 0,0 Z" fill="#c4de78"/>
+            </g>
+
+            <!-- Xique-Xique Candelabra Cactus (Pilosocereus gounellei) — Ribbed glaucous blue-green stems with woolly cephalium -->
+            <g transform="translate(392, 270)">
+                <ellipse cx="0" cy="2.5" rx="18" ry="3" fill="#2e190b" opacity="0.38"/>
+                <!-- Outer decumbent S-curved arms -->
+                <path d="M-2,0 C-13,0 -19,-6 -19,-18 L-19,-33 C-19,-36.5 -13.5,-36.5 -13.5,-33 L-13.5,-18 C-13.5,-9.5 -9.5,-5 -2,-5 Z" fill="#2d634f"/>
+                <path d="M-2,-1 C-11.5,-1 -16.2,-6.5 -16.2,-18 L-16.2,-33 C-16.2,-35 -13.5,-35 -13.5,-33 L-13.5,-18 C-13.5,-9.5 -9.5,-5 -2,-5 Z" fill="#46876f"/>
+                <path d="M2,0 C13,0 19,-6 19,-18 L19,-31 C19,-34.5 13.5,-34.5 13.5,-31 L13.5,-18 C13.5,-9.5 9.5,-5 2,-5 Z" fill="#326b56"/>
+                <path d="M2,-1 C11.5,-1 16.2,-6.5 16.2,-18 L16.2,-31 C16.2,-33.5 18.5,-33.5 18.5,-31 L18.5,-18 C18.5,-6.5 13,-1 2,-1 Z" fill="#549e83"/>
+                <!-- Inner arched candelabra arms -->
+                <path d="M-1.5,-6 C-8.5,-6 -12,-11 -12,-20 L-12,-39 C-12,-42.5 -6.8,-42.5 -6.8,-39 L-6.8,-20 C-6.8,-13.5 -4.8,-10 -1.5,-10 Z" fill="#326b56"/>
+                <path d="M-1.5,-7 C-7.5,-7 -9.5,-11.5 -9.5,-20 L-9.5,-39 C-9.5,-41 -6.8,-41 -6.8,-39 L-6.8,-20 C-6.8,-13.5 -4.8,-10 -1.5,-10 Z" fill="#4d947a"/>
+                <path d="M1.5,-6 C8.5,-6 12,-11 12,-20 L12,-37 C12,-40.5 6.8,-40.5 6.8,-37 L6.8,-20 C6.8,-13.5 4.8,-10 1.5,-10 Z" fill="#37735d"/>
+                <path d="M1.5,-7 C7.5,-7 9.5,-11.5 9.5,-20 L9.5,-37 C9.5,-39.5 11.6,-39.5 11.6,-37 L11.6,-20 C11.6,-11.5 8,-7 1.5,-7 Z" fill="#5cab8e"/>
+                <!-- Central upright stem -->
+                <path d="M-3,2 L-3,-45 C-3,-49 3,-49 3,-45 L3,2 C1,3 -1,3 -3,2 Z" fill="#2d634f"/>
+                <path d="M-0.5,2 L-0.5,-46.5 C-0.5,-48.5 3,-48.5 3,-45 L3,2 Z" fill="#549e83"/>
+                <!-- Rib lines & fluffy white woolly areoles with fine golden spines -->
+                <path d="M-16.2,-33 L-16.2,-18 C-16.2,-8 -11,-3 -3,-3 M-9.5,-39 L-9.5,-20 M0,-46 L0,2 M9.5,-37 L9.5,-20 M16.2,-31 L16.2,-18 C16.2,-8 11,-3 3,-3" fill="none" stroke="#1e4738" stroke-width="0.6"/>
+                <g fill="#f7f2e4" opacity="0.9">
+                    <circle cx="0" cy="-43" r="1.25"/><circle cx="0" cy="-36" r="1.1"/><circle cx="0" cy="-29" r="1.05"/><circle cx="0" cy="-22" r="1.05"/><circle cx="0" cy="-15" r="1"/>
+                    <circle cx="-9.5" cy="-37" r="1.15"/><circle cx="-9.5" cy="-30" r="1.05"/><circle cx="-9.5" cy="-23" r="1"/>
+                    <circle cx="9.5" cy="-35" r="1.15"/><circle cx="9.5" cy="-28" r="1.05"/><circle cx="9.5" cy="-21" r="1"/>
+                    <circle cx="-16.2" cy="-31" r="1.15"/><circle cx="-16.2" cy="-24" r="1.05"/><circle cx="-16.2" cy="-17" r="1"/>
+                    <circle cx="16.2" cy="-29" r="1.15"/><circle cx="16.2" cy="-22" r="1.05"/><circle cx="16.2" cy="-15" r="1"/>
+                </g>
+            </g>
+        </g>
+
+        <!-- 10. Palmatória / Quipá Prickly Pear (Opuntia inamoena) on Sandy Patch -->
+        <g transform="translate(122, 272)">
+            <ellipse cx="0" cy="3" rx="15" ry="2.8" fill="#361d0a" opacity="0.35"/>
+            <!-- Left cladode pad with bevel shading -->
+            <path d="M-3,-3 C-10,-4 -16,-9 -16,-15 C-16,-20 -11,-22 -6,-18 C-2,-15 -1,-8 -3,-3 Z" fill="#336130"/>
+            <path d="M-3,-3 C-8,-5 -13,-10 -13,-15.5 C-13,-19.5 -9.5,-21 -5.8,-17.8 C-2,-14.8 -1,-8 -3,-3 Z" fill="#4b8546"/>
+            <!-- Right cladode pad -->
+            <path d="M3,-3 C10,-4 16,-9 16,-15.5 C16,-20.5 11,-22.5 6,-18.5 C2,-15.5 1,-8 3,-3 Z" fill="#3a6b36"/>
+            <path d="M4.5,-4 C10.5,-5 15.5,-9.5 15.5,-15.5 C15.5,-19.8 11.5,-21.5 7,-18 C3.5,-15 2.5,-8.5 4.5,-4 Z" fill="#5c9c56"/>
+            <!-- Base central cladode pad -->
+            <ellipse cx="0" cy="-6.5" rx="7.5" ry="9.5" fill="#2e592b"/>
+            <ellipse cx="1.2" cy="-7" rx="5.8" ry="8.2" fill="#4b8546"/>
+            <ellipse cx="2.4" cy="-7.5" rx="3.8" ry="6.2" fill="#5e9e58"/>
+            <!-- Upper central cladode pad -->
+            <ellipse cx="-1" cy="-20.5" rx="5.8" ry="8" transform="rotate(-8 -1 -20.5)" fill="#3b6e37"/>
+            <ellipse cx="0.2" cy="-21" rx="4.4" ry="6.8" transform="rotate(-8 0.2 -21)" fill="#5c9c56"/>
+            <!-- Areole glochid tufts & fine spines -->
+            <g fill="#f2e5c6">
+                <circle cx="-1.5" cy="-6" r="0.8"/><circle cx="2.5" cy="-9.5" r="0.8"/><circle cx="-2" cy="-11.5" r="0.8"/><circle cx="2" cy="-4" r="0.75"/>
+                <circle cx="-9" cy="-11.5" r="0.8"/><circle cx="-11.5" cy="-15.5" r="0.8"/><circle cx="-6.5" cy="-15" r="0.75"/>
+                <circle cx="9" cy="-12" r="0.8"/><circle cx="11.5" cy="-16" r="0.8"/><circle cx="7" cy="-15.5" r="0.75"/>
+                <circle cx="-1.5" cy="-19.5" r="0.8"/><circle cx="1" cy="-23.5" r="0.8"/><circle cx="-2.5" cy="-24" r="0.75"/>
+            </g>
+            <!-- Ripe red-orange Opuntia fruits (tunas) with apical脐 depression -->
+            <g>
+                <ellipse cx="-5" cy="-27.5" rx="2.2" ry="3.1" transform="rotate(-18 -5 -27.5)" fill="#c93818"/>
+                <ellipse cx="-4.5" cy="-27.8" rx="1.5" ry="2.4" transform="rotate(-18 -4.5 -27.8)" fill="#f25c29"/>
+                <ellipse cx="2.2" cy="-28.5" rx="2.2" ry="3.1" transform="rotate(12 2.2 -28.5)" fill="#d63f1d"/>
+                <ellipse cx="2.7" cy="-28.8" rx="1.5" ry="2.4" transform="rotate(12 2.7 -28.8)" fill="#ff6b38"/>
+                <ellipse cx="13.8" cy="-19.5" rx="2" ry="2.9" transform="rotate(32 13.8 -19.5)" fill="#d63f1d"/>
+                <ellipse cx="14.2" cy="-19.8" rx="1.3" ry="2.2" transform="rotate(32 14.2 -19.8)" fill="#ff6b38"/>
+            </g>
+        </g>
+
+        <!-- 11. Three Sculpted Mandacaru Columnar Cacti (Cereus jamacaru) -->
+        <!-- Mandacaru #1 (Left Foreground, x=78, y=268) -->
+        <g transform="translate(78, 268)">
+            <ellipse cx="0" cy="3" rx="21" ry="4.4" fill="#301a09" opacity="0.4"/>
+            <!-- Lower left arm -->
+            <path d="M-4,-34 C-22,-34 -28.5,-42 -28.5,-58 L-28.5,-96 C-28.5,-102.5 -17.5,-102.5 -17.5,-96 L-17.5,-58 C-17.5,-48 -13.5,-44 -4,-44 Z" fill="#264f2c"/>
+            <path d="M-4,-36.5 C-19.5,-36.5 -25,-43.5 -25,-58 L-25,-96 C-25,-100.5 -17.5,-100.5 -17.5,-96 L-17.5,-58 C-17.5,-48 -13.5,-44 -4,-44 Z" fill="#3f7545"/>
+            <path d="M-4,-39 C-17,-39 -21,-45 -21,-58 L-21,-96 C-21,-99 -17.5,-99 -17.5,-96 L-17.5,-58 C-17.5,-48 -13.5,-44 -4,-44 Z" fill="#59965f"/>
+            <!-- Upper left inner arm -->
+            <path d="M-4,-68 C-15,-68 -18.5,-74 -18.5,-86 L-18.5,-116 C-18.5,-121.5 -9.5,-121.5 -9.5,-116 L-9.5,-86 C-9.5,-78 -7.8,-75 -4,-75 Z" fill="#2a5730"/>
+            <path d="M-4,-70.5 C-13,-70.5 -15,-75.5 -15,-86 L-15,-116 C-15,-119.5 -9.5,-119.5 -9.5,-116 L-9.5,-86 C-9.5,-78 -7.8,-75 -4,-75 Z" fill="#4f8a55"/>
+            <path d="M-4,-72.5 C-11.2,-72.5 -12.2,-76.5 -12.2,-86 L-12.2,-116 C-12.2,-118.5 -9.5,-118.5 -9.5,-116 L-9.5,-86 C-9.5,-78 -7.8,-75 -4,-75 Z" fill="#66a66c"/>
+            <!-- Right arm -->
+            <path d="M4,-50 C20,-50 26.5,-58 26.5,-74 L26.5,-110 C26.5,-116.5 15.5,-116.5 15.5,-110 L15.5,-74 C15.5,-64 11.5,-60 4,-60 Z" fill="#2a5730"/>
+            <path d="M4,-52.5 C18,-52.5 23.5,-59.5 23.5,-74 L23.5,-110 C23.5,-114.5 17.5,-114.5 17.5,-110 L17.5,-74 C17.5,-63 13,-58 4,-58 Z" fill="#4b8550"/>
+            <path d="M4,-54.5 C17,-54.5 22,-60.5 22,-74 L22,-110 C22,-113.5 25.5,-113.5 25.5,-109.5 L25.5,-74 C25.5,-59 19,-51.5 4,-51.5 Z" fill="#68a86e"/>
+            <!-- Main central trunk with fluted ribs & woody basal collar -->
+            <path d="M-7,2 L-7,-130 C-7,-139 7,-139 7,-130 L7,2 C3.5,4.2 -3.5,4.2 -7,2 Z" fill="url(#caat-cactus-stem)"/>
+            <path d="M-7,2 C-6.5,-6 -6.5,-12 -6.5,-18 C-2,-16 2,-16 6.5,-18 C6.5,-12 6.5,-6 7,2 C3.5,4.2 -3.5,4.2 -7,2 Z" fill="#6e5a44" opacity="0.45"/>
+            <!-- Deep rib shadow grooves -->
+            <path d="M-3,2 L-3,-133 M1.5,2 L1.5,-133" fill="none" stroke="#18381c" stroke-width="0.95"/>
+            <path d="M-23,-97 L-23,-56 C-23,-45 -18,-39 -6,-39 M-14,-117 L-14,-85 C-14,-77 -11,-73 -5,-73 M21,-111 L21,-72 C21,-61 16,-55 6,-55" fill="none" stroke="#18381c" stroke-width="0.75"/>
+            <!-- Sunlit rib crest highlights -->
+            <path d="M-1,-133 L-1,1 M4,-132 L4,1 M-19.5,-96 L-19.5,-58 M23.5,-110 L23.5,-74" fill="none" stroke="#85bf88" stroke-width="0.6" opacity="0.65"/>
+            <!-- Starburst spine clusters at areoles -->
+            <g stroke="#f2ead2" stroke-width="0.7" stroke-linecap="round">
+                <path d="M-3,-16 l-3.2,-1.8 m3.2,1.8 l3.2,-1.8 m-3.2,1.8 l-3.2,1.5 M1.5,-16 l-3,-1.8 m3,1.8 l3.2,-1.8 m-3.2,1.8 l3.2,1.5"/>
+                <path d="M-3,-32 l-3.2,-1.8 m3.2,1.8 l3.2,-1.8 m-3.2,1.8 l-3.2,1.5 M1.5,-32 l-3,-1.8 m3,1.8 l3.2,-1.8 m-3.2,1.8 l3.2,1.5"/>
+                <path d="M-3,-48 l-3.2,-1.8 m3.2,1.8 l3.2,-1.8 m-3.2,1.8 l-3.2,1.5 M1.5,-48 l-3,-1.8 m3,1.8 l3.2,-1.8 m-3.2,1.8 l3.2,1.5"/>
+                <path d="M-3,-64 l-3.2,-1.8 m3.2,1.8 l3.2,-1.8 m-3.2,1.8 l-3.2,1.5 M1.5,-64 l-3,-1.8 m3,1.8 l3.2,-1.8 m-3.2,1.8 l3.2,1.5"/>
+                <path d="M-3,-80 l-3.2,-1.8 m3.2,1.8 l3.2,-1.8 m-3.2,1.8 l-3.2,1.5 M1.5,-80 l-3,-1.8 m3,1.8 l3.2,-1.8 m-3.2,1.8 l3.2,1.5"/>
+                <path d="M-3,-96 l-3.2,-1.8 m3.2,1.8 l3.2,-1.8 m-3.2,1.8 l-3.2,1.5 M1.5,-96 l-3,-1.8 m3,1.8 l3.2,-1.8 m-3.2,1.8 l3.2,1.5"/>
+                <path d="M-3,-112 l-3.2,-1.8 m3.2,1.8 l3.2,-1.8 m-3.2,1.8 l-3.2,1.5 M1.5,-112 l-3,-1.8 m3,1.8 l3.2,-1.8 m-3.2,1.8 l3.2,1.5"/>
+                <path d="M-3,-126 l-3,-1.8 m3,1.8 l3,-1.8 M1.5,-126 l-3,-1.8 m3,1.8 l3,-1.8"/>
+                <path d="M-23,-88 l-3,-1.8 m3,1.8 l3,-1.8 M-23,-74 l-3,-1.8 m3,1.8 l3,-1.8 M-23,-60 l-3,-1.8 m3,1.8 l3,-1.8"/>
+                <path d="M-14,-108 l-2.6,-1.6 m2.6,1.6 l2.6,-1.6 M-14,-94 l-2.6,-1.6 m2.6,1.6 l2.6,-1.6"/>
+                <path d="M21,-102 l-3,-1.8 m3,1.8 l3,-1.8 M21,-88 l-3,-1.8 m3,1.8 l3,-1.8 M21,-74 l-3,-1.8 m3,1.8 l3,-1.8"/>
+            </g>
+            <!-- Nocturnal white Mandacaru blossoms -->
+            <use href="#caat-blossom" transform="translate(0, -135)"/>
+            <use href="#caat-blossom" transform="translate(-23, -100) rotate(-22) scale(0.85)"/>
+            <use href="#caat-blossom" transform="translate(21, -114) rotate(22) scale(0.85)"/>
+        </g>
+
+        <!-- Mandacaru #2 (Hero Right-Center Giant, x=302, y=264) -->
+        <g transform="translate(302, 264)">
+            <ellipse cx="0" cy="4" rx="26" ry="5.2" fill="#301a09" opacity="0.42"/>
+            <!-- Low sweeping left arm -->
+            <path d="M-5,-42 C-28,-42 -36.5,-52 -36.5,-72 L-36.5,-116 C-36.5,-123.5 -24.5,-123.5 -24.5,-116 L-24.5,-72 C-24.5,-59 -19.5,-53 -5,-53 Z" fill="#244d29"/>
+            <path d="M-5,-45 C-24,-45 -31,-54 -31,-72 L-31,-116 C-31,-121 -24.5,-121 -24.5,-116 L-24.5,-72 C-24.5,-59 -19.5,-53 -5,-53 Z" fill="#3f7545"/>
+            <path d="M-5,-48 C-21,-48 -27,-55.5 -27,-72 L-27,-116 C-27,-119.5 -24.5,-119.5 -24.5,-116 L-24.5,-72 C-24.5,-59 -19.5,-53 -5,-53 Z" fill="#59965f"/>
+            <!-- High inner left arm -->
+            <path d="M-5,-84 C-19,-84 -23.5,-92 -23.5,-108 L-23.5,-140 C-23.5,-146.5 -12.5,-146.5 -12.5,-140 L-12.5,-108 C-12.5,-97 -9.8,-93 -5,-93 Z" fill="#2a5730"/>
+            <path d="M-5,-87 C-16,-87 -18.5,-94 -18.5,-108 L-18.5,-140 C-18.5,-144.5 -12.5,-144.5 -12.5,-140 L-12.5,-108 C-12.5,-97 -9.8,-93 -5,-93 Z" fill="#4f8a55"/>
+            <path d="M-5,-89.5 C-14,-89.5 -15.5,-95 -15.5,-108 L-15.5,-140 C-15.5,-143 -12.5,-143 -12.5,-140 L-12.5,-108 C-12.5,-97 -9.8,-93 -5,-93 Z" fill="#68a86e"/>
+            <!-- Low sweeping right arm -->
+            <path d="M5,-56 C26,-56 34.5,-66 34.5,-86 L34.5,-128 C34.5,-135.5 22.5,-135.5 22.5,-128 L22.5,-86 C22.5,-73 17.5,-67 5,-67 Z" fill="#2a5730"/>
+            <path d="M5,-59 C23,-59 30.5,-68 30.5,-86 L30.5,-128 C30.5,-133.5 24,-133.5 24,-128 L24,-86 C24,-72 18.5,-65 5,-65 Z" fill="#4b8550"/>
+            <path d="M5,-61.5 C21.5,-61.5 28.5,-69 28.5,-86 L28.5,-128 C28.5,-132.5 33,-132.5 33,-127.5 L33,-86 C33,-67.5 25,-58 5,-58 Z" fill="#68a86e"/>
+            <!-- High inner right arm -->
+            <path d="M5,-94 C17,-94 21.5,-102 21.5,-116 L21.5,-144 C21.5,-150.5 11.5,-150.5 11.5,-144 L11.5,-116 C11.5,-106 8.8,-102 5,-102 Z" fill="#2e5e34"/>
+            <path d="M5,-96.5 C15,-96.5 18.5,-104 18.5,-116 L18.5,-144 C18.5,-148.5 13.5,-148.5 13.5,-144 L13.5,-116 C13.5,-106 10,-101 5,-101 Z" fill="#528f58"/>
+            <path d="M5,-98.5 C14,-98.5 17,-104.5 17,-116 L17,-144 C17,-147.5 20.5,-147.5 20.5,-143.5 L20.5,-116 C20.5,-103 16,-95.5 5,-95.5 Z" fill="#6eb074"/>
+            <!-- Main central trunk -->
+            <path d="M-8.5,2 L-8.5,-156 C-8.5,-167 8.5,-167 8.5,-156 L8.5,2 C4.5,5 -4.5,5 -8.5,2 Z" fill="url(#caat-cactus-stem)"/>
+            <!-- Woody corky base collar -->
+            <path d="M-8.5,2 C-8,-8 -8,-16 -8,-24 C-3,-21 3,-21 8,-24 C8,-16 8,-8 8.5,2 C4.5,5 -4.5,5 -8.5,2 Z" fill="#6e5a44" opacity="0.48"/>
+            <!-- Rib lines -->
+            <path d="M-3.5,2 L-3.5,-160 M2,2 L2,-160" fill="none" stroke="#16361a" stroke-width="1"/>
+            <path d="M-30.5,-117 L-30.5,-72 C-30.5,-57 -24,-49 -8,-49 M-18,-141 L-18,-108 C-18,-96 -14,-90 -6,-90 M28.5,-129 L28.5,-86 C28.5,-71 22,-62 8,-62 M16.5,-145 L16.5,-115 C16.5,-105 13,-99 6,-99" fill="none" stroke="#16361a" stroke-width="0.8"/>
+            <path d="M-1,-160 L-1,1 M5,-158 L5,1 M-26.5,-116 L-26.5,-72 M31,-128 L31,-86" fill="none" stroke="#88c48b" stroke-width="0.65" opacity="0.65"/>
+            <!-- Radial spine stars -->
+            <g stroke="#f2ead2" stroke-width="0.75" stroke-linecap="round">
+                <path d="M-3.5,-18 l-3.6,-2 m3.6,2 l3.6,-2 m-3.6,2 l-3.6,1.6 M2,-18 l-3.4,-2 m3.4,2 l3.6,-2 m-3.6,2 l3.6,1.6"/>
+                <path d="M-3.5,-36 l-3.6,-2 m3.6,2 l3.6,-2 m-3.6,2 l-3.6,1.6 M2,-36 l-3.4,-2 m3.4,2 l3.6,-2 m-3.6,2 l3.6,1.6"/>
+                <path d="M-3.5,-54 l-3.6,-2 m3.6,2 l3.6,-2 m-3.6,2 l-3.6,1.6 M2,-54 l-3.4,-2 m3.4,2 l3.6,-2 m-3.6,2 l3.6,1.6"/>
+                <path d="M-3.5,-72 l-3.6,-2 m3.6,2 l3.6,-2 m-3.6,2 l-3.6,1.6 M2,-72 l-3.4,-2 m3.4,2 l3.6,-2 m-3.6,2 l3.6,1.6"/>
+                <path d="M-3.5,-90 l-3.6,-2 m3.6,2 l3.6,-2 m-3.6,2 l-3.6,1.6 M2,-90 l-3.4,-2 m3.4,2 l3.6,-2 m-3.6,2 l3.6,1.6"/>
+                <path d="M-3.5,-108 l-3.6,-2 m3.6,2 l3.6,-2 m-3.6,2 l-3.6,1.6 M2,-108 l-3.4,-2 m3.4,2 l3.6,-2 m-3.6,2 l3.6,1.6"/>
+                <path d="M-3.5,-126 l-3.6,-2 m3.6,2 l3.6,-2 m-3.6,2 l-3.6,1.6 M2,-126 l-3.4,-2 m3.4,2 l3.6,-2 m-3.6,2 l3.6,1.6"/>
+                <path d="M-3.5,-144 l-3.6,-2 m3.6,2 l3.6,-2 m-3.6,2 l-3.6,1.6 M2,-144 l-3.4,-2 m3.4,2 l3.6,-2 m-3.6,2 l3.6,1.6"/>
+                <path d="M-30.5,-106 l-3.2,-1.8 m3.2,1.8 l3.2,-1.8 M-30.5,-90 l-3.2,-1.8 m3.2,1.8 l3.2,-1.8 M-30.5,-74 l-3.2,-1.8 m3.2,1.8 l3.2,-1.8"/>
+                <path d="M-18,-130 l-2.8,-1.6 m2.8,1.6 l2.8,-1.6 M-18,-114 l-2.8,-1.6 m2.8,1.6 l2.8,-1.6"/>
+                <path d="M28.5,-116 l-3.2,-1.8 m3.2,1.8 l3.2,-1.8 M28.5,-100 l-3.2,-1.8 m3.2,1.8 l3.2,-1.8 M28.5,-84 l-3.2,-1.8 m3.2,1.8 l3.2,-1.8"/>
+                <path d="M16.5,-134 l-2.8,-1.6 m2.8,1.6 l2.8,-1.6 M16.5,-118 l-2.8,-1.6 m2.8,1.6 l2.8,-1.6"/>
+            </g>
+            <!-- Blossoms & ripe magenta-crimson Mandacaru fruits -->
+            <use href="#caat-blossom" transform="translate(0, -163) scale(1.1)"/>
+            <use href="#caat-blossom" transform="translate(-30.5, -121) rotate(-20) scale(0.9)"/>
+            <use href="#caat-blossom" transform="translate(28.5, -133) rotate(20) scale(0.9)"/>
+            <!-- Ripe magenta-crimson Mandacaru fruit pods -->
+            <g transform="translate(18, -148) rotate(16)">
+                <ellipse cx="0" cy="0" rx="3.4" ry="4.5" fill="#b81d3d"/>
+                <ellipse cx="0.8" cy="-0.4" rx="2.2" ry="3.4" fill="#eb3b60"/>
+                <ellipse cx="1.2" cy="-1" rx="1" ry="1.6" fill="#ff7a95"/>
+            </g>
+            <g transform="translate(-18, -143) rotate(-18)">
+                <ellipse cx="0" cy="0" rx="2.9" ry="3.8" fill="#b81d3d"/>
+                <ellipse cx="0.6" cy="-0.3" rx="1.8" ry="2.8" fill="#eb3b60"/>
+            </g>
+        </g>
+
+        <!-- Mandacaru #3 (Right Mid-Foreground, x=446, y=252) -->
+        <g transform="translate(446, 252) scale(0.76)">
+            <ellipse cx="0" cy="3" rx="19" ry="4" fill="#301a09" opacity="0.35"/>
+            <path d="M-4,-36 C-20,-36 -26.5,-44 -26.5,-60 L-26.5,-96 C-26.5,-102.5 -16.5,-102.5 -16.5,-96 L-16.5,-60 C-16.5,-50 -12.5,-46 -4,-46 Z" fill="#264f2c"/>
+            <path d="M-4,-39 C-18,-39 -22.5,-46 -22.5,-60 L-22.5,-96 C-22.5,-99.5 -16.5,-99.5 -16.5,-96 L-16.5,-60 C-16.5,-50 -12.5,-46 -4,-46 Z" fill="#4f8754"/>
+            <path d="M4,-52 C18,-52 24.5,-60 24.5,-74 L24.5,-108 C24.5,-114.5 14.5,-114.5 14.5,-108 L14.5,-74 C14.5,-64 10.5,-60 4,-60 Z" fill="#2a5730"/>
+            <path d="M4,-55 C16,-55 21.5,-62 21.5,-74 L21.5,-108 C21.5,-112.5 24,-112.5 24,-108 L24,-74 C24,-60 18,-53 4,-53 Z" fill="#62a167"/>
+            <path d="M-6.5,2 L-6.5,-126 C-6.5,-135 6.5,-135 6.5,-126 L6.5,2 C3,4 -3,4 -6.5,2 Z" fill="url(#caat-cactus-stem)"/>
+            <path d="M-2.2,2 L-2.2,-129 M1.8,2 L1.8,-129 M-21.5,-96 L-21.5,-58 M19.5,-108 L19.5,-72" fill="none" stroke="#18381c" stroke-width="0.85"/>
+            <g stroke="#f2ead2" stroke-width="0.7" stroke-linecap="round">
+                <path d="M-2.2,-20 l-3,-1.8 m3,1.8 l3,-1.8 M1.8,-20 l-3,-1.8 m3,1.8 l3,-1.8"/>
+                <path d="M-2.2,-44 l-3,-1.8 m3,1.8 l3,-1.8 M1.8,-44 l-3,-1.8 m3,1.8 l3,-1.8"/>
+                <path d="M-2.2,-68 l-3,-1.8 m3,1.8 l3,-1.8 M1.8,-68 l-3,-1.8 m3,1.8 l3,-1.8"/>
+                <path d="M-2.2,-92 l-3,-1.8 m3,1.8 l3,-1.8 M1.8,-92 l-3,-1.8 m3,1.8 l3,-1.8"/>
+                <path d="M-2.2,-114 l-3,-1.8 m3,1.8 l3,-1.8 M1.8,-114 l-3,-1.8 m3,1.8 l3,-1.8"/>
+            </g>
+            <use href="#caat-blossom" transform="translate(0, -131)"/>
+            <use href="#caat-blossom" transform="translate(19.5, -112) rotate(22) scale(0.85)"/>
+        </g>
+
+        <!-- 12. Dry Golden-Buff Aristida Grass Tufts & Scattered Desert Pebbles -->
+        <g fill="#704a2b" opacity="0.55">
+            <ellipse cx="98" cy="255" rx="2.5" ry="1"/><ellipse cx="110" cy="256" rx="1.8" ry="0.8"/>
+            <ellipse cx="282" cy="252" rx="2.2" ry="0.9"/><ellipse cx="342" cy="260" rx="2.8" ry="1.1"/>
+        </g>
+        <g fill="none" stroke="#cfa770" stroke-width="0.95" stroke-linecap="round">
+            <path d="M104,254 C101,247 96,243 91,241 M104,254 C102,246 100,241 98,238 M104,254 C104,246 105,241 106,237 M104,254 C107,247 111,243 115,241"/>
+            <path d="M214,249 C211,243 207,240 203,238 M214,249 C213,242 212,238 211,235 M214,249 C216,242 219,239 223,237"/>
+            <path d="M336,258 C332,251 328,247 323,246 M336,258 C335,250 334,245 333,242 M336,258 C337,250 339,246 341,243 M336,258 C339,251 343,248 347,246"/>
+            <path d="M418,246 C415,240 411,237 407,235 M418,246 C417,239 416,235 415,232 M418,246 C420,239 424,236 428,234"/>
+        </g>
+        <g fill="none" stroke="#e8c895" stroke-width="0.6" stroke-linecap="round">
+            <path d="M104,254 C104,246 105,241 106,237 M214,249 C216,242 219,239 223,237 M336,258 C337,250 339,246 341,243 M418,246 C420,239 424,236 428,234"/>
+        </g>
+
+        <!-- 13. Endemic Pair of Lear's Macaws (Anodorhynchus leari) in Harmonious Flight -->
+        <use href="#caat-macaw" transform="translate(234, 54) rotate(-8) scale(1.05)"/>
+        <use href="#caat-macaw" transform="translate(142, 74) rotate(-10) scale(0.85)"/>
+    </g>
+</svg>
