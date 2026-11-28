@@ -657,6 +657,87 @@
     margin: 0;
 }
 
+/* Economic Interests */
+.economic-interests-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: clamp(1.25rem, 2.5vw, 2rem);
+    margin-top: 2rem;
+}
+
+.economic-card {
+    grid-column: span 2;
+    background: var(--surface-card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    padding: clamp(1.5rem, 2.5vw, 2rem);
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+    transition: all 0.3s var(--ease-out);
+}
+
+.economic-card.economic-card-founder {
+    grid-column: span 3;
+}
+
+.economic-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+    border-color: rgba(194, 138, 41, 0.4);
+}
+
+.economic-card-header {
+    display: flex;
+    align-items: center;
+    gap: 1.1rem;
+}
+
+.economic-avatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+    border: 2px solid var(--accent);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.economic-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+}
+
+.economic-card-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    min-width: 0;
+}
+
+.economic-card-meta .pillar-badge {
+    margin-bottom: 0;
+}
+
+.economic-card h3 {
+    font-size: clamp(1.2rem, 1.7vw, 1.4rem);
+    font-weight: 700;
+    margin: 0;
+    line-height: 1.25;
+}
+
+.economic-card p {
+    text-align: justify;
+    font-size: 0.96rem;
+    line-height: 1.75;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
 /* Timeline Milestones */
 .dynasty-timeline {
     position: relative;
@@ -762,7 +843,8 @@
     border-color: rgba(194, 138, 41, 0.6);
 }
 
-.body-dark .tree-node-thumb {
+.body-dark .tree-node-thumb,
+.body-dark .economic-avatar {
     border-color: var(--accent-light);
 }
 
@@ -776,6 +858,7 @@
 .body-dark .dossier-card,
 .body-dark .succession-card,
 .body-dark .matrix-card,
+.body-dark .economic-card,
 .body-dark .milestone-card {
     background: var(--dark-surface);
     border-color: rgba(107, 164, 217, 0.16);
@@ -787,6 +870,7 @@
 .body-dark .spec-val,
 .body-dark .succession-card h3,
 .body-dark .matrix-card h3,
+.body-dark .economic-card h3,
 .body-dark .milestone-card h4 {
     color: var(--dark-heading);
 }
@@ -798,6 +882,7 @@
 .body-dark .dossier-bio-text,
 .body-dark .succession-card p,
 .body-dark .matrix-card p,
+.body-dark .economic-card p,
 .body-dark .milestone-card p {
     color: var(--dark-text);
 }
@@ -869,6 +954,15 @@
 
     .overview-pillars-grid {
         grid-template-columns: 1fr;
+    }
+
+    .economic-interests-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .economic-card,
+    .economic-card.economic-card-founder {
+        grid-column: span 1;
     }
 
     .tree-generation {
@@ -1058,6 +1152,11 @@
     .ancestor-card .tree-node-thumb {
         width: 46px;
         height: 46px;
+    }
+
+    .economic-avatar {
+        width: 60px;
+        height: 60px;
     }
 
     .tree-node-name {
