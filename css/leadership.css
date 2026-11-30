@@ -2,8 +2,8 @@
 
 .influential-gallery {
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
-    gap: clamp(0.85rem, 1.5vw, 1.35rem);
+    grid-template-columns: repeat(5, 1fr);
+    gap: clamp(1rem, 1.5vw, 2rem);
     max-width: var(--width-l);
     margin: 2rem auto 0;
 }
