@@ -3,16 +3,6 @@
         <clipPath id="ct-clip">
             <rect width="1160" height="520" />
         </clipPath>
-        <linearGradient id="ct-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#020b14" />
-            <stop offset="50%" stop-color="#041422" />
-            <stop offset="100%" stop-color="#020912" />
-        </linearGradient>
-        <radialGradient id="ct-ambience" cx="50%" cy="32%" r="65%">
-            <stop offset="0%" stop-color="#1A528F" stop-opacity="0.22" />
-            <stop offset="45%" stop-color="#0c2c4e" stop-opacity="0.08" />
-            <stop offset="100%" stop-color="#020b14" stop-opacity="0" />
-        </radialGradient>
         <linearGradient id="ct-gold" x1="0%" y1="0%" x2="100%" y2="100%">
             <stop offset="0%" stop-color="#fcedc7" />
             <stop offset="45%" stop-color="#dfba76" />
@@ -52,9 +42,7 @@
         </style>
     </defs>
     <g clip-path="url(#ct-clip)">
-        <!-- Deep Canvas & Subtle Structural Orbital Rings -->
-        <rect width="1160" height="520" fill="url(#ct-bg)" />
-        <rect width="1160" height="520" fill="url(#ct-ambience)" />
+        <!-- Subtle Structural Orbital Rings -->
         <g fill="none" stroke="rgba(107, 164, 217, 0.07)" stroke-width="1">
             <circle cx="580" cy="240" r="145" />
             <circle cx="580" cy="240" r="245" stroke-dasharray="4 6" />
