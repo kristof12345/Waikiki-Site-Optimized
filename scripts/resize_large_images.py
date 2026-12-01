@@ -7,7 +7,7 @@ MAX_SIZE = 5120  # Maximum allowed width or height in pixels
 TARGET_SIZE = 5120  # Target size for resizing
 
 # Supported image extensions (case-insensitive)
-IMAGE_EXTENSIONS = ('.jpg', '.jpeg', '.png', '.webp', '.gif', '.tiff', '.bmp')
+IMAGE_EXTENSIONS = ('.jpg', '.jpeg', '.png', '.webp')
 
 def get_image_dimensions(file_path):
     """Returns (width, height) of an image using 'identify' command, or (None, None) on error."""
