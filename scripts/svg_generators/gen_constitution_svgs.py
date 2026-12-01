@@ -608,7 +608,7 @@ def update_leadership_page(file_path: Path, lang: str = "en") -> None:
     content = file_path.read_text(encoding="utf-8")
 
     ill_panel_en = """            <div class="ill-panel">
-                <img class="ill" src="../icons/leadership/offices-en.svg" alt="Constitutional Office Chart of the Sovereign Nation of Waikiki" width="1160" height="520" />
+                <img class="ill" src="../icons/leadership/offices-en.svg" width="1160" height="520" />
                 <div class="ill-caption">
                     <span>Constitutional structure of Waikiki: Delineation of powers across the Head of State, Dictator, President, Chancellor, Cabinet Ministers, Bicameral Parliament, and Independent Courts.</span>
                     <span>Separation of Powers · Checks and Balances</span>
@@ -616,7 +616,7 @@ def update_leadership_page(file_path: Path, lang: str = "en") -> None:
             </div>"""
 
     ill_panel_hu = """            <div class="ill-panel">
-                <img class="ill" src="../icons/leadership/offices-hu.svg" alt="Waikiki Alkotmányos Államszervezeti Diagramja" width="1160" height="520" />
+                <img class="ill" src="../icons/leadership/offices-hu.svg" width="1160" height="520" />
                 <div class="ill-caption">
                     <span>Waikiki alkotmányos intézményrendszere: A hatalommegosztás rendszere az Államfő, a Diktátor, az Elnök, a Kancellár, a Kormány miniszterei, a Kétkamarás Parlament és a Független Bíróságok között.</span>
                     <span>Hatalommegosztás · Fékek és egyensúlyok</span>
