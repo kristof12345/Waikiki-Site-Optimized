@@ -455,10 +455,8 @@ def build_next(page: Page, meta: dict[str, dict]) -> str:
 # --------------------------------------------------------------------------- #
 def hero_html(page: Page, *, eyebrow: str, title: str, lead: str | None, image: str | None,
               img_style: str = "", stats: list[tuple[str, str]] | None = None, extra: str = "") -> str:
-    loc = page.locale
     parts = ['<section class="hero{}" data-hero>'.format("" if image else " hero--compact")]
     if image:
-        alt = (label_for(page.slug, loc) or strip_tags(title)).replace('"', '&quot;')
         style = f' style="{img_style}"' if img_style else ""
         parts.append(f'<div class="hero-media"><img src="{image}" {style} fetchpriority="high" /></div><div class="hero-veil"></div>')
     parts.append('<div class="hero-content">')
