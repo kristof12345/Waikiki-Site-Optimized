@@ -896,15 +896,13 @@ def update_infrastructure_energy_section(file_path: Path, lang: str = "en") -> N
     content = file_path.read_text(encoding="utf-8")
 
     if lang == "hu":
-        alt_text = "Kereskedelmi hidrogénfúziós erőműkomplexum és intelligens nemzeti villamoshálózat"
         cap_main = "A D-T mágneses összetartású fúziós reaktormag metszete és a három tartományt összekötő ±800 kV-os intelligens villamoshálózat."
         cap_sub = "150M °C plazmaörvény · 18,5 T REBCO szupravezető tekercsek · 120 hibrid Powerpack állomás"
     else:
-        alt_text = "Commercial Hydrogen Fusion Power Complex and Intelligent National Grid"
         cap_main = "Cutaway of the D-T magnetic confinement fusion core and the ±800 kV intelligent grid balancing supply across all three provinces."
         cap_sub = "150M °C Plasma Vortex · 18.5 T REBCO Superconducting Coils · 120 Hybrid Powerpack Stations"
 
-    img = f'<img class="ill" src="../icons/infrastructure/fusion-grid-{lang}.svg" alt="{alt_text}" width="{W}" height="{H}" />'
+    img = f'<img class="ill" src="../icons/infrastructure/fusion-grid-{lang}.svg" width="{W}" height="{H}" />'
     panel = (
         f'<div class="ill-panel">\n{img}\n<div class="ill-caption">\n'
         f"<span>{cap_main}</span>\n<span>{cap_sub}</span>\n</div>\n</div>\n"

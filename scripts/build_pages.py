@@ -171,8 +171,8 @@ FOOTER_WAVE = (
 )
 
 TARGET_NEXT_IMAGES = {
-    "overview": "UniversalUpscaler_Pro_Precise_2_1f1c19d5-4a8a-6240-8c96-a28f543c898c.jpg",
-    "infrastructure": "UniversalUpscaler_Pro_Precise_2_1f1c1a29-2ad2-6700-ba29-0886f847836a.jpg",
+    "overview": "UniversalUpscaler_Pro_Precise_2_1f1c19d5-4a8a-6240-8c96-a28f543c898c-U.jpg",
+    "infrastructure": "UniversalUpscaler_Pro_Precise_2_1f1c1a29-2ad2-6700-ba29-0886f847836a-U.jpg",
     "constitution": "UniversalUpscaler_Pro_Precise_2_1f1c1a2a-3682-6450-b953-3cd17cf5a1a7.jpg",
     "travel-guide": "UniversalUpscaler_Pro_Precise_2_1f1c1a3a-8488-6130-962d-09f15cdbb0eb.jpg",
     "faq": "UniversalUpscaler_82625004-8a28-4ed6-9515-e204957d9457.jpg",
@@ -455,10 +455,8 @@ def build_next(page: Page, meta: dict[str, dict]) -> str:
 # --------------------------------------------------------------------------- #
 def hero_html(page: Page, *, eyebrow: str, title: str, lead: str | None, image: str | None,
               img_style: str = "", stats: list[tuple[str, str]] | None = None, extra: str = "") -> str:
-    loc = page.locale
     parts = ['<section class="hero{}" data-hero>'.format("" if image else " hero--compact")]
     if image:
-        alt = (label_for(page.slug, loc) or strip_tags(title)).replace('"', '&quot;')
         style = f' style="{img_style}"' if img_style else ""
         parts.append(f'<div class="hero-media"><img src="{image}" {style} fetchpriority="high" /></div><div class="hero-veil"></div>')
     parts.append('<div class="hero-content">')

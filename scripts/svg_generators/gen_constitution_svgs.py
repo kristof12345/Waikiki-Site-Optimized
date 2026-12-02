@@ -81,18 +81,8 @@ def build_offices_svg(locale: str) -> str:
     return f"""<svg xmlns="http://www.w3.org/2000/svg" class="ill" viewBox="0 0 1160 520">
     <defs>
         <clipPath id="ct-clip">
-            <rect width="1160" height="520" rx="18" />
+            <rect width="1160" height="520" />
         </clipPath>
-        <linearGradient id="ct-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#020b14" />
-            <stop offset="50%" stop-color="#041422" />
-            <stop offset="100%" stop-color="#020912" />
-        </linearGradient>
-        <radialGradient id="ct-ambience" cx="50%" cy="32%" r="65%">
-            <stop offset="0%" stop-color="#1A528F" stop-opacity="0.22" />
-            <stop offset="45%" stop-color="#0c2c4e" stop-opacity="0.08" />
-            <stop offset="100%" stop-color="#020b14" stop-opacity="0" />
-        </radialGradient>
         <linearGradient id="ct-gold" x1="0%" y1="0%" x2="100%" y2="100%">
             <stop offset="0%" stop-color="#fcedc7" />
             <stop offset="45%" stop-color="#dfba76" />
@@ -106,9 +96,6 @@ def build_offices_svg(locale: str) -> str:
         <style>
             @keyframes illPulse {{ 0% {{ transform: scale(0.65); opacity: 0.9; }} 75% {{ transform: scale(1.48); opacity: 0; }} 100% {{ opacity: 0; }} }}
             @keyframes illPulseSlow {{ 0% {{ transform: scale(0.88); opacity: 0.75; }} 75% {{ transform: scale(1.32); opacity: 0; }} 100% {{ opacity: 0; }} }}
-            @keyframes illDash {{ to {{ stroke-dashoffset: -28; }} }}
-            @keyframes illDashFast {{ to {{ stroke-dashoffset: -22; }} }}
-            @keyframes illDashRev {{ to {{ stroke-dashoffset: 28; }} }}
             @keyframes illSpin {{ to {{ transform: rotate(360deg); }} }}
             @keyframes illSpinRev {{ to {{ transform: rotate(-360deg); }} }}
             @keyframes illRock {{ 0%, 100% {{ transform: rotate(-3deg); }} 50% {{ transform: rotate(3deg); }} }}
@@ -118,16 +105,16 @@ def build_offices_svg(locale: str) -> str:
             .spin-rev {{ transform-box: fill-box; transform-origin: center; animation: illSpinRev 11s linear infinite; }}
             .pulse {{ transform-box: fill-box; transform-origin: center; animation: illPulse 2.6s ease-out infinite; }}
             .pulse-slow {{ transform-box: fill-box; transform-origin: center; animation: illPulseSlow 3.8s ease-out infinite; }}
-            .dash {{ stroke-dasharray: 8 6; animation: illDash 2.2s linear infinite; }}
-            .dash-fast {{ stroke-dasharray: 6 5; animation: illDashFast 1.3s linear infinite; }}
-            .dash-rev {{ stroke-dasharray: 8 6; animation: illDashRev 2.2s linear infinite; }}
+            .dash {{ stroke-dasharray: 8 6; }}
+            .dash-fast {{ stroke-dasharray: 6 5; }}
+            .dash-rev {{ stroke-dasharray: 8 6; }}
             .rock {{ transform-box: fill-box; transform-origin: center; animation: illRock 4.5s ease-in-out infinite; }}
             .ng1 {{ animation: illNodeGlow 2.4s ease-in-out infinite 0s; }}
             .ng2 {{ animation: illNodeGlow 2.4s ease-in-out infinite 0.6s; }}
             .ng3 {{ animation: illNodeGlow 2.4s ease-in-out infinite 1.2s; }}
             .ng4 {{ animation: illNodeGlow 2.4s ease-in-out infinite 1.8s; }}
             @media (prefers-reduced-motion: reduce) {{
-                .spin, .spin-med, .spin-rev, .pulse, .pulse-slow, .dash, .dash-fast, .dash-rev, .rock, .ng1, .ng2, .ng3, .ng4 {{
+                .spin, .spin-med, .spin-rev, .pulse, .pulse-slow, .rock, .ng1, .ng2, .ng3, .ng4 {{
                     animation: none !important;
                 }}
             }}
@@ -136,9 +123,7 @@ def build_offices_svg(locale: str) -> str:
     </defs>
 
     <g clip-path="url(#ct-clip)">
-        <!-- Deep Canvas & Subtle Structural Orbital Rings -->
-        <rect width="1160" height="520" fill="url(#ct-bg)" />
-        <rect width="1160" height="520" fill="url(#ct-ambience)" />
+        <!-- Subtle Structural Orbital Rings -->
         <g fill="none" stroke="rgba(107, 164, 217, 0.07)" stroke-width="1">
             <circle cx="580" cy="240" r="145" />
             <circle cx="580" cy="240" r="245" stroke-dasharray="4 6" />
@@ -160,12 +145,10 @@ def build_offices_svg(locale: str) -> str:
         <!-- ================================================================= -->
         <g>
             <rect x="40" y="18" width="290" height="34" rx="17" fill="#041824" stroke="#1A528F" stroke-width="1.4" />
-            <circle cx="62" cy="35" r="5.5" fill="#2ecc71" class="pulse" />
             <circle cx="62" cy="35" r="3" fill="#2ecc71" />
             <text x="78" y="39" fill="#fbf7f0" font-size="11.5" font-weight="800" letter-spacing="0.8">{hud_left}</text>
 
             <rect x="830" y="18" width="290" height="34" rx="17" fill="#041824" stroke="#c29a57" stroke-width="1.4" />
-            <circle cx="852" cy="35" r="5.5" fill="#f5c46e" class="pulse" />
             <circle cx="852" cy="35" r="3" fill="#f5c46e" />
             <text x="868" y="39" fill="#fbf7f0" font-size="11.5" font-weight="800" letter-spacing="0.8">{hud_right}</text>
         </g>
@@ -195,19 +178,6 @@ def build_offices_svg(locale: str) -> str:
         <path id="ct-crt-min" d="M800 410 L735 410" fill="none" stroke="#a29bfe" stroke-width="2.4" class="dash-rev" />
         <!-- Courts -> Parliament Lower Constitutional Review Arc -->
         <path id="ct-crt-par" d="M830 454 C 700 478, 460 478, 330 454" fill="none" stroke="rgba(162, 155, 254, 0.45)" stroke-width="1.8" class="dash-rev" />
-
-        <!-- Animated Energy Dots on Conduits -->
-        <circle r="4" fill="#fcedc7"><animateMotion dur="3.0s" repeatCount="indefinite"><mpath href="#ct-hos-dic" /></animateMotion></circle>
-        <circle r="4" fill="#fcedc7"><animateMotion dur="3.0s" repeatCount="indefinite"><mpath href="#ct-hos-ch" /></animateMotion></circle>
-        <circle r="4" fill="#dfba76"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#ct-hos-pres" /></animateMotion></circle>
-        <circle r="4.5" fill="#ff7675"><animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#ct-dic-par" /></animateMotion></circle>
-        <circle r="4.5" fill="#f39c12"><animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#ct-ch-crt" /></animateMotion></circle>
-        <circle r="4.5" fill="#00cec9"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#ct-par-pres" /></animateMotion></circle>
-        <circle r="4" fill="#2ecc71"><animateMotion dur="1.9s" repeatCount="indefinite"><mpath href="#ct-par-min" /></animateMotion></circle>
-        <circle r="4" fill="#74b9ff"><animateMotion dur="1.3s" repeatCount="indefinite"><mpath href="#ct-pres-min" /></animateMotion></circle>
-        <circle r="4.5" fill="#a29bfe"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#ct-crt-pres" /></animateMotion></circle>
-        <circle r="4" fill="#a29bfe"><animateMotion dur="1.9s" repeatCount="indefinite"><mpath href="#ct-crt-min" /></animateMotion></circle>
-        <circle r="4" fill="#a29bfe"><animateMotion dur="5.2s" repeatCount="indefinite"><mpath href="#ct-crt-par" /></animateMotion></circle>
 
         <!-- ================================================================= -->
         <!-- 1. APEX CORE: HEAD OF STATE -->
@@ -427,7 +397,7 @@ def update_leadership_page(file_path: Path, lang: str = "en") -> None:
     content = file_path.read_text(encoding="utf-8")
 
     ill_panel_en = """            <div class="ill-panel">
-                <img class="ill" src="../icons/leadership/offices-en.svg" alt="Constitutional Office Chart of the Sovereign Nation of Waikiki" width="1160" height="520" />
+                <img class="ill" src="../icons/leadership/offices-en.svg" width="1160" height="520" />
                 <div class="ill-caption">
                     <span>Constitutional structure of Waikiki: Delineation of powers across the Head of State, Dictator, President, Chancellor, Cabinet Ministers, Bicameral Parliament, and Independent Courts.</span>
                     <span>Separation of Powers · Checks and Balances</span>
@@ -435,7 +405,7 @@ def update_leadership_page(file_path: Path, lang: str = "en") -> None:
             </div>"""
 
     ill_panel_hu = """            <div class="ill-panel">
-                <img class="ill" src="../icons/leadership/offices-hu.svg" alt="Waikiki Alkotmányos Államszervezeti Diagramja" width="1160" height="520" />
+                <img class="ill" src="../icons/leadership/offices-hu.svg" width="1160" height="520" />
                 <div class="ill-caption">
                     <span>Waikiki alkotmányos intézményrendszere: A hatalommegosztás rendszere az Államfő, a Diktátor, az Elnök, a Kancellár, a Kormány miniszterei, a Kétkamarás Parlament és a Független Bíróságok között.</span>
                     <span>Hatalommegosztás · Fékek és egyensúlyok</span>
