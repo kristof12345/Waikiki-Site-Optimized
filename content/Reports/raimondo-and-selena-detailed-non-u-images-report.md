@@ -7,15 +7,15 @@ Audit of image files referenced on `en/raimondo-and-selena-detailed.html` and `h
 | Metric | Count |
 | :--- | ---: |
 | Total content images (`../images/`) | 271 |
-| Images ending with `-U` | 189 |
-| **Images NOT ending with `-U`** | **82** |
-| — `UniversalUpscaler_*.jpg` (without `-U`) | 9 |
+| Images ending with `-U` | 194 |
+| **Images NOT ending with `-U`** | **77** |
+| — `UniversalUpscaler_*.jpg` (without `-U`) | 4 |
 | — `image-*.jpg` (without `-U`) | 73 |
 | — Ending with `-X` | 49 |
-| — Without `-U` or `-X` suffix | 33 |
+| — Without `-U` or `-X` suffix | 28 |
 | Locale parity (`en/` vs `hu/`) | Identical (same 271 images in identical order) |
 
-> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 82 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
+> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 77 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
 
 ## Complete List (Page Order)
 
@@ -89,31 +89,21 @@ Audit of image files referenced on `en/raimondo-and-selena-detailed.html` and `h
 | 66 | `image-82.jpg` | International meetings in 2022 |
 | 67 | `image-83-X.jpg` | International meetings in 2022 |
 | 68 | `image-84-X.jpg` | Coronation of Charles III |
-| 69 | `UniversalUpscaler_9254564d-0e1c-4dfd-be66-894a19e54113.jpg` | Inauguration of Argentine President Javier Milei |
-| 70 | `UniversalUpscaler_f72fdc1a-c339-4e0f-bfc4-ec56870d186e.jpg` | Senate debate program |
-| 71 | `UniversalUpscaler_35150112-cffe-4f22-b248-b855f769b8ef.jpg` | Senate debate program |
-| 72 | `UniversalUpscaler_81aad286-b25b-48b4-989c-0f4da12ed9a5.jpg` | Senate debate program |
-| 73 | `image-85.jpg` | Trump wins the US presidential election again |
-| 74 | `image-86.jpg` | Trump wins the US presidential election again |
-| 75 | `image-87.jpg` | Trump wins the US presidential election again |
-| 76 | `image-88.jpg` | Trump wins the US presidential election again |
-| 77 | `UniversalUpscaler_5ea08ece-6be5-44c6-a265-578b049be455.jpg` | Raimondo and Kai Trump play golf together |
-| 78 | `UniversalUpscaler_3a5da0f0-f8de-44e3-a178-77d1a1d7b358.jpg` | Iranian War |
-| 79 | `UniversalUpscaler_4a5da0f0-f8de-44e3-a178-77d1a1d7b358.jpg` | Iranian War |
-| 80 | `UniversalUpscaler_5a5da0f0-f8de-44e3-a178-77d1a1d7b358.jpg` | Iranian War |
-| 81 | `image-94-X.jpg` | Iranian War |
-| 82 | `image-93-X.jpg` | Iranian War |
+| 69 | `image-85.jpg` | Trump wins the US presidential election again |
+| 70 | `image-86.jpg` | Trump wins the US presidential election again |
+| 71 | `image-87.jpg` | Trump wins the US presidential election again |
+| 72 | `image-88.jpg` | Trump wins the US presidential election again |
+| 73 | `UniversalUpscaler_3a5da0f0-f8de-44e3-a178-77d1a1d7b358.jpg` | Iranian War |
+| 74 | `UniversalUpscaler_4a5da0f0-f8de-44e3-a178-77d1a1d7b358.jpg` | Iranian War |
+| 75 | `UniversalUpscaler_5a5da0f0-f8de-44e3-a178-77d1a1d7b358.jpg` | Iranian War |
+| 76 | `image-94-X.jpg` | Iranian War |
+| 77 | `image-93-X.jpg` | Iranian War |
 
 ## Breakdown by Filename Pattern
 
-### `UniversalUpscaler_*.jpg` without `-U` (9 files)
+### `UniversalUpscaler_*.jpg` without `-U` (4 files)
 
 - `images/UniversalUpscaler_Legacy_Cinematic_2_1f177d54-1ecb-6f90-99cb-1f1c1bbae615.jpg`
-- `images/UniversalUpscaler_9254564d-0e1c-4dfd-be66-894a19e54113.jpg`
-- `images/UniversalUpscaler_f72fdc1a-c339-4e0f-bfc4-ec56870d186e.jpg`
-- `images/UniversalUpscaler_35150112-cffe-4f22-b248-b855f769b8ef.jpg`
-- `images/UniversalUpscaler_81aad286-b25b-48b4-989c-0f4da12ed9a5.jpg`
-- `images/UniversalUpscaler_5ea08ece-6be5-44c6-a265-578b049be455.jpg`
 - `images/UniversalUpscaler_3a5da0f0-f8de-44e3-a178-77d1a1d7b358.jpg`
 - `images/UniversalUpscaler_4a5da0f0-f8de-44e3-a178-77d1a1d7b358.jpg`
 - `images/UniversalUpscaler_5a5da0f0-f8de-44e3-a178-77d1a1d7b358.jpg`
