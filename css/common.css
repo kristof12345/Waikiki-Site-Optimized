@@ -1821,6 +1821,7 @@ html.no-reveal .illustration-frame--zoom:hover img {
 }
 
 .narrative-text {
+  text-align: justify;
   margin-bottom: 1.8rem;
   color: var(--text);
   font-size: clamp(1.04rem, 1.2vw, 1.14rem);
