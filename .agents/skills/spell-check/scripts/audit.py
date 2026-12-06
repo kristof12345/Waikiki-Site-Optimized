@@ -90,6 +90,7 @@ WHITELIST = {
     "crowe", "crowe-val", "styles", "thorne", "justice", "horan", "deutch", "levesque", "taubenfeld",
     "garman", "forrest", "benson", "korine", "hudgens", "cassidy", "meester", "lovato", "pitt", "aniston",
     "jolie", "pahlavi", "salman", "hamdan", "shamsa", "zayed", "nahyan", "henrik", "ivanka",
+    "tsai", "helú", "karoline", "peña",
 
     # Classical History & Antiquity
     "caesarion", "caesarionnak", "caesarionba", "caesar", "augustus", "hadrian", "trajan",
@@ -102,7 +103,8 @@ WHITELIST = {
     "guanabara", "tijuca", "petrópolis", "minas", "gerais", "szantorini", "santorini", "seychelles",
     "seychelle-szigeteken", "seychelle-szigetek", "maldives", "maldív-szigeteken", "giza", "gizai",
     "angkor", "wat", "machu", "picchu", "taktsang", "kilmainham", "moher", "skellig", "kantei",
-    "harajuku", "simien", "teide", "chambord", "chenonceau", "amboise", "fushimi", "inari", "elysée",
+    "harajuku", "simien", "teide", "chambord", "chenonceau", "amboise", "fushimi", "inari", "elysée", "élysée",
+    "morón", "indo-pacific",
     "velaa", "laccadive", "tenochtitlan", "chichén", "itzá", "guantánamo", "quebec", "quebecben",
     "phi", "bora", "cálido", "porto", "amazonia", "amazóniai", "brazilia", "chameleon", "kaméleon",
     "kaméleon-sziget", "kaméleon-szigetek", "kaldera", "kalderára", "kalderájára",
