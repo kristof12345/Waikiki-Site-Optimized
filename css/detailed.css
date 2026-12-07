@@ -11,9 +11,6 @@
     border-radius: var(--radius);
     overflow: hidden;
     box-shadow: var(--shadow-md);
-    transition:
-        transform 0.8s var(--ease-out),
-        box-shadow 0.8s var(--ease-out);
     cursor: pointer;
     aspect-ratio: 5504 / 3072;
     line-height: 0;
@@ -21,7 +18,6 @@
 
 .gallery-item:hover {
     transform: translateY(-6px);
-    box-shadow: var(--shadow-accent-hover);
 }
 
 .gallery-item img {
@@ -29,7 +25,6 @@
     height: 100%;
     object-fit: cover;
     object-position: top;
-    transition: transform 1.4s var(--ease-out);
 }
 
 .gallery-item:hover img {
@@ -86,10 +81,10 @@
     max-width: var(--width-l);
 }
 
-.narrative-content-wide > .narrative-text,
-.narrative-content-wide > h3,
-.narrative-content-wide > ol,
-.narrative-content-wide > ul {
+.narrative-content-wide>.narrative-text,
+.narrative-content-wide>h3,
+.narrative-content-wide>ol,
+.narrative-content-wide>ul {
     margin-left: auto;
     margin-right: auto;
 }
