@@ -6,15 +6,16 @@ Audit of image files referenced on `en/jennifer-and-tyler-detailed.html` and `hu
 
 | Metric | Count |
 | :--- | ---: |
-| Total content image references (`../images/` and `../generated/`) | 68 (59 unique) |
+| Total content image references (`../images/` and `../generated/`) | 64 (63 unique) |
 | Images ending with `-U` | 2 |
-| **Images NOT ending with `-U`** | **66 (57 unique)** |
+| **Images NOT ending with `-U`** | **62 (61 unique)** |
 | — `images/UniversalUpscaler_*.jpg` (without `-U`) | 1 |
 | — `images/` other filenames (without `-U`) | 2 |
-| — `generated/jennifer-tyler-detailed/*` (without `-U`) | 63 (54 unique) |
-| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 68 (66 non-`-U`, 2 `-U`); `en/` has 2 (2 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
+| — `generated/jennifer-tyler-detailed/*` (without `-U`) | 55 (54 unique) |
+| — `generated/waikiki-family-new-scenes/*` (without `-U`) | 4 |
+| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 64 (62 non-`-U`, 2 `-U`); `en/` has 6 (6 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
 
-> **Note on non-content assets:** Both pages also reference UI/branding icons outside content folders: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 57 unique non-`-U` content image files listed below exist on disk and none currently have a `-U` counterpart file on disk. Note: 9 file(s) are referenced twice on the page.
+> **Note on non-content assets:** Both pages also reference UI/branding icons outside content folders: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 61 unique non-`-U` content image files listed below exist on disk and none currently have a `-U` counterpart file on disk. Note: 1 file(s) are referenced twice on the page.
 
 ## Complete List (Page Order)
 
@@ -51,43 +52,39 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 27 | `generated/jennifer-tyler-detailed/parizsi-szinproba-1.jpg` | Milyen színű a selyem? | hu |
 | 28 | `generated/jennifer-tyler-detailed/parizsi-szinproba-2.jpg` | Milyen színű a selyem? | hu |
 | 29 | `generated/jennifer-tyler-detailed/parizsi-szinproba-3.jpg` | Milyen színű a selyem? | hu |
-| 30 | `generated/jennifer-tyler-detailed/parizsi-szinproba-1.jpg` | Milyen színű a selyem? | hu |
-| 31 | `generated/jennifer-tyler-detailed/parizsi-szinproba-2.jpg` | Milyen színű a selyem? | hu |
-| 32 | `generated/jennifer-tyler-detailed/bekezdes-25-1.jpg` | Éjszakai próba az optikai hálózaton | hu |
-| 33 | `generated/jennifer-tyler-detailed/jennifer-tyler-thaifold.jpg` | A család Thaiföldön | hu |
-| 34 | `generated/jennifer-tyler-detailed/bekezdes-28-1.jpg` | A család Thaiföldön | hu |
-| 35 | `generated/jennifer-tyler-detailed/ajutthajai-hangok-1.jpg` | Ajutthaja hangos képeslapja | hu |
-| 36 | `generated/jennifer-tyler-detailed/ajutthajai-hangok-2.jpg` | Ajutthaja hangos képeslapja | hu |
-| 37 | `generated/jennifer-tyler-detailed/ajutthajai-hangok-3.jpg` | Ajutthaja hangos képeslapja | hu |
-| 38 | `generated/jennifer-tyler-detailed/ajutthajai-hangok-1.jpg` | Ajutthaja hangos képeslapja | hu |
-| 39 | `generated/jennifer-tyler-detailed/jennifer-tyler-cannes.jpg` | Vacsora a cannes-i öbölben | hu |
-| 40 | `generated/jennifer-tyler-detailed/bekezdes-30-1.jpg` | Vacsora a cannes-i öbölben | hu |
-| 41 | `generated/jennifer-tyler-detailed/cannes-i-sajtoszoba-1.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
-| 42 | `generated/jennifer-tyler-detailed/cannes-i-sajtoszoba-2.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
-| 43 | `generated/jennifer-tyler-detailed/cannes-i-sajtoszoba-3.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
-| 44 | `generated/jennifer-tyler-detailed/cannes-i-sajtoszoba-1.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
-| 45 | `generated/jennifer-tyler-detailed/cannes-i-sajtoszoba-2.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
-| 46 | `generated/jennifer-tyler-detailed/cannes-i-sajtoszoba-3.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
-| 47 | `generated/jennifer-tyler-detailed/jennifer-tyler-tancproba.jpg` | Nyílt próba az ösztöndíjasokkal | hu |
-| 48 | `generated/jennifer-tyler-detailed/jennifer-tyler-levegominoseg.jpg` | Tizenötmillió dollár a városi levegőért | hu |
-| 49 | `generated/jennifer-tyler-detailed/jennifer-tyler-iskola.jpg` | Tanóra egy vidéki iskolában | hu |
-| 50 | `generated/jennifer-tyler-detailed/jennifer-tyler-dubrovnik.jpg` | Londonból Dubrovnikba | hu |
-| 51 | `generated/jennifer-tyler-detailed/dubrovniki-kepcsere-1.jpg` | Két kikötő egy digitális tárlaton | hu |
-| 52 | `generated/jennifer-tyler-detailed/dubrovniki-kepcsere-2.jpg` | Két kikötő egy digitális tárlaton | hu |
-| 53 | `generated/jennifer-tyler-detailed/dubrovniki-kepcsere-3.jpg` | Két kikötő egy digitális tárlaton | hu |
-| 54 | `generated/jennifer-tyler-detailed/dubrovniki-kepcsere-1.jpg` | Két kikötő egy digitális tárlaton | hu |
-| 55 | `generated/jennifer-tyler-detailed/dubrovniki-kepcsere-3.jpg` | Két kikötő egy digitális tárlaton | hu |
-| 56 | `generated/jennifer-tyler-detailed/jennifer-tyler-rendelo.jpg` | Orvosi vizit az utazás előtt | hu |
-| 57 | `generated/jennifer-tyler-detailed/jennifer-tyler-szorf.jpg` | Szörfdeszka a mérnökök műhelyéből | hu |
-| 58 | `generated/jennifer-tyler-detailed/jennifer-tyler-dronverseny.jpg` | Drónverseny a szerelőpad mellől | hu |
-| 59 | `generated/jennifer-tyler-detailed/kabattesztek-1.jpg` | Kabátpróba a követők kérésére | hu |
-| 60 | `generated/jennifer-tyler-detailed/kabattesztek-2.jpg` | Kabátpróba a követők kérésére | hu |
-| 61 | `generated/jennifer-tyler-detailed/kabattesztek-3.jpg` | Kabátpróba a követők kérésére | hu |
-| 62 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f181e80-2b94-6c90-8df2-8caaf6eccd91.jpg` | Pohárköszöntő Angelina esküvőjén | hu |
-| 63 | `generated/jennifer-tyler-detailed/jennifer-tyler-roma.jpg` | Egy este Rómában | hu, en |
-| 64 | `generated/jennifer-tyler-detailed/UniversalUpscaler_87e18912-5c93-406d-9da8-d9c729acdbea.jpg` | Hazatérés Nova Aureliába | hu |
-| 65 | `generated/jennifer-tyler-detailed/jennifer-tyler-private-hero.jpg` | Hazatérés Nova Aureliába | hu |
-| 66 | `generated/jennifer-tyler-detailed/jennifer-tyler-gallery-hero.jpg` | Grönlandi egyeztetés és budapesti látogatás | hu, en |
+| 30 | `generated/jennifer-tyler-detailed/bekezdes-25-1.jpg` | Éjszakai próba az optikai hálózaton | hu |
+| 31 | `generated/jennifer-tyler-detailed/jennifer-tyler-thaifold.jpg` | A család Thaiföldön | hu |
+| 32 | `generated/jennifer-tyler-detailed/bekezdes-28-1.jpg` | A család Thaiföldön | hu |
+| 33 | `generated/jennifer-tyler-detailed/ajutthajai-hangok-1.jpg` | Ajutthaja hangos képeslapja | hu |
+| 34 | `generated/jennifer-tyler-detailed/ajutthajai-hangok-2.jpg` | Ajutthaja hangos képeslapja | hu |
+| 35 | `generated/jennifer-tyler-detailed/ajutthajai-hangok-3.jpg` | Ajutthaja hangos képeslapja | hu |
+| 36 | `generated/jennifer-tyler-detailed/jennifer-tyler-cannes.jpg` | Vacsora a cannes-i öbölben | hu |
+| 37 | `generated/jennifer-tyler-detailed/bekezdes-30-1.jpg` | Vacsora a cannes-i öbölben | hu |
+| 38 | `generated/jennifer-tyler-detailed/cannes-i-sajtoszoba-1.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
+| 39 | `generated/jennifer-tyler-detailed/cannes-i-sajtoszoba-2.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
+| 40 | `generated/jennifer-tyler-detailed/cannes-i-sajtoszoba-3.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
+| 41 | `generated/jennifer-tyler-detailed/jennifer-tyler-tancproba.jpg` | Nyílt próba az ösztöndíjasokkal | hu |
+| 42 | `generated/jennifer-tyler-detailed/jennifer-tyler-levegominoseg.jpg` | Tizenötmillió dollár a városi levegőért | hu |
+| 43 | `generated/jennifer-tyler-detailed/jennifer-tyler-iskola.jpg` | Tanóra egy vidéki iskolában | hu |
+| 44 | `generated/jennifer-tyler-detailed/jennifer-tyler-dubrovnik.jpg` | Londonból Dubrovnikba | hu |
+| 45 | `generated/jennifer-tyler-detailed/dubrovniki-kepcsere-1.jpg` | Két kikötő egy digitális tárlaton | hu |
+| 46 | `generated/jennifer-tyler-detailed/dubrovniki-kepcsere-2.jpg` | Két kikötő egy digitális tárlaton | hu |
+| 47 | `generated/jennifer-tyler-detailed/dubrovniki-kepcsere-3.jpg` | Két kikötő egy digitális tárlaton | hu |
+| 48 | `generated/jennifer-tyler-detailed/jennifer-tyler-rendelo.jpg` | Orvosi vizit az utazás előtt | hu |
+| 49 | `generated/jennifer-tyler-detailed/jennifer-tyler-szorf.jpg` | Szörfdeszka a mérnökök műhelyéből | hu |
+| 50 | `generated/jennifer-tyler-detailed/jennifer-tyler-dronverseny.jpg` | Drónverseny a szerelőpad mellől | hu |
+| 51 | `generated/jennifer-tyler-detailed/kabattesztek-1.jpg` | Kabátpróba a követők kérésére | hu |
+| 52 | `generated/jennifer-tyler-detailed/kabattesztek-2.jpg` | Kabátpróba a követők kérésére | hu |
+| 53 | `generated/jennifer-tyler-detailed/kabattesztek-3.jpg` | Kabátpróba a követők kérésére | hu |
+| 54 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f181e80-2b94-6c90-8df2-8caaf6eccd91.jpg` | Pohárköszöntő Angelina esküvőjén | hu |
+| 55 | `generated/jennifer-tyler-detailed/jennifer-tyler-roma.jpg` | Egy este Rómában | hu, en |
+| 56 | `generated/jennifer-tyler-detailed/UniversalUpscaler_87e18912-5c93-406d-9da8-d9c729acdbea.jpg` | Hazatérés Nova Aureliába | hu |
+| 57 | `generated/jennifer-tyler-detailed/jennifer-tyler-private-hero.jpg` | Hazatérés Nova Aureliába | hu |
+| 58 | `generated/waikiki-family-new-scenes/004-orchard-harvest-fair-weighing-a-giant-breadfruit.png` | Kenyérgyümölcs a mérlegen | hu, en |
+| 59 | `generated/waikiki-family-new-scenes/008-school-ceramics-firing-day-outside-a-hillside-kiln.png` | Iskolai kerámiák a domboldali kemencénél | hu, en |
+| 60 | `generated/waikiki-family-new-scenes/012-children-s-book-fair-inside-a-mobile-library-bus.png` | Gyerekkönyvek a könyvtárbuszon | hu, en |
+| 61 | `generated/waikiki-family-new-scenes/020-first-night-of-a-shadow-puppet-theatre.png` | Az árnyjáték első estéje | hu, en |
+| 62 | `generated/jennifer-tyler-detailed/jennifer-tyler-gallery-hero.jpg` | Az árnyjáték első estéje | hu, en |
 
 ## Breakdown by Filename Pattern
 
@@ -156,3 +153,10 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `generated/jennifer-tyler-detailed/UniversalUpscaler_87e18912-5c93-406d-9da8-d9c729acdbea.jpg`
 - `generated/jennifer-tyler-detailed/jennifer-tyler-private-hero.jpg`
 - `generated/jennifer-tyler-detailed/jennifer-tyler-gallery-hero.jpg`
+
+### `generated/waikiki-family-new-scenes/*` without `-U` (4 files)
+
+- `generated/waikiki-family-new-scenes/004-orchard-harvest-fair-weighing-a-giant-breadfruit.png`
+- `generated/waikiki-family-new-scenes/008-school-ceramics-firing-day-outside-a-hillside-kiln.png`
+- `generated/waikiki-family-new-scenes/012-children-s-book-fair-inside-a-mobile-library-bus.png`
+- `generated/waikiki-family-new-scenes/020-first-night-of-a-shadow-puppet-theatre.png`

@@ -6,14 +6,14 @@ Audit of image files referenced on `en/raimondo-and-selena-detailed.html` and `h
 
 | Metric | Count |
 | :--- | ---: |
-| Total content image references (`../images/`) | 271 (270 unique) |
-| Images ending with `-U` | 195 |
+| Total content image references (`../images/`) | 277 (276 unique) |
+| Images ending with `-U` | 201 (200 unique) |
 | **Images NOT ending with `-U`** | **76** |
 | — `UniversalUpscaler_*.jpg` (without `-U`) | 3 |
 | — `image-*.jpg` (without `-U`) | 73 |
 | — Ending with `-X` | 49 |
 | — Without `-U` or `-X` suffix | 27 |
-| Locale parity (`en/` vs `hu/`) | Identical (same 271 images in identical order) |
+| Locale parity (`en/` vs `hu/`) | Identical (same 277 images in identical order) |
 
 > **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 76 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
 
