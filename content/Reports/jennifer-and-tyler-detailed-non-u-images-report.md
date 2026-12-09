@@ -9,11 +9,11 @@ Audit of image files referenced on `en/jennifer-and-tyler-detailed.html` and `hu
 | Total content image references (`../images/` and `../generated/`) | 64 (63 unique) |
 | Images ending with `-U` | 2 |
 | **Images NOT ending with `-U`** | **62 (61 unique)** |
-| — `images/UniversalUpscaler_*.jpg` (without `-U`) | 1 |
+| — `images/UniversalUpscaler_*.jpg` (without `-U`) | 2 |
 | — `images/` other filenames (without `-U`) | 2 |
-| — `generated/jennifer-tyler-detailed/*` (without `-U`) | 55 (54 unique) |
+| — `generated/jennifer-tyler-detailed/*` (without `-U`) | 54 (53 unique) |
 | — `generated/waikiki-family-new-scenes/*` (without `-U`) | 4 |
-| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 64 (62 non-`-U`, 2 `-U`); `en/` has 6 (6 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
+| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 64 (62 non-`-U`, 2 `-U`); `en/` has 2 (2 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
 
 > **Note on non-content assets:** Both pages also reference UI/branding icons outside content folders: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 61 unique non-`-U` content image files listed below exist on disk and none currently have a `-U` counterpart file on disk. Note: 1 file(s) are referenced twice on the page.
 
@@ -78,26 +78,27 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 53 | `generated/jennifer-tyler-detailed/kabattesztek-3.jpg` | Kabátpróba a követők kérésére | hu |
 | 54 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f181e80-2b94-6c90-8df2-8caaf6eccd91.jpg` | Pohárköszöntő Angelina esküvőjén | hu |
 | 55 | `generated/jennifer-tyler-detailed/jennifer-tyler-roma.jpg` | Egy este Rómában | hu, en |
-| 56 | `generated/jennifer-tyler-detailed/UniversalUpscaler_87e18912-5c93-406d-9da8-d9c729acdbea.jpg` | Hazatérés Nova Aureliába | hu |
+| 56 | `images/UniversalUpscaler_87e18912-5c93-406d-9da8-d9c729acdbea.jpg` | Hazatérés Nova Aureliába | hu |
 | 57 | `generated/jennifer-tyler-detailed/jennifer-tyler-private-hero.jpg` | Hazatérés Nova Aureliába | hu |
-| 58 | `generated/waikiki-family-new-scenes/004-orchard-harvest-fair-weighing-a-giant-breadfruit.png` | Kenyérgyümölcs a mérlegen | hu, en |
-| 59 | `generated/waikiki-family-new-scenes/008-school-ceramics-firing-day-outside-a-hillside-kiln.png` | Iskolai kerámiák a domboldali kemencénél | hu, en |
-| 60 | `generated/waikiki-family-new-scenes/012-children-s-book-fair-inside-a-mobile-library-bus.png` | Gyerekkönyvek a könyvtárbuszon | hu, en |
-| 61 | `generated/waikiki-family-new-scenes/020-first-night-of-a-shadow-puppet-theatre.png` | Az árnyjáték első estéje | hu, en |
+| 58 | `generated/waikiki-family-new-scenes/004-orchard-harvest-fair-weighing-a-giant-breadfruit.png` | Kenyérgyümölcs a mérlegen | hu |
+| 59 | `generated/waikiki-family-new-scenes/008-school-ceramics-firing-day-outside-a-hillside-kiln.png` | Iskolai kerámiák a domboldali kemencénél | hu |
+| 60 | `generated/waikiki-family-new-scenes/012-children-s-book-fair-inside-a-mobile-library-bus.png` | Gyerekkönyvek a könyvtárbuszon | hu |
+| 61 | `generated/waikiki-family-new-scenes/020-first-night-of-a-shadow-puppet-theatre.png` | Az árnyjáték első estéje | hu |
 | 62 | `generated/jennifer-tyler-detailed/jennifer-tyler-gallery-hero.jpg` | Az árnyjáték első estéje | hu, en |
 
 ## Breakdown by Filename Pattern
 
-### `images/UniversalUpscaler_*.jpg` without `-U` (1 files)
+### `images/UniversalUpscaler_*.jpg` without `-U` (2 files)
 
 - `images/UniversalUpscaler_Legacy_Cinematic_2_1f181e80-2b94-6c90-8df2-8caaf6eccd91.jpg`
+- `images/UniversalUpscaler_87e18912-5c93-406d-9da8-d9c729acdbea.jpg`
 
 ### `images/` other filenames without `-U` (2 files)
 
 - `images/jennifer-chease.jpg`
 - `images/tyler-posey.jpg`
 
-### `generated/jennifer-tyler-detailed/*` without `-U` (54 unique files)
+### `generated/jennifer-tyler-detailed/*` without `-U` (53 unique files)
 
 - `generated/jennifer-tyler-detailed/jennifer-tyler-roma.jpg`
 - `generated/jennifer-tyler-detailed/bekezdes-01-1.jpg`
@@ -150,7 +151,6 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `generated/jennifer-tyler-detailed/kabattesztek-1.jpg`
 - `generated/jennifer-tyler-detailed/kabattesztek-2.jpg`
 - `generated/jennifer-tyler-detailed/kabattesztek-3.jpg`
-- `generated/jennifer-tyler-detailed/UniversalUpscaler_87e18912-5c93-406d-9da8-d9c729acdbea.jpg`
 - `generated/jennifer-tyler-detailed/jennifer-tyler-private-hero.jpg`
 - `generated/jennifer-tyler-detailed/jennifer-tyler-gallery-hero.jpg`
 
