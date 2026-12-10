@@ -2,19 +2,21 @@
 """
 replace_upscaled_images.py
 
-Scans the images directory for upscaled/enhanced files ending with "-U.jpg"
-or "-X.jpg", identifies their matching original or lower-priority references
-in HTML files, and replaces those references with the highest-priority variant.
+Checks the configured compare directory (default: "/Volumes/Samsung X5 SSD/AI/Compare")
+for newly upscaled "-U.jpg" / "-X.jpg" counterparts of site images and copies any new
+ones into the site images directory. Then scans the images directory for upscaled/enhanced
+files ending with "-U.jpg" or "-X.jpg", identifies their matching original or lower-priority
+references in HTML files, and replaces those references with the highest-priority variant.
 The "-U" rule is stronger than "-X": if both "-U" and "-X" exist for the same
 base image, "-U.jpg" is used (and any "-X.jpg" reference is also upgraded to "-U.jpg").
 At the end of the run, regenerates all `content/Reports/*-detailed-non-u-images-report.md`
 reports so they stay synchronized with the HTML pages and images on disk.
 
 Usage Examples:
-  # Normal execution: scan and update references across all HTML files and reports
+  # Normal execution: copy new upscaled images, update HTML references and reports
   python3 scripts/replace_upscaled_images.py
 
-  # Dry-run preview: see what will be updated without writing to disk
+  # Dry-run preview: see what will be copied and updated without writing to disk
   python3 scripts/replace_upscaled_images.py --dry-run
 
   # Also delete the old superseded images from the images/ folder
@@ -26,9 +28,12 @@ from collections import Counter
 import html as html_lib
 import os
 import re
+import shutil
 import sys
 import urllib.parse
 from pathlib import Path
+
+DEFAULT_COMPARE_DIR = "/Volumes/Samsung X5 SSD/AI/Compare"
 
 
 def parse_args():
@@ -54,6 +59,11 @@ def parse_args():
         help="Path to the images directory (default: <site-dir>/images)",
     )
     parser.add_argument(
+        "--compare-dir",
+        default=DEFAULT_COMPARE_DIR,
+        help="Directory to check for new upscaled images to copy into images-dir (default: %(default)s)",
+    )
+    parser.add_argument(
         "-n",
         "--dry-run",
         action="store_true",
@@ -73,7 +83,110 @@ def parse_args():
     return parser.parse_args()
 
 
-def get_u_mapping(images_dir: str):
+def sync_upscaled_from_compare(
+    compare_dir: str, images_dir: str, html_files: list, dry_run: bool
+):
+    """
+    Checks compare_dir for new upscaled ('-U.jpg' / '-X.jpg') images whose
+    original ('<base>.jpg' or '<base>-X.jpg') exists in images_dir or is
+    referenced in the site's HTML files, and copies them into images_dir.
+    Existing files in images_dir are never overwritten.
+    Returns the list of copied (or would-copy in dry-run) filenames.
+    """
+    if not compare_dir:
+        return []
+    if not os.path.isdir(compare_dir):
+        print(f"Compare directory not found (skipping): {compare_dir}\n")
+        return []
+    if not os.path.isdir(images_dir):
+        print(f"Error: Images directory not found: {images_dir}", file=sys.stderr)
+        return []
+
+    existing_images = {
+        entry
+        for entry in os.listdir(images_dir)
+        if not entry.startswith(".")
+        and os.path.isfile(os.path.join(images_dir, entry))
+    }
+
+    compare_u = {}
+    compare_x = {}
+    for entry in sorted(os.listdir(compare_dir)):
+        if entry.startswith("."):
+            continue
+        entry_path = os.path.join(compare_dir, entry)
+        if not os.path.isfile(entry_path):
+            continue
+        if entry.endswith("-U.jpg"):
+            compare_u[entry[:-6]] = entry
+        elif entry.endswith("-X.jpg"):
+            compare_x[entry[:-6]] = entry
+
+    candidates = []
+    for base, u_name in sorted(compare_u.items()):
+        if u_name not in existing_images:
+            candidates.append((base, u_name))
+    for base, x_name in sorted(compare_x.items()):
+        if (
+            base not in compare_u
+            and f"{base}-U.jpg" not in existing_images
+            and x_name not in existing_images
+        ):
+            candidates.append((base, x_name))
+
+    matched = []
+    unresolved = []
+    for base, target_name in candidates:
+        if f"{base}.jpg" in existing_images or f"{base}-X.jpg" in existing_images:
+            matched.append(target_name)
+        else:
+            unresolved.append((base, target_name))
+
+    # Also check if any remaining candidate's original is referenced in HTML
+    if unresolved and html_files:
+        combined_html = []
+        for html_file in html_files:
+            try:
+                with open(html_file, "r", encoding="utf-8") as f:
+                    combined_html.append(f.read())
+            except Exception:
+                continue
+        all_html_text = "\n".join(combined_html)
+        for base, target_name in unresolved:
+            if (
+                f"{base}.jpg" in all_html_text
+                or f"{base}-X.jpg" in all_html_text
+                or target_name in all_html_text
+            ):
+                matched.append(target_name)
+
+    matched.sort()
+    print(f"Checking compare directory for new upscaled images: {compare_dir}")
+    if not matched:
+        print("  No new matching upscaled images to copy.\n")
+        return []
+
+    copied = []
+    for filename in matched:
+        src = os.path.join(compare_dir, filename)
+        dst = os.path.join(images_dir, filename)
+        if dry_run:
+            print(f"  [Would copy] {filename}")
+            copied.append(filename)
+        else:
+            try:
+                shutil.copy2(src, dst)
+                print(f"  [Copied] {filename}")
+                copied.append(filename)
+            except Exception as e:
+                print(f"  Error copying {filename}: {e}", file=sys.stderr)
+
+    action_word = "would be copied" if dry_run else "copied"
+    print(f"Compare sync: {len(copied)} new upscaled image(s) {action_word}.\n")
+    return copied
+
+
+def get_u_mapping(images_dir: str, extra_files=None):
     """
     Finds all files ending with '-U.jpg' or '-X.jpg' in images_dir.
     '-U.jpg' takes precedence over '-X.jpg'.
@@ -86,12 +199,16 @@ def get_u_mapping(images_dir: str):
     u_bases = set()
     x_bases = set()
 
-    for entry in sorted(os.listdir(images_dir)):
+    extra_set = set(extra_files or ())
+    all_entries = sorted(set(os.listdir(images_dir)) | extra_set)
+
+    for entry in all_entries:
         if entry.startswith("."):
             continue
-        entry_path = os.path.join(images_dir, entry)
-        if not os.path.isfile(entry_path):
-            continue
+        if entry not in extra_set:
+            entry_path = os.path.join(images_dir, entry)
+            if not os.path.isfile(entry_path):
+                continue
 
         if entry.endswith("-U.jpg"):
             u_bases.add(entry[:-6])
@@ -531,14 +648,24 @@ def main():
         else os.path.join(site_dir, "images")
     )
 
-    print(f"Site directory:   {site_dir}")
-    print(f"Images directory: {images_dir}")
-    if args.dry_run:
-        print("Mode:             DRY-RUN (no files will be modified)\n")
-    else:
-        print("Mode:             LIVE (files will be updated)\n")
+    compare_dir = os.path.abspath(args.compare_dir) if args.compare_dir else None
 
-    mapping = get_u_mapping(images_dir)
+    print(f"Site directory:    {site_dir}")
+    print(f"Images directory:  {images_dir}")
+    print(f"Compare directory: {compare_dir or '(disabled)'}")
+    if args.dry_run:
+        print("Mode:              DRY-RUN (no files will be modified)\n")
+    else:
+        print("Mode:              LIVE (files will be updated)\n")
+
+    html_files = find_html_files(site_dir)
+    copied_from_compare = sync_upscaled_from_compare(
+        compare_dir, images_dir, html_files, dry_run=args.dry_run
+    )
+
+    mapping = get_u_mapping(
+        images_dir, extra_files=copied_from_compare if args.dry_run else None
+    )
     html_overrides = {}
 
     if not mapping:
@@ -552,7 +679,6 @@ def main():
             print(f"  • {u_name}  -->  looking for '{orig_name}' {status}")
         print()
 
-        html_files = find_html_files(site_dir)
         print(f"Scanning {len(html_files)} HTML files for references...\n")
 
         total_replacements = 0
