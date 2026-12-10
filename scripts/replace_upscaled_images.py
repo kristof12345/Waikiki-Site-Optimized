@@ -13,14 +13,14 @@ At the end of the run, regenerates all `content/Reports/*-detailed-non-u-images-
 reports so they stay synchronized with the HTML pages and images on disk.
 
 Usage Examples:
-  # Normal execution: copy new upscaled images, update HTML references and reports
+  # Normal execution: copy new upscaled images, update HTML references, delete superseded originals, and update reports
   python3 scripts/replace_upscaled_images.py
 
-  # Dry-run preview: see what will be copied and updated without writing to disk
+  # Dry-run preview: see what will be copied, updated, and deleted without writing to disk
   python3 scripts/replace_upscaled_images.py --dry-run
 
-  # Also delete the old superseded images from the images/ folder
-  python3 scripts/replace_upscaled_images.py --delete-old
+  # Keep old superseded images in the images/ folder instead of deleting them
+  python3 scripts/replace_upscaled_images.py --no-delete-old
 """
 
 import argparse
@@ -71,8 +71,9 @@ def parse_args():
     )
     parser.add_argument(
         "--delete-old",
-        action="store_true",
-        help="Delete the old superseded image files from disk if they exist",
+        action=argparse.BooleanOptionalAction,
+        default=True,
+        help="Delete the old superseded image files from disk if they exist (default: enabled; use --no-delete-old to keep them)",
     )
     parser.add_argument(
         "-v",
@@ -723,9 +724,9 @@ def main():
         print(f"HTML files with references:  {updated_files_count}")
         print(f"Total references replaced:   {total_replacements}")
 
-        # Handle --delete-old if requested
+        # Delete old superseded image files unless disabled via --no-delete-old
         if args.delete_old:
-            print("\nChecking original files for deletion (--delete-old)...")
+            print("\nChecking original files for deletion...")
             deleted_count = 0
             for orig_name in mapping.keys():
                 orig_path = os.path.join(images_dir, orig_name)
@@ -740,7 +741,7 @@ def main():
                             deleted_count += 1
                         except Exception as e:
                             print(f"  Error deleting {orig_name}: {e}", file=sys.stderr)
-                else:
+                elif args.verbose:
                     print(f"  [Skipped] {orig_name} (does not exist on disk)")
             action = "Would delete" if args.dry_run else "Deleted"
             print(f"{action} {deleted_count} old image file(s).")
