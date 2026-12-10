@@ -12,7 +12,7 @@ Audit of image files referenced on `en/chease-and-jessica-detailed.html` and `hu
 | — `images/UniversalUpscaler_*.jpg` (without `-U`) | 9 (8 unique) |
 | — `generated/chease-jessica-detailed/*` (without `-U`) | 353 |
 | — `generated/waikiki-family-new-scenes/*` (without `-U`) | 6 |
-| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 373 (368 non-`-U`, 5 `-U`); `en/` has 8 (8 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
+| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 373 (368 non-`-U`, 5 `-U`); `en/` has 2 (2 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
 
 > **Note on non-content assets:** Both pages also reference UI/branding icons outside content folders: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 367 unique non-`-U` content image files listed below exist on disk and none currently have a `-U` counterpart file on disk. Note: 1 file(s) are referenced twice on the page.
 
@@ -383,12 +383,12 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 359 | `generated/chease-jessica-detailed/fuzios-eromu-terve-texasban-1-companion.jpg` | Fúziós erőmű terve Texasban | hu |
 | 360 | `generated/chease-jessica-detailed/lindsey-graham-bucsuztatasa-1.jpg` | Lindsey Graham búcsúztatása | hu |
 | 361 | `generated/chease-jessica-detailed/lindsey-graham-bucsuztatasa-1-companion.jpg` | Lindsey Graham búcsúztatása | hu |
-| 362 | `generated/waikiki-family-new-scenes/001-lighthouse-relighting.png` | Újra fény gyúlt a kikötő fölött | hu, en |
-| 363 | `generated/waikiki-family-new-scenes/005-community-mosaic-unveiling-in-a-tiled-underpass.png` | Mozaik az aluljáró falán | hu, en |
-| 364 | `generated/waikiki-family-new-scenes/009-marathon-finish-at-a-cobbled-waterfront-square.png` | Befutó a kikötőtéren | hu, en |
-| 365 | `generated/waikiki-family-new-scenes/013-island-choir-rehearsal-in-a-basalt-chapel.png` | Kóruspróba a bazaltkápolnában | hu, en |
-| 366 | `generated/waikiki-family-new-scenes/017-community-bread-bake-at-a-brick-courtyard-oven.png` | Kenyérsütés az udvari kemencében | hu, en |
-| 367 | `generated/waikiki-family-new-scenes/021-opening-bell-at-a-youth-rowing-regatta.png` | Harangszó az ifjúsági regattán | hu, en |
+| 362 | `generated/waikiki-family-new-scenes/001-lighthouse-relighting.png` | Újra fény gyúlt a kikötő fölött | hu |
+| 363 | `generated/waikiki-family-new-scenes/005-community-mosaic-unveiling-in-a-tiled-underpass.png` | Mozaik az aluljáró falán | hu |
+| 364 | `generated/waikiki-family-new-scenes/009-marathon-finish-at-a-cobbled-waterfront-square.png` | Befutó a kikötőtéren | hu |
+| 365 | `generated/waikiki-family-new-scenes/013-island-choir-rehearsal-in-a-basalt-chapel.png` | Kóruspróba a bazaltkápolnában | hu |
+| 366 | `generated/waikiki-family-new-scenes/017-community-bread-bake-at-a-brick-courtyard-oven.png` | Kenyérsütés az udvari kemencében | hu |
+| 367 | `generated/waikiki-family-new-scenes/021-opening-bell-at-a-youth-rowing-regatta.png` | Harangszó az ifjúsági regattán | hu |
 | 368 | `images/UniversalUpscaler_14c6b937-7f3c-4aa9-aaf7-e06d69d2aa25.jpg` | Harangszó az ifjúsági regattán | hu, en |
 
 ## Breakdown by Filename Pattern
