@@ -6,18 +6,18 @@ Audit of image files referenced on `en/angelina-and-taylor-detailed.html` and `h
 
 | Metric | Count |
 | :--- | ---: |
-| Total content image references (`../images/` and `../generated/`) | 245 (243 unique) |
+| Total content image references (`../images/` and `../generated/`) | 261 (259 unique) |
 | Images ending with `-U` | 39 (37 unique) |
-| **Images NOT ending with `-U`** | **206** |
+| **Images NOT ending with `-U`** | **222** |
 | — `images/UniversalUpscaler_*.jpg` (without `-U`) | 146 |
 | — `images/image-*.jpg` (without `-U`) | 8 |
-| — `generated/angelina-taylor-detailed/*` (without `-U`) | 46 |
+| — `generated/angelina-taylor-detailed/*` (without `-U`) | 62 |
 | — `generated/waikiki-family-new-scenes/*` (without `-U`) | 6 |
 | — Ending with `-X` | 3 |
-| — Without `-U` or `-X` suffix | 203 |
-| Locale parity (`en/` vs `hu/`) | Identical (same 245 images in identical order) |
+| — Without `-U` or `-X` suffix | 219 |
+| Locale parity (`en/` vs `hu/`) | Identical (same 261 images in identical order) |
 
-> **Note on non-content assets:** Both pages also reference UI/branding icons outside content folders: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 206 unique non-`-U` content image files listed below exist on disk and none currently have a `-U` counterpart file on disk.
+> **Note on non-content assets:** Both pages also reference UI/branding icons outside content folders: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 222 unique non-`-U` content image files listed below exist on disk and none currently have a `-U` counterpart file on disk.
 
 ## Complete List (Page Order)
 
@@ -85,150 +85,166 @@ Audit of image files referenced on `en/angelina-and-taylor-detailed.html` and `h
 | 60 | `images/image-40-X.jpg` | Major investments |
 | 61 | `images/UniversalUpscaler_Legacy_Cinematic_2_e5409657-5c16-498c-87d4-ca1d0f58be6f.jpg` | Environmental initiatives |
 | 62 | `images/UniversalUpscaler_Legacy_General_1f15dbc2-83dc-6e50-9aca-af3755578399.jpg` | Environmental initiatives |
-| 63 | `images/UniversalUpscaler_Legacy_General_1f15b88f-a2da-6010-bb90-27c19a1578ad.jpg` | American economic relations |
-| 64 | `images/UniversalUpscaler_39e82033-8a55-468a-9cf6-2b4936a738cf.jpg` | American economic relations |
-| 65 | `images/UniversalUpscaler_Legacy_General_1f15b72b-3ed7-68c0-afc4-73bea4815283.jpg` | American economic relations |
-| 66 | `images/UniversalUpscaler_Legacy_General_1f15bfdc-7e39-63b0-8b71-d1053fdcac97.jpg` | The Tesla-Waikiki Partnership Program |
-| 67 | `images/UniversalUpscaler_Legacy_General_1f15bfe0-4e60-6400-abf9-9b4d8ef099e3.jpg` | The Tesla-Waikiki Partnership Program |
-| 68 | `images/UniversalUpscaler_d182f640-3077-4868-8639-017cf4c96906.jpg` | Raimondo became Waikiki's dictator |
-| 69 | `images/UniversalUpscaler_Legacy_General_1f15da38-5ea4-6010-a455-f87f180c8397.jpg` | Raimondo became Waikiki's dictator |
-| 70 | `images/UniversalUpscaler_8a08fca7-12a4-4085-820a-cded21a97574.jpg` | Visit to Canada |
-| 71 | `images/UniversalUpscaler_9085a6d0-d075-4c24-9d36-309989af3aca.jpg` | Visit to Canada |
-| 72 | `images/UniversalUpscaler_Legacy_General_1f15dc43-6e53-6440-9512-64c2fe377ce8.jpg` | Princely coronation |
-| 73 | `images/UniversalUpscaler_Legacy_General_1f15dc47-2604-6140-8191-86794e80a361.jpg` | Princely coronation |
-| 74 | `images/UniversalUpscaler_5dbcc39b-a44b-4dd4-8fa5-3c3b191f9c4f.jpg` | Princely coronation |
-| 75 | `generated/angelina-taylor-detailed/coronation-family-1.jpg` | Princely coronation |
-| 76 | `generated/angelina-taylor-detailed/coronation-family-2.jpg` | Princely coronation |
-| 77 | `generated/angelina-taylor-detailed/coronation-family-3.jpg` | Princely coronation |
-| 78 | `images/UniversalUpscaler_Legacy_General_1f15dbba-db8e-6840-8647-13d28250230d.jpg` | Volunteer work for ocean protection |
-| 79 | `images/UniversalUpscaler_3d3ae59c-1ffb-4a77-b95d-b9041fc61fae.jpg` | Volunteer work for ocean protection |
-| 80 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1617e9-34c2-62d0-ace3-f20de18abd41.jpg` | Taylor supports the youth sports motivation initiative |
-| 81 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1617de-07dc-60a0-9477-62916e1d0283.jpg` | Taylor supports the youth sports motivation initiative |
-| 82 | `images/UniversalUpscaler_a5a7513b-f2c2-46b6-a569-aec5b189f7b9.jpg` | Groundbreaking of the first Hyperloop line |
-| 83 | `images/UniversalUpscaler_b76b97d3-093b-4f79-8e43-55b9637b208b.jpg` | Groundbreaking of the first Hyperloop line |
-| 84 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1618dd-0233-6f90-b6a2-41e662623bdb.jpg` | The Chease siblings' joint vacation in Thailand |
-| 85 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1618dc-5b45-6990-a694-7600b0989808.jpg` | The Chease siblings' joint vacation in Thailand |
-| 86 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1618e5-17f1-67d0-9582-98775d76582d.jpg` | The Chease siblings' joint vacation in Thailand |
-| 87 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1618e5-5dcf-63b0-b280-84c515a4af98.jpg` | The Chease siblings' joint vacation in Thailand |
-| 88 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f161915-3212-67b0-a334-3bce0d0b9437.jpg` | The Chease siblings' joint vacation in Thailand |
-| 89 | `images/UniversalUpscaler_Legacy_General_2_1f1624d2-e0b1-6c80-bff3-8d919d8b290c.jpg` | Angelina's business interests |
-| 90 | `images/UniversalUpscaler_Legacy_General_2_1f1624d2-7973-61e0-9887-e18d6e569041.jpg` | Angelina's business interests |
-| 91 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1624e9-bf71-6b30-b42b-18e2a981240c.jpg` | Angelina's business interests |
-| 92 | `generated/angelina-taylor-detailed/simulation-family-1.jpg` | Angelina's business interests |
-| 93 | `generated/angelina-taylor-detailed/simulation-family-2.jpg` | Angelina's business interests |
-| 94 | `generated/angelina-taylor-detailed/simulation-family-3.jpg` | Angelina's business interests |
-| 95 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f162580-c0a1-6ef0-9bd4-7bc4f766669b.jpg` | Angelina participates in the 2018 referendum campaign |
-| 96 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16257b-99dc-6f40-abd6-4ad411134779.jpg` | Angelina participates in the 2018 referendum campaign |
-| 97 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1624fd-dbf0-6d60-834a-93d548825418.jpg` | Participation in the Women in Power forum |
-| 98 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1624fd-1ce6-6960-b516-a32e9fb3958f.jpg` | Participation in the Women in Power forum |
-| 99 | `images/UniversalUpscaler_4e325060-102b-422a-90fe-cc268ec60400.jpg` | Participation in the Women in Power forum |
-| 100 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16583b-2986-6910-aa44-41d774718a62.jpg` | Angelina joins the CIG board of directors |
-| 101 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16583a-660a-69f0-87d6-bd5ddd938308.jpg` | Angelina joins the CIG board of directors |
-| 102 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16583a-b28e-6060-93a1-07fbe51a7a9b.jpg` | Angelina joins the CIG board of directors |
-| 103 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1659a1-1276-6740-8cd7-bc4e464fbc3a.jpg` | Jubilee celebration series |
-| 104 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16599f-c789-6a80-b7e7-478f5db733bf.jpg` | Jubilee celebration series |
-| 105 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1659a3-115d-6780-9e49-a4d855267cb8.jpg` | Jubilee celebration series |
-| 106 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f171ff0-b096-6400-821c-df389b31dab5.jpg` | Joint youth foundation with Jennifer Chease |
-| 107 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f171fed-ebf8-6000-86d8-926ca8473374.jpg` | Joint youth foundation with Jennifer Chease |
-| 108 | `generated/angelina-taylor-detailed/scholarships-family-1.jpg` | Joint youth foundation with Jennifer Chease |
-| 109 | `generated/angelina-taylor-detailed/scholarships-family-2.jpg` | Joint youth foundation with Jennifer Chease |
-| 110 | `generated/angelina-taylor-detailed/scholarships-family-3.jpg` | Joint youth foundation with Jennifer Chease |
-| 111 | `images/UniversalUpscaler_1bb2bf9f-cacb-40a1-b403-cd87a15ad767.jpg` | Visit to Ireland |
-| 112 | `images/UniversalUpscaler_27e1191e-b9b5-4294-a2de-5064f54e8205.jpg` | Visit to Ireland |
-| 113 | `images/UniversalUpscaler_Legacy_General_1f15bfde-38ce-6030-bd40-b7b3ff903b89.jpg` | Further events in 2019 |
-| 114 | `images/UniversalUpscaler_Legacy_General_1f15da9e-fbe2-6c30-8a04-752121e9e882.jpg` | Further events in 2019 |
-| 115 | `images/UniversalUpscaler_3e66937d-833e-418a-813a-657429070523.jpg` | The Covid pandemic and vaccination program |
-| 116 | `images/UniversalUpscaler_498bbc4c-271a-439a-a960-2de6e887c883.jpg` | The Covid pandemic and vaccination program |
-| 117 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1739b6-8ed1-68d0-b592-5cced84bfd78.jpg` | Launch of the Digital Education Bridge program |
-| 118 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1739b5-9567-6740-82b0-ba07bf794038.jpg` | Launch of the Digital Education Bridge program |
-| 119 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f17f8d2-dbd8-6f30-823f-1043a55ceb5c.jpg` | Virtual diplomatic summit with the G20 |
-| 120 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f17f8ef-2865-6710-8f5c-6aaa113a8ec4.jpg` | Virtual diplomatic summit with the G20 |
-| 121 | `generated/angelina-taylor-detailed/ocean-research-1.jpg` | Supporting ocean research |
-| 122 | `generated/angelina-taylor-detailed/ocean-research-2.jpg` | Supporting ocean research |
-| 123 | `generated/angelina-taylor-detailed/ocean-research-3.jpg` | Supporting ocean research |
-| 124 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f181143-b62d-6d60-9569-791020e56ae5.jpg` | Visit to London with Jessica and Jennifer |
-| 125 | `generated/angelina-taylor-detailed/park-story-1.jpg` | Visit to London with Jessica and Jennifer |
-| 126 | `generated/angelina-taylor-detailed/park-story-2.jpg` | Visit to London with Jessica and Jennifer |
-| 127 | `generated/angelina-taylor-detailed/park-story-3.jpg` | Visit to London with Jessica and Jennifer |
-| 128 | `images/UniversalUpscaler_5aaef22a-4ed7-4dc7-a9c5-92ae653b112e.jpg` | Diplomatic mission to Japan |
-| 129 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f18117e-e315-6f40-8e31-1813ce8528c6.jpg` | East African diplomatic tour |
-| 130 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f181181-f212-64a0-874f-a4e9794a5fb6.jpg` | East African diplomatic tour |
-| 131 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f181180-af87-67d0-b32e-b2bf6047c970.jpg` | East African diplomatic tour |
-| 132 | `generated/angelina-taylor-detailed/trail-story-1.jpg` | East African diplomatic tour |
-| 133 | `generated/angelina-taylor-detailed/trail-story-2.jpg` | East African diplomatic tour |
-| 134 | `generated/angelina-taylor-detailed/trail-story-3.jpg` | East African diplomatic tour |
-| 135 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f181314-1859-6490-ae5f-70b7feafb218.jpg` | Mediterranean Economic Forum |
-| 136 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f181315-5cf0-6fd0-81e8-967c1eb7e9fc.jpg` | Mediterranean Economic Forum |
-| 137 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16644f-f5a6-6700-8ea6-3792f5b39562.jpg` | Space travel |
-| 138 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16644f-3e3d-6500-bd87-a47d845a1171.jpg` | Space travel |
-| 139 | `images/UniversalUpscaler_9db98aa0-b0a1-4a8e-aaf9-6a3da259c422.jpg` | Space travel |
-| 140 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1664a6-94ca-6600-9853-57e9ad35401d.jpg` | Space travel |
-| 141 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16644e-5448-6bc0-b3b0-e366fc265b96.jpg` | Space travel |
-| 142 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16649f-84fe-6f70-8a1b-e741a5c28117.jpg` | Space travel |
-| 143 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1666b7-bccf-6700-ae76-24d8e6f4d5e1.jpg` | Statement on the outbreak of the Russian-Ukrainian war |
-| 144 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1666b8-123f-6ff0-b2be-af9cab20edef.jpg` | Statement on the outbreak of the Russian-Ukrainian war |
-| 145 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1666c9-c62d-6560-8d3a-1afaa122e783.jpg` | The Moana Temple declared a World Heritage Site |
-| 146 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1666bd-8066-6e70-a671-46eb2a69a3c9.jpg` | The Moana Temple declared a World Heritage Site |
-| 147 | `images/UniversalUpscaler_efc68b67-cf5f-401d-a513-999de03a83bg.jpg` | Angelina and Taylor vacation in Spain |
-| 148 | `images/UniversalUpscaler_3f868bbc-a266-4b1f-bbc0-6f5bccc4492f.jpg` | Angelina and Taylor vacation in Spain |
-| 149 | `images/UniversalUpscaler_c91c6c1a-3010-4ad0-84e8-55ea750bf271.jpg` | Angelina and Taylor vacation in Spain |
-| 150 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16667b-d88f-6490-a4c4-ea5c452c156a.jpg` | Chameleon artificial archipelago |
-| 151 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16667c-938b-6f00-9626-bf8150b06eb1.jpg` | Chameleon artificial archipelago |
-| 152 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16667c-1791-6a80-8dfb-43c78896e598.jpg` | Chameleon artificial archipelago |
-| 153 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f172532-5137-6440-bce9-d4a6aa6e1d9b.jpg` | Visit to the Waikiki Antarctic research station |
-| 154 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f172539-e443-6c00-b62e-4c95203e6b8a.jpg` | Visit to the Waikiki Antarctic research station |
-| 155 | `images/UniversalUpscaler_4a89005a-d976-43ba-8f92-90267adbe8dd.jpg` | Angelina takes an active role in international negotiations |
-| 156 | `images/UniversalUpscaler_aa7ec5b0-1267-452e-85ea-2888bf0590a4.jpg` | Angelina takes an active role in international negotiations |
-| 157 | `images/UniversalUpscaler_bfa3d7b7-d29e-439e-8eb7-acf9e5234eb4.jpg` | NATO membership |
-| 158 | `images/UniversalUpscaler_02d11787-a96f-49fc-91a4-0cef7e8a2e31.jpg` | NATO membership |
-| 159 | `images/UniversalUpscaler_cb151a4c-f16f-426c-99b5-4c90750a9f04.jpg` | NATO membership |
-| 160 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f170aa6-54cf-66d0-8735-23afc0da1d1b.jpg` | Golden Future Forum |
-| 161 | `images/UniversalUpscaler_b9143c02-5cb5-4041-917e-d31e46d097d6.jpg` | Delivery of the first Boeing 7107 |
-| 162 | `images/UniversalUpscaler_0e6a9184-55bf-4fa1-9b5b-240381c1263f.jpg` | Delivery of the first Boeing 7107 |
-| 163 | `images/UniversalUpscaler_66c913a4-c1cb-49c1-af44-1e23c818523d.jpg` | Javier Milei becomes president of Argentina |
-| 164 | `images/UniversalUpscaler_4803ce8d-46c6-435f-8f5e-b4ace032763e.jpg` | Visit to France |
-| 165 | `images/UniversalUpscaler_a843b723-d206-40f0-a918-8535a33a2c4e.jpg` | Visit to France |
-| 166 | `images/UniversalUpscaler_fbcb9492-c13d-4f0f-9de3-a97be50261e6.jpg` | Further public events in 2024 |
-| 167 | `images/UniversalUpscaler_fe24035a-253a-43d3-8d8c-4cb9e33a9942.jpg` | Further public events in 2024 |
-| 168 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f172cae-1842-6490-85a9-a2f31a0e0ba7.jpg` | Financial mentoring under the guidance of Jessica Walker |
-| 169 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f172cae-9566-66b0-84a3-c3918d74ad75.jpg` | Financial mentoring under the guidance of Jessica Walker |
-| 170 | `generated/angelina-taylor-detailed/council-preparation-1.jpg` | Financial mentoring under the guidance of Jessica Walker |
-| 171 | `generated/angelina-taylor-detailed/council-preparation-2.jpg` | Financial mentoring under the guidance of Jessica Walker |
-| 172 | `generated/angelina-taylor-detailed/council-preparation-3.jpg` | Financial mentoring under the guidance of Jessica Walker |
-| 173 | `images/UniversalUpscaler_c39a3628-0535-4bd9-a64e-0a7f41881622.jpg` | Senate debate program |
-| 174 | `images/UniversalUpscaler_5731b338-8568-4492-805c-a171f36399c6.jpg` | Senate debate program |
-| 175 | `generated/angelina-taylor-detailed/water-story-1.jpg` | Senate debate program |
-| 176 | `generated/angelina-taylor-detailed/water-story-2.jpg` | Senate debate program |
-| 177 | `generated/angelina-taylor-detailed/water-story-3.jpg` | Senate debate program |
-| 178 | `images/UniversalUpscaler_3e99e397-7fdd-44a4-a4c9-7f6ea2c4d839.jpg` | Amazonian expedition |
-| 179 | `images/UniversalUpscaler_44055dab-1d3c-4169-a92f-1e5c375caf46.jpg` | Amazonian expedition |
-| 180 | `images/UniversalUpscaler_b16892e2-4068-4b41-8740-37ac7c1d19c8.jpg` | Amazonian expedition |
-| 181 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f181e80-2b94-6c90-8df2-8caaf6eccd91.jpg` | Angelina and Taylor's wedding |
-| 182 | `generated/angelina-taylor-detailed/toast-family-1.jpg` | Angelina and Taylor's wedding |
-| 183 | `generated/angelina-taylor-detailed/toast-family-2.jpg` | Angelina and Taylor's wedding |
-| 184 | `generated/angelina-taylor-detailed/toast-family-3.jpg` | Angelina and Taylor's wedding |
-| 185 | `images/UniversalUpscaler_67c33b3a-6b41-487d-9521-9534412b1504.jpg` | Royal Christmas celebration |
-| 186 | `images/UniversalUpscaler_4627c539-bc48-414e-9075-8ead04910137.jpg` | Royal Christmas celebration |
-| 187 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f183485-d364-6e00-9014-e9335555b67b.jpg` | Waikiki's accession to NATO |
-| 188 | `images/UniversalUpscaler_Legacy_General_1f15da38-a422-6880-9844-90d8430d44d8.jpg` | Waikiki's accession to NATO |
-| 189 | `generated/angelina-taylor-detailed/taiwan-welcome.jpg` | Defence Talks with Taiwan |
-| 190 | `generated/angelina-taylor-detailed/taiwan-talks.jpg` | Defence Talks with Taiwan |
-| 191 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f183517-0941-6aa0-91aa-6665749504d0.jpg` | Mediterranean extension of the Blue Belt Treaty |
-| 192 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f183513-62dd-6900-a0c0-772e7eab1193.jpg` | Mediterranean extension of the Blue Belt Treaty |
-| 193 | `generated/angelina-taylor-detailed/venezuela-senate.jpg` | The Venezuelan operation and Angelina's role in the Senate |
-| 194 | `generated/angelina-taylor-detailed/venezuela-press.jpg` | The Venezuelan operation and Angelina's role in the Senate |
-| 195 | `generated/angelina-taylor-detailed/garden-wedding.jpg` | Raimondo and Selena's wedding |
-| 196 | `generated/angelina-taylor-detailed/reception-dance.jpg` | Raimondo and Selena's wedding |
-| 197 | `generated/angelina-taylor-detailed/iran-debate.jpg` | The Iranian conflict and the Senate debate |
-| 198 | `generated/angelina-taylor-detailed/senate-vote.jpg` | The Iranian conflict and the Senate debate |
-| 199 | `generated/angelina-taylor-detailed/embassy-reception.jpg` | United States 250th Anniversary |
-| 200 | `generated/angelina-taylor-detailed/embassy-fireworks.jpg` | United States 250th Anniversary |
-| 201 | `generated/waikiki-family-new-scenes/003-opening-night-of-an-outdoor-silent-film-with-a-hand-cranked-projector.png` | Silent Cinema Under the Stars |
-| 202 | `generated/waikiki-family-new-scenes/007-acoustic-folk-festival-in-a-shell-shaped-amphitheatre.png` | Folk Music at the Shell Amphitheater |
-| 203 | `generated/waikiki-family-new-scenes/011-historic-sailmaking-demonstration-in-a-loft-filled-with-canvas.png` | Stitching Sailcloth at the Harbor Loft |
-| 204 | `generated/waikiki-family-new-scenes/015-vintage-bicycle-rally-outside-an-old-post-office.png` | Vintage Bicycles at the Old Post Office |
-| 205 | `generated/waikiki-family-new-scenes/019-city-kite-festival-on-a-windswept-ridge.png` | Kites on the Ridge |
-| 206 | `generated/waikiki-family-new-scenes/023-restored-carousel-s-first-ride-at-twilight.png` | The Carousel's First Ride |
+| 63 | `generated/angelina-taylor-detailed/angelina-and-taylor-contemporary-policy-market-renewal-023.jpg` | Market composting in the Zero Waste Cities programme |
+| 64 | `generated/angelina-taylor-detailed/angelina-and-taylor-economy-orchard-market-080.jpg` | Market composting in the Zero Waste Cities programme |
+| 65 | `images/UniversalUpscaler_Legacy_General_1f15b88f-a2da-6010-bb90-27c19a1578ad.jpg` | American economic relations |
+| 66 | `images/UniversalUpscaler_39e82033-8a55-468a-9cf6-2b4936a738cf.jpg` | American economic relations |
+| 67 | `images/UniversalUpscaler_Legacy_General_1f15b72b-3ed7-68c0-afc4-73bea4815283.jpg` | American economic relations |
+| 68 | `images/UniversalUpscaler_Legacy_General_1f15bfdc-7e39-63b0-8b71-d1053fdcac97.jpg` | The Tesla-Waikiki Partnership Program |
+| 69 | `images/UniversalUpscaler_Legacy_General_1f15bfe0-4e60-6400-abf9-9b4d8ef099e3.jpg` | The Tesla-Waikiki Partnership Program |
+| 70 | `images/UniversalUpscaler_d182f640-3077-4868-8639-017cf4c96906.jpg` | Raimondo became Waikiki's dictator |
+| 71 | `images/UniversalUpscaler_Legacy_General_1f15da38-5ea4-6010-a455-f87f180c8397.jpg` | Raimondo became Waikiki's dictator |
+| 72 | `images/UniversalUpscaler_8a08fca7-12a4-4085-820a-cded21a97574.jpg` | Visit to Canada |
+| 73 | `images/UniversalUpscaler_9085a6d0-d075-4c24-9d36-309989af3aca.jpg` | Visit to Canada |
+| 74 | `generated/angelina-taylor-detailed/angelina-and-taylor-economy-export-cooperative-088.jpg` | Talks with Canada on market access for Waikiki exporters |
+| 75 | `generated/angelina-taylor-detailed/angelina-and-taylor-diplomacy-sustainable-trade-030.jpg` | Talks with Canada on market access for Waikiki exporters |
+| 76 | `images/UniversalUpscaler_Legacy_General_1f15dc43-6e53-6440-9512-64c2fe377ce8.jpg` | Princely coronation |
+| 77 | `images/UniversalUpscaler_Legacy_General_1f15dc47-2604-6140-8191-86794e80a361.jpg` | Princely coronation |
+| 78 | `images/UniversalUpscaler_5dbcc39b-a44b-4dd4-8fa5-3c3b191f9c4f.jpg` | Princely coronation |
+| 79 | `generated/angelina-taylor-detailed/coronation-family-1.jpg` | Princely coronation |
+| 80 | `generated/angelina-taylor-detailed/coronation-family-2.jpg` | Princely coronation |
+| 81 | `generated/angelina-taylor-detailed/coronation-family-3.jpg` | Princely coronation |
+| 82 | `images/UniversalUpscaler_Legacy_General_1f15dbba-db8e-6840-8647-13d28250230d.jpg` | Volunteer work for ocean protection |
+| 83 | `images/UniversalUpscaler_3d3ae59c-1ffb-4a77-b95d-b9041fc61fae.jpg` | Volunteer work for ocean protection |
+| 84 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1617e9-34c2-62d0-ace3-f20de18abd41.jpg` | Taylor supports the youth sports motivation initiative |
+| 85 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1617de-07dc-60a0-9477-62916e1d0283.jpg` | Taylor supports the youth sports motivation initiative |
+| 86 | `generated/angelina-taylor-detailed/angelina-and-taylor-cerrado-seed-exchange-071.jpg` | A local seed exchange for National Parks 2030 |
+| 87 | `generated/angelina-taylor-detailed/angelina-and-taylor-policy-watershed-review-023.jpg` | A local seed exchange for National Parks 2030 |
+| 88 | `images/UniversalUpscaler_a5a7513b-f2c2-46b6-a569-aec5b189f7b9.jpg` | Groundbreaking of the first Hyperloop line |
+| 89 | `images/UniversalUpscaler_b76b97d3-093b-4f79-8e43-55b9637b208b.jpg` | Groundbreaking of the first Hyperloop line |
+| 90 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1618dd-0233-6f90-b6a2-41e662623bdb.jpg` | The Chease siblings' joint vacation in Thailand |
+| 91 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1618dc-5b45-6990-a694-7600b0989808.jpg` | The Chease siblings' joint vacation in Thailand |
+| 92 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1618e5-17f1-67d0-9582-98775d76582d.jpg` | The Chease siblings' joint vacation in Thailand |
+| 93 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1618e5-5dcf-63b0-b280-84c515a4af98.jpg` | The Chease siblings' joint vacation in Thailand |
+| 94 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f161915-3212-67b0-a334-3bce0d0b9437.jpg` | The Chease siblings' joint vacation in Thailand |
+| 95 | `images/UniversalUpscaler_Legacy_General_2_1f1624d2-e0b1-6c80-bff3-8d919d8b290c.jpg` | Angelina's business interests |
+| 96 | `images/UniversalUpscaler_Legacy_General_2_1f1624d2-7973-61e0-9887-e18d6e569041.jpg` | Angelina's business interests |
+| 97 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1624e9-bf71-6b30-b42b-18e2a981240c.jpg` | Angelina's business interests |
+| 98 | `generated/angelina-taylor-detailed/simulation-family-1.jpg` | Angelina's business interests |
+| 99 | `generated/angelina-taylor-detailed/simulation-family-2.jpg` | Angelina's business interests |
+| 100 | `generated/angelina-taylor-detailed/simulation-family-3.jpg` | Angelina's business interests |
+| 101 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f162580-c0a1-6ef0-9bd4-7bc4f766669b.jpg` | Angelina participates in the 2018 referendum campaign |
+| 102 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16257b-99dc-6f40-abd6-4ad411134779.jpg` | Angelina participates in the 2018 referendum campaign |
+| 103 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1624fd-dbf0-6d60-834a-93d548825418.jpg` | Participation in the Women in Power forum |
+| 104 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1624fd-1ce6-6960-b516-a32e9fb3958f.jpg` | Participation in the Women in Power forum |
+| 105 | `images/UniversalUpscaler_4e325060-102b-422a-90fe-cc268ec60400.jpg` | Participation in the Women in Power forum |
+| 106 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16583b-2986-6910-aa44-41d774718a62.jpg` | Angelina joins the CIG board of directors |
+| 107 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16583a-660a-69f0-87d6-bd5ddd938308.jpg` | Angelina joins the CIG board of directors |
+| 108 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16583a-b28e-6060-93a1-07fbe51a7a9b.jpg` | Angelina joins the CIG board of directors |
+| 109 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1659a1-1276-6740-8cd7-bc4e464fbc3a.jpg` | Jubilee celebration series |
+| 110 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16599f-c789-6a80-b7e7-478f5db733bf.jpg` | Jubilee celebration series |
+| 111 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1659a3-115d-6780-9e49-a4d855267cb8.jpg` | Jubilee celebration series |
+| 112 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f171ff0-b096-6400-821c-df389b31dab5.jpg` | Joint youth foundation with Jennifer Chease |
+| 113 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f171fed-ebf8-6000-86d8-926ca8473374.jpg` | Joint youth foundation with Jennifer Chease |
+| 114 | `generated/angelina-taylor-detailed/scholarships-family-1.jpg` | Joint youth foundation with Jennifer Chease |
+| 115 | `generated/angelina-taylor-detailed/scholarships-family-2.jpg` | Joint youth foundation with Jennifer Chease |
+| 116 | `generated/angelina-taylor-detailed/scholarships-family-3.jpg` | Joint youth foundation with Jennifer Chease |
+| 117 | `images/UniversalUpscaler_1bb2bf9f-cacb-40a1-b403-cd87a15ad767.jpg` | Visit to Ireland |
+| 118 | `images/UniversalUpscaler_27e1191e-b9b5-4294-a2de-5064f54e8205.jpg` | Visit to Ireland |
+| 119 | `images/UniversalUpscaler_Legacy_General_1f15bfde-38ce-6030-bd40-b7b3ff903b89.jpg` | Further events in 2019 |
+| 120 | `images/UniversalUpscaler_Legacy_General_1f15da9e-fbe2-6c30-8a04-752121e9e882.jpg` | Further events in 2019 |
+| 121 | `images/UniversalUpscaler_3e66937d-833e-418a-813a-657429070523.jpg` | The Covid pandemic and vaccination program |
+| 122 | `images/UniversalUpscaler_498bbc4c-271a-439a-a960-2de6e887c883.jpg` | The Covid pandemic and vaccination program |
+| 123 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1739b6-8ed1-68d0-b592-5cced84bfd78.jpg` | Launch of the Digital Education Bridge program |
+| 124 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1739b5-9567-6740-82b0-ba07bf794038.jpg` | Launch of the Digital Education Bridge program |
+| 125 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f17f8d2-dbd8-6f30-823f-1043a55ceb5c.jpg` | Virtual diplomatic summit with the G20 |
+| 126 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f17f8ef-2865-6710-8f5c-6aaa113a8ec4.jpg` | Virtual diplomatic summit with the G20 |
+| 127 | `generated/angelina-taylor-detailed/ocean-research-1.jpg` | Supporting ocean research |
+| 128 | `generated/angelina-taylor-detailed/ocean-research-2.jpg` | Supporting ocean research |
+| 129 | `generated/angelina-taylor-detailed/ocean-research-3.jpg` | Supporting ocean research |
+| 130 | `generated/angelina-taylor-detailed/angelina-and-taylor-contemporary-policy-coastal-restoration-015.jpg` | A shoreline litter survey for the Blue Future Fund |
+| 131 | `generated/angelina-taylor-detailed/angelina-and-taylor-island-ferry-launch-043.jpg` | A shoreline litter survey for the Blue Future Fund |
+| 132 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f181143-b62d-6d60-9569-791020e56ae5.jpg` | Visit to London with Jessica and Jennifer |
+| 133 | `generated/angelina-taylor-detailed/park-story-1.jpg` | Visit to London with Jessica and Jennifer |
+| 134 | `generated/angelina-taylor-detailed/park-story-2.jpg` | Visit to London with Jessica and Jennifer |
+| 135 | `generated/angelina-taylor-detailed/park-story-3.jpg` | Visit to London with Jessica and Jennifer |
+| 136 | `images/UniversalUpscaler_5aaef22a-4ed7-4dc7-a9c5-92ae653b112e.jpg` | Diplomatic mission to Japan |
+| 137 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f18117e-e315-6f40-8e31-1813ce8528c6.jpg` | East African diplomatic tour |
+| 138 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f181181-f212-64a0-874f-a4e9794a5fb6.jpg` | East African diplomatic tour |
+| 139 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f181180-af87-67d0-b32e-b2bf6047c970.jpg` | East African diplomatic tour |
+| 140 | `generated/angelina-taylor-detailed/trail-story-1.jpg` | East African diplomatic tour |
+| 141 | `generated/angelina-taylor-detailed/trail-story-2.jpg` | East African diplomatic tour |
+| 142 | `generated/angelina-taylor-detailed/trail-story-3.jpg` | East African diplomatic tour |
+| 143 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f181314-1859-6490-ae5f-70b7feafb218.jpg` | Mediterranean Economic Forum |
+| 144 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f181315-5cf0-6fd0-81e8-967c1eb7e9fc.jpg` | Mediterranean Economic Forum |
+| 145 | `generated/angelina-taylor-detailed/angelina-and-taylor-contemporary-diplomacy-maritime-luncheon-042.jpg` | Dubrovnik harbour talks on winter supplies for the islands |
+| 146 | `generated/angelina-taylor-detailed/angelina-and-taylor-contemporary-economy-harbor-bond-076.jpg` | Dubrovnik harbour talks on winter supplies for the islands |
+| 147 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16644f-f5a6-6700-8ea6-3792f5b39562.jpg` | Space travel |
+| 148 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16644f-3e3d-6500-bd87-a47d845a1171.jpg` | Space travel |
+| 149 | `images/UniversalUpscaler_9db98aa0-b0a1-4a8e-aaf9-6a3da259c422.jpg` | Space travel |
+| 150 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1664a6-94ca-6600-9853-57e9ad35401d.jpg` | Space travel |
+| 151 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16644e-5448-6bc0-b3b0-e366fc265b96.jpg` | Space travel |
+| 152 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16649f-84fe-6f70-8a1b-e741a5c28117.jpg` | Space travel |
+| 153 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1666b7-bccf-6700-ae76-24d8e6f4d5e1.jpg` | Statement on the outbreak of the Russian-Ukrainian war |
+| 154 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1666b8-123f-6ff0-b2be-af9cab20edef.jpg` | Statement on the outbreak of the Russian-Ukrainian war |
+| 155 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1666c9-c62d-6560-8d3a-1afaa122e783.jpg` | The Moana Temple declared a World Heritage Site |
+| 156 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f1666bd-8066-6e70-a671-46eb2a69a3c9.jpg` | The Moana Temple declared a World Heritage Site |
+| 157 | `images/UniversalUpscaler_efc68b67-cf5f-401d-a513-999de03a83bg.jpg` | Angelina and Taylor vacation in Spain |
+| 158 | `images/UniversalUpscaler_3f868bbc-a266-4b1f-bbc0-6f5bccc4492f.jpg` | Angelina and Taylor vacation in Spain |
+| 159 | `images/UniversalUpscaler_c91c6c1a-3010-4ad0-84e8-55ea750bf271.jpg` | Angelina and Taylor vacation in Spain |
+| 160 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16667b-d88f-6490-a4c4-ea5c452c156a.jpg` | Chameleon artificial archipelago |
+| 161 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16667c-938b-6f00-9626-bf8150b06eb1.jpg` | Chameleon artificial archipelago |
+| 162 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f16667c-1791-6a80-8dfb-43c78896e598.jpg` | Chameleon artificial archipelago |
+| 163 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f172532-5137-6440-bce9-d4a6aa6e1d9b.jpg` | Visit to the Waikiki Antarctic research station |
+| 164 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f172539-e443-6c00-b62e-4c95203e6b8a.jpg` | Visit to the Waikiki Antarctic research station |
+| 165 | `images/UniversalUpscaler_4a89005a-d976-43ba-8f92-90267adbe8dd.jpg` | Angelina takes an active role in international negotiations |
+| 166 | `images/UniversalUpscaler_aa7ec5b0-1267-452e-85ea-2888bf0590a4.jpg` | Angelina takes an active role in international negotiations |
+| 167 | `generated/angelina-taylor-detailed/angelina-and-taylor-diplomacy-charter-roundtable-038.jpg` | Argentine–Waikiki talks on financing energy imports |
+| 168 | `generated/angelina-taylor-detailed/angelina-and-taylor-economy-fund-infrastructure-084.jpg` | Argentine–Waikiki talks on financing energy imports |
+| 169 | `images/UniversalUpscaler_bfa3d7b7-d29e-439e-8eb7-acf9e5234eb4.jpg` | NATO membership |
+| 170 | `images/UniversalUpscaler_02d11787-a96f-49fc-91a4-0cef7e8a2e31.jpg` | NATO membership |
+| 171 | `images/UniversalUpscaler_cb151a4c-f16f-426c-99b5-4c90750a9f04.jpg` | NATO membership |
+| 172 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f170aa6-54cf-66d0-8735-23afc0da1d1b.jpg` | Golden Future Forum |
+| 173 | `images/UniversalUpscaler_b9143c02-5cb5-4041-917e-d31e46d097d6.jpg` | Delivery of the first Boeing 7107 |
+| 174 | `images/UniversalUpscaler_0e6a9184-55bf-4fa1-9b5b-240381c1263f.jpg` | Delivery of the first Boeing 7107 |
+| 175 | `images/UniversalUpscaler_66c913a4-c1cb-49c1-af44-1e23c818523d.jpg` | Javier Milei becomes president of Argentina |
+| 176 | `images/UniversalUpscaler_4803ce8d-46c6-435f-8f5e-b4ace032763e.jpg` | Visit to France |
+| 177 | `images/UniversalUpscaler_a843b723-d206-40f0-a918-8535a33a2c4e.jpg` | Visit to France |
+| 178 | `images/UniversalUpscaler_fbcb9492-c13d-4f0f-9de3-a97be50261e6.jpg` | Further public events in 2024 |
+| 179 | `images/UniversalUpscaler_fe24035a-253a-43d3-8d8c-4cb9e33a9942.jpg` | Further public events in 2024 |
+| 180 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f172cae-1842-6490-85a9-a2f31a0e0ba7.jpg` | Financial mentoring under the guidance of Jessica Walker |
+| 181 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f172cae-9566-66b0-84a3-c3918d74ad75.jpg` | Financial mentoring under the guidance of Jessica Walker |
+| 182 | `generated/angelina-taylor-detailed/council-preparation-1.jpg` | Financial mentoring under the guidance of Jessica Walker |
+| 183 | `generated/angelina-taylor-detailed/council-preparation-2.jpg` | Financial mentoring under the guidance of Jessica Walker |
+| 184 | `generated/angelina-taylor-detailed/council-preparation-3.jpg` | Financial mentoring under the guidance of Jessica Walker |
+| 185 | `generated/angelina-taylor-detailed/angelina-and-taylor-contemporary-policy-water-reuse-099.jpg` | Reviewing investments under the Green Bond Programme |
+| 186 | `generated/angelina-taylor-detailed/angelina-and-taylor-contemporary-economy-infrastructure-fund-092.jpg` | Reviewing investments under the Green Bond Programme |
+| 187 | `images/UniversalUpscaler_c39a3628-0535-4bd9-a64e-0a7f41881622.jpg` | Senate debate program |
+| 188 | `images/UniversalUpscaler_5731b338-8568-4492-805c-a171f36399c6.jpg` | Senate debate program |
+| 189 | `generated/angelina-taylor-detailed/water-story-1.jpg` | Senate debate program |
+| 190 | `generated/angelina-taylor-detailed/water-story-2.jpg` | Senate debate program |
+| 191 | `generated/angelina-taylor-detailed/water-story-3.jpg` | Senate debate program |
+| 192 | `images/UniversalUpscaler_3e99e397-7fdd-44a4-a4c9-7f6ea2c4d839.jpg` | Amazonian expedition |
+| 193 | `images/UniversalUpscaler_44055dab-1d3c-4169-a92f-1e5c375caf46.jpg` | Amazonian expedition |
+| 194 | `images/UniversalUpscaler_b16892e2-4068-4b41-8740-37ac7c1d19c8.jpg` | Amazonian expedition |
+| 195 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f181e80-2b94-6c90-8df2-8caaf6eccd91.jpg` | Angelina and Taylor's wedding |
+| 196 | `generated/angelina-taylor-detailed/toast-family-1.jpg` | Angelina and Taylor's wedding |
+| 197 | `generated/angelina-taylor-detailed/toast-family-2.jpg` | Angelina and Taylor's wedding |
+| 198 | `generated/angelina-taylor-detailed/toast-family-3.jpg` | Angelina and Taylor's wedding |
+| 199 | `images/UniversalUpscaler_67c33b3a-6b41-487d-9521-9534412b1504.jpg` | Royal Christmas celebration |
+| 200 | `images/UniversalUpscaler_4627c539-bc48-414e-9075-8ead04910137.jpg` | Royal Christmas celebration |
+| 201 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f183485-d364-6e00-9014-e9335555b67b.jpg` | Waikiki's accession to NATO |
+| 202 | `images/UniversalUpscaler_Legacy_General_1f15da38-a422-6880-9844-90d8430d44d8.jpg` | Waikiki's accession to NATO |
+| 203 | `generated/angelina-taylor-detailed/taiwan-welcome.jpg` | Defence Talks with Taiwan |
+| 204 | `generated/angelina-taylor-detailed/taiwan-talks.jpg` | Defence Talks with Taiwan |
+| 205 | `generated/angelina-taylor-detailed/angelina-and-taylor-state-session-opening-053.jpg` | Senate consultations on merchant shipping through the Taiwan Strait |
+| 206 | `generated/angelina-taylor-detailed/angelina-and-taylor-contemporary-economy-yacht-building-096.jpg` | Senate consultations on merchant shipping through the Taiwan Strait |
+| 207 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f183517-0941-6aa0-91aa-6665749504d0.jpg` | Mediterranean extension of the Blue Belt Treaty |
+| 208 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f183513-62dd-6900-a0c0-772e7eab1193.jpg` | Mediterranean extension of the Blue Belt Treaty |
+| 209 | `generated/angelina-taylor-detailed/venezuela-senate.jpg` | The Venezuelan operation and Angelina's role in the Senate |
+| 210 | `generated/angelina-taylor-detailed/venezuela-press.jpg` | The Venezuelan operation and Angelina's role in the Senate |
+| 211 | `generated/angelina-taylor-detailed/garden-wedding.jpg` | Raimondo and Selena's wedding |
+| 212 | `generated/angelina-taylor-detailed/reception-dance.jpg` | Raimondo and Selena's wedding |
+| 213 | `generated/angelina-taylor-detailed/iran-debate.jpg` | The Iranian conflict and the Senate debate |
+| 214 | `generated/angelina-taylor-detailed/senate-vote.jpg` | The Iranian conflict and the Senate debate |
+| 215 | `generated/angelina-taylor-detailed/embassy-reception.jpg` | United States 250th Anniversary |
+| 216 | `generated/angelina-taylor-detailed/embassy-fireworks.jpg` | United States 250th Anniversary |
+| 217 | `generated/waikiki-family-new-scenes/003-opening-night-of-an-outdoor-silent-film-with-a-hand-cranked-projector.png` | Silent Cinema Under the Stars |
+| 218 | `generated/waikiki-family-new-scenes/007-acoustic-folk-festival-in-a-shell-shaped-amphitheatre.png` | Folk Music at the Shell Amphitheater |
+| 219 | `generated/waikiki-family-new-scenes/011-historic-sailmaking-demonstration-in-a-loft-filled-with-canvas.png` | Stitching Sailcloth at the Harbor Loft |
+| 220 | `generated/waikiki-family-new-scenes/015-vintage-bicycle-rally-outside-an-old-post-office.png` | Vintage Bicycles at the Old Post Office |
+| 221 | `generated/waikiki-family-new-scenes/019-city-kite-festival-on-a-windswept-ridge.png` | Kites on the Ridge |
+| 222 | `generated/waikiki-family-new-scenes/023-restored-carousel-s-first-ride-at-twilight.png` | The Carousel's First Ride |
 
 ## Breakdown by Filename Pattern
 
@@ -392,7 +408,7 @@ Audit of image files referenced on `en/angelina-and-taylor-detailed.html` and `h
 - `images/image-39-X.jpg`
 - `images/image-40-X.jpg`
 
-### `generated/angelina-taylor-detailed/*` without `-U` (46 files)
+### `generated/angelina-taylor-detailed/*` without `-U` (62 files)
 
 - `generated/angelina-taylor-detailed/stadium-story-1.jpg`
 - `generated/angelina-taylor-detailed/stadium-story-2.jpg`
@@ -403,9 +419,15 @@ Audit of image files referenced on `en/angelina-and-taylor-detailed.html` and `h
 - `generated/angelina-taylor-detailed/gate-story-1.jpg`
 - `generated/angelina-taylor-detailed/gate-story-2.jpg`
 - `generated/angelina-taylor-detailed/gate-story-3.jpg`
+- `generated/angelina-taylor-detailed/angelina-and-taylor-contemporary-policy-market-renewal-023.jpg`
+- `generated/angelina-taylor-detailed/angelina-and-taylor-economy-orchard-market-080.jpg`
+- `generated/angelina-taylor-detailed/angelina-and-taylor-economy-export-cooperative-088.jpg`
+- `generated/angelina-taylor-detailed/angelina-and-taylor-diplomacy-sustainable-trade-030.jpg`
 - `generated/angelina-taylor-detailed/coronation-family-1.jpg`
 - `generated/angelina-taylor-detailed/coronation-family-2.jpg`
 - `generated/angelina-taylor-detailed/coronation-family-3.jpg`
+- `generated/angelina-taylor-detailed/angelina-and-taylor-cerrado-seed-exchange-071.jpg`
+- `generated/angelina-taylor-detailed/angelina-and-taylor-policy-watershed-review-023.jpg`
 - `generated/angelina-taylor-detailed/simulation-family-1.jpg`
 - `generated/angelina-taylor-detailed/simulation-family-2.jpg`
 - `generated/angelina-taylor-detailed/simulation-family-3.jpg`
@@ -415,15 +437,23 @@ Audit of image files referenced on `en/angelina-and-taylor-detailed.html` and `h
 - `generated/angelina-taylor-detailed/ocean-research-1.jpg`
 - `generated/angelina-taylor-detailed/ocean-research-2.jpg`
 - `generated/angelina-taylor-detailed/ocean-research-3.jpg`
+- `generated/angelina-taylor-detailed/angelina-and-taylor-contemporary-policy-coastal-restoration-015.jpg`
+- `generated/angelina-taylor-detailed/angelina-and-taylor-island-ferry-launch-043.jpg`
 - `generated/angelina-taylor-detailed/park-story-1.jpg`
 - `generated/angelina-taylor-detailed/park-story-2.jpg`
 - `generated/angelina-taylor-detailed/park-story-3.jpg`
 - `generated/angelina-taylor-detailed/trail-story-1.jpg`
 - `generated/angelina-taylor-detailed/trail-story-2.jpg`
 - `generated/angelina-taylor-detailed/trail-story-3.jpg`
+- `generated/angelina-taylor-detailed/angelina-and-taylor-contemporary-diplomacy-maritime-luncheon-042.jpg`
+- `generated/angelina-taylor-detailed/angelina-and-taylor-contemporary-economy-harbor-bond-076.jpg`
+- `generated/angelina-taylor-detailed/angelina-and-taylor-diplomacy-charter-roundtable-038.jpg`
+- `generated/angelina-taylor-detailed/angelina-and-taylor-economy-fund-infrastructure-084.jpg`
 - `generated/angelina-taylor-detailed/council-preparation-1.jpg`
 - `generated/angelina-taylor-detailed/council-preparation-2.jpg`
 - `generated/angelina-taylor-detailed/council-preparation-3.jpg`
+- `generated/angelina-taylor-detailed/angelina-and-taylor-contemporary-policy-water-reuse-099.jpg`
+- `generated/angelina-taylor-detailed/angelina-and-taylor-contemporary-economy-infrastructure-fund-092.jpg`
 - `generated/angelina-taylor-detailed/water-story-1.jpg`
 - `generated/angelina-taylor-detailed/water-story-2.jpg`
 - `generated/angelina-taylor-detailed/water-story-3.jpg`
@@ -432,6 +462,8 @@ Audit of image files referenced on `en/angelina-and-taylor-detailed.html` and `h
 - `generated/angelina-taylor-detailed/toast-family-3.jpg`
 - `generated/angelina-taylor-detailed/taiwan-welcome.jpg`
 - `generated/angelina-taylor-detailed/taiwan-talks.jpg`
+- `generated/angelina-taylor-detailed/angelina-and-taylor-state-session-opening-053.jpg`
+- `generated/angelina-taylor-detailed/angelina-and-taylor-contemporary-economy-yacht-building-096.jpg`
 - `generated/angelina-taylor-detailed/venezuela-senate.jpg`
 - `generated/angelina-taylor-detailed/venezuela-press.jpg`
 - `generated/angelina-taylor-detailed/garden-wedding.jpg`
