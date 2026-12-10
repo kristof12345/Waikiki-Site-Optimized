@@ -200,7 +200,7 @@ def label_for(slug: str, locale: str) -> str | None:
 
 def group_for(slug: str) -> str:
     base = slug.split("/")[-1]
-    if slug.startswith("bio/") or base in ("raimondo-and-bailey-detailed"):
+    if slug.startswith("bio/") or base == "raimondo-and-bailey":
         return "royal"
     for couple in COUPLES:
         if base.startswith(couple):
@@ -212,7 +212,7 @@ def group_for(slug: str) -> str:
 
 def primary_nav_for(slug: str) -> str | None:
     base = slug.split("/")[-1]
-    if slug.startswith("bio/") or base in ("raimondo-and-bailey-detailed"):
+    if slug.startswith("bio/") or base == "raimondo-and-bailey":
         return "dynasty"
     for couple in COUPLES:
         if base.startswith(couple):
@@ -412,7 +412,7 @@ def build_subnav(page: Page) -> str:
 
 def build_next(page: Page, meta: dict[str, dict]) -> str:
     target = None
-    if page.slug.endswith("-private") or page.slug == "raimondo-and-bailey-detailed":
+    if page.slug.endswith("-private") or page.slug == "raimondo-and-bailey":
         target = "dynasty"
     elif page.slug in BIOS:
         idx = BIOS.index(page.slug)

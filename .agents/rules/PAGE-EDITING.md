@@ -38,6 +38,12 @@ Whenever you build, edit, or create an HTML page in this project:
 - **Use correct hyphen**: Always prefer '-' over '‑'
 - **Consistency**: Maintain established names, dates, institutional roles
 
+### Family detail-page narratives
+
+- Name the event or decision directly in each section heading. Include the place or year when it helps identify the event.
+- Use plain text for references to people, institutions and historical events in narrative paragraphs. Verify the historical context during editing and omit published source links and source notes.
+- Place two or three illustrations immediately after each new paragraph. Match the surrounding gallery markup: wrap each image in a `div.gallery-item` and use its local `src`. Omit anchor wrappers, `href`, `alt=""` and `aria-label` in these additions.
+
 ### Style Guidelines
 
 - **Official Tone**: Formal, governmental language appropriate for state documentation
