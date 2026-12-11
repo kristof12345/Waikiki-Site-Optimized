@@ -7,17 +7,17 @@ Audit of image files referenced on `en/angelina-and-taylor-detailed.html` and `h
 | Metric | Count |
 | :--- | ---: |
 | Total content image references (`../images/` and `../generated/`) | 261 (259 unique) |
-| Images ending with `-U` | 39 (37 unique) |
-| **Images NOT ending with `-U`** | **222** |
-| — `images/UniversalUpscaler_*.jpg` (without `-U`) | 146 |
+| Images ending with `-U` | 40 (38 unique) |
+| **Images NOT ending with `-U`** | **221** |
+| — `images/UniversalUpscaler_*.jpg` (without `-U`) | 145 |
 | — `images/image-*.jpg` (without `-U`) | 8 |
 | — `generated/angelina-taylor-detailed/*` (without `-U`) | 62 |
 | — `generated/waikiki-family-new-scenes/*` (without `-U`) | 6 |
 | — Ending with `-X` | 3 |
-| — Without `-U` or `-X` suffix | 219 |
+| — Without `-U` or `-X` suffix | 218 |
 | Locale parity (`en/` vs `hu/`) | Identical (same 261 images in identical order) |
 
-> **Note on non-content assets:** Both pages also reference UI/branding icons outside content folders: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 222 unique non-`-U` content image files listed below exist on disk and none currently have a `-U` counterpart file on disk.
+> **Note on non-content assets:** Both pages also reference UI/branding icons outside content folders: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 221 unique non-`-U` content image files listed below exist on disk and none currently have a `-U` counterpart file on disk.
 
 ## Complete List (Page Order)
 
@@ -222,33 +222,32 @@ Audit of image files referenced on `en/angelina-and-taylor-detailed.html` and `h
 | 197 | `generated/angelina-taylor-detailed/toast-family-2.jpg` | Angelina and Taylor's wedding |
 | 198 | `generated/angelina-taylor-detailed/toast-family-3.jpg` | Angelina and Taylor's wedding |
 | 199 | `images/UniversalUpscaler_67c33b3a-6b41-487d-9521-9534412b1504.jpg` | Royal Christmas celebration |
-| 200 | `images/UniversalUpscaler_4627c539-bc48-414e-9075-8ead04910137.jpg` | Royal Christmas celebration |
-| 201 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f183485-d364-6e00-9014-e9335555b67b.jpg` | Waikiki's accession to NATO |
-| 202 | `images/UniversalUpscaler_Legacy_General_1f15da38-a422-6880-9844-90d8430d44d8.jpg` | Waikiki's accession to NATO |
-| 203 | `generated/angelina-taylor-detailed/taiwan-welcome.jpg` | Defence Talks with Taiwan |
-| 204 | `generated/angelina-taylor-detailed/taiwan-talks.jpg` | Defence Talks with Taiwan |
-| 205 | `generated/angelina-taylor-detailed/angelina-and-taylor-state-session-opening-053.jpg` | Senate consultations on merchant shipping through the Taiwan Strait |
-| 206 | `generated/angelina-taylor-detailed/angelina-and-taylor-contemporary-economy-yacht-building-096.jpg` | Senate consultations on merchant shipping through the Taiwan Strait |
-| 207 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f183517-0941-6aa0-91aa-6665749504d0.jpg` | Mediterranean extension of the Blue Belt Treaty |
-| 208 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f183513-62dd-6900-a0c0-772e7eab1193.jpg` | Mediterranean extension of the Blue Belt Treaty |
-| 209 | `generated/angelina-taylor-detailed/venezuela-senate.jpg` | The Venezuelan operation and Angelina's role in the Senate |
-| 210 | `generated/angelina-taylor-detailed/venezuela-press.jpg` | The Venezuelan operation and Angelina's role in the Senate |
-| 211 | `generated/angelina-taylor-detailed/garden-wedding.jpg` | Raimondo and Selena's wedding |
-| 212 | `generated/angelina-taylor-detailed/reception-dance.jpg` | Raimondo and Selena's wedding |
-| 213 | `generated/angelina-taylor-detailed/iran-debate.jpg` | The Iranian conflict and the Senate debate |
-| 214 | `generated/angelina-taylor-detailed/senate-vote.jpg` | The Iranian conflict and the Senate debate |
-| 215 | `generated/angelina-taylor-detailed/embassy-reception.jpg` | United States 250th Anniversary |
-| 216 | `generated/angelina-taylor-detailed/embassy-fireworks.jpg` | United States 250th Anniversary |
-| 217 | `generated/waikiki-family-new-scenes/003-opening-night-of-an-outdoor-silent-film-with-a-hand-cranked-projector.png` | Silent Cinema Under the Stars |
-| 218 | `generated/waikiki-family-new-scenes/007-acoustic-folk-festival-in-a-shell-shaped-amphitheatre.png` | Folk Music at the Shell Amphitheater |
-| 219 | `generated/waikiki-family-new-scenes/011-historic-sailmaking-demonstration-in-a-loft-filled-with-canvas.png` | Stitching Sailcloth at the Harbor Loft |
-| 220 | `generated/waikiki-family-new-scenes/015-vintage-bicycle-rally-outside-an-old-post-office.png` | Vintage Bicycles at the Old Post Office |
-| 221 | `generated/waikiki-family-new-scenes/019-city-kite-festival-on-a-windswept-ridge.png` | Kites on the Ridge |
-| 222 | `generated/waikiki-family-new-scenes/023-restored-carousel-s-first-ride-at-twilight.png` | The Carousel's First Ride |
+| 200 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f183485-d364-6e00-9014-e9335555b67b.jpg` | Waikiki's accession to NATO |
+| 201 | `images/UniversalUpscaler_Legacy_General_1f15da38-a422-6880-9844-90d8430d44d8.jpg` | Waikiki's accession to NATO |
+| 202 | `generated/angelina-taylor-detailed/taiwan-welcome.jpg` | Defence Talks with Taiwan |
+| 203 | `generated/angelina-taylor-detailed/taiwan-talks.jpg` | Defence Talks with Taiwan |
+| 204 | `generated/angelina-taylor-detailed/angelina-and-taylor-state-session-opening-053.jpg` | Senate consultations on merchant shipping through the Taiwan Strait |
+| 205 | `generated/angelina-taylor-detailed/angelina-and-taylor-contemporary-economy-yacht-building-096.jpg` | Senate consultations on merchant shipping through the Taiwan Strait |
+| 206 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f183517-0941-6aa0-91aa-6665749504d0.jpg` | Mediterranean extension of the Blue Belt Treaty |
+| 207 | `images/UniversalUpscaler_Legacy_Cinematic_2_1f183513-62dd-6900-a0c0-772e7eab1193.jpg` | Mediterranean extension of the Blue Belt Treaty |
+| 208 | `generated/angelina-taylor-detailed/venezuela-senate.jpg` | The Venezuelan operation and Angelina's role in the Senate |
+| 209 | `generated/angelina-taylor-detailed/venezuela-press.jpg` | The Venezuelan operation and Angelina's role in the Senate |
+| 210 | `generated/angelina-taylor-detailed/garden-wedding.jpg` | Raimondo and Selena's wedding |
+| 211 | `generated/angelina-taylor-detailed/reception-dance.jpg` | Raimondo and Selena's wedding |
+| 212 | `generated/angelina-taylor-detailed/iran-debate.jpg` | The Iranian conflict and the Senate debate |
+| 213 | `generated/angelina-taylor-detailed/senate-vote.jpg` | The Iranian conflict and the Senate debate |
+| 214 | `generated/angelina-taylor-detailed/embassy-reception.jpg` | United States 250th Anniversary |
+| 215 | `generated/angelina-taylor-detailed/embassy-fireworks.jpg` | United States 250th Anniversary |
+| 216 | `generated/waikiki-family-new-scenes/003-opening-night-of-an-outdoor-silent-film-with-a-hand-cranked-projector.png` | Silent Cinema Under the Stars |
+| 217 | `generated/waikiki-family-new-scenes/007-acoustic-folk-festival-in-a-shell-shaped-amphitheatre.png` | Folk Music at the Shell Amphitheater |
+| 218 | `generated/waikiki-family-new-scenes/011-historic-sailmaking-demonstration-in-a-loft-filled-with-canvas.png` | Stitching Sailcloth at the Harbor Loft |
+| 219 | `generated/waikiki-family-new-scenes/015-vintage-bicycle-rally-outside-an-old-post-office.png` | Vintage Bicycles at the Old Post Office |
+| 220 | `generated/waikiki-family-new-scenes/019-city-kite-festival-on-a-windswept-ridge.png` | Kites on the Ridge |
+| 221 | `generated/waikiki-family-new-scenes/023-restored-carousel-s-first-ride-at-twilight.png` | The Carousel's First Ride |
 
 ## Breakdown by Filename Pattern
 
-### `images/UniversalUpscaler_*.jpg` without `-U` (146 files)
+### `images/UniversalUpscaler_*.jpg` without `-U` (145 files)
 
 - `images/UniversalUpscaler_Legacy_Cinematic_2_de29ee91-7474-48b7-bf7e-ef1db27b8765.jpg`
 - `images/UniversalUpscaler_Legacy_Cinematic_2_891d9918-11de-4f81-ad7e-f3be9bece164.jpg`
@@ -391,7 +390,6 @@ Audit of image files referenced on `en/angelina-and-taylor-detailed.html` and `h
 - `images/UniversalUpscaler_b16892e2-4068-4b41-8740-37ac7c1d19c8.jpg`
 - `images/UniversalUpscaler_Legacy_Cinematic_2_1f181e80-2b94-6c90-8df2-8caaf6eccd91.jpg`
 - `images/UniversalUpscaler_67c33b3a-6b41-487d-9521-9534412b1504.jpg`
-- `images/UniversalUpscaler_4627c539-bc48-414e-9075-8ead04910137.jpg`
 - `images/UniversalUpscaler_Legacy_Cinematic_2_1f183485-d364-6e00-9014-e9335555b67b.jpg`
 - `images/UniversalUpscaler_Legacy_General_1f15da38-a422-6880-9844-90d8430d44d8.jpg`
 - `images/UniversalUpscaler_Legacy_Cinematic_2_1f183517-0941-6aa0-91aa-6665749504d0.jpg`
