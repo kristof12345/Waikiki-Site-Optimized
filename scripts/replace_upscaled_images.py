@@ -35,7 +35,6 @@ from pathlib import Path
 
 DEFAULT_COMPARE_DIR = "/Volumes/Samsung X5 SSD/AI/Compare"
 
-
 def parse_args():
     parser = argparse.ArgumentParser(
         description="Find -U and -X images and replace their older references in HTML files (-U takes precedence over -X)."
