@@ -83,10 +83,13 @@ Waikiki kultúrája és innovációja tükrözi az ország egyedülálló karakt
 
 ### Oktatási rendszer és kiemelt intézmények
 - **Kötelező felsőfokú végzettség:** Az állampolgárok számára legalább egy egyetemi képzés elvégzése kötelező.
-- **10 neves általános iskola:** Nova Aurelia Main Primary School, Blue River Elementary, Lincoln Institute és további 7 tartományi intézmény.
-- **10 neves gimnázium:** Nova Aurelia High School, Riverdale High, Darwin School, Einstein High School és további 6 középiskola.
-- **10 neves egyetem:** Fejlett Programozói Egyetem, Chease Young Közgazdasági Egyetem, Nova Aurelia Mérnöki Egyetem, Miami Orvosi Egyetem és további 6 egyetem.
-- **3 csúcstechnológiás magánegyetem:** **Techno Industries Mechatronikai Egyetem**, **Inter Medic Sejtbiológiai Egyetem**, **Apple Fejlett Programozói Egyetem**.
+- **10 neves általános iskola:** Nova Aurelia Main Primary School, Blue River Elementary, Lincoln Institute, Westwood Elementary, Bear Valley Elementary, Laguna Beach Charter School, Palm Valley Elementary, Waterford Grammar School, Miami Elementary, Copper Cove Grammar School.
+- **10 neves gimnázium:** Nova Aurelia High School, Riverdale High, Darwin School, Trinity Middle School, Pleasant Grove High School, Seacoast High, Laguna Creek Conservatory, West Bridge College, Einstein High School, Spring Gardens Conservatory.
+- **10 neves egyetem:** Nova Aurelia Gazdasági Egyetem, Fejlett Programozói Egyetem, Chease Young Közgazdasági Egyetem, Nova Aurelia Mérnöki Egyetem, Waikiki Tudományegyetem, Miami Orvosi Egyetem, Rio de Janeiro Gazdaság- és Tudományegyetem, Atlanta Informatikai Egyetem, Brazíliaváros Kutatási Egyetem, Guantánamo Városi Egyetem.
+- **3 csúcstechnológiás magánegyetem:**
+  - **Techno Industries Mechatronikai Egyetem:** Fejlett robotika, autonóm rendszerek és repüléstechnikai mérnöki kutatások.
+  - **Inter Medic Sejtbiológiai Egyetem:** Humán DNS-architektúra, géntechnológia és regeneratív sejtbiológia.
+  - **Apple Fejlett Programozói Egyetem:** MI-algoritmusok, autonóm rendszerek és kiberbiztonság.
 
 ### Tartományok és tartományi összehasonlítás (2025)
 - **Waikiki tartomány:** `293 000 km²`, `13,5M fő`, `46 fő/km²`, `69% állampolgár / 17% állandó lakos / 14% vendégmunkás`, `7,4% GDP arány`, `$229 532 GDP/fő`. Főbb városok: Nova Aurelia, Port Royal, Carib City, Santiago.
@@ -94,7 +97,16 @@ Waikiki kultúrája és innovációja tükrözi az ország egyedülálló karakt
 - **Brazília tartomány:** `4 242 000 km²`, `106,2M fő`, `25 fő/km²`, `58% / 40% / 3%`, `47,7% GDP arány`, `$186 842 GDP/fő`. Főbb városok: São Paulo, Rio de Janeiro, Brasília, Porto Alegre.
 
 ### Politikai filozófia (10 strukturált alappillér)
-1. Központosított döntéshozatal, 2. Népszavazás-alapú legitimitás, 3. Technokratikus kormányzás, valamint további 7 intézményi alappillér (összhangban a Waikiki First doktrínával).
+1. **Központosított döntéshozatal:** A demokratikus diktatúra lényege, hogy az ország irányítása egyetlen vezető kezében összpontosul, aki a társadalom szükségleteit és visszajelzéseit figyelembe véve biztosítja a gyors döntéshozatalt és a hosszú távú prosperitást.
+2. **Népszavazás-alapú legitimitás:** A diktátor és a kormány rendszeresen kezdeményez népszavazásokat a fontosabb kérdésekben, közvetlen véleménynyilvánítási lehetőséget adva az állampolgároknak.
+3. **Technokratikus kormányzás:** Elismert szakértők és tudósok segítik a döntéshozatalt objektív adatok és tudományos elemzések alapján.
+4. **Gazdasági pragmatizmus:** A gazdasági növekedés és stabilitás áll a középpontban; az alkotmány szerint az állami beavatkozásnak és a piaci szabadságnak egyensúlyban kell lennie, kiemelten támogatva az innovációt és a nemzetközi kereskedelmet.
+5. **Kollektív felelősség és egyéni szabadságok:** Az alkotmány tiszteletben tartja az egyéni szabadságokat, amíg azok nem ütköznek az ország érdekeivel, összehangolva az egyéni és közösségi érdekeket.
+6. **Gazdasági erő és technológiai fejlődés:** A stratégiai ágazatokban (pénzügy, informatika, energiaipar) erős az állami kontroll, miközben a magánszektor is támogatást kap.
+7. **Nemzeti egység és identitás:** Az oktatás és a média eszközeivel hangsúlyozzák a közös célokat és a nemzeti prioritásokat.
+8. **Fenntarthatóság és globális felelősség:** Vezető szerep a zöld technológiák fejlesztésében és a klímaváltozás elleni küzdelemben; az ország természeti kincsei alkotmányos védelem alatt állnak.
+9. **Szociális igazságosság és jólét:** Az oktatás, az egészségügy és a szociális támogatások világszínvonalú rendszerei minden polgár számára biztosítják a magas életszínvonalat, elutasítva a bizonyos csoportokat hátrányosan érintő újraelosztást.
+10. **Közbiztonság és rend:** Szigorú fellépés a bűnözéssel és a korrupcióval szemben a társadalmi stabilitás és a külső-belső biztonság megőrzése érdekében.
 
 ### Kultúra, sport és média (`culture.html`)
 - **Nova Aurelia Aréna:** **150 000 fő** befogadóképességű stadionkomplexum.
