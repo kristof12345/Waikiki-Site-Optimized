@@ -6,33 +6,28 @@ Ez a dokumentum a távoli hivatalos weboldal (https://waikikigovernment.github.i
 
 ## 1. Valós Történelmi Tényekkel és Kronológiával Való Ellentmondások
 
-### 1.1. I. Erzsébet királynő és a római consul legyőzése
+### 1.1. I. Erzsébet királynő és a római consul legyőzése [ÉVSZÁM MEGOLDVA]
 * **Távoli oldal (`history.html`):** 1558-ban I. Erzsébet angol királynő seregei „legyőzték az utolsó római konzult és elfoglalták Nova Aureliát”.
-* **Lokális oldal (`hu/history.html` és `en/history.html`):** Ugyanez az esemény 1625-re van datálva: *„1625-ben I. Erzsébet királynő seregei végleg legyőzték az utolsó római konzult”*.
-* **Ténybeli ellentmondás és hiba:**
-  1. I. Erzsébet angol királynő 1533-ban született és **1603. március 24-én meghalt**. 1625-ben nem vezethetett hadsereget (1625-ben I. Károly lépett az angol trónra).
-  2. A Nyugatrómai Birodalom Kr. u. 476-ban bukott el; a római consuli cím mint politikai tisztség I. Justinianus idején, Kr. u. 541-ben megszűnt. A 16. vagy 17. században nem létezett legyőzhető római consul.
+* **Lokális oldal (`hu/history.html` és `en/history.html`):** Korábban 1625-re volt datálva; **1598-ra javítva** (I. Erzsébet 1558–1603 közötti uralkodásán belülre).
+* **Ténybeli ellentmondás és megjegyzés:**
+  1. **Megoldva:** Az évszám mindenhol 1598-ra lett módosítva (`hu/history.html`, `en/history.html`, `content/Overview.md`), amely I. Erzsébet életidejébe esik.
+  2. *Fiktív történelem megjegyzés:* A Nyugatrómai Birodalom Kr. u. 476-ban bukott el, a római consuli cím Kr. u. 541-ben megszűnt; a 16. századi római konzul a fiktív alternatív történelmi keret része.
 
-### 1.2. Augustus császár és Vaikikia provincia alapítása
+### 1.2. Augustus császár és Vaikikia provincia alapítása [MEGOLDVA]
 * **Távoli oldal (`history.html`):** Augustus császár Kr. e. 5-ben (i.e. 5) alapította meg Vaikikia provinciát.
-* **Lokális oldal (`hu/history.html` és `en/history.html`):** *„Kr. u. 24-ben Augustus császár expedíciót indított és megalapította Vaikikia provinciát.”*
-* **Ténybeli ellentmondás és hiba:**
-  * Augustus római császár (Gaius Octavius) **Kr. u. 14. augusztus 19-én meghalt** Nolában. Kr. u. 24-ben már tíz éve halott volt; a Római Birodalom élén ekkor Tiberius császár (uralkodott: Kr. u. 14-37) állt. Augustus tehát semmiképp sem alapíthatott provinciát Kr. u. 24-ben.
+* **Lokális oldal (`hu/history.html` és `en/history.html`):** Korábban i. sz. 24 volt megadva (Augustus Kr. u. 14-ben meghalt); **i. sz. 12-re javítva** (`hu/history.html`, `en/history.html`, `content/Overview.md`), amikor Augustus még élt és uralkodott.
 
-### 1.3. Caesarion mint Augustus „elődje”
-* **Mindkét oldalon (`history.html`):** A szöveg szerint Augustus császár a megalapított fővárost, Caesariont *„elődjéről, Caesarionról nevezte el”*.
-* **Ténybeli ellentmondás és hiba:**
-  * XV. Ptolemaiosz Caesarion (Julius Caesar és VII. Kleopátra fia) soha nem volt Augustus elődje a római trónon. Octavianus (a későbbi Augustus) riválisként tekintett rá, és Kr. e. 30-ban, Alexandria elfoglalása után kivégeztette Caesariont (*„Két Caesar sok egynek”* jelszóval).
+### 1.3. Caesarion mint Augustus „elődje” [MEGOLDVA]
+* **Korábbi állapot (`history.html`):** A szöveg szerint Augustus császár a megalapított fővárost, Caesariont *„elődje után”* nevezte el.
+* **Feloldás:** Javítva a `hu/history.html` és `en/history.html` fájlokban: *„örökbefogadó apja, Julius Caesar tiszteletére Caesarionnak nevezte el”* / *„naming the capital Caesarion in honor of his adoptive father, Julius Caesar”*.
 
-### 1.4. Stuart Mária uralkodása (1603-1647)
-* **Távoli és lokális oldal (`history.html`):** *„1603-tól Stuart Mária kiterjesztette a gyarmatosítást... Uralkodása 1647-ben ért véget.”*
-* **Ténybeli ellentmondás és hiba:**
-  * Stuart Mária skót királynőt **1587. február 8-án kivégezték** I. Erzsébet parancsára. 1603 és 1625 között I. Jakab (Mária fia), 1625 és 1649 között pedig I. Károly uralkodott. 1603 és 1647 között sem Angliában, sem Skóciában nem uralkodott Stuart Mária nevű királynő.
+### 1.4. Stuart Mária uralkodása (1603-1647) [MEGOLDVA]
+* **Korábbi állapot:** *„Stuart Mária uralkodása alatt (1603-1647)”* (Stuart Mária skót királynőt 1587-ben kivégezték).
+* **Feloldás:** **II. (Stuart) Mária** angol királynő tényleges uralkodási idejére (**1689-1694**) javítva a `hu/history.html`, `en/history.html` és `content/Overview.md` fájlokban, ami kronológiailag illeszkedik az 1598 utáni angol gyarmati korszakhoz.
 
-### 1.5. IV. Vilmos brit király uralkodási ideje (1830-1897)
-* **Távoli és lokális oldal (`history.html`):** IV. Vilmos uralkodását 1830 és 1897 közé teszi a szöveg.
-* **Ténybeli ellentmondás és hiba:**
-  * IV. Vilmos brit király valójában mindössze **1830-tól 1837-ig** uralkodott (1837-ben elhunyt). 1837 és 1901 között 63 éven át Viktória királynő volt a Brit Birodalom uralkodója.
+### 1.5. IV. Vilmos brit király uralkodási ideje (1830-1897) [MEGOLDVA]
+* **Korábbi állapot:** IV. Vilmos uralkodása 1830 és 1897 közé volt téve.
+* **Feloldás:** Javítva a tényleges **1830-1837** időszakra a `hu/history.html`, `en/history.html` és `content/Overview.md` fájlokban.
 
 ### 1.6. I. Károly palotája 1734-ben, mint „középkori műemlék”
 * **Távoli oldal (`history.html`):** Károly kormányzó 1734-ben fejezte be a palota építését, amely ma *„Waikiki leglátogatottabb középkori műemléke”*.
@@ -127,11 +122,11 @@ Ez a dokumentum a távoli hivatalos weboldal (https://waikikigovernment.github.i
 
 | Terület | Érintett oldalak | Megoldási javaslat |
 | :--- | :--- | :--- |
-| **I. Erzsébet római győzelme** | `history.html` | Javítás a fiktív kronológiában (pl. 16. századi fiktív kormányzó vagy 1588-as spanyol armada analógia alkalmazása római consul helyett). |
-| **Augustus császár Kr. u. 24** | `history.html` | Kr. e. 5 vagy Kr. u. 10 körüli dátum használata, amikor Augustus még élt. |
-| **Caesarion „elődje”** | `history.html` | Megfogalmazás módosítása: nem elődje, hanem Julius Caesar fia. |
-| **Stuart Mária uralkodása** | `history.html` | I. Jakab vagy I. Károly nevének szerepeltetése Stuart Mária helyett 1603-1647 között. |
-| **IV. Vilmos 1897-ig** | `history.html` | IV. Vilmos (1830-1837) és Viktória királynő (1837-1901) uralkodásának helyesbítése. |
+| **I. Erzsébet római győzelme** | `history.html` | **Évszám megoldva**: 1625 helyett **1598** szerepel mindenhol (I. Erzsébet uralkodásán belül). |
+| **Augustus császár Kr. u. 24** | `history.html` | **Megoldva**: i. sz. 24 helyett **i. sz. 12** szerepel mindenhol (Augustus életidejében). |
+| **Caesarion „elődje”** | `history.html` | **Megoldva**: „örökbefogadó apja, Julius Caesar tiszteletére” megfogalmazásra javítva. |
+| **Stuart Mária uralkodása** | `history.html` | **Megoldva**: **II. (Stuart) Mária (1689-1694)** szerepel 1603-1647 helyett. |
+| **IV. Vilmos 1897-ig** | `history.html` | **Megoldva**: **1830-1837** időszakra javítva. |
 | **GDP / fő eltérés** | `society.html` | **Megoldva**: A tartományi tábla és a panelek értékei egységesítve a 2025-ös $196 415 USD országos adathoz ($229 532 / $202 586 / $186 842). |
 | **Szuverén Vagyonalap mérete** | `wealth-fund.html` / `economy.html` / `society.html` | **Megoldva**: A hivatalos adat 11,12 billió WUD (25,58 billió USD, ~25,6 billió USD), a GDP 61%-a. A régebbi vázlatokban szereplő 2,1 / 2,4 / 2,8 billió már nincs a kódbázisban. |
 | **Chease és Jessica esküvője** | `senate.html` / `chease-and-jessica.html` | Az 1993. június 21-i dátum egységesítése minden lapon. |

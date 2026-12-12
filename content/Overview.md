@@ -105,18 +105,18 @@ Az alkotmány rögzíti a nemzeti zászlót, a címert és a himnuszt, amelyekr�
 
 ## Korábbi Korszakok
 
-### Azték Birodalom (i. e. 256 — i. sz. 24)
+### Azték Birodalom (i. e. 256 — i. sz. 12)
 - Waikiki ősi gyökerei az Azték Birodalomig nyúlnak vissza. Az első uralkodó Acamapichtli volt.
 - Monumentális piramiskomplexumok építése Tenochtitlanban, Chichén Itzában és Machu Picchuban.
 
-### Római Provincia (i. sz. 24 — 1625)
+### Római Provincia (i. sz. 12 — 1598)
 - Augustus császár hódításával a terület római provincia lett, Caesarion fővárossal.
 - Hadrianus és Marcus Aurelius császárok személyes látogatásai a térségben.
 
-### Angol Gyarmat (1625 — 1945)
+### Angol Gyarmat (1598 — 1945)
 - I. Erzsébet seregei legyőzik az utolsó konzult, a terület angol gyarmattá válik.
-- Lord Beckett kormányzósága a Stuart Mária-korszakban.
-- IV. Vilmos uralkodása alatt (1830-1897) jelentős infrastrukturális fejlődés.
+- Lord Beckett kormányzósága II. (Stuart) Mária uralkodása alatt (1689-1694).
+- IV. Vilmos uralkodása alatt (1830-1837) jelentős infrastrukturális fejlődés.
 
 ### Kubai Időszak (1945 — 1999)
 - Tomás Estrada Palma elnöksége.
