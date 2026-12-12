@@ -26,3 +26,14 @@ A védelmi kiadások középtávon a GDP mintegy 2-3 százalékát érik el, WUD
 
 ### Nemzetközi szerepvállalás
 Waikiki 2025‑től a NATO tagja, a kollektív védelmi kötelezettségek és a kompatibilitási szabványok maradéktalan teljesítésével. Az ország aktívan vesz részt ENSZ‑ és regionális missziókban, békefenntartó, válságkezelő és humanitárius feladatok ellátásával. A védelmi diplomácia két‑ és többoldalú együttműködéseket, közös fejlesztéseket és kiképzési programokat foglal magában.
+
+
+## Haderő- és nukleáris arzenál pontosítások (Weboldal kiegészítés)
+
+- **Aktív állomány:** **507 000 fő** (ebből közel **270 000 katona** a szárazföldi erőknél).
+- **Szárazföldi erők:** Több mint **1 900 harckocsi és páncélozott jármű**, köztük **lopakodó technológiával felszerelt tankok**.
+- **Légierő:** **720 többcélú vadászrepülőgép**, valamint **85 stratégiai és 10 lopakodó bombázó**.
+- **Haditengerészet:** **3 szuper-hordozó és 3 hagyományos repülőgép-hordozó** (a flotta 6 hordozóegységének pontos bontása).
+- **Nukleáris arzenál:** **26 silóból indítható ICBM**, **36 tengeralattjáró fedélzeti ballisztikus rakéta (SLBM)** és **30 légi indítású nukleáris fegyver**.
+- **Költségvetés és hadiipar:** A védelmi költségvetés a **kormányzati költségvetés 7%-át** teszi ki (a GDP ~3%-a mellett). A stratégiai beszállítók között a **Lockheed Martin** és a **General Arms and Defense** is szerepel.
+- **Nemzetközi szerepvállalás:** A **NATO 5. cikkelye** szerinti kölcsönös védelmi kötelezettség, valamint **kapacitásépítés Afrikában és Dél-Amerikában** (logisztikai, karbantartási és katonai oktatási tanácsadás).

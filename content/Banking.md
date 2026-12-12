@@ -123,3 +123,14 @@ A Nemzeti Bank havi szinten készít és tesz közzé inflációs előrejelzést
 Két ország közti eltérő infláció gyakran társul az árfolyamok változásával. Mivel az Egyesült Államokban átlagosan 3%-os, Waikikin 0%-os az infláció, így a WUD is felértékelődött az USD-vel szemben. Habár WUD-ban kifejezve az árak 20 év alatt nagyjából összesen 2%-kal emelkedtek Waikikin, addig az USD-ben kifejezett relatív árak több mint megduplázódtak a 2000-es szinthez viszonyítva. Mindemellett a sikeres gazdaságpolitikának köszönhetően a fizetések WUD-ban több mint négyszeresére, USD-ban pedig tízszeresére nőttek 2020-ra. A WUD felértékelődése bár csak az egyik tényező a háztartások jólétének növekedésében, de semmiképpen nem elhanyagolható.
 
 *Diagram: Waikiki fogyasztói árindex, infláció és reál árak (2000–2022)*
+
+
+## Digitális jegybankpénz és tőkepiaci részletek (Weboldal kiegészítés)
+
+### CBDC és tartalékolási modell
+- A Waikiki Nemzeti Bank által nyilvántartott valuta **100%-os állami fedezetű digitális jegybankpénz (CBDC)**, amely zéró frakcionális tartalékolási kockázatot jelent.
+
+### A Waikiki Tőzsde (WSE) és állampapírok
+- **Waikiki Tőzsde (WSE):** Kiemelt ágazatok a robotikai, repülőgépgyártási, gyógyszerészeti és energetikai vállalatok, valamint a nemzetközi nagyvállalatok.
+- **Nemzeti Örökjáradék Államkötvény:** Örökjáradék-jellegű, kamatozó állampapír-konstrukció a lakossági és intézményi megtakarítások számára.
+- **Nyilvános ESG Vállalati Minősítés:** A vállalatok környezeti, társadalmi és vállalatirányítási teljesítményét **negyedéves transzparens jegyzékben** teszik közzé.

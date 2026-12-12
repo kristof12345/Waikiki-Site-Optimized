@@ -310,3 +310,32 @@ Alig néhány órával azután, hogy Donald J. Trumpot bejelentették az Egyesü
 ## Raimondo és Selena ünnepi karácsonya Waikikin
 
 2024 karácsonyán Raimondo, Waikiki diktátora és barátnője Selena, exkluzív és ugyanakkor bensőséges ünnepléssel töltötték az év legszentebb időszakát. A diktátori palotát már december elején ünnepi díszbe öltöztették, több mint 120 ezer apró fényfüzér, kézzel faragott motívumokkal díszített fenyőfa és szimbolikus freskók emelték az ünnepi hangulatot. Az ünnepi est fénypontja a karácsonyi vacsora volt, amelyen a királyi család minden tagja részt vett. Az ünnepi események pazar körülmények között zajlottak, a vendégek arany étkészlettel, kristálypoharakkal és többfogásos gourmet menüvel ünnepeltek. A vacsora ételsorát három ország sztárséfje közösen álmodta meg. A menü tartalmazott fehér szarvasgombával tálalt kacsamájparfét, karamellizált ananászos homárt és egy 24 karátos aranyfüsttel díszített pisztáciás desszertet. Az est második felében egy exkluzív meglepetés várta a vendégeket a Waikiki Filharmonikusok koncertje a palota üvegkupolás csillagteraszán. Ezt követte egy csillaglesés a pálmakertben, ahol kifejezetten erre az éjszakára készült egy fűtött, átlátszó kristálykupola, benne prémium borral és vastag kasmír takarókkal biztosította a tökéletes szenteste kellékeit.
+
+
+## Kiegészítések és 2025–2026-os események (`raimondo-and-selena-detailed.html` és `-private.html`)
+
+### Korábbi kiegészítések (2015–2024)
+- **2015. január:** George Bush beiktatása Waikiki elnökévé.
+- **2016. január 7.:** Waikiki kormányzatának év eleji értékelése.
+- **2017. október 16.:** Selena Gomez hercegnői, Taylor Lautner és Tyler Posey hercegi koronázási ünnepsége.
+- **2020:** George Bush második kormányának megalakulása (a Világuralmi Párt 35%-os eredménye után).
+- **2024. március 10.:** Az államalapítás 25. jubileuma Nova Aureliában.
+
+### 2025–2026-os események
+- **2025. február 3.:** A parlament ratifikálja a NATO-csatlakozást.
+- **2025. április 6. – Svájci megállapodás:** Bernben Raimondo Chease és Monika Baumann svájci államelnök szabadkereskedelmi és kettős adóztatást elkerülő egyezményt ír alá.
+- **2025 – Kereskedelmi megállapodások:** Rick Santorum kereskedelmi miniszter kétoldalú vámpaktumai.
+- **2025. július 4.:** A királyi család részvétele az USA 249. függetlenségi ünnepségén, valamint Raimondo és Kai Trump közös golfozása a floridai Trump International Golf Clubban.
+- **2025. augusztus:** A Kék Öv Egyezmény mediterrán kiterjesztése (Görögország csatlakozása Szantorinin).
+- **2025 ősze:** Raimondo személyes látogatása a *WSS Leviathan* (420+ m, atommeghajtású szuperhordozó) fedélzetén.
+- **2025. október – Eljegyzés:** Közel 10 év kapcsolat után Raimondo megkéri Selena kezét a Nova Auréliai *L'Étoile de l'Océan* étteremben (eljegyzési ajándék: 120+ méteres *Breakthrough* szuperjacht).
+- **2026. január 3. – Venezuelai hadművelet:** Közös amerikai–waikiki katonai akció Caracas és stratégiai célpontok ellen.
+- **2026. február 7. – Raimondo és Selena esküvője:** A Hercegi Palota kertjében, több ezer fehér orchidea és arany díszítés között, a Trump család (Donald Trump, Ivanka, Jared Kushner, Donald Jr., Kai Trump) jelenlétében; majd **kéthetes nászút a Seychelle-szigeteken** (magánsziget és a *Breakthrough* szuperjacht).
+- **2026. február 28. és Q2 – Iráni háború:** Koalíciós támadás (USA, Waikiki, Izrael — „Ordító Oroszlán” hadművelet — valamint Szaúd-Arábia / Mohammed bin Salman részvételével); Q2-ben Aaron Eckhart elnök békekezdeményezése a dúsított uránkészletek rendezésére.
+- **2026 – További események:** Hosszú hétvége Jamaicán (északi parti privát luxusrezidencia); látogatás a Royal Oil Group platformján a Hormuzi-szoros lezárása miatti áremelkedés közepette; törvényalkotás és kormányzati munka; **július 4-én** az USA 250. évfordulója Washingtonban (Reflecting Pool, Washington- és Lincoln-emlékmű).
+- **2026. augusztus – Waikiki Hold program 2026:** A WSA és a Techno Industries első *Saturn X* szupernehéz hordozórakéta-indítása.
+- **2026. augusztus vége / szeptember eleje – Kínai diplomáciai misszió:** Chloe Bennet bejelentése után 7 napos pekingi látogatás (Kínai Nagy Fal, pandarezervátum), majd egzotikus utazás Dominika szigetére (kínai ajándék vörös pandakölyök és a dominikai haditengerészeti támaszpont meglátogatása).
+- **2026 vége:** Hatállomásos nova aureliai adventi programsorozat (lampionos felvonulás, ifjúsági csillagászati bemutató).
+
+### Magánéleti portré (`raimondo-and-selena-private.html`)
+- Tematikus fejezetek a példamutató partnerségről, az érzelmi jelenlét rítusairól, a diplomáciai és űrutazási kalandokról, valamint a „Szeretet mint nemzeti érték” gondolatköréről.

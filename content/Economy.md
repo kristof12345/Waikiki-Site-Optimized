@@ -179,3 +179,46 @@ A jövőbeli kihívások közé tartozik a globális hozamkörnyezet normalizál
 | 2015 | 6,56                   | 13,13                  | 48               | Vagyonalap érett fázis       |
 | 2020 | 9,46                   | 21,39                  | 61               | Válságévi stabilizáló szerep |
 | 2025 | 11,12                  | 25,58                  | 61               | Mérsékelt bővülés            |
+
+
+## Makrogazdasági mutatók és Nemzeti Vagyonalap részletek (`economy.html` és `wealth-fund.html`)
+
+### Foglalkoztatottság, kereskedelem és vagyoneloszlás
+- **Foglalkoztatási megoszlás:** Az állami szektor aránya **36%** (egészségügy, oktatás, közigazgatás), a szolgáltatási szektor aránya **több mint 60%**.
+- **Nemzetközi kereskedelmi mérleg:** Export: **1,94 billió USD**, Import: **1,14 billió USD**, Kereskedelmi többlet: **0,8 billió USD**.
+- **Export összetétele:** Elektronika (**28%**), Üzemanyagok és Energia (**21%**), Gyógyszeripar (**11%**), Repülőgépek és Űrjárművek (**11%**), Gépgyártás (**10%**), Egyéb (**19%**).
+- **Vagyoneloszlás és megtakarítás:** A leggazdagabb **10%** a teljes vagyon **42,7%**-át birtokolja; a **Gini-együttható 0,44**; a **Nemzeti Megtakarítási Ráta 32%** (2025-re).
+- **Árindex trendek (2010–2025):** A fogyasztói árindex mellett a **termelői árindex** és a **lakásárindex** alakulását is folyamatosan összevetik a gazdasági stabilitás mérésére.
+
+### A Nemzeti Vagyonalap kiegészítő adatai (`wealth-fund.html`)
+- **Egy főre jutó befektetés:** Közel **52 000 WUD** (`₩ 52e`).
+- **Aranytartalék:** 2024-re **3 500 tonnára** növekvő fizikai aranytartalék.
+- **Portfólió pontos WUD értékei:** Részvények (**6,46 billió WUD** — hazai és nemzetközi részvények), Kötvények (**2,53 billió WUD** — vállalati és államkötvények), Arany (**125 milliárd WUD**), Egyéb Eszközök (**359 milliárd WUD** — értékpapírok, hitelek, devizák).
+- **Mérföldkövek:**
+  - *2000 – Az Alap Létrehozása:* **Chease Young** alapította **30 milliárd WUD** kezdőtőkével.
+  - *2005 – Diverzifikációs Szakasz:* **510 milliárd WUD**.
+  - *2015 – Érettségi Szakasz:* **6,56 billió WUD** (a GDP **48%-a**).
+- **Irányítás és menedzsment:** **Jessica Walker** elnök (végső felelősség az alap teljesítményéért és stratégiai irányáért) és **Angelina Chease** szenátor (a Monetáris Tanács kulcsfontosságú tagja).
+
+## Nemzeti Infrastruktúra, Energiarendszer és Megaépítmények (`infrastructure.html`)
+
+### A nemzeti infrastruktúra négy pillére
+1. **Mobilitás**
+2. **Energia**
+3. **Digitális infrastruktúra**
+4. **Kikötők és logisztika:** Nova Aurelia digitalizált kikötője, Port Royal mélyvízi terminálja, Recife intelligens kikötői logisztikája.
+
+### A tartományokat összekötő folyosók és mesterséges szigetek
+- **Florida–Waikiki tenger alatti folyosó:** Raimondo Chease kezdeményezése; 1. ütemben nagysebességű vasút Miami és Nova Aurelia között, 2. ütemben tenger alatti autópálya.
+- **Kaméleon-szigetek (Chameleon Islands):** 2026-ra készül el; **24 km²**, **42 sziget**, **89 km partvonal**, tenger alatti metró (<6 perc). 8 kiemelt eleme: *Üvegkupolás Központi Nagypavilon*, *Forgó 360°-os Megfigyelő Szem*, *Nemzetközi Ifjúsági Innovációs Központ*, *Spirál Farok Mélyvízi Jachtkikötő*, *Paradise Islands Víz feletti Villák*, *Tengerbiológiai és Delfinkutató Állomás*, *Kísérleti Úszó Ökonegyed*, *Tenger alatti Metróalagút állomás*.
+- **Palm Island:** **8 km²**, **28 000 lakos**, **78 km partvonal**, magasvasút (8 perc a szárazföldtől), **11 km-es félhold alakú védőzátony** (elnyeli a hurrikánhullámok 90%-át).
+- **Világ-szigetek:** **130 sziget** (a turisztikai zónában >70 km²), **200 km partvonal**, Antarktiszi Klímadóm és tengeralattjáró-állomás, Óceánia Delfinrezervátum, automata hidraulikus viharkapuk.
+
+### Bőségre tervezett energiarendszer
+- **Energiamix (90%+ tiszta energia):** **27%** Hidrogénfúzió (2017 óta), **20%** Napenergia, **18%** Atomenergia, **14%** Vízenergia, **12%** Szél, **9%** Olaj és gáz.
+- **Technológia:** **D-T mágneses összetartású fúziós reaktormag** (150 millió °C-os plazmaörvény, 18,5 T REBCO szupravezető tekercsek), **±800 kV-os intelligens villamoshálózat**, **120 hibrid nap- és szélenergiás Powerpack állomás** (3 tartomány és 2 időzóna között).
+- **Tiszta Jövő 2035:** 2025-től minden új középületre kötelező napelem; **2035-re** teljes szén-dioxid-semleges energiaellátás.
+
+### Mega Épületek és építési mérföldkövek
+- **Méretek:** Sky City (**956 m**), Princess Tower (**720 m**, 180 emelet), Kereskedelmi Központ (**650 m**), Hotel Atlantis (**600 m**), Királyi Óratorony (**580 m**, +4 kísérőtorony), Infinity Tower (**480 m**, 93 szint, 2009), Mega Piramis Város (**450 m**, 2019), Miapolis (**~1 000 m**), Hercegi Palota (**1 600 ha**), Nova Aurelia Repülőtér (**135 m**).
+- **Építési idővonal:** 2003 repülőtér, 2005 metró, 2007 űrállomás alapmodul, 2009 Palm Island, 2011 Ski Paradise, 2012 Sky City, 2014 Világ-szigetcsoport, 2016 Riói Disneyland és digitális kikötő, 2017 első fúziós erőmű, 2018 Hyperloop alapkő, 2019 Mega Piramis, Királyi Óratorony és Nova Roma, 2026 Kaméleon-szigetek.

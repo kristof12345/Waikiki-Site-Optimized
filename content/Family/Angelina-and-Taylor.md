@@ -243,3 +243,33 @@ Angelina és Taylor 2024 tavaszán jelentették be, hogy közösen vezetnek egy 
 ## Királyi karácsonyi ünnepség
 
 2024 karácsonyán Angelina és Taylor is különleges fényben tündökölt a Raimondo és Selena által szervezett exkluzív ünnepi vacsorán, amely az egész királyi család számára felejthetetlen élményt nyújtott. A pompás, ugyanakkor bensőséges hangulatú esemény nem csupán az év legszentebb időszakát ünnepelte, hanem a családi összetartozás és az egység szimbólumává is vált. A hatalmas, aranydíszítésekkel ékesített termekben kristálycsillárok ragyogtak, a központi dísz pedig egy monumentális, tizenöt méteres karácsonyfa volt, amelyet kézzel fújt üvegornamentumok és gyémánttal kirakott díszek ékesítettek. Angelina elegáns, aranyszálakkal átszőtt selyemruhát viselt, amely tökéletesen illett a csillogó díszítésű ünnepi terembe. Taylor szolidabb, de modern szabású öltönyben jelent meg, amely harmonizált Angelina megjelenésével, így együtt valódi királyi párt idéztek. A családi karácsony meghittségét követően Angelina és Taylor nemcsak a fényűző palota ünnepi hangulatában maradtak, hanem a két ünnep közötti időszakot arra használták, hogy aktívan kivegyék részüket a társadalmi felelősségvállalásból. December 28-án egy nagyszabású jótékonysági gálán jelentek meg, amelyet Nova Aurelia díszes operaházában rendeztek. Az esemény célja a rászoruló gyerekek támogatása volt, több száz árva és hátrányos helyzetű gyermek számára gyűjtöttek adományokat, hogy szebb jövőt biztosítsanak számukra.
+
+
+## Hiányzó korábbi és 2025–2026-os események (`angelina-and-taylor-detailed.html` és `-private.html`)
+
+### Korábbi kiegészítések (2012–2024)
+- **2012 tavasza – A WEU Fenntarthatósági Diákkörének megalapítása:** Közös diákkör alapítása Taylorral az egyetemen.
+- **2012. augusztus – Olimpiai játékok Nova Aureliában:** XXXI. nyári olimpia a Nova Auréliai Olimpiai Stadionban.
+- **2016 tavasza – Kereskedelmi kikötő digitalizációja:** Közös infrastrukturális projekt Chease Younggal a kikötő ökológiai lábnyomának csökkentésére.
+- **2017 – Jelentős beruházások és hercegi koronázás:** Új múzeumnegyed bejelentése (természettudományi és modern művészeti múzeum, tengerbiológiai akvárium); piaci komposztálás a Zéró Hulladék Városok programban; **2017. október 16-án** Taylor Lautner és Tyler Posey hercegi, Selena Gomez hercegnői koronázása; helyi vetőmagcsere a Cerrado szavannavidéken.
+- **2019 nyara – Waikiki Jövője Ifjúsági Alapítvány:** Közös ifjúsági alapítvány létrehozása Jennifer Chease-zel.
+- **2020 – Covid-járvány, Digitális Oktatási Híd és G20:** Több ezer táblagép és hordozható modem rászoruló diákoknak; virtuális G20-csúcs; **8 millió dollár** felajánlása az óceánkutatás támogatására és a *Blue Future Fund* part menti hulladékfelmérése.
+- **2021 – London, Kelet-Afrika és Dubrovnik:** Tavaszi londoni delegáció Jessicával és Jenniferrel; májusi kéthetes kelet-afrikai körút Chease Younggal (Nairobi, Uhuru Kenyatta); júniusi Mediterrán Gazdasági Fórum és dubrovniki kikötői egyeztetés.
+- **2022. december – Antarktiszi kutatóállomás:** Egyhetes expedíció a *Waikiki Aurora Tudományos Kutatóállomásra*.
+- **2023–2024 nyara:** Argentin–waikiki energiaimport-finanszírozási tárgyalások; pénzügyi mentorálás Jessica Walker irányításával a Monetáris Tanácsban; a Zöld Kötvény Program víz-újrahasznosító beruházásainak ellenőrzése.
+- **2024. október 12. – Angelina és Taylor esküvője:** A Palazzo Versace tengerparti szárnyában, üvegoltár felett, 200 vendég előtt; Chease Young kísérte az oltárhoz Angelinát, Chef Étienne Beaumont Michelin-csillagos menüt készített, Jennifer és Raimondo mondtak pohárköszöntőt.
+
+### 2025–2026-os események
+- **2025. február 3. – Waikiki csatlakozása a NATO-hoz:** Parlamenti ratifikáció elsöprő szavazataránnyal, kibervédelem és űrkutatás fókuszban.
+- **2025. július 4. – Amerikai függetlenség napja a Fehér Házban:** USA 249. évfordulója, díszebéd a keleti szárnyban, Taylor kosármeccse Trump unokáival.
+- **2025. augusztus 14. – Védelmi tárgyalások Tajvannal:** **Tsai Mei-ling** tajvani elnök fogadása Nova Aureliában, Techno Industries felderítő/védelmi drónok és rakétavédelmi rendszerek; szenátusi egyeztetés a Tajvani-szoros kereskedelméről.
+- **2025. augusztus – Kék Öv Egyezmény mediterrán kiterjesztése:** Görögország csatlakozása Szantorinin.
+- **2025. szeptember – A *WSS Leviathan* felavatása:** Több mint 420 m hosszú, atommeghajtású szuperhordozó 5 000 fős legénységgel (dokumentumfilm Taylor kezdeményezésére).
+- **2026. január 3. – Venezuelai hadművelet:** Közös waikiki–amerikai akció Nicolás Maduro elfogására; rendkívüli szenátusi ülés, Taylor a médiakommunikációs munkacsoportban.
+- **2026. február 7. – Raimondo és Selena esküvője:** A Hercegi Palota trópusi kertjében, Angelina a menyasszony kísérői között.
+- **2026. február vége – Iráni konfliktus és szenátusi vita:** Parlamenti felhatalmazás az Irán elleni beavatkozáshoz (igen szavazat).
+- **2026. július 4. – Az USA 250. évfordulója:** Ünnepség a Nova Auréliai amerikai nagykövetségen.
+- **Közösségi életképek:** Némafilm a szabad ég alatt, népzene a kagylószínpadon, vitorlavarrás a kikötői műhelyben, régi kerékpárok a posta előtt, papírsárkányok a hegygerincen, a körhinta első köre.
+
+### Magánéleti portré (`angelina-and-taylor-private.html`)
+- Tematikus esszék az egyenlő partnerségről, a közös környezetvédelmi expedíciókról, az űrutazásról, a kulturális felfedezésekről és a jövő nemzedékei iránti elhivatottságról.

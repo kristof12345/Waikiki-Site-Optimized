@@ -67,3 +67,37 @@ Waikiki 2012-ben rendezte meg a Nyári Olimpiai Játékokat Nova Aureliában. A 
 
 ## Összegzés
 Waikiki kultúrája és innovációja tükrözi az ország egyedülálló karakterét, ahol a múlt tisztelete, a jelen dinamizmusa és a jövő iránti elkötelezettség találkozik. Az állam technológiai fejlesztései, űrprogramja, kulturális intézményei és humanitárius küldetése mind hozzájárulnak ahhoz, hogy Waikiki nemcsak gazdasági, hanem kulturális és tudományos szempontból is vezető szerepet töltsön be a 21. században.
+
+
+## Demográfiai, oktatási, tartományi és kulturális adatok (`society.html` és `culture.html`)
+
+### Népesség és nemzeti statisztikák
+- **Népességi bontás:** **212 millió teljes lakosság** = **130 millió állampolgár** + **69 millió állandó lakos** + **13 millió vendégmunkás**.
+- **Világranglista:** Terület: **8,84 millió km²** (a világ **5. legnagyobb** területű országa); népességben a **14. legnagyobb** ország.
+- **Életminőség-mutatók:** Átlagos várható élettartam: **86,5 év** (**Nők: 88 év | Férfiak: 85 év**); Munkanélküliség: **< 5%**; Megújuló energia: **90%**; Boldogságindex: **#1**.
+
+### Társadalmi rétegek és jogok kiegészítése
+- **Ideiglenes munkavállalók:** 6 hónapos tartózkodási periódus; tulajdonrész privát cégekben és egyéni vállalkozás engedélyezett.
+- **Állandó lakosok:** Az ingyenes oktatás **20 éves korig** vehető igénybe.
+- **Állampolgári privilégiumok:** Kifejezetten nevesítve a **fegyverviselési jog** és az **állami jogtanácsos** igénybevétele.
+
+### Oktatási rendszer és kiemelt intézmények
+- **Kötelező felsőfokú végzettség:** Az állampolgárok számára legalább egy egyetemi képzés elvégzése kötelező.
+- **10 neves általános iskola:** Nova Aurelia Main Primary School, Blue River Elementary, Lincoln Institute és további 7 tartományi intézmény.
+- **10 neves gimnázium:** Nova Aurelia High School, Riverdale High, Darwin School, Einstein High School és további 6 középiskola.
+- **10 neves egyetem:** Fejlett Programozói Egyetem, Chease Young Közgazdasági Egyetem, Nova Aurelia Mérnöki Egyetem, Miami Orvosi Egyetem és további 6 egyetem.
+- **3 csúcstechnológiás magánegyetem:** **Techno Industries Mechatronikai Egyetem**, **Inter Medic Sejtbiológiai Egyetem**, **Apple Fejlett Programozói Egyetem**.
+
+### Tartományok és tartományi összehasonlítás (2025)
+- **Waikiki tartomány:** `293 000 km²`, `13,5M fő`, `46 fő/km²`, `69% állampolgár / 17% állandó lakos / 14% vendégmunkás`, `7,4% GDP arány`, `$229 532 GDP/fő`. Főbb városok: Nova Aurelia, Port Royal, Carib City, Santiago.
+- **Amazónia tartomány:** `4 305 000 km²`, `92,3M fő`, `21 fő/km²`, `65% / 30% / 5%`, `44,9% GDP arány`, `$202 586 GDP/fő`. Főbb városok: Manaus, Belém, Amazonia City, Fortaleza.
+- **Brazília tartomány:** `4 242 000 km²`, `106,2M fő`, `25 fő/km²`, `58% / 40% / 3%`, `47,7% GDP arány`, `$186 842 GDP/fő`. Főbb városok: São Paulo, Rio de Janeiro, Brasília, Porto Alegre.
+
+### Politikai filozófia (10 strukturált alappillér)
+1. Központosított döntéshozatal, 2. Népszavazás-alapú legitimitás, 3. Technokratikus kormányzás, valamint további 7 intézményi alappillér (összhangban a Waikiki First doktrínával).
+
+### Kultúra, sport és média (`culture.html`)
+- **Nova Aurelia Aréna:** **150 000 fő** befogadóképességű stadionkomplexum.
+- **3 nagy filmstúdió:** Disney, 20th Century Fox, HBO a **Waikiki Médiacsoport** alatt.
+- **Kulturális intézmények:** **Waikiki Nemzeti Képtár** (Nova Aurelia vízparti kikötőkomplexumában), **Rio de Janeiró-i művészeti negyed** (latin-amerikai utcai művészet és kortárs galériák), **Waikiki Filmakadémia** és éves nemzetközi filmfesztivál (Mega Piramis City).
+- **Sportesemények:** **2012-es nyári olimpia** Nova Aureliában (olimpiai falu és stadionkomplexum); **Nova Aurelia Nagydíj** (Formula-1 világbajnokság része); éves **drónbajnokságok**, szervezett **bázisugrás, szurdoktúrázás, siklóernyőzés**.

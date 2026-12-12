@@ -71,3 +71,33 @@ A Lockheed Martin mérnökei által megálmodott koncepció szerint az asztronau
 
 Fedezd fel Waikiki Nemzeti Űrállomását!
 ---------------------------------------
+
+
+## Bővített űrkutatási programok és járműkatalógus (`space-research.html`)
+
+### Waikiki Nemzeti Űrállomás (WNSS) és űrturizmus
+- **Műszaki adatok:** **420 km** Föld körüli pálya, **6 univerzális dokkolókapu**, folyamatos korszerűsítés **2038-ig** (utolsó modul **2018-ban** csatlakoztatva).
+- **Űrturizmus:** Eddig a **királyi család 6 tagja és 8 kereskedelmi űrutazó** látogatta meg; **10 napos** program űrsétával, **Dragon kapszulák és űrsiklók** használatával.
+
+### Hold- és Mars-küldetések, Kozmikus Megfigyelőhálózat
+- **A Nemzeti Hold-program:** **2026–2030** közötti fázisok, autonóm kutatóbázis az **Aitken-medencében**.
+- **Saturn X Rakétarendszer:** **120+ m** magas, **150 t LEO / 50 t Hold felé** teherbírás (**WSA és Techno Industries** fejlesztés).
+- **Emberes Mars-misszió:** **2035–2040 között**, **Interplanetary Shuttle** hordozórendszerrel, Hold körüli pályán végzett üzemanyag-vételezéssel.
+- **Kozmikus Megfigyelőhálózat (Bolygóvédelem):** Földközeli aszteroidák és űrszemét korai észlelése orbitális és földi radarrendszerrel.
+- **Új létesítmények:** **Expeditioner Osztályú Űrsiklók** és a **Nova Aurelia Kilövőkomplexum**.
+
+### Waikiki űrhajói és hordozórakétái (11 járműves katalógus)
+- **Jelenlegi flotta:**
+  - **Delta III A**
+  - **Space Shuttle**
+  - **Saturn X:** 125 m, 6 fő, 200 000 kg teherbírás, 40 000 kN tolóerő, $500M
+  - **Falcon:** 90 m, 4 fő, 25 000 kg, 8 000 kN, $50M
+  - **Falcon Heavy:** 98 m, 0 fő, 70 000 kg, 24 000 kN, $90M
+  - **Delta III B:** 120 m, 8 fő, 80 000 kg, 35 000 kN, $300M
+- **Tervezett flotta:**
+  - **Space Shuttle v2:** 78 m, 12 fő, 50 000 kg, 30 000 kN, $2,5 Mrd
+  - **Saturn Nova:** 137 m, 12 fő, 200 000 kg, 80 000 kN, $550M
+  - **Falcon v2:** 94 m, 0 fő, 25 000 kg, 8 000 kN, $50M
+  - **Big Falcon Rocket:** 106 m, 12 fő, 150 000 kg, 52 000 kN, $400M
+  - **Delta IV:** 120 m, 0 fő, 250 000 kg, 50 000 kN, $350M
+  - **Interplanetary Shuttle:** 140 m, 12 fő, 500 000 kg, 100 000 kN, $1,5 Mrd

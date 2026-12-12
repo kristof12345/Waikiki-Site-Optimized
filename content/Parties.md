@@ -175,3 +175,14 @@ Név	Demokratikus Párt	Világuralmi Párt	Milliomosok Pártja	Kutatás és Fejl
 2015	25%	41%	21%	8%		
 2020	26%	35%	17%	5%	7%	5%
 2025	31%	26%	17%	5%	8%	7%
+
+
+## Pártelődök és kiegészített programpontok (Weboldal kiegészítés)
+
+- **Világuralmi Párt:** Korábban **Kapitalista Párt** néven működött; vezetői között **Scott Walker** pénzügyminiszter is szerepel.
+- **Demokratikus Párt:** Korábban **Waikiki Demokratikus Párt** néven működött; vezetői között **Morgan Clark** is szerepel; programjában az **államilag garantált munkahelyek biztosítása** is helyet kapott.
+- **Patrióta Párt:** Korábban **Nemzeti Egység Párt és Milliomos Párt** előzményekkel működött. További kiemelt programpontjai:
+  - **Befektetési zónák** támogatása a magántőke vonzására.
+  - **Ellenzi az adókból finanszírozott egészségügyet és közlekedést**.
+  - **Állami ösztöndíjrendszerek teljes jogú állampolgársághoz kötése**.
+  - A **keresztény értékek védelme**.

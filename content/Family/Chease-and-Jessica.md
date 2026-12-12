@@ -484,3 +484,27 @@ A Waikiki Newsnak adott interjúban Rachel Zane kabinetfőnök átfogó képet a
 ## Chease és Jessica Mar-a-Lagoba látogatnak
 
 Chease Young és felesége, Jessica Walker kiemelt jelentőségű látogatást tettek az Egyesült Államokban, miután Donald Trump személyes meghívására a Mar-a-Lago rezidencián vendégeskedtek. A találkozó nem tartalmazott hivatalos protokolláris elemeket, nem tartottak sajtótájékoztatót, nem voltak diplomáciai ceremóniák, és a program jellegét inkább egy zártkörű, baráti egyeztetés határozta meg. A vacsora és a többórás megbeszélés során számos stratégiai kérdés került terítékre. A felek áttekintették a globális geopolitikai helyzetet, különös tekintettel a Csendes-óceáni térségben zajló erőviszonyokra, a Kína körüli feszültségekre, valamint azokra a gazdasági és védelmi együttműködési lehetőségekre, amelyek az Egyesült Államok és Waikiki között tovább mélyíthetik a partnerséget. Emellett szó esett a közös technológiai projektekről, a katonai együttműködés kiépítéséről és azokról a regionális kezdeményezésekről, amelyekben Trump és Chease a jövőben összehangoltan kíván fellépni. A politikai megfigyelők szerint ez a kapcsolat jelentős hatással lehet Waikiki külpolitikájára, a NATO-csatlakozási folyamat dinamikájára, sőt a térség erőegyensúlyát érintő későbbi döntésekre is. A látogatás így a háttérben folyó amerikai-waikiki együttműködés egyik legfontosabb jelzésévé vált, és tovább erősítette azt a narratívát, hogy Chease Young az egyik legszorosabb személyes szövetségese Donald Trumpnak a jelenlegi globális politikai színtéren.
+
+
+## Kiegészítések és 2025–2026-os események (`chease-and-jessica-detailed.html` és `-private.html`)
+
+### Korábbi kiegészítések (2000–2024)
+- **2000–2009:** A 2000-es alkotmányos népszavazás; a 2004. november 24-i New York-i béke és az Ázsiai Unió jóvátétele; Jessica Walker 2008-as első jegybankelnöki kinevezése; a 2009. április 2-i londoni G20-csúcs (250 milliárd dolláros kereskedelemfinanszírozás) hatása a waikiki exportra.
+- **2015–2024:** Partvédelmi tervek a 2015. december 12-i párizsi klímaegyezmény után; 2016. január 7-én üdülő ajándékozása Jennifernek és Tylernek; 2016 tavaszán a kereskedelmi kikötő bejárása; 2017-ben Jessica és Selena első közös konzuli munkanapja; 2018 februárjában a 2010-es űrutazás fotóalbumának összevetése; 2019-ben a Nemzeti Múzeum műtárgykölcsönzései és Angelina belépése a CIG igazgatótanácsába; járvány alatti erdőtelepítés (5 év alatt 2 millió új fa); 2021 tavaszán Jessica és lányai Londonban (Downing Street, National Gallery), Chease és Angelina a Szimien-hegységben és Nairobiban (geotermikus energia, 2 inkubátor); 2022. július 22-én a fekete-tengeri gabonamegállapodás hatása; 2024 nyarán anya és lánya a Monetáris Tanácsban; 2024. október 12-én családi vacsora a Palazzo Versacében.
+
+### 2025–2026-os események
+- **2025. február 10. – Kőolajkitermelés környezethasználati díja:** A Royal Oil Group hordónkénti díjának több mint kétszeresére emelése.
+- **2025. június 22. – Jemeni légicsapások:** Precíziós csapások a húszik észak-jemeni létesítményeire, rakétaindító állásaira és drónraktáraira.
+- **2025 – Hormuzi-szoros és Panama-csatorna:** Rendkívüli parlamenti ülés (a Hormuzi-szoros lezárását Waikiki hadüzenetnek tekinti).
+- **2025. július 4. – Washingtoni ünnepség:** A királyi család részvétele az USA 249. évfordulóján a Fehér Házban.
+- **2025 – Sajtóbeszélgetés Sydney Sweeney-vel:** Közös sajtóesemény a színésznő farmerreklámját követően.
+- **2025 második fele – Ukrajna első WUD-kötvénykibocsátása:** WUD-ban denominált ukrán államkötvény (az addigi második legnagyobb WUD-kibocsátás).
+- **2026. február 7. – Raimondo és Selena esküvője:** A vőlegény szülei a Hercegi Palotában.
+- **2026. február vége – Apa és fia a parlamenti vita előtt:** Egyeztetés az iráni konfliktus parlamenti felhatalmazása előtt.
+- **2026 tavasza – A caracasi olajmegállapodás:** George Bush külügyminiszter és Rick Santorum kereskedelmi miniszter tárgyalása az átmeneti vezetéssel.
+- **2026 – Fúziós erőmű terve Texasban:** Chease Young, Donald Trump és Texas kormányzójának több tízmilliárd dolláros megállapodása a Techno Industries-zal az USA első kereskedelmi fúziós erőművéről.
+- **2026 – Lindsey Graham búcsúztatása:** Amerikai út a dél-karolinai szenátor temetésére.
+- **Közösségi életképek:** Újra fény gyúlt a kikötő fölött, mozaik az aluljáró falán, befutó a kikötőtéren, kóruspróba a bazaltkápolnában, kenyérsütés az udvari kemencében, harangszó az ifjúsági regattán.
+
+### Magánéleti portré (`chease-and-jessica-private.html`)
+- Tematikus esszék a példamutató partnerségről, a havannai nászútról, a koronázásról, az Amerikai Unióról és a családról mint az állami folytonosság alapjáról.
