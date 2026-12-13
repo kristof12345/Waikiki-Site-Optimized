@@ -100,3 +100,40 @@ Az Egyesült Afrikai Nemzetek projekt lezárását és a Covid-19 válság tapas
 
 ## Összegzés: A Monroe-elv Waikiki módra
 Waikiki a térségben a stabilitás, a kiszámítható partnerségek és a közös növekedés politikáját képviseli. A külpolitikai üzenet lényege, hogy a regionális ellátási láncokhoz kapcsolódó országok beruházásokhoz, technológiai együttműködésekhez és nagyobb biztonsághoz jutnak, miközben a közös szabályok és a fegyelmezett végrehajtás a hosszú távú jólétet támogatja. Ez a megközelítés biztosítja, hogy a globális bizonytalanságok idején is fennmaradjon a térség stabilitása, és Waikiki a világ egyik legbiztonságosabb és legsikeresebb államaként működjön tovább.
+
+
+## Nemzetközi megállapodások, szövetségek és diplomáciai csúcsok (Weboldal kiegészítés)
+
+- **Atomhatalmak Szövetsége és New York-i Békeszerződés:** Az **Ázsiai Unió** kötelezése **5000 milliárd dolláros jóvátétel** megfizetésére.
+- **NATO-csatlakozás:** **Angelina Chease 2023 nyarától** szorgalmazta a csatlakozást; **népszavazást követően** lépett be Waikiki **2025 elején**.
+- **Izraeli Védelmi Partnerség:** **2024-ben** bejelentett **Iron Dome 2.0** rendszer; **Benjamin Netanjahu** miniszterelnökkel Jeruzsálemben tartott csúcstalálkozó; **40 milliárd dollár** értékű rakétavédelmi és kiberbiztonsági megállapodás.
+- **Transzatlanti Szabadkereskedelem (TAFTA):** **2017**-es alapítás, **59 nemzet**, **legfeljebb 5%-os** általános importvám és vámmentes kétoldalú megállapodások.
+- **Fenntartható Kereskedelmi Megállapodás:** **2021**-ben kötött egyezmény Waikiki, Oroszország, Szaúd-Arábia és az Egyesült Afrikai Nemzetek részvételével.
+- **Made in America 2025:** **Chease Young** indította **2023-ban**, **500 milliárd WUD** keretösszeggel.
+- **Világkormány:** **37 nemzet**, az **Európai Unió** és az **ASEAN** részvételével indult.
+- **Óceáni Partnerségi Charta:** **2018-ban ratifikált** csendes-óceáni klímareziliencia-, gazdasági és biztonsági szövetség.
+- **Elit Globális Fórumok:** **Raimondo Chease 2017-ben** csatlakozott a **Trilaterális Bizottsághoz**.
+- **Regionális csúcstalálkozók:** **2014-es Addisz-Abebában** aláírt **Afrikai Egység Charta** támogatása; **2021-es tokiói találkozó Kisida Fumio** japán miniszterelnökkel; **Emmanuel Macron** és **Olaf Scholz** klíma- és gazdaságpolitikai tárgyalásai; a királyi család részvétele **III. Károly király 2023-as koronázásán**; Chease Young részvétele Trump első beiktatásán, majd **Raimondo és Selena részvétele Donald Trump 2025-ös második beiktatásán**.
+
+## A Diplomáciai Flotta Repülőgépei (`plane.html`)
+
+### Air Force One — Boeing 7107-B (Diktátori Zászlóshajó)
+- **Műszaki adatok:** 6 db Rolls-Royce Titan XWB hajtómű, hossz: **102 m**, szárnyfesztávolság: **94 m**, hatótáv: **16 400 km** (légi utántöltéssel), max. sebesség: **1 000 km/h**, csúcsmagasság: **13 700 m**, szükséges kifutópálya: **3 500 m**; Antonov An-225 stílusú dupla vezérsík.
+- **Kétszintes fedélzeti tervrajz (500 m² belső terület — felső fedélzet 210 m², főfedélzet 290 m², 12 zóna):**
+  - *01–02:* Pilótafülke és 8 fős válságszoba (55 m²)
+  - *03:* Királyi nappali szalon (50 m²)
+  - *04–05:* Két teljes hálószoba jacuzzival (80 m²)
+  - *06:* Felső Sky Bár és rotunda (25 m²)
+  - *07–08:* Előcsarnok és 12 fős bankett (95 m²)
+  - *09:* Bárok és videokonferencia-terem (65 m²)
+  - *10–11:* Molekuláris főkonyha + 16 miniszteri fülke + 8 sajtómunkaállomás (24 ülés, 95 m²)
+  - *12:* Orvosi műtő/intenzív és Királyi Gárda fegyverszoba (35 m²)
+
+### Royal Concorde — Lockheed Martin Concorde V2 (Szuperszonikus Királyi Gép)
+- **Műszaki adatok:** 4 db Rolls-Royce Olympus 1000 hajtómű, hossz: **64 m**, szárnyfesztávolság: **26 m**, hatótáv: **8 800 km**, max. sebesség: **2 400 km/h**, csúcsmagasság: **18 300 m**, kifutópálya: **3 400 m**; fedélzeti molekuláris konyha.
+
+### Air Force II és III — Boeing 747-8I (Diplomáciai Repülőgép)
+- **Műszaki adatok:** 4 db General Electric GEnx-2B67 hajtómű, hossz: **76 m**, szárnyfesztávolság: **68 m**, hatótáv: **15 000 km**, max. sebesség: **988 km/h**, csúcsmagasság: **13 100 m**, kifutópálya: **2 800 m**; ovális iroda, helyzetelemző terem, médiaközpont (10 újságíró számára).
+
+### Dinasztia — Boeing 777-200 ER (Családi Repülőgép)
+- **Műszaki adatok:** 2 db General Electric GE90 hajtómű, hossz: **64 m**, szárnyfesztávolság: **61 m**, hatótáv: **14 300 km** (az eredeti diktátori repülőgépből átalakítva).

@@ -56,3 +56,24 @@ Jennifer Chease és Tyler Posey Waikiki meghatározó szenátorai, akik a modern
 ## Összegzés
 Jennifer Chease és Tyler Posey munkássága szintézist teremt a pénzügyi fegyelem, az állami kapacitás és a technológiai nyitottság között. Koherens reformjaik kézzelfogható, mindennapi előnyöket hoznak a polgároknak: gyorsabb és biztonságosabb közszolgáltatások, javuló egészségi kimenetek, rugalmasabb oktatási rendszer és versenyképesebb vállalati környezet. Pályájuk a waikiki‑i állam stratégiai céljaival összhangban erősíti az ország hosszú távú stabilitását és jólétét.
 
+
+
+## Részletes életrajzi és politikai mérföldkövek (`jennifer-and-tyler-detailed.html`)
+
+### Korai évek és tanulmányok (1992–2014)
+- **Jennifer (szül. 1994, Washington):** Első befektetései (2002, 2010), divatipari tanulmányok; **2005. augusztus 4-én** hercegnővé koronázása; szerkesztőségi munka az andoveri iskolaújságnál.
+- **Tyler (szül. 1992, Santa Monica):** Útja a forgatástól a műhelyig; találkozás Jenniferrel az egyetemen (**2012 ősze**); az első iskolai számítógépek átadása.
+- **2014:** A *Miss Supranational* döntője a Nova Aurelia Kulturális Központban.
+
+### Szenátusi, gazdasági és technológiai mérföldkövek (2015–2024)
+- **2015–2016:** Két hely a szenátusban (2015); beruházási meghallgatások; 2016. januári évértékelő és üdülő ajándékozása (majd 2018-ban is).
+- **2017:** Közgazdasági mesterdiploma; **2017. október 16-án** Tyler hercegi koronázása.
+- **Divat és kultúra:** A párizsi divathét kulisszái; waikiki lenszövet egy nemzetközi kapszulakollekcióban; waikiki formatervezési biennálé; Gucci, Prada és Armani társtulajdonosi szerep; 2018-as thaiföldi családi út (Ajutthaja) és cannes-i vacsora.
+- **2019–2021:** Ösztöndíj táncosoknak és fiatal alkotóknak (*Waikiki Jövője Ifjúsági Alapítvány* Angelinával, 2019 nyara); **15 millió dollár** felajánlása a fővárosi levegőminőség-mérő hálózatra (2020); két hét Tokióban a Chease testvérekkel (2021. március 17-i visszaérkezéssel); londoni és dubrovniki látogatás (2021 tavasza/júniusa, digitális múzeumi hálózat).
+- **2023. szeptember 2. – Az AUREX indulása:** *Aurelia Exchange* (*AUR* token, 1 token = 1 gramm arany fedezet) bemutatása az exportőröknek.
+- **2024:** A *Tiszta Víz kezdeményezés* élő szenátusi tévévitája Angelinával (2024. augusztus); a **Waikiki Nexus** zárt, állami felügyeletű MI-rendszer prototípusának bemutatása (2024 ősze); nemzetbiztonsági gyakorlat hamis kikötői riasztások felismerésére; pohárköszöntő Angelina esküvőjén (2024. október 12.).
+
+### 2025–2026-os események és záró életképek
+- **2025. július 4.:** Amerikai függetlenség napja Washingtonban (USA 249. évfordulója).
+- **2026 eleje – Grönlandi egyeztetés és budapesti látogatás:** Zárt körű európai és észak-atlanti tárgyalások, a grönlandi kikötők polgári használatának kérdése.
+- **Közösségi életképek:** Kenyérgyümölcs a mérlegen, iskolai kerámiák a domboldali kemencénél, gyerekkönyvek a könyvtárbuszon, az árnyjáték első estéje.
