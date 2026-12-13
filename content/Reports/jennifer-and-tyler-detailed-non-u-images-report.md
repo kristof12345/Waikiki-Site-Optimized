@@ -11,8 +11,8 @@ Audit of image files referenced on `en/jennifer-and-tyler-detailed.html` and `hu
 | **Images NOT ending with `-U`** | **101 (97 unique)** |
 | — `UniversalUpscaler_*.jpg` (without `-U`) | 1 |
 | — other `images/` filenames (without `-U`) | 100 (96 unique) |
-| — Ending with `-X` | 7 |
-| — Without `-U` or `-X` suffix | 94 (90 unique) |
+| — Ending with `-X` | 28 |
+| — Without `-U` or `-X` suffix | 73 (69 unique) |
 | Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 101 (101 non-`-U`, 0 `-U`); `en/` has 2 (2 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
 
 > **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 97 unique non-`-U` content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk. Note: 4 file(s) are referenced twice on the page.
@@ -24,34 +24,34 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | # | Filename | Section (HU) | Locales |
 | ---: | :--- | :--- | :--- |
 | 1 | `jennifer-tyler-roma.jpg` | Hero | hu, en |
-| 2 | `bekezdes-01-1.jpg` | Jennifer első befektetései | hu |
-| 3 | `bekezdes-02-1.jpg` | Jennifer első befektetései | hu |
-| 4 | `bekezdes-03-1.jpg` | A nap, amikor Jennifer hercegnő lett | hu |
-| 5 | `bekezdes-04-1.jpg` | Az andoveri iskolaújság szerkesztőségében | hu |
+| 2 | `bekezdes-01-1-X.jpg` | Jennifer első befektetései | hu |
+| 3 | `bekezdes-02-1-X.jpg` | Jennifer első befektetései | hu |
+| 4 | `bekezdes-03-1-X.jpg` | A nap, amikor Jennifer hercegnő lett | hu |
+| 5 | `bekezdes-04-1-X.jpg` | Az andoveri iskolaújság szerkesztőségében | hu |
 | 6 | `jennifer-chease.jpg` | Tyler útja a forgatástól a műhelyig | hu |
 | 7 | `tyler-posey.jpg` | Tyler útja a forgatástól a műhelyig | hu |
-| 8 | `bekezdes-06-1.jpg` | Tyler útja a forgatástól a műhelyig | hu |
+| 8 | `bekezdes-06-1-X.jpg` | Tyler útja a forgatástól a műhelyig | hu |
 | 9 | `jennifer-tyler-egyetem.jpg` | Találkozás az egyetemen | hu |
-| 10 | `bekezdes-08-1.jpg` | Találkozás az egyetemen | hu |
+| 10 | `bekezdes-08-1-X.jpg` | Találkozás az egyetemen | hu |
 | 11 | `jennifer-tyler-gepatadas.jpg` | Az első iskolai számítógépek átadása | hu |
-| 12 | `bekezdes-10-1.jpg` | Az első iskolai számítógépek átadása | hu |
-| 13 | `bekezdes-11-1.jpg` | A Miss Supranational döntője | hu |
-| 14 | `bekezdes-12-1.jpg` | A Miss Supranational döntője | hu |
-| 15 | `bekezdes-13-1.jpg` | Két hely a szenátusban | hu |
-| 16 | `bekezdes-14-1.jpg` | Két hely a szenátusban | hu |
-| 17 | `bekezdes-15-1.jpg` | Beruházási meghallgatások a szenátusban | hu |
-| 18 | `bekezdes-16-1.jpg` | Beruházási meghallgatások a szenátusban | hu |
+| 12 | `bekezdes-10-1-X.jpg` | Az első iskolai számítógépek átadása | hu |
+| 13 | `bekezdes-11-1-X.jpg` | A Miss Supranational döntője | hu |
+| 14 | `bekezdes-12-1-X.jpg` | A Miss Supranational döntője | hu |
+| 15 | `bekezdes-13-1-X.jpg` | Két hely a szenátusban | hu |
+| 16 | `bekezdes-14-1-X.jpg` | Két hely a szenátusban | hu |
+| 17 | `bekezdes-15-1-X.jpg` | Beruházási meghallgatások a szenátusban | hu |
+| 18 | `bekezdes-16-1-X.jpg` | Beruházási meghallgatások a szenátusban | hu |
 | 19 | `jennifer-and-tyler-policy-public-hearing-027.jpg` | Meghatalmazás próbája a digitális ügyfélszolgálaton | hu |
 | 20 | `jennifer-and-tyler-state-archives-presentation-093.jpg` | Meghatalmazás próbája a digitális ügyfélszolgálaton | hu |
 | 21 | `jennifer-and-tyler-state-citizenship-reception-081.jpg` | Az elektronikus kézbesítés próbája két azonos nevű ügyféllel | hu |
 | 22 | `jennifer-and-tyler-policy-public-hearing-027.jpg` | Az elektronikus kézbesítés próbája két azonos nevű ügyféllel | hu |
-| 23 | `bekezdes-17-1.jpg` | A januári évértékelő és az üdülő kulcsa | hu |
+| 23 | `bekezdes-17-1-X.jpg` | A januári évértékelő és az üdülő kulcsa | hu |
 | 24 | `jennifer-tyler-piac.jpg` | Próbanap a piaci árusokkal | hu |
-| 25 | `bekezdes-19-1.jpg` | Próbanap a piaci árusokkal | hu |
-| 26 | `bekezdes-20-1.jpg` | A közgazdasági mesterdiploma | hu |
+| 25 | `bekezdes-19-1-X.jpg` | Próbanap a piaci árusokkal | hu |
+| 26 | `bekezdes-20-1-X.jpg` | A közgazdasági mesterdiploma | hu |
 | 27 | `jennifer-tyler-koronazas.jpg` | Tyler koronázásának napja | hu |
-| 28 | `bekezdes-22-1.jpg` | Tyler koronázásának napja | hu |
-| 29 | `bekezdes-23-1.jpg` | A párizsi divathét kulisszái mögött | hu |
+| 28 | `bekezdes-22-1-X.jpg` | Tyler koronázásának napja | hu |
+| 29 | `bekezdes-23-1-X.jpg` | A párizsi divathét kulisszái mögött | hu |
 | 30 | `bekezdes-24-1.jpg` | A párizsi divathét kulisszái mögött | hu |
 | 31 | `parizsi-szinproba-1.jpg` | Milyen színű a selyem? | hu |
 | 32 | `parizsi-szinproba-2.jpg` | Milyen színű a selyem? | hu |
@@ -62,14 +62,14 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 37 | `jennifer-and-tyler-contemporary-economy-linen-workshop-100.jpg` | Ülő ruhapróba a waikiki formatervezési biennálén | hu |
 | 38 | `udvari-textilarchivum-1.jpg` | Díszkabát kerül az állami textilgyűjteménybe | hu |
 | 39 | `udvari-textilarchivum-2.jpg` | Díszkabát kerül az állami textilgyűjteménybe | hu |
-| 40 | `bekezdes-25-1.jpg` | Éjszakai próba az optikai hálózaton | hu |
+| 40 | `bekezdes-25-1-X.jpg` | Éjszakai próba az optikai hálózaton | hu |
 | 41 | `jennifer-tyler-thaifold.jpg` | A család Thaiföldön | hu |
-| 42 | `bekezdes-28-1.jpg` | A család Thaiföldön | hu |
+| 42 | `bekezdes-28-1-X.jpg` | A család Thaiföldön | hu |
 | 43 | `ajutthajai-hangok-1-X.jpg` | Ajutthaja hangos képeslapja | hu |
 | 44 | `ajutthajai-hangok-2-X.jpg` | Ajutthaja hangos képeslapja | hu |
 | 45 | `ajutthajai-hangok-3-X.jpg` | Ajutthaja hangos képeslapja | hu |
 | 46 | `jennifer-tyler-cannes.jpg` | Vacsora a cannes-i öbölben | hu |
-| 47 | `bekezdes-30-1.jpg` | Vacsora a cannes-i öbölben | hu |
+| 47 | `bekezdes-30-1-X.jpg` | Vacsora a cannes-i öbölben | hu |
 | 48 | `cannes-i-sajtoszoba-1.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
 | 49 | `cannes-i-sajtoszoba-2.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
 | 50 | `cannes-i-sajtoszoba-3.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
@@ -134,33 +134,33 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 ### other `images/` filenames without `-U` (96 unique files)
 
 - `images/jennifer-tyler-roma.jpg`
-- `images/bekezdes-01-1.jpg`
-- `images/bekezdes-02-1.jpg`
-- `images/bekezdes-03-1.jpg`
-- `images/bekezdes-04-1.jpg`
+- `images/bekezdes-01-1-X.jpg`
+- `images/bekezdes-02-1-X.jpg`
+- `images/bekezdes-03-1-X.jpg`
+- `images/bekezdes-04-1-X.jpg`
 - `images/jennifer-chease.jpg`
 - `images/tyler-posey.jpg`
-- `images/bekezdes-06-1.jpg`
+- `images/bekezdes-06-1-X.jpg`
 - `images/jennifer-tyler-egyetem.jpg`
-- `images/bekezdes-08-1.jpg`
+- `images/bekezdes-08-1-X.jpg`
 - `images/jennifer-tyler-gepatadas.jpg`
-- `images/bekezdes-10-1.jpg`
-- `images/bekezdes-11-1.jpg`
-- `images/bekezdes-12-1.jpg`
-- `images/bekezdes-13-1.jpg`
-- `images/bekezdes-14-1.jpg`
-- `images/bekezdes-15-1.jpg`
-- `images/bekezdes-16-1.jpg`
+- `images/bekezdes-10-1-X.jpg`
+- `images/bekezdes-11-1-X.jpg`
+- `images/bekezdes-12-1-X.jpg`
+- `images/bekezdes-13-1-X.jpg`
+- `images/bekezdes-14-1-X.jpg`
+- `images/bekezdes-15-1-X.jpg`
+- `images/bekezdes-16-1-X.jpg`
 - `images/jennifer-and-tyler-policy-public-hearing-027.jpg`
 - `images/jennifer-and-tyler-state-archives-presentation-093.jpg`
 - `images/jennifer-and-tyler-state-citizenship-reception-081.jpg`
-- `images/bekezdes-17-1.jpg`
+- `images/bekezdes-17-1-X.jpg`
 - `images/jennifer-tyler-piac.jpg`
-- `images/bekezdes-19-1.jpg`
-- `images/bekezdes-20-1.jpg`
+- `images/bekezdes-19-1-X.jpg`
+- `images/bekezdes-20-1-X.jpg`
 - `images/jennifer-tyler-koronazas.jpg`
-- `images/bekezdes-22-1.jpg`
-- `images/bekezdes-23-1.jpg`
+- `images/bekezdes-22-1-X.jpg`
+- `images/bekezdes-23-1-X.jpg`
 - `images/bekezdes-24-1.jpg`
 - `images/parizsi-szinproba-1.jpg`
 - `images/parizsi-szinproba-2.jpg`
@@ -170,14 +170,14 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/jennifer-and-tyler-contemporary-diplomacy-design-biennale-070.jpg`
 - `images/udvari-textilarchivum-1.jpg`
 - `images/udvari-textilarchivum-2.jpg`
-- `images/bekezdes-25-1.jpg`
+- `images/bekezdes-25-1-X.jpg`
 - `images/jennifer-tyler-thaifold.jpg`
-- `images/bekezdes-28-1.jpg`
+- `images/bekezdes-28-1-X.jpg`
 - `images/ajutthajai-hangok-1-X.jpg`
 - `images/ajutthajai-hangok-2-X.jpg`
 - `images/ajutthajai-hangok-3-X.jpg`
 - `images/jennifer-tyler-cannes.jpg`
-- `images/bekezdes-30-1.jpg`
+- `images/bekezdes-30-1-X.jpg`
 - `images/cannes-i-sajtoszoba-1.jpg`
 - `images/cannes-i-sajtoszoba-2.jpg`
 - `images/cannes-i-sajtoszoba-3.jpg`

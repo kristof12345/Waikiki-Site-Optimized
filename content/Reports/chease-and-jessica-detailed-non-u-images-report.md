@@ -11,8 +11,8 @@ Audit of image files referenced on `en/chease-and-jessica-detailed.html` and `hu
 | **Images NOT ending with `-U`** | **407** |
 | — `UniversalUpscaler_*.jpg` (without `-U`) | 3 |
 | — other `images/` filenames (without `-U`) | 404 |
-| — Ending with `-X` | 30 |
-| — Without `-U` or `-X` suffix | 377 |
+| — Ending with `-X` | 32 |
+| — Without `-U` or `-X` suffix | 375 |
 | Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 407 (407 non-`-U`, 0 `-U`); `en/` has 2 (2 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
 
 > **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 407 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
@@ -318,8 +318,8 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 293 | `szimien-csalad-3.jpg` | Chease és Angelina a Szimien-hegységben | hu |
 | 294 | `csaladi-kronika-evertekelo.jpg` | State of the Nation 2021 | hu |
 | 295 | `csaladi-kronika-evertekelo-companion.jpg` | State of the Nation 2021 | hu |
-| 296 | `az-orosz-ukran-haboru-kitorese-1.jpg` | Az orosz-ukrán háború kitörése | hu |
-| 297 | `az-orosz-ukran-haboru-kitorese-1-companion.jpg` | Az orosz-ukrán háború kitörése | hu |
+| 296 | `az-orosz-ukran-haboru-kitorese-1-X.jpg` | Az orosz-ukrán háború kitörése | hu |
+| 297 | `az-orosz-ukran-haboru-kitorese-1-companion-X.jpg` | Az orosz-ukrán háború kitörése | hu |
 | 298 | `waikiki-reakcioja-az-ukrajnai-haborura-1.jpg` | Waikiki reakciója az ukrajnai háborúra | hu |
 | 299 | `waikiki-reakcioja-az-ukrajnai-haborura-1-Y.jpg` | Waikiki reakciója az ukrajnai háborúra | hu |
 | 300 | `gazdasagpolitika-2022-1.jpg` | Gazdaságpolitika 2022 | hu |
@@ -734,8 +734,8 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/szimien-csalad-3.jpg`
 - `images/csaladi-kronika-evertekelo.jpg`
 - `images/csaladi-kronika-evertekelo-companion.jpg`
-- `images/az-orosz-ukran-haboru-kitorese-1.jpg`
-- `images/az-orosz-ukran-haboru-kitorese-1-companion.jpg`
+- `images/az-orosz-ukran-haboru-kitorese-1-X.jpg`
+- `images/az-orosz-ukran-haboru-kitorese-1-companion-X.jpg`
 - `images/waikiki-reakcioja-az-ukrajnai-haborura-1.jpg`
 - `images/waikiki-reakcioja-az-ukrajnai-haborura-1-Y.jpg`
 - `images/gazdasagpolitika-2022-1.jpg`
