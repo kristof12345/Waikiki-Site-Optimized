@@ -220,3 +220,55 @@ A Hercegi Palota, amelyet Raimondo a 16. születésnapjára, szüleitől kapott,
 
 #### A főváros üzleti negyede
 A főváros üzleti negyedében a világ legnagyobb vállalatainak központjai foglalnak helyet. Egy-egy felhőkarcoló tartozik például a Chease Investment Group, a Quantum Travel és a Royal Oil Group irodáihoz. A világ legnagyobb értékpapírpiaca, a Waikiki Tőzsde főhadiszállása is Nova Aurelia belvárosában található.
+
+
+## Waikiki Síparadicsom (`ski-paradise.html`)
+
+### Legfontosabb adatok
+- **Pályarendszer:** **1 250 km** összefüggő pályarendszer (**970 km** a Magas-Andokban, **280 km** Haiti szigetén), **500+ elnevezett sípálya** (32% Azúr, 38% Bíbor, 18% Obszidián, 12% Királyi Arany).
+- **Csúcs és szintkülönbség:** **4 850 m Pico Soberano** (2 950 m szintkülönbség).
+- **Felvonóflotta:** **180 fűtött felvonó** (Pininfarina 3S kabinok fűtött bőrülésekkel és Wi-Fi-vel; 8,5 m/s sebesség), **465 000 síelő/óra** összkapacitás.
+- **Hógarancia és energia:** Évi **365 napos** hógarancia (gleccserek + 14 000 automata hólándzsa a Laguna Espejo és Lac Azuei víztározókból); **150 MW** vízerőmű-hálózat, 100% megújuló hidro-geotermikus hóágyúzás és felvonók.
+- **Gasztronómia és életstílus:** Összesen **14 Michelin-csillag**, **38 magaslati üvegrotunda-étterem** és pezsgőszalon; **180 km** kivilágított éjszakai síelés (22:30-ig); **Waikiki One** felszerelés-komornyik és **Alpesi Privilégium Bérlet**.
+- **Alpesi mérnöki megoldások:** 240 db RTK-GPS-vezérelt hibrid PistenBully ratrak; Doppler-radar és Gazex lavinavédelem; gleccsermegőrző geotextília-takarók.
+
+### Az alpesi síbirodalom három szektora
+1. **Magas-Andok Masszívum (Brazília, Nyugati Kordillerák):** **620 km** (230 pálya), **4 850 m / 2 950 m** (Pico Soberano – Val d'Aurelia), 84 felvonó (215 000 síelő/óra). Kiemelt pontok: *Pico Soberano Koronaállomás* (4 850 m, 28,4 km-es Birodalmi Lesiklópálya), *Monte Rosa Obszervatórium* (3 200 m), *Condor Királyi Helikopterbázis* (4 420 m, 40 000 ha porhómező), *Ski Paradise Királyi Chalet-k* (3 100 m, 40 rezidencia), *Grand Palace Val d'Aurelia* (2 150 m, 200 m-es geotermikus lagúna, három 3-Michelin-csillagos étterem), *Andok Alpesi Expressz Pályaudvar* (1 900 m), *Aurelia Olimpiai Lesiklóaréna* (FIS Világkupa), *Edelweiss Termálfalu* (2 250 m, autómentes).
+2. **Nevado del Sur Gleccserkatlan (Déli-Andok, Cordillera del Sur):** **350 km** (135 pálya), **4 360 m / 2 540 m** (Cerro Cristal – Valle de los Pinos), 52 felvonó (140 000 síelő/óra). Kiemelt pontok: *Cerro Cristal Gleccserállomás*, *Aguja Real Panoráma Rotunda* (3 890 m), *Nevado Blanco Couloir-kapu* (4 120 m), *Mirador del Sur Terasz* (2 980 m), *Laguna Espejo Grand Lodge* (2 650 m), *Valle de los Pinos Völgyállomás* (1 820 m), *Királyi Sífutó- és Biatlonaréna* (2 100 m, 65 km nyomvonal), *Termas del Bosque Fürdőfalu* (2 180 m).
+3. **Haiti Magasföldi Csúcsok (Haiti-sziget, 2011):** **280 km** (135+ lejtő), **3 180 m – 0 m** szintkülönbség, 45 perces „Tengertől a csúcsig” fogaskerekű vasút + 3S felvonó (*Coral Bay* 0 m → *Köderdő Átmeneti Páholy* 1 200 m → *Haiti Gleccserkorona Resort* 3 180 m). További pontok: *Loma Esmeralda Csúcsrotunda* (2 940 m), *Karibi Horizont Napozóterasz* (2 200 m), *Lac Azuei Hóágyúzó Víztározó* (2 050 m, 4 200 hólándzsa), *Királyi Félcső és Hópark* (1 850 m), *2011-es Alapítók Pavilonja* (1 150 m).
+
+### Mérföldkövek
+- **2011:** Haiti megnyitó; **2015:** Magas-Andok bővítés; **2018:** Tengertől a csúcsig vasút; **2021:** Nevado del Sur és Monte Rosa; **2026:** Grand Palace Val d'Aurelia, 1 250 km teljes hálózat.
+
+## Természetvédelem és Nemzeti Rezervátumok (`nature.html`)
+
+### Tartományi életközösségek
+- **Waikiki tartomány:** 480+ élő korallfaj, 100% elektromos hajózás, 32 világító öböl; *Nemzeti Korallkert* (évi 300 000 hőtűrő koralltelep telepítése), *Bahía Serena* mangrove-öv, *Biolumineszcens Éjszakai Lagúna* (Fehér Flotta felügyelete, átlátszó kajakok). A **Kék Öv Egyezmény** >2 millió km² karibi és atlanti felségvizet véd.
+- **Amazónia tartomány:** **5 200 000 km²** védett erdő, 80% érintetlen mag (4 millió km² alkotmányos érintetlenségi paktum), 1 240 madárfaj; **Nemzeti Genetikai Bárka** (kriogén gránitkamrák -196 °C-on, >100 000 neotrópusi magfajta); **Orion-4 akusztikus őrszem** (WSA műholdak + napelemes lombkorona-szenzorok, 60 másodperces riasztás vadőri léghajóknak).
+- **Brazília tartomány:** 2 890 m köderdei gerinc, 1 250 km alpesi sípálya, 140+ védett zuhatag; *Andoki kondor rezervátum*, *Monte Cristal köderdei vízesések* (650 honos orchideafaj), *Gleccservízgyűjtő egyezmény*.
+
+### A 12 különleges nemzeti rezervátum (napi látogatói kvótákkal)
+- **Waikiki:** *Viñales karszt mogote rezervátum* (420 m karsztkúpok, királypálma, 180 fő/nap), *Lago Enriquillo medence* (-45 m, flamingó, orrszarvúleguán, 90/nap), *Kék Szakadék víznyelő* (202 m mély, szirti cápa, 40/nap), *El Nicho mésztufa-vízesések* (820 m, kubai trogon, 110/nap).
+- **Amazónia:** *Pantanal birodalmi vizes élőhely* (195 000 km², jabiru gólya, e-csónak), *Lençóis kvarcdűne-lagúnák* (1 550 km², 120/nap), *Roraima táblás hegyvidék* (2 810 m, kürtvirág, 50/nap), *Anavilhanas és Encontro vizek* (400 sziget, folyami delfin, 75/nap).
+- **Brazília:** *Cerrado birodalmi szavanna* (950 000 ha, sörényes farkas, vezetett szafari), *Caatinga fehérerdő rezervátum* (840 000 ha, kék ara, 60/nap), *Rio Esmeralda óriás vízesések* (180 m, 250/nap), *Chapada Diamantina kristálybarlang* (1 120 m Pai Inácio-hegy, Poço Encantado, 65/nap).
+
+## Nova Aurelia — Császári Lagúna, városrészek és okos kormányzás (`nova-aurelia.html`)
+
+- **Alapadatok:** **7,2 millió** polgár és lakos, **956 m** Sky City csúcs, **0,00%** nettó szén tranzit, **130** épített sziget.
+- **A Császári Lagúna Panorámája:**
+  - *Nagy Szuverén Piramis és Királyi Udvar:* 300 m magas törvényhozási/szimbolikus központ, 14 000 m² lépcsős függőkertek (4 teraszon), 120 MW-os napelemes üveghomlokzat, **1 200 fős Szuverén Nemzetgyűlési Amfiteátrum**.
+  - *Lagúna alatti Maglev és Tenger alatti Terminálok:* **480 km/h** sebesség, 99,4% optikai tisztaságú akril vákuumcső (5-ös kategóriájú hurrikánálló), biorock zátonyok, *Tengerkutató Megfigyelő Dóm*.
+  - *Biokalcit Védőzátony:* Elektrifikált mészkőzátony (hullámenergia 95%-át elnyeli, 12 óránként szűri a lagúnát).
+- **A 10 kiemelt városrész:** *Marina Aurelia és Királyi Jachtkikötő* (>4 000 elektromos jacht, Spirális Világítótorony Pavilon), *Via Aurelia és Ceremoniális Fórum*, *Aurelia Űrkikötő és Sztratoszférikus Repülőtér*, *A Biolumineszcens Okos Lagúna*, *Művésznegyed és Nagy Operaház*, *Királyi Tőzsde és Pénzügyi Negyed*, *Akadémiai Negyed és Csillagvizsgáló*, *Botanikus Negyed és Üvegkertek*, *Diplomatanegyed és Egyetértés Kertjei*, *Régi Piac és Kézműves Árkádok*.
+- **Történelmi ív és okos városi rendszerek:** i. sz. 46 *Portus Aurelius* (Claudius császár, 100 oszlopos naptemplom), 1840 Gyarmati Kikötő, 1999 Alapító Charta, 2012 Nyári Olimpia, 2026+ Karbonmentes Jövő; *Hulladékmentes Körforgás* (pneumatikus csőhálózat, 24 órás feldolgozás), *Megújuló Nemzeti Hálózat* (csúcsfogyasztás 3x-osa), *Univerzális Gyors Kapcsolat* (kvantumvédett ingyenes gigabites hálózat).
+
+## Utazási útmutató, turizmus és hiányzó látnivalók (`travel-guide.html`, `tourism.html`, `sights.html`)
+
+- **Turisztikai mutatók:** Évi **45 millió látogató** (ebből **35 millió** Nova Aureliában), **200 milliárd** turisztikai bevétel, **12 UNESCO világörökségi helyszín**, 50+ világszínvonalú látnivaló.
+- **Gyakorlati tudnivalók:** **1 WUD ≈ 2,30 USD** (100% készpénzmentes); időzónák: UTC -5 (Nova Aurelia) és UTC -3 (Rio, São Paulo); éghajlat: 24–31 °C; jobb oldali közlekedés; **110 V** amerikai csatlakozók; hivatalos nyelv: angol; országos **6G** és titkosított állami Wi-Fi; **Zöld Mobilitási Bérletek** (3 vagy 7 napos *Utazási Szabadság Bérlet*). Szezonok: karibi száraz évszak (dec–ápr), andoki síszezon (jún–aug).
+- **Luxusszállodák teljes névsora (a meglévő President, Atlantis, Khalifa mellett):** *Starlight Grand* (5★), *Royal Towers Residences* (5★), *Paradise Islands Water Villas* (5★), *Ski Paradise Chalets* (5★), *Amazonia Canopy Lodge* (4★ öko, Manaus), *Copacabana Imperial Palace* (5★, Rio), *Aurelia Cloud Suites* (10★, Sky City 180–210. emelet), *Laguna Azul Coral Resort* (5★, Világ-szigetek), *Monte Rosa Sky Observatory* (5★, 3 200 m), *Solaris Marina and Yacht Club* (5★, Port Royal), *Amazonia Floating River Palace* (5★, Rio Negro), *Grand Riviera Palace* (5★, 15 ha királyi kert).
+- **Látnivalók kiegészítései (`tourism.html`, `sights.html`):**
+  - *Nova Aurelia Királyi Opera:* **Lorenzo Kahele** építész tervezte és építette 5 év alatt; nyitóprodukció: *„Waikiki – A fény szimfóniája”* (háromfelvonásos krónika).
+  - *Hercegi Palota:* **200 fős személyzet** (20 séf, 12 kertész).
+  - *Nemzeti parkok nevei:* **Brazília Nemzeti Park**, **Big Cypress Nemzeti Park**, **High End Nemzeti Park**, **Alone Giant Nemzeti Park** (plusz 2020-as bővítés).
+  - *Egyéb látnivalók:* **Sydney Opera másolat** a *New Mavericks* kikötőben; **Éden-vízesés** (80 m magas vízesés a dzsungel mélyén); **Chameleon Bay**; **Rio Disneyland** waikiki témájú amazóniai esőerdő-élménnyel; a **Városfalak** egyenként 50 000 kerámiatéglából emelt 12 kapuja; a **Római templom** 100 egyforma, másik kontinensről hozott színváltós oszlopa.

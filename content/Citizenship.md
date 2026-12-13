@@ -311,3 +311,44 @@ A társadalmi béke legnagyobb ellensége az érzelmi alapú, irracionális dön
 - 3 fázisból álló felmérés (kvantitatív + AI + személyes interjú)
 - Ajánlatot kap az állampolgárságra (ha azt nem éri el, általában kap egy alternatív ajánlatot lakos-nak)
 - Ha megszerezte, onnantól minden állampolgárság egyenlő (nem számít a korábbi pontszám)
+
+
+## Előszűrési szintek, kettős állampolgárság és W-MAP protokoll (Weboldal kiegészítés)
+
+### A 6-szintű előszűrési rendszer (W-MAP protokoll)
+A **Waikiki Érdemértékelési Protokoll (W-MAP)** a jelöltek pontszáma alapján 6 előszűrési szintet különít el, és a **Kapuőr MI** a pénzügyi tranzakciók mellett **15 évnyi digitális lábnyomot** elemez:
+- **0–34 pont – Vörös szint:** Rendszer általi elutasítás („vörös vonal” kizárások vagy a civilizációs kompatibilitás küszöbének el nem érése).
+- **35–49 pont – Kék szint:** Ideiglenes státusz fiatal digitális újítók számára, hosszabb integrációs időszak szükséges.
+- **50–64 pont – Bronz szint:** Próbaidős lakos, közepes valószínűség, tartózkodási engedély biztonsági letéttel.
+- **65–79 pont – Ezüst szint:** Standard befektető, néhány éven belül állampolgársághoz vezethet elegendő gazdasági hozzájárulás esetén.
+- **80–90 pont – Arany szint:** Stratégiai partner, kiemelt feldolgozás, jó eséllyel azonnali állampolgárság kedvező feltételekkel.
+- **90+ pont – Gyémánt szint:** Kiemelt nemzeti érték, a globális újítók felső 1%-a és ultramagas nettó vagyonnal rendelkezők.
+
+### Állampolgársági kötvény és kettős állampolgárság
+- **Állampolgársági kötvény:** 100 000 és 100 000 000 WUD közötti értékben jegyezhető, 5 éves futamidővel.
+- **Kettős állampolgárság:** Alapvetően engedélyezett, azonban jogi vagy politikai konfliktus esetén a Waikiki iránti hűség élvez elsőbbséget. Nemzetbiztonsági szempontból kiemelt pozíciók betöltéséhez az egyéb állampolgárságokról való lemondás szükséges.
+
+## Vízum-, beutazási és vámszabályok (`visa.html` és `faq.html`)
+
+### SmartBorder határfilozófia
+Waikiki **120+ vízummentes vagy e-vízum partnerállammal** rendelkezik (ebből 65 szerződéses partner kölcsönös utazási szabadsággal, 30 napos, 0 WUD-os belépéssel). A **SmartBorder** érintésmentes kapuk 3D multispektrális arcfelismerő és íriszleolvasó folyosókkal működnek (<10 másodperces leolvasás, 99%-os multimodális pontosság, **12 másodperces** átlagos terminálátjutás, 100% papírmentesség).
+
+### Belépési kategóriák és engedélyek
+- **A kategória (Vízummentes turista):** AU, EU, UK, Kanada, Japán, Dél-Korea, Ausztrália, Új-Zéland, Szingapúr — 30 nap, 0 WUD, indulás előtti Waikiki One regisztrációval.
+- **B kategória (Waikiki One e-vízum):** 30 nap (egyszeri vagy többszöri belépés), 90 napos érvényesség, **35 WUD**.
+- **C kategória (Üzleti és befektetői engedély):** 90 nap/alkalom, 1–3 évig érvényes, **120 WUD**.
+- **D kategória (Tranzit és tengeri hajózás):** Légi tranzit max. 48 óra (0 WUD; 24 órás tranzit vízummentes), tengeri hajózási engedély 30 nap.
+
+### Országcsoportok szerinti feltételek
+1. **USA és Kanada:** Személyi igazolvánnyal szabad belépés (útlevél és előzetes regisztráció sem szükséges), digitális kapu, **60 nap**, 0 WUD.
+2. **EU, UK, Svájc, Ausztrália, Új-Zéland:** Útlevél + 24 órás előzetes regisztráció.
+3. **AU, Japán, Argentína, Dél-Korea, Szingapúr:** Útlevél + 48 órás előzetes regisztráció.
+4. **További partner országok:** Egyszerűsített e-Visa.
+5. **További fejlett országok:** Normál e-Visa + személyes egyeztetés.
+6. **Egyéb országok:** Előzetes vízumigénylés + személyes megjelenés.
+
+### Érkezési folyamat, vámszabályok és látogatói bérletek
+- **4 lépés az érkezésig:** 72–2 órával indulás előtt Waikiki One regisztráció → konzuli API beszállókártya-szinkron (QR-kód) → 3 másodperces SmartBorder e-kapuk → automatizált csarnok.
+- **Útlevél és hosszabbítás:** Minimum 6 hónapig érvényes útlevél + 1 üres oldal; 30 napos hosszabbítás a Waikiki One alkalmazásban **25 WUD**. Magánjachtok és magánrepülők esetén az utaslista leadása 12 órával érkezés előtt kötelező.
+- **Vám- és környezetvédelmi előírások:** Max. 1 liter égetett szesz vagy 2 liter bor, 1 000 WUD ajándékhatár; 5 000 WUD feletti készpénz digitális bejelentése kötelező. Szigorúan tilos a cigaretta és szivar, az ellenőrizetlen friss gyümölcs, zöldség, magvak és termőföld, valamint az engedély nélküli élő állatok bevitele.
+- **Turista bérletek és időjárás (`faq.html`):** **3, 7 vagy 14 napos** látogatói bérletek és **Waikiki One Tourist** kártya; évi **320 napsütéses nap** (26–30 °C).

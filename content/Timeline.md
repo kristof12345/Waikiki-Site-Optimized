@@ -167,3 +167,35 @@ Chease Young államférfiúi örökségének lényeges eleme a biztonságpolitik
 
 ## Összegzés
 Chease és Jessica közös pályája az üzleti világból indul, és Waikiki államalapításához, valamint intézményi kiépítéséhez vezet. Stratégiai és pénzügyi irányításukkal globális hatalmi pozícióba emelik az országot, amely később királyi dinasztia formájában szilárdul meg. Gazdasági és technológiai döntéseik Waikikit világszintű innovációs és pénzügyi központtá teszik, válságkezelésük pedig nemzetközi elismerést és közgazdasági Nobel-díjat hoz. A hatalomátadás után a dinasztikus modell fenntartásával támogatják gyermekeik politikai felemelkedését, miközben az ország a nyugati szövetségi rendszer egyik kulcsszereplőjévé válik. Tudományos, diplomáciai és médiamegjelenéseik tovább erősítik Waikiki globális presztízsét.
+
+
+## Történelmi korszakok és hiányzó modern mérföldkövek (`history.html`)
+
+### Történelmi korszakok (1999 előtt)
+- **Azték Birodalom (i. e. 256 – i. sz. 12):** **Acamapichtli** megválasztása (i. e. 256), **Tenochtitlan** (Amazónia provincia, Nap és Hold piramisok), **Chichén Itzá** (I. Montezuma alatt, Nova Aurelia közelében), **Machu Picchu**.
+- **Római Provincia (i. sz. 12 – 1598):** **Augustus császár** (i. sz. 12) – **Vaikikia provincia** és **Caesarion** főváros; **Hadrianus** és **Marcus Aurelius** tartózkodása; kormányzói palota, tengeri csatákra tervezett **Colosseum** és **Augustus-piramis**.
+- **Angol Gyarmat (1598 – 1945):** **I. Erzsébet királynő** 1598-ban legyőzi az utolsó római konzult; **II. (Stuart) Mária** idején (1689–1694) **Lord Beckett admirális** felszámolja a kalózkodást; **Kelet-indiai Társaság** kikötője; **IV. Vilmos** parlamenti reformjai (1830–1837); **I. Károly Palotája**, **Szent Ferenc-székesegyház**, angol kastély.
+- **Kubai Időszak (1945 – 1999):** **Tomás Estrada Palma** (1903, Guantánamo örök bérleti jog az USA-nak), **Fulgencio Batista** (1952-es puccs), **Fidel Castro** (1959–1999), **NATO katonai beavatkozás fenyegetése** 1999-ben → hatalomátadás Chease Youngnak.
+
+### Modern idővonal kiegészítései (2002–2024)
+- **2002:** **Októberben** kitör a Csendes-óceáni háború; megalakul az **Atomhatalmak Szövetsége**.
+- **2003:** Waikiki haditengerészete tengeri blokádot létesít a Csendes- és Indiai-óceánon.
+- **2005:** Több karibi sziget csatlakozik Waikikihez, köztük **Puerto Rico**; a Kapitalista Párt alakít kormányt.
+- **2006:** Pályára állítják a WNSS **Aurelia-1 központi modulját**.
+- **2008:** A **fegyvertartás jogának** bevezetése népszavazással; **20%-os GDP-növekedés** a globális válság ellenére.
+- **2009:** A **Palm Island** (első mesterséges szigetcsoport) és a 90 fokban elcsavart **Infinity Tower** átadása.
+- **2010:** **Jennifer Chease és Tyler Posey** találkozása; **Chease Young és Jessica Walker űrutazása** a WNSS fedélzetére.
+- **2011:** Internetes választási rendszer bevezetése; **Raimondo és Bailey Pickett** találkozása; **Angelina Chease** 18 évesen megszerzi BSc diplomáját.
+- **2012:** **Olimpiai játékok Nova Aureliában**; ENSZ békefenntartó misszió Afrikában.
+- **2013:** **Smith Edward** kinevezése kormányzóvá; **Colin Farrell, Kate Beckinsale és Vincent Kartheiser** provinciális helytartók; **Jessica Walker ENSZ főtitkár-helyettes** lesz.
+- **2014:** **Jennifer** politikai véleményformálóként indul; befejeződik a **Hercegi Palota** építése.
+- **2015:** Az **Inter Medic** bejelenti az élethosszabbító elixírt.
+- **2016:** Waikiki csatlakozik a **G9**-hez; **Chease Young és Elon Musk közösen megalapítják a SpaceX-et**.
+- **2017:** **Jessica Walker és Selena Gomez** konzulokká válnak.
+- **2018:** Kötelező elektronikus fizetés / készpénzmentes gazdaság; országos **ingyenes tömegközlekedés** népszavazással.
+- **2019:** 20. évforduló; **Mega Piramis** és **Királyi Óratorony** felavatása; Angelina *Waikiki Tiszta Jövő* beszéde.
+- **2020:** **Global Hope Foundation** megalapítása (Raimondo és Selena).
+- **2021:** **Angelina Chease és Taylor Lautner** 10 napos tudományos küldetése a WNSS-en.
+- **2022:** Körforgásos gazdasági stratégia (**2030-as nulla CO2-célok**); **Kaméleon mesterséges szigetcsoport** jóváhagyása.
+- **2023:** Részvétel **Javier Milei** beiktatásán; **Arany Jövő Fórum** Nova Aureliában.
+- **2024:** **CPAC találkozó** Waikikin (Chease, Bush, Trump beszéde); az államalapítás **25. évfordulója**.

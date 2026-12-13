@@ -94,3 +94,20 @@ Waikiki a multikulturalizmust kockázati tényezőként kezeli. A bevándorlási
 
 ## Áttekintés
 A Waikiki First Doktrína a demokratikus diktatúra elvére épül, amely a népi legitimitást a végrehajtó hatalom hatékonyságával egyesíti. Gazdaságpolitikáját a hazafias kapitalizmus határozza meg, ahol a kritikus szektorok nemzeti tulajdonban maradnak, a protekcionista vámok védik a hazai termelést és a jövedelemadó hiánya ösztönzi a vállalkozásokat. Társadalompolitikája a hagyományos családmodellt és a nyugati keresztény értékrendet védi, elutasítva a progresszív ideológiákat. A rendészet zéró toleranciával és fejlett technológiai eszközökkel biztosítja a közbiztonságot. Külpolitikáját a tranzakcionális realizmus jellemzi, ahol a szövetségek a kölcsönös hasznon alapulnak. A részvényes-állampolgár modell az ország tulajdonosaiként kezeli a polgárokat, akik a Nemzeti Vagyonalap hozamaiból ingyenes közszolgáltatásokat kapnak. A Waikiki First Doktrína pragmatikus válasz a globális bizonytalanságra, amely a rend, a jólét és a nemzeti büszkeség harmóniáját kínálja.
+
+
+## Kiegészítő ideológiai pillérek (Weboldal kiegészítés)
+
+### Technológiai fölény – Az innováció, mint nemzeti parancs
+- A „technológia semlegességének téveszméje” elutasítása: a digitális és ipari szuverenitás védelmében a külföldi technológiai szereplők szigorú állami felügyelet alatt állnak a személyes adatok védelme érdekében.
+- Kiemelt nemzeti áttörések: az **Inter Medic élethosszabbító elixír** és a **Techno Industries fúziós energiarendszerei**.
+
+### Környezetvédelem – Gazdasági realizmus, mérhető környezetvédelem
+- A szimbolikus zöldpolitika elutasítása: diverzifikált energiamix (naperőműparkok, tengeri szélerőművek, nukleáris kapacitás és a fosszilis energiahordozók ellenőrzött kiaknázása).
+- A **Kék Öv Egyezmény** az óceánok és tengeri ökoszisztémák védelmére.
+
+### Folytonosság – A Chease-dinasztia szerepe
+- A monarchia mint „élő intézmény”, amelyben a királyi család tagjai konkrét állami funkciókat töltenek be: **Chease Young** kancellár, **Raimondo Chease** diktátor, **Jessica Walker** a Nemzeti Bank élén, **Angelina Chease** a környezetvédelemben, **Jennifer Chease** a társadalmi fejlődésben.
+
+### Teljes fiskális centralizáció
+- Minden állami bevétel **egyetlen központi számlára** folyik be (elkülönített alapok nélkül), gazdasági visszaesések idején pedig a Nemzeti Vagyonalap tartalékai azonnal áthidalják a hiányt.

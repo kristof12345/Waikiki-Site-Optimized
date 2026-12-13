@@ -269,3 +269,15 @@ Az ügyészség üldözi a bűncselekményeket, fellép más jogsértő cselekm�
 A legfőbb ügyészt az ügyészek közül az igazságügyminiszter javaslatára a Kongresszus választja hét évre.
 Az ügyészi szervezetet a legfőbb ügyész vezeti és irányítja, kinevezi az ügyészeket és évente beszámol tevékenységéről a Parlamentnek.
 Az ügyészek rangsor szerint alárendelt felelős tisztségviselők, akiket nem lehet áthelyezni, felfüggeszteni, nyugállományba helyezni vagy elbocsátani, a törvényben meghatározott esetek kivételével.
+
+
+## Alkotmányos kiegészítő rendelkezések (`constitution.html`)
+
+A weboldalon szereplő bővített alkotmányszöveg az alábbi lényeges kiegészítő cikkeket és részleteket tartalmazza:
+- **Alapvetések:** A **2000-es országos népszavazással** való elfogadás; a kiegyensúlyozott, átlátható költségvetési gazdálkodás célja a nemzeti vagyon felhalmozása; az állampolgári öngondoskodás és egyéni kezdeményezőkészség ösztönzése.
+- **Állami jelképek és királyi jogkörök:** A királyi cím öröklési rendje (fiúág, koronahercegi cím, ennek hiányában a Király legidősebb leánya); a Király kegyelmezési joga.
+- **Alapjogok:** **Az 1999 előtti kommunista törvények el nem ismerése**; a **digitális infrastruktúra mint nemzeti stratégiai jelentőségű vagyon**.
+- **Államszervezet, Parlament és Kormány:** Plenáris ülés határozatképessége (**kétharmados jelenlét** mindkét kamarában); vizsgálóbizottságok és interpellációs jog; Szenátus és Kongresszus törvényalkotási viszonya; az Elnök, az igazságügyi és az oktatási miniszter részletezett feladatai.
+- **Bíróságok:** **Négyszintű bírósági rendszer** (megyei bíróságok, regionális bíróságok, fellebbviteli bíróságok, Legfelsőbb Bíróság); a **Bírói Kar Legfelsőbb Tanácsa**; a bírói kinevezés feltételei.
+- **Önkormányzatiság, jogszabályok és rendkívüli jogrend:** Kötelező érvényű helyi népszavazás; évi legalább egyszeri lakossági fórum; gyorsított eljárás alóli kivételek (alkotmánymódosítás, hadiállapot, békekötés); hadiállapot kihirdetésének szabályai külső támadás esetén.
+- **Választójog:** Pártként való induláshoz **legalább 1 millió támogatás**, frakcióalakításhoz meghatározott küszöb szükséges.
