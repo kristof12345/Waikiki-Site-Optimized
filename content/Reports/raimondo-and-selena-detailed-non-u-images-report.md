@@ -7,15 +7,14 @@ Audit of image files referenced on `en/raimondo-and-selena-detailed.html` and `h
 | Metric | Count |
 | :--- | ---: |
 | Total content image references (`../images/`) | 273 (272 unique) |
-| Images ending with `-U` | 197 (196 unique) |
-| **Images NOT ending with `-U`** | **76** |
-| — `UniversalUpscaler_*.jpg` (without `-U`) | 3 |
+| Images ending with `-U` | 200 (199 unique) |
+| **Images NOT ending with `-U`** | **73** |
 | — `image-*.jpg` (without `-U`) | 73 |
 | — Ending with `-X` | 49 |
-| — Without `-U` or `-X` suffix | 27 |
+| — Without `-U` or `-X` suffix | 24 |
 | Locale parity (`en/` vs `hu/`) | Identical (same 273 images in identical order) |
 
-> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 76 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
+> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 73 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
 
 ## Complete List (Page Order)
 
@@ -92,19 +91,10 @@ Audit of image files referenced on `en/raimondo-and-selena-detailed.html` and `h
 | 69 | `image-86.jpg` | Trump wins the US presidential election again |
 | 70 | `image-87.jpg` | Trump wins the US presidential election again |
 | 71 | `image-88.jpg` | Trump wins the US presidential election again |
-| 72 | `UniversalUpscaler_3a5da0f0-f8de-44e3-a178-77d1a1d7b358.jpg` | Iranian War |
-| 73 | `UniversalUpscaler_4a5da0f0-f8de-44e3-a178-77d1a1d7b358.jpg` | Iranian War |
-| 74 | `UniversalUpscaler_5a5da0f0-f8de-44e3-a178-77d1a1d7b358.jpg` | Iranian War |
-| 75 | `image-94-X.jpg` | Iranian War |
-| 76 | `image-93-X.jpg` | Iranian War |
+| 72 | `image-94-X.jpg` | Iranian War |
+| 73 | `image-93-X.jpg` | Iranian War |
 
 ## Breakdown by Filename Pattern
-
-### `UniversalUpscaler_*.jpg` without `-U` (3 files)
-
-- `images/UniversalUpscaler_3a5da0f0-f8de-44e3-a178-77d1a1d7b358.jpg`
-- `images/UniversalUpscaler_4a5da0f0-f8de-44e3-a178-77d1a1d7b358.jpg`
-- `images/UniversalUpscaler_5a5da0f0-f8de-44e3-a178-77d1a1d7b358.jpg`
 
 ### `image-*.jpg` without `-U` (73 files)
 
