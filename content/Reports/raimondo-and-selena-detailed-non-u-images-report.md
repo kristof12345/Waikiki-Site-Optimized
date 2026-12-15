@@ -7,15 +7,14 @@ Audit of image files referenced on `en/raimondo-and-selena-detailed.html` and `h
 | Metric | Count |
 | :--- | ---: |
 | Total content image references (`../images/`) | 273 |
-| Images ending with `-U` | 199 |
-| **Images NOT ending with `-U`** | **74** |
+| Images ending with `-U` | 200 |
+| **Images NOT ending with `-U`** | **73** |
 | — `image-*.jpg` (without `-U`) | 73 |
-| — other `images/` filenames (without `-U`) | 1 |
 | — Ending with `-X` | 49 |
-| — Without `-U` or `-X` suffix | 25 |
+| — Without `-U` or `-X` suffix | 24 |
 | Locale parity (`en/` vs `hu/`) | Identical (same 273 images in identical order) |
 
-> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 74 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
+> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 73 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
 
 ## Complete List (Page Order)
 
@@ -92,9 +91,8 @@ Audit of image files referenced on `en/raimondo-and-selena-detailed.html` and `h
 | 69 | `image-86.jpg` | Trump wins the US presidential election again |
 | 70 | `image-87.jpg` | Trump wins the US presidential election again |
 | 71 | `image-88.jpg` | Trump wins the US presidential election again |
-| 72 | `raimondo-selena-garden-wedding.jpg` | Raimondo and Selena's wedding |
-| 73 | `image-94-X.jpg` | Iranian War |
-| 74 | `image-93-X.jpg` | Iranian War |
+| 72 | `image-94-X.jpg` | Iranian War |
+| 73 | `image-93-X.jpg` | Iranian War |
 
 ## Breakdown by Filename Pattern
 
@@ -173,7 +171,3 @@ Audit of image files referenced on `en/raimondo-and-selena-detailed.html` and `h
 - `images/image-88.jpg`
 - `images/image-94-X.jpg`
 - `images/image-93-X.jpg`
-
-### other `images/` filenames without `-U` (1 file)
-
-- `images/raimondo-selena-garden-wedding.jpg`
