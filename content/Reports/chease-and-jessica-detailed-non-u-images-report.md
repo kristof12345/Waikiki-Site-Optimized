@@ -11,8 +11,8 @@ Audit of image files referenced on `en/chease-and-jessica-detailed.html` and `hu
 | **Images NOT ending with `-U`** | **414** |
 | — `UniversalUpscaler_*.jpg` (without `-U`) | 3 |
 | — other `images/` filenames (without `-U`) | 411 |
-| — Ending with `-X` | 155 |
-| — Without `-U` or `-X` suffix | 259 |
+| — Ending with `-X` | 190 |
+| — Without `-U` or `-X` suffix | 224 |
 | Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 414 (414 non-`-U`, 0 `-U`); `en/` has 2 (2 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
 
 > **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 414 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
@@ -23,7 +23,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 
 | # | Filename | Section (HU) | Locales |
 | ---: | :--- | :--- | :--- |
-| 1 | `UniversalUpscaler_13200b7d-454a-405a-838e-f6c8924fe894.jpg` | Hero | hu, en |
+| 1 | `UniversalUpscaler_13200b7d-454a-405a-838e-f6c8924fe894-X.jpg` | Hero | hu, en |
 | 2 | `chease-early-economics-X.jpg` | Chease Young tanulmányai | hu |
 | 3 | `chease-stanford-X.jpg` | Chease Young tanulmányai | hu |
 | 4 | `chease-starlight-office-X.jpg` | Chease első vállalkozása | hu |
@@ -31,7 +31,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 6 | `csaladi-kronika-starlight-X.jpg` | Találkozás Jessicával | hu |
 | 7 | `chease-jessica-hu-003-1-X.jpg` | Találkozás Jessicával | hu |
 | 8 | `chease-jessica-hu-003-2-X.jpg` | Találkozás Jessicával | hu |
-| 9 | `csaladi-pillanat-szingapur.jpg` | Házasság és nászút | hu |
+| 9 | `csaladi-pillanat-szingapur-X.jpg` | Házasság és nászút | hu |
 | 10 | `csaladi-kronika-naszut-X.jpg` | Házasság és nászút | hu |
 | 11 | `chease-jessica-hu-004-1-X.jpg` | Házasság és nászút | hu |
 | 12 | `chease-jessica-hu-004-2-X.jpg` | Házasság és nászút | hu |
@@ -49,7 +49,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 24 | `chease-jessica-hu-009-2-v2-X.jpg` | Külföldi támogatás | hu |
 | 25 | `p010-1.png` | Fosszilis energiahordozók | hu |
 | 26 | `p010-2.png` | Fosszilis energiahordozók | hu |
-| 27 | `csaladi-pillanat-reszveny.jpg` | Kereskedelem és befektetések | hu |
+| 27 | `csaladi-pillanat-reszveny-X.jpg` | Kereskedelem és befektetések | hu |
 | 28 | `p011-1.png` | Kereskedelem és befektetések | hu |
 | 29 | `p011-2.png` | Kereskedelem és befektetések | hu |
 | 30 | `chease-jessica-hu-012-1-v3-X.jpg` | A Csendes-óceáni háború kitörése | hu |
@@ -68,12 +68,12 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 43 | `p017-2.png` | Waikiki fejlődése | hu |
 | 44 | `p018-1.png` | További tartományok | hu |
 | 45 | `p018-2.png` | További tartományok | hu |
-| 46 | `csaladi-pillanat-vasuti-csatlakozas.jpg` | Az Amerikai Unió megalapítása | hu |
+| 46 | `csaladi-pillanat-vasuti-csatlakozas-X.jpg` | Az Amerikai Unió megalapítása | hu |
 | 47 | `chease-jessica-hu-019-1-X.jpg` | Az Amerikai Unió megalapítása | hu |
 | 48 | `p019-2.png` | Az Amerikai Unió megalapítása | hu |
 | 49 | `allami-pecset-1-X.jpg` | Az első állami pecsétnyomó a levéltárba kerül | hu |
 | 50 | `allami-pecset-2-X.jpg` | Az első állami pecsétnyomó a levéltárba kerül | hu |
-| 51 | `csaladi-pillanat-utkozteto.jpg` | Tudományos fejlesztések | hu |
+| 51 | `csaladi-pillanat-utkozteto-X.jpg` | Tudományos fejlesztések | hu |
 | 52 | `p020-1.png` | Tudományos fejlesztések | hu |
 | 53 | `p020-2.png` | Tudományos fejlesztések | hu |
 | 54 | `csaladi-pillanat-korhazi-eszkoz-X.jpg` | Állami befektetések | hu |
@@ -84,7 +84,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 59 | `p022-2.png` | Tudományos kutatások 2007-től | hu |
 | 60 | `p023-1.png` | Waikiki Űrállomása | hu |
 | 61 | `p023-2.png` | Waikiki Űrállomása | hu |
-| 62 | `csaladi-pillanat-vetitoszoba.jpg` | Jessica Walker filmszerepei | hu |
+| 62 | `csaladi-pillanat-vetitoszoba-X.jpg` | Jessica Walker filmszerepei | hu |
 | 63 | `p024-1.png` | Jessica Walker filmszerepei | hu |
 | 64 | `p024-2.png` | Jessica Walker filmszerepei | hu |
 | 65 | `chease-and-jessica-economy-reserve-audit-028-X.jpg` | Jessica Walker első jegybankelnöki kinevezése | hu |
@@ -100,18 +100,18 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 75 | `csaladi-pillanat-bankreform-X.jpg` | Új banktörvény | hu |
 | 76 | `p028-1.png` | Új banktörvény | hu |
 | 77 | `p028-2.png` | Új banktörvény | hu |
-| 78 | `csaladi-pillanat-penzugyi-oktatas.jpg` | Chease és Jessica Nobel-díjat kapnak | hu |
+| 78 | `csaladi-pillanat-penzugyi-oktatas-X.jpg` | Chease és Jessica Nobel-díjat kapnak | hu |
 | 79 | `csaladi-kronika-dijatado-X.jpg` | Chease és Jessica Nobel-díjat kapnak | hu |
 | 80 | `chease-jessica-economics-prize-2009-X.jpg` | Chease és Jessica Nobel-díjat kapnak | hu |
 | 81 | `p029-2.png` | Chease és Jessica Nobel-díjat kapnak | hu |
 | 82 | `csaladi-kronika-loire-X.jpg` | Chease és Jessica magánutazásai | hu |
 | 83 | `p030-1.png` | Chease és Jessica magánutazásai | hu |
 | 84 | `p030-2.png` | Chease és Jessica magánutazásai | hu |
-| 85 | `csaladi-pillanat-manaus.jpg` | Waikiki alapításának 10. évfordulója | hu |
+| 85 | `csaladi-pillanat-manaus-X.jpg` | Waikiki alapításának 10. évfordulója | hu |
 | 86 | `csaladi-kronika-szigetmodell-X.jpg` | Waikiki alapításának 10. évfordulója | hu |
 | 87 | `p031-1.png` | Waikiki alapításának 10. évfordulója | hu |
 | 88 | `p031-2.png` | Waikiki alapításának 10. évfordulója | hu |
-| 89 | `csaladi-pillanat-uj-villamos.jpg` | Waikiki első évtizede | hu |
+| 89 | `csaladi-pillanat-uj-villamos-X.jpg` | Waikiki első évtizede | hu |
 | 90 | `csaladi-kronika-varosunnep-X.jpg` | Waikiki első évtizede | hu |
 | 91 | `p032-1.png` | Waikiki első évtizede | hu |
 | 92 | `p032-2.png` | Waikiki első évtizede | hu |
@@ -134,7 +134,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 109 | `csaladi-kronika-csillagvizsgalo-X.jpg` | A Hercegi Palota üvegháza | hu |
 | 110 | `uveghaz-csalad-1.jpg` | A Hercegi Palota üvegháza | hu |
 | 111 | `uveghaz-csalad-2.jpg` | A Hercegi Palota üvegháza | hu |
-| 112 | `csaladi-pillanat-svedorszag.jpg` | Chease és Jessica magánélete | hu |
+| 112 | `csaladi-pillanat-svedorszag-X.jpg` | Chease és Jessica magánélete | hu |
 | 113 | `csaladi-kronika-emirsegek-X.jpg` | Chease és Jessica magánélete | hu |
 | 114 | `p038-1.png` | Chease és Jessica magánélete | hu |
 | 115 | `p038-2.png` | Chease és Jessica magánélete | hu |
@@ -150,7 +150,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 125 | `csaladi-kronika-szenatus-X.jpg` | A kormány átalakulása 2015-ben | hu |
 | 126 | `p041-1.png` | A kormány átalakulása 2015-ben | hu |
 | 127 | `p041-2-v2.png` | A kormány átalakulása 2015-ben | hu |
-| 128 | `csaladi-pillanat-szeminariumi-szunet.jpg` | Chease és Jessica az egyetemi katedrán | hu |
+| 128 | `csaladi-pillanat-szeminariumi-szunet-X.jpg` | Chease és Jessica az egyetemi katedrán | hu |
 | 129 | `csaladi-kronika-banki-gyakorlat-X.jpg` | Chease és Jessica az egyetemi katedrán | hu |
 | 130 | `szeminarium-csalad-1.jpg` | Chease és Jessica az egyetemi katedrán | hu |
 | 131 | `szeminarium-csalad-2.jpg` | Chease és Jessica az egyetemi katedrán | hu |
@@ -162,7 +162,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 137 | `csaladi-kronika-vilagkiallitas-X.jpg` | Jelentős események 2016-ban | hu |
 | 138 | `p042-1.png` | Jelentős események 2016-ban | hu |
 | 139 | `p042-2.png` | Jelentős események 2016-ban | hu |
-| 140 | `csaladi-pillanat-muszakvaltas.jpg` | Helyszíni bejárás a kereskedelmi kikötőben | hu |
+| 140 | `csaladi-pillanat-muszakvaltas-X.jpg` | Helyszíni bejárás a kereskedelmi kikötőben | hu |
 | 141 | `kikotobejaras-csalad-1.jpg` | Helyszíni bejárás a kereskedelmi kikötőben | hu |
 | 142 | `kikotobejaras-csalad-2.jpg` | Helyszíni bejárás a kereskedelmi kikötőben | hu |
 | 143 | `kikotobejaras-csalad-3.jpg` | Helyszíni bejárás a kereskedelmi kikötőben | hu |
@@ -192,13 +192,13 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 167 | `csaladi-kronika-muhely-X.jpg` | Jennifer Chease | hu |
 | 168 | `csaladi-kronika-jennifer-tanc-X.jpg` | Jennifer Chease | hu |
 | 169 | `csaladi-pillanat-miapolis.jpg` | Nagyszabású építkezések | hu |
-| 170 | `csaladi-pillanat-miapolis-companion.jpg` | Nagyszabású építkezések | hu |
-| 171 | `donald-trump-lett-az-usa-elnoke-1.jpg` | Donald Trump lett az USA elnöke | hu |
-| 172 | `donald-trump-lett-az-usa-elnoke-1-companion.jpg` | Donald Trump lett az USA elnöke | hu |
-| 173 | `donald-trump-lett-az-usa-elnoke-2.jpg` | Donald Trump lett az USA elnöke | hu |
+| 170 | `csaladi-pillanat-miapolis-companion-X.jpg` | Nagyszabású építkezések | hu |
+| 171 | `donald-trump-lett-az-usa-elnoke-1-X.jpg` | Donald Trump lett az USA elnöke | hu |
+| 172 | `donald-trump-lett-az-usa-elnoke-1-companion-X.jpg` | Donald Trump lett az USA elnöke | hu |
+| 173 | `donald-trump-lett-az-usa-elnoke-2-X.jpg` | Donald Trump lett az USA elnöke | hu |
 | 174 | `donald-trump-lett-az-usa-elnoke-2-companion.jpg` | Donald Trump lett az USA elnöke | hu |
-| 175 | `donald-trump-intezkedesei-1.jpg` | Donald Trump intézkedései | hu |
-| 176 | `donald-trump-intezkedesei-1-companion.jpg` | Donald Trump intézkedései | hu |
+| 175 | `donald-trump-intezkedesei-1-X.jpg` | Donald Trump intézkedései | hu |
+| 176 | `donald-trump-intezkedesei-1-companion-X.jpg` | Donald Trump intézkedései | hu |
 | 177 | `klimapolitika-1.jpg` | Klímapolitika | hu |
 | 178 | `klimapolitika-1-companion.jpg` | Klímapolitika | hu |
 | 179 | `hadaszati-merfoldkovek-2017-ben-1.jpg` | Hadászati mérföldkövek 2017-ben | hu |
@@ -209,7 +209,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 184 | `csaladi-kronika-eskutetel-X.jpg` | Raimondo lett Waikiki diktátora | hu |
 | 185 | `csaladi-kronika-kinevezes.jpg` | Új kormánytagok kinevezése | hu |
 | 186 | `csaladi-kronika-kinevezes-companion.jpg` | Új kormánytagok kinevezése | hu |
-| 187 | `csaladi-pillanat-tolmacsfulke.jpg` | Jessica és Selena első konzuli munkanapja | hu |
+| 187 | `csaladi-pillanat-tolmacsfulke-X.jpg` | Jessica és Selena első konzuli munkanapja | hu |
 | 188 | `csaladi-kronika-protokolliroda-X.jpg` | Jessica és Selena első konzuli munkanapja | hu |
 | 189 | `konzulpar-csalad-1.jpg` | Jessica és Selena első konzuli munkanapja | hu |
 | 190 | `konzulpar-csalad-2.jpg` | Jessica és Selena első konzuli munkanapja | hu |
@@ -228,8 +228,8 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 203 | `megbizolevelek-2.jpg` | Két szigetország nagykövetének fogadása | hu |
 | 204 | `csaladi-kronika-kereskedelmi-ut-X.jpg` | Szabadkereskedelmi Egyezmény | hu |
 | 205 | `csaladi-kronika-kereskedelmi-ut-companion.jpg` | Szabadkereskedelmi Egyezmény | hu |
-| 206 | `csaladi-pillanat-negy-nap.jpg` | Négynapos munkahét | hu |
-| 207 | `csaladi-pillanat-negy-nap-companion.jpg` | Négynapos munkahét | hu |
+| 206 | `csaladi-pillanat-negy-nap-X.jpg` | Négynapos munkahét | hu |
+| 207 | `csaladi-pillanat-negy-nap-companion-X.jpg` | Négynapos munkahét | hu |
 | 208 | `csaladi-pillanat-allampolgarsag-X.jpg` | Bevándorlás szigorítása | hu |
 | 209 | `csaladi-pillanat-allampolgarsag-companion-X.jpg` | Bevándorlás szigorítása | hu |
 | 210 | `csaladi-kronika-urseta-elott-X.jpg` | Waikiki űrprogramja 2018-ban | hu |
@@ -237,14 +237,14 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 212 | `csaladi-kronika-urfelvetel-X.jpg` | A Columbus útja a családi fényképalbumban | hu |
 | 213 | `columbus-csalad-1-X.jpg` | A Columbus útja a családi fényképalbumban | hu |
 | 214 | `columbus-csalad-2-X.jpg` | A Columbus útja a családi fényképalbumban | hu |
-| 215 | `csaladi-pillanat-marsjaro.jpg` | Chease Young és Elon Musk űrkutatási együttműködése | hu |
-| 216 | `csaladi-pillanat-marsjaro-companion.jpg` | Chease Young és Elon Musk űrkutatási együttműködése | hu |
-| 217 | `csaladi-pillanat-tokio-vacsora.jpg` | Ázsiai körutazás | hu |
+| 215 | `csaladi-pillanat-marsjaro-X.jpg` | Chease Young és Elon Musk űrkutatási együttműködése | hu |
+| 216 | `csaladi-pillanat-marsjaro-companion-X.jpg` | Chease Young és Elon Musk űrkutatási együttműködése | hu |
+| 217 | `csaladi-pillanat-tokio-vacsora-X.jpg` | Ázsiai körutazás | hu |
 | 218 | `csaladi-kronika-angkor-X.jpg` | Ázsiai körutazás | hu |
 | 219 | `chease-young-a-vilagkormany-elnoke-lesz-1-X.jpg` | Chease Young a Világkormány elnöke lesz | hu |
 | 220 | `chease-young-a-vilagkormany-elnoke-lesz-1-Y-X.jpg` | Chease Young a Világkormány elnöke lesz | hu |
-| 221 | `csaladi-pillanat-oroksegvedelem.jpg` | Az első Világkormány intézkedései | hu |
-| 222 | `csaladi-pillanat-oroksegvedelem-companion.jpg` | Az első Világkormány intézkedései | hu |
+| 221 | `csaladi-pillanat-oroksegvedelem-X.jpg` | Az első Világkormány intézkedései | hu |
+| 222 | `csaladi-pillanat-oroksegvedelem-companion-X.jpg` | Az első Világkormány intézkedései | hu |
 | 223 | `csaladi-kronika-tengerterkep-X.jpg` | Óceáni Partnerségi Charta | hu |
 | 224 | `csaladi-kronika-oceanpart-X.jpg` | Óceáni Partnerségi Charta | hu |
 | 225 | `chease-and-jessica-diplomacy-charter-roundtable-086-X.jpg` | A segélyszállítmányok fogadása az Óceáni Partnerségi Charta keretében | hu |
@@ -254,8 +254,8 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 229 | `csaladi-pillanat-kibocsatas-companion.jpg` | Gazdaságpolitikai események 2018-ban | hu |
 | 230 | `gazdasagpolitikai-esemenyek-2018-ban-1.jpg` | Gazdaságpolitikai események 2018-ban | hu |
 | 231 | `gazdasagpolitikai-esemenyek-2018-ban-1-companion.jpg` | Gazdaságpolitikai események 2018-ban | hu |
-| 232 | `csaladi-pillanat-szavazas-utan.jpg` | Népszavazás 2018 | hu |
-| 233 | `csaladi-pillanat-szavazas-utan-companion.jpg` | Népszavazás 2018 | hu |
+| 232 | `csaladi-pillanat-szavazas-utan-X.jpg` | Népszavazás 2018 | hu |
+| 233 | `csaladi-pillanat-szavazas-utan-companion-X.jpg` | Népszavazás 2018 | hu |
 | 234 | `nepszavazas-2018-1.jpg` | Népszavazás 2018 | hu |
 | 235 | `nepszavazas-2018-1-companion.jpg` | Népszavazás 2018 | hu |
 | 236 | `nepszavazas-2018-2.jpg` | Népszavazás 2018 | hu |
@@ -273,7 +273,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 248 | `lepesek-a-globalis-felmelegedes-ellen-1-companion.jpg` | Lépések a globális felmelegedés ellen | hu |
 | 249 | `csaladi-pillanat-gat-X.jpg` | Kormányzati beruházások 2019-ben | hu |
 | 250 | `csaladi-pillanat-gat-companion-X.jpg` | Kormányzati beruházások 2019-ben | hu |
-| 251 | `csaladi-pillanat-villamosmegallo.jpg` | Waikiki fennállásának 20. évfordulója | hu |
+| 251 | `csaladi-pillanat-villamosmegallo-X.jpg` | Waikiki fennállásának 20. évfordulója | hu |
 | 252 | `csaladi-kronika-evfordulo-X.jpg` | Waikiki fennállásának 20. évfordulója | hu |
 | 253 | `chease-and-jessica-contemporary-diplomacy-ceramics-loan-078-X.jpg` | A Nemzeti Múzeum műtárgykölcsönzései a huszadik évfordulón | hu |
 | 254 | `chease-and-jessica-contemporary-state-conservation-medal-013-X.jpg` | A Nemzeti Múzeum műtárgykölcsönzései a huszadik évfordulón | hu |
@@ -281,7 +281,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 256 | `igazgatotanacs-csalad-1.jpg` | Angelina első iratcsomója az igazgatótanácsban | hu |
 | 257 | `igazgatotanacs-csalad-2.jpg` | Angelina első iratcsomója az igazgatótanácsban | hu |
 | 258 | `igazgatotanacs-csalad-3.jpg` | Angelina első iratcsomója az igazgatótanácsban | hu |
-| 259 | `csaladi-pillanat-szarvasgomba.jpg` | Itáliai körút | hu |
+| 259 | `csaladi-pillanat-szarvasgomba-X.jpg` | Itáliai körút | hu |
 | 260 | `csaladi-kronika-velence.jpg` | Itáliai körút | hu |
 | 261 | `csaladi-pillanat-jelmeztar.jpg` | A Nova Aurelia Királyi Operaház megnyitója | hu |
 | 262 | `a-nova-aurelia-kiralyi-operahaz-megnyitoja-1-X.jpg` | A Nova Aurelia Királyi Operaház megnyitója | hu |
@@ -290,8 +290,8 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 265 | `uj-politikai-programterv-1-Y.jpg` | Új politikai programterv | hu |
 | 266 | `fokozott-nemzetkozi-szerepvallalas-1.jpg` | Fokozott nemzetközi szerepvállalás | hu |
 | 267 | `fokozott-nemzetkozi-szerepvallalas-1-Y.jpg` | Fokozott nemzetközi szerepvállalás | hu |
-| 268 | `csaladi-pillanat-legikozlekedes.jpg` | Környezetvédelem | hu |
-| 269 | `csaladi-pillanat-legikozlekedes-companion.jpg` | Környezetvédelem | hu |
+| 268 | `csaladi-pillanat-legikozlekedes-X.jpg` | Környezetvédelem | hu |
+| 269 | `csaladi-pillanat-legikozlekedes-companion-X.jpg` | Környezetvédelem | hu |
 | 270 | `jegybanki-letet-1.jpg` | A jegybank nyilvános tartalékbemutatója | hu |
 | 271 | `jegybanki-letet-2.jpg` | A jegybank nyilvános tartalékbemutatója | hu |
 | 272 | `penzugyi-stabilitas-1.jpg` | Pénzügyi stabilitás | hu |
@@ -351,8 +351,8 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 326 | `made-in-america-2025-program-1-companion.jpg` | Made in America 2025 program | hu |
 | 327 | `state-of-the-nation-2023-1.jpg` | State of the Nation 2023 | hu |
 | 328 | `state-of-the-nation-2023-1-companion.jpg` | State of the Nation 2023 | hu |
-| 329 | `egyeb-esemenyek-2023-ban-1.jpg` | Egyéb események 2023-ban | hu |
-| 330 | `egyeb-esemenyek-2023-ban-1-companion.jpg` | Egyéb események 2023-ban | hu |
+| 329 | `egyeb-esemenyek-2023-ban-1-X.jpg` | Egyéb események 2023-ban | hu |
+| 330 | `egyeb-esemenyek-2023-ban-1-companion-X.jpg` | Egyéb események 2023-ban | hu |
 | 331 | `csaladi-pillanat-kotvenyek.jpg` | Nemzeti tartalékok átstrukturálása | hu |
 | 332 | `nemzeti-tartalekok-atstrukturalasa-1.jpg` | Nemzeti tartalékok átstrukturálása | hu |
 | 333 | `nemzeti-tartalekok-atstrukturalasa-1-companion.jpg` | Nemzeti tartalékok átstrukturálása | hu |
@@ -436,15 +436,15 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 411 | `013-island-choir-rehearsal-in-a-basalt-chapel-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
 | 412 | `017-community-bread-bake-at-a-brick-courtyard-oven-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
 | 413 | `021-opening-bell-at-a-youth-rowing-regatta-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
-| 414 | `UniversalUpscaler_14c6b937-7f3c-4aa9-aaf7-e06d69d2aa25.jpg` | Chease és Jessica közösségi és kulturális programjai | hu, en |
+| 414 | `UniversalUpscaler_14c6b937-7f3c-4aa9-aaf7-e06d69d2aa25-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu, en |
 
 ## Breakdown by Filename Pattern
 
 ### `UniversalUpscaler_*.jpg` without `-U` (3 files)
 
-- `images/UniversalUpscaler_13200b7d-454a-405a-838e-f6c8924fe894.jpg`
+- `images/UniversalUpscaler_13200b7d-454a-405a-838e-f6c8924fe894-X.jpg`
 - `images/UniversalUpscaler_0065c363-bc38-4e23-8d11-1e7a57223fa0.jpg`
-- `images/UniversalUpscaler_14c6b937-7f3c-4aa9-aaf7-e06d69d2aa25.jpg`
+- `images/UniversalUpscaler_14c6b937-7f3c-4aa9-aaf7-e06d69d2aa25-X.jpg`
 
 ### other `images/` filenames without `-U` (411 files)
 
@@ -455,7 +455,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/csaladi-kronika-starlight-X.jpg`
 - `images/chease-jessica-hu-003-1-X.jpg`
 - `images/chease-jessica-hu-003-2-X.jpg`
-- `images/csaladi-pillanat-szingapur.jpg`
+- `images/csaladi-pillanat-szingapur-X.jpg`
 - `images/csaladi-kronika-naszut-X.jpg`
 - `images/chease-jessica-hu-004-1-X.jpg`
 - `images/chease-jessica-hu-004-2-X.jpg`
@@ -473,7 +473,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/chease-jessica-hu-009-2-v2-X.jpg`
 - `images/p010-1.png`
 - `images/p010-2.png`
-- `images/csaladi-pillanat-reszveny.jpg`
+- `images/csaladi-pillanat-reszveny-X.jpg`
 - `images/p011-1.png`
 - `images/p011-2.png`
 - `images/chease-jessica-hu-012-1-v3-X.jpg`
@@ -492,12 +492,12 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/p017-2.png`
 - `images/p018-1.png`
 - `images/p018-2.png`
-- `images/csaladi-pillanat-vasuti-csatlakozas.jpg`
+- `images/csaladi-pillanat-vasuti-csatlakozas-X.jpg`
 - `images/chease-jessica-hu-019-1-X.jpg`
 - `images/p019-2.png`
 - `images/allami-pecset-1-X.jpg`
 - `images/allami-pecset-2-X.jpg`
-- `images/csaladi-pillanat-utkozteto.jpg`
+- `images/csaladi-pillanat-utkozteto-X.jpg`
 - `images/p020-1.png`
 - `images/p020-2.png`
 - `images/csaladi-pillanat-korhazi-eszkoz-X.jpg`
@@ -508,7 +508,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/p022-2.png`
 - `images/p023-1.png`
 - `images/p023-2.png`
-- `images/csaladi-pillanat-vetitoszoba.jpg`
+- `images/csaladi-pillanat-vetitoszoba-X.jpg`
 - `images/p024-1.png`
 - `images/p024-2.png`
 - `images/chease-and-jessica-economy-reserve-audit-028-X.jpg`
@@ -524,18 +524,18 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/csaladi-pillanat-bankreform-X.jpg`
 - `images/p028-1.png`
 - `images/p028-2.png`
-- `images/csaladi-pillanat-penzugyi-oktatas.jpg`
+- `images/csaladi-pillanat-penzugyi-oktatas-X.jpg`
 - `images/csaladi-kronika-dijatado-X.jpg`
 - `images/chease-jessica-economics-prize-2009-X.jpg`
 - `images/p029-2.png`
 - `images/csaladi-kronika-loire-X.jpg`
 - `images/p030-1.png`
 - `images/p030-2.png`
-- `images/csaladi-pillanat-manaus.jpg`
+- `images/csaladi-pillanat-manaus-X.jpg`
 - `images/csaladi-kronika-szigetmodell-X.jpg`
 - `images/p031-1.png`
 - `images/p031-2.png`
-- `images/csaladi-pillanat-uj-villamos.jpg`
+- `images/csaladi-pillanat-uj-villamos-X.jpg`
 - `images/csaladi-kronika-varosunnep-X.jpg`
 - `images/p032-1.png`
 - `images/p032-2.png`
@@ -558,7 +558,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/csaladi-kronika-csillagvizsgalo-X.jpg`
 - `images/uveghaz-csalad-1.jpg`
 - `images/uveghaz-csalad-2.jpg`
-- `images/csaladi-pillanat-svedorszag.jpg`
+- `images/csaladi-pillanat-svedorszag-X.jpg`
 - `images/csaladi-kronika-emirsegek-X.jpg`
 - `images/p038-1.png`
 - `images/p038-2.png`
@@ -574,7 +574,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/csaladi-kronika-szenatus-X.jpg`
 - `images/p041-1.png`
 - `images/p041-2-v2.png`
-- `images/csaladi-pillanat-szeminariumi-szunet.jpg`
+- `images/csaladi-pillanat-szeminariumi-szunet-X.jpg`
 - `images/csaladi-kronika-banki-gyakorlat-X.jpg`
 - `images/szeminarium-csalad-1.jpg`
 - `images/szeminarium-csalad-2.jpg`
@@ -586,7 +586,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/csaladi-kronika-vilagkiallitas-X.jpg`
 - `images/p042-1.png`
 - `images/p042-2.png`
-- `images/csaladi-pillanat-muszakvaltas.jpg`
+- `images/csaladi-pillanat-muszakvaltas-X.jpg`
 - `images/kikotobejaras-csalad-1.jpg`
 - `images/kikotobejaras-csalad-2.jpg`
 - `images/kikotobejaras-csalad-3.jpg`
@@ -616,13 +616,13 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/csaladi-kronika-muhely-X.jpg`
 - `images/csaladi-kronika-jennifer-tanc-X.jpg`
 - `images/csaladi-pillanat-miapolis.jpg`
-- `images/csaladi-pillanat-miapolis-companion.jpg`
-- `images/donald-trump-lett-az-usa-elnoke-1.jpg`
-- `images/donald-trump-lett-az-usa-elnoke-1-companion.jpg`
-- `images/donald-trump-lett-az-usa-elnoke-2.jpg`
+- `images/csaladi-pillanat-miapolis-companion-X.jpg`
+- `images/donald-trump-lett-az-usa-elnoke-1-X.jpg`
+- `images/donald-trump-lett-az-usa-elnoke-1-companion-X.jpg`
+- `images/donald-trump-lett-az-usa-elnoke-2-X.jpg`
 - `images/donald-trump-lett-az-usa-elnoke-2-companion.jpg`
-- `images/donald-trump-intezkedesei-1.jpg`
-- `images/donald-trump-intezkedesei-1-companion.jpg`
+- `images/donald-trump-intezkedesei-1-X.jpg`
+- `images/donald-trump-intezkedesei-1-companion-X.jpg`
 - `images/klimapolitika-1.jpg`
 - `images/klimapolitika-1-companion.jpg`
 - `images/hadaszati-merfoldkovek-2017-ben-1.jpg`
@@ -633,7 +633,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/csaladi-kronika-eskutetel-X.jpg`
 - `images/csaladi-kronika-kinevezes.jpg`
 - `images/csaladi-kronika-kinevezes-companion.jpg`
-- `images/csaladi-pillanat-tolmacsfulke.jpg`
+- `images/csaladi-pillanat-tolmacsfulke-X.jpg`
 - `images/csaladi-kronika-protokolliroda-X.jpg`
 - `images/konzulpar-csalad-1.jpg`
 - `images/konzulpar-csalad-2.jpg`
@@ -652,8 +652,8 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/megbizolevelek-2.jpg`
 - `images/csaladi-kronika-kereskedelmi-ut-X.jpg`
 - `images/csaladi-kronika-kereskedelmi-ut-companion.jpg`
-- `images/csaladi-pillanat-negy-nap.jpg`
-- `images/csaladi-pillanat-negy-nap-companion.jpg`
+- `images/csaladi-pillanat-negy-nap-X.jpg`
+- `images/csaladi-pillanat-negy-nap-companion-X.jpg`
 - `images/csaladi-pillanat-allampolgarsag-X.jpg`
 - `images/csaladi-pillanat-allampolgarsag-companion-X.jpg`
 - `images/csaladi-kronika-urseta-elott-X.jpg`
@@ -661,14 +661,14 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/csaladi-kronika-urfelvetel-X.jpg`
 - `images/columbus-csalad-1-X.jpg`
 - `images/columbus-csalad-2-X.jpg`
-- `images/csaladi-pillanat-marsjaro.jpg`
-- `images/csaladi-pillanat-marsjaro-companion.jpg`
-- `images/csaladi-pillanat-tokio-vacsora.jpg`
+- `images/csaladi-pillanat-marsjaro-X.jpg`
+- `images/csaladi-pillanat-marsjaro-companion-X.jpg`
+- `images/csaladi-pillanat-tokio-vacsora-X.jpg`
 - `images/csaladi-kronika-angkor-X.jpg`
 - `images/chease-young-a-vilagkormany-elnoke-lesz-1-X.jpg`
 - `images/chease-young-a-vilagkormany-elnoke-lesz-1-Y-X.jpg`
-- `images/csaladi-pillanat-oroksegvedelem.jpg`
-- `images/csaladi-pillanat-oroksegvedelem-companion.jpg`
+- `images/csaladi-pillanat-oroksegvedelem-X.jpg`
+- `images/csaladi-pillanat-oroksegvedelem-companion-X.jpg`
 - `images/csaladi-kronika-tengerterkep-X.jpg`
 - `images/csaladi-kronika-oceanpart-X.jpg`
 - `images/chease-and-jessica-diplomacy-charter-roundtable-086-X.jpg`
@@ -678,8 +678,8 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/csaladi-pillanat-kibocsatas-companion.jpg`
 - `images/gazdasagpolitikai-esemenyek-2018-ban-1.jpg`
 - `images/gazdasagpolitikai-esemenyek-2018-ban-1-companion.jpg`
-- `images/csaladi-pillanat-szavazas-utan.jpg`
-- `images/csaladi-pillanat-szavazas-utan-companion.jpg`
+- `images/csaladi-pillanat-szavazas-utan-X.jpg`
+- `images/csaladi-pillanat-szavazas-utan-companion-X.jpg`
 - `images/nepszavazas-2018-1.jpg`
 - `images/nepszavazas-2018-1-companion.jpg`
 - `images/nepszavazas-2018-2.jpg`
@@ -697,7 +697,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/lepesek-a-globalis-felmelegedes-ellen-1-companion.jpg`
 - `images/csaladi-pillanat-gat-X.jpg`
 - `images/csaladi-pillanat-gat-companion-X.jpg`
-- `images/csaladi-pillanat-villamosmegallo.jpg`
+- `images/csaladi-pillanat-villamosmegallo-X.jpg`
 - `images/csaladi-kronika-evfordulo-X.jpg`
 - `images/chease-and-jessica-contemporary-diplomacy-ceramics-loan-078-X.jpg`
 - `images/chease-and-jessica-contemporary-state-conservation-medal-013-X.jpg`
@@ -705,7 +705,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/igazgatotanacs-csalad-1.jpg`
 - `images/igazgatotanacs-csalad-2.jpg`
 - `images/igazgatotanacs-csalad-3.jpg`
-- `images/csaladi-pillanat-szarvasgomba.jpg`
+- `images/csaladi-pillanat-szarvasgomba-X.jpg`
 - `images/csaladi-kronika-velence.jpg`
 - `images/csaladi-pillanat-jelmeztar.jpg`
 - `images/a-nova-aurelia-kiralyi-operahaz-megnyitoja-1-X.jpg`
@@ -714,8 +714,8 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/uj-politikai-programterv-1-Y.jpg`
 - `images/fokozott-nemzetkozi-szerepvallalas-1.jpg`
 - `images/fokozott-nemzetkozi-szerepvallalas-1-Y.jpg`
-- `images/csaladi-pillanat-legikozlekedes.jpg`
-- `images/csaladi-pillanat-legikozlekedes-companion.jpg`
+- `images/csaladi-pillanat-legikozlekedes-X.jpg`
+- `images/csaladi-pillanat-legikozlekedes-companion-X.jpg`
 - `images/jegybanki-letet-1.jpg`
 - `images/jegybanki-letet-2.jpg`
 - `images/penzugyi-stabilitas-1.jpg`
@@ -774,8 +774,8 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/made-in-america-2025-program-1-companion.jpg`
 - `images/state-of-the-nation-2023-1.jpg`
 - `images/state-of-the-nation-2023-1-companion.jpg`
-- `images/egyeb-esemenyek-2023-ban-1.jpg`
-- `images/egyeb-esemenyek-2023-ban-1-companion.jpg`
+- `images/egyeb-esemenyek-2023-ban-1-X.jpg`
+- `images/egyeb-esemenyek-2023-ban-1-companion-X.jpg`
 - `images/csaladi-pillanat-kotvenyek.jpg`
 - `images/nemzeti-tartalekok-atstrukturalasa-1.jpg`
 - `images/nemzeti-tartalekok-atstrukturalasa-1-companion.jpg`

@@ -10,8 +10,8 @@ Audit of image files referenced on `en/jennifer-and-tyler-detailed.html` and `hu
 | Images ending with `-U` | 0 |
 | **Images NOT ending with `-U`** | **120** |
 | — other `images/` filenames (without `-U`) | 120 |
-| — Ending with `-X` | 31 |
-| — Without `-U` or `-X` suffix | 89 |
+| — Ending with `-X` | 36 |
+| — Without `-U` or `-X` suffix | 84 |
 | Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 120 (120 non-`-U`, 0 `-U`); `en/` has 2 (2 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
 
 > **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 120 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
@@ -101,9 +101,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 77 | `jennifer-and-tyler-state-session-opening-077.jpg` | A tokiói fejlesztési tárgyalások szenátusi beszámolója | hu |
 | 78 | `jennifer-and-tyler-economy-fund-infrastructure-012.jpg` | A tokiói fejlesztési tárgyalások szenátusi beszámolója | hu |
 | 79 | `jennifer-tyler-dubrovnik.jpg` | Londonból Dubrovnikba | hu |
-| 80 | `dubrovniki-kepcsere-1.jpg` | Két kikötő egy digitális tárlaton | hu |
-| 81 | `dubrovniki-kepcsere-2.jpg` | Két kikötő egy digitális tárlaton | hu |
-| 82 | `dubrovniki-kepcsere-3.jpg` | Két kikötő egy digitális tárlaton | hu |
+| 80 | `dubrovniki-kepcsere-1-X.jpg` | Két kikötő egy digitális tárlaton | hu |
+| 81 | `dubrovniki-kepcsere-2-X.jpg` | Két kikötő egy digitális tárlaton | hu |
+| 82 | `dubrovniki-kepcsere-3-X.jpg` | Két kikötő egy digitális tárlaton | hu |
 | 83 | `jennifer-and-tyler-diplomacy-heritage-exchange-058.jpg` | Horvát–waikiki egyeztetés a digitális műtárgykölcsönzésről | hu |
 | 84 | `jennifer-and-tyler-contemporary-diplomacy-ceramics-loan-054.jpg` | Horvát–waikiki egyeztetés a digitális műtárgykölcsönzésről | hu |
 | 85 | `jennifer-tyler-rendelo.jpg` | Orvosi vizit az utazás előtt | hu |
@@ -118,8 +118,8 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 94 | `jennifer-and-tyler-economy-small-enterprise-finance-008.jpg` | Élő ékszerbemutató és nyilvános helyesbítés | hu |
 | 95 | `jennifer-and-tyler-port-cold-chain-084.jpg` | Nemzetbiztonsági ellátási gyakorlat a gyógyszerraktárban | hu |
 | 96 | `jennifer-and-tyler-contemporary-policy-neighbourhood-care-027.jpg` | Nemzetbiztonsági ellátási gyakorlat a gyógyszerraktárban | hu |
-| 97 | `divatlicenc-1.jpg` | Szenegáli tervezők és a waikiki divatházak licencmegállapodása | hu |
-| 98 | `divatlicenc-2.jpg` | Szenegáli tervezők és a waikiki divatházak licencmegállapodása | hu |
+| 97 | `divatlicenc-1-X.jpg` | Szenegáli tervezők és a waikiki divatházak licencmegállapodása | hu |
+| 98 | `divatlicenc-2-X.jpg` | Szenegáli tervezők és a waikiki divatházak licencmegállapodása | hu |
 | 99 | `jennifer-tyler-office.jpg` | Hazatérés Nova Aureliába | hu |
 | 100 | `jennifer-tyler-terrace-breakfast.jpg` | Hazatérés Nova Aureliába | hu |
 | 101 | `vamportal-1.jpg` | Digitális vámügyintézés a külföldre értékesítő kis műhelyeknek | hu |
@@ -226,9 +226,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/jennifer-and-tyler-state-session-opening-077.jpg`
 - `images/jennifer-and-tyler-economy-fund-infrastructure-012.jpg`
 - `images/jennifer-tyler-dubrovnik.jpg`
-- `images/dubrovniki-kepcsere-1.jpg`
-- `images/dubrovniki-kepcsere-2.jpg`
-- `images/dubrovniki-kepcsere-3.jpg`
+- `images/dubrovniki-kepcsere-1-X.jpg`
+- `images/dubrovniki-kepcsere-2-X.jpg`
+- `images/dubrovniki-kepcsere-3-X.jpg`
 - `images/jennifer-and-tyler-diplomacy-heritage-exchange-058.jpg`
 - `images/jennifer-and-tyler-contemporary-diplomacy-ceramics-loan-054.jpg`
 - `images/jennifer-tyler-rendelo.jpg`
@@ -243,8 +243,8 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/jennifer-and-tyler-economy-small-enterprise-finance-008.jpg`
 - `images/jennifer-and-tyler-port-cold-chain-084.jpg`
 - `images/jennifer-and-tyler-contemporary-policy-neighbourhood-care-027.jpg`
-- `images/divatlicenc-1.jpg`
-- `images/divatlicenc-2.jpg`
+- `images/divatlicenc-1-X.jpg`
+- `images/divatlicenc-2-X.jpg`
 - `images/jennifer-tyler-office.jpg`
 - `images/jennifer-tyler-terrace-breakfast.jpg`
 - `images/vamportal-1.jpg`
