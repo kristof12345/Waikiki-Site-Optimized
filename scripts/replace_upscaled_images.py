@@ -72,7 +72,7 @@ def parse_args():
     parser.add_argument(
         "--delete-old",
         action=argparse.BooleanOptionalAction,
-        default=True,
+        default=False, #Enable to delete old superseded images
         help="Delete the old superseded image files from disk if they exist (default: enabled; use --no-delete-old to keep them)",
     )
     parser.add_argument(
@@ -345,24 +345,19 @@ def replace_references_in_text(content: str, mapping: dict):
 
     return new_content, replacements_done
 
-
 _SECTION_OR_IMG_RE = re.compile(
     r'<h2\b[^>]*class="[^"]*section-title[^"]*"[^>]*>(.*?)</h2>|<img\b[^>]*\bsrc="([^"]+)"',
     re.S | re.I,
 )
 
-
 def _is_u_image(rel_path: str) -> bool:
     return os.path.splitext(rel_path)[0].endswith("-U")
-
 
 def _is_x_image(rel_path: str) -> bool:
     return os.path.splitext(rel_path)[0].endswith("-X")
 
-
 def _fmt_count(total: int, unique: int) -> str:
     return f"{total}" if total == unique else f"{total} ({unique} unique)"
-
 
 def _has_u_counterpart_on_disk(site_dir: str, rel_path: str) -> bool:
     stem, ext = os.path.splitext(rel_path)
@@ -370,7 +365,6 @@ def _has_u_counterpart_on_disk(site_dir: str, rel_path: str) -> bool:
     if stem.endswith("-X"):
         candidates.append(f"{stem[:-2]}-U{ext}")
     return any(os.path.isfile(os.path.join(site_dir, c)) for c in candidates)
-
 
 def extract_content_images(html_text: str):
     """
@@ -397,7 +391,6 @@ def extract_content_images(html_text: str):
 
     return images, logo_svg_count
 
-
 def _classify_non_u_pattern(rel_path: str, has_generated: bool):
     """
     Returns (sort_order, group_key, summary_label, breakdown_heading_prefix)
@@ -418,7 +411,6 @@ def _classify_non_u_pattern(rel_path: str, has_generated: bool):
         label = f"`generated/{subdir}/*`" if subdir else "`generated/*`"
         return (3, f"generated/{subdir}", f"{label} (without `-U`)", f"{label} without `-U`")
     return (4, "other", "Other filenames (without `-U`)", "Other filenames without `-U`")
-
 
 def build_non_u_report(site_dir: str, page_name: str, en_html: str, hu_html: str) -> str:
     """Build the markdown content for a `*-detailed-non-u-images-report.md` file."""

@@ -6,8 +6,8 @@ Audit of image files referenced on `en/raimondo-and-selena-detailed.html` and `h
 
 | Metric | Count |
 | :--- | ---: |
-| Total content image references (`../images/`) | 273 (272 unique) |
-| Images ending with `-U` | 200 (199 unique) |
+| Total content image references (`../images/`) | 273 |
+| Images ending with `-U` | 200 |
 | **Images NOT ending with `-U`** | **73** |
 | — `image-*.jpg` (without `-U`) | 73 |
 | — Ending with `-X` | 49 |
