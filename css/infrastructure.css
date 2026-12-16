@@ -350,7 +350,7 @@
 /* Island Specs Banner */
 .island-specs-banner {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(var(--grid-min-xs), 1fr));
   gap: 1.1rem;
   margin-bottom: 1.8rem;
 }
@@ -738,7 +738,7 @@
 /* Interactive Hotspot Feature Cards Grid */
 .island-hotspots-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-min-lg)), 1fr));
   gap: 1.25rem;
   margin-top: 2rem;
 }

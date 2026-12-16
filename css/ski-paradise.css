@@ -1,6 +1,6 @@
 /* Ski Paradise Stylesheet */
 .card-grid {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-min-lg)), 1fr));
 }
 
 .ill text {
@@ -139,7 +139,7 @@
 
 .island-specs-banner {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(var(--grid-min-xs), 1fr));
   gap: 1.1rem;
   margin-bottom: 1.8rem;
 }
@@ -288,7 +288,7 @@
 
 .island-hotspots-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-min-sm)), 1fr));
   gap: 1.15rem;
 }
 
@@ -431,7 +431,7 @@
 .feature-list {
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-min-xl)), 1fr));
   gap: 1.1rem;
   max-width: var(--width-l);
   margin: 0 auto;

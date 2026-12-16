@@ -187,6 +187,11 @@
   --section-pad: clamp(4.5rem, 9vw, 8.5rem);
   --card-padding: 2.25rem;
   --card-gap: clamp(1.25rem, 2.2vw, 2rem);
+  --grid-min-xs: 220px;
+  --grid-min-sm: 280px;
+  --grid-min-md: 340px;
+  --grid-min-lg: 380px;
+  --grid-min-xl: 480px;
   --btn-height: 52px;
   --btn-padding-x: 1.6rem;
 
@@ -1546,7 +1551,7 @@ html.no-reveal .illustration-frame--zoom:hover img {
 /* 8. CARDS AND STATS */
 .card-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-min-md)), 1fr));
   gap: var(--card-gap);
   max-width: var(--width-full);
   width: 100%;
