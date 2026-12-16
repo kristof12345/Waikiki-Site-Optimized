@@ -117,7 +117,7 @@
 
 .season-row {
   display: grid;
-  grid-template-columns: 150px repeat(12, 1fr);
+  grid-template-columns: 180px repeat(12, 1fr);
   gap: 6px;
   align-items: center;
   margin-bottom: 8px;
