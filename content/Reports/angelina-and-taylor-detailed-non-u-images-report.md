@@ -12,8 +12,8 @@ Audit of image files referenced on `en/angelina-and-taylor-detailed.html` and `h
 | — `UniversalUpscaler_*.jpg` (without `-U`) | 132 |
 | — `image-*.jpg` (without `-U`) | 8 |
 | — other `images/` filenames (without `-U`) | 90 |
-| — Ending with `-X` | 35 |
-| — Without `-U` or `-X` suffix | 195 |
+| — Ending with `-X` | 46 |
+| — Without `-U` or `-X` suffix | 184 |
 | Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 276 (230 non-`-U`, 46 `-U`); `en/` has 260 (214 non-`-U`, 46 `-U`). All `en/` images are a subset of `hu/`. |
 
 > **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 230 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
@@ -65,9 +65,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 39 | `UniversalUpscaler_Legacy_Cinematic_2_1f17181d-dbb5-6e40-95c5-5ac26d92aea2.jpg` | Közös infrastrukturális projekt Chease Younggal | hu, en |
 | 40 | `UniversalUpscaler_Legacy_Cinematic_2_1f17181e-a693-67c0-b866-56e3725dd196.jpg` | Közös infrastrukturális projekt Chease Younggal | hu, en |
 | 41 | `UniversalUpscaler_Legacy_Cinematic_2_1f17181d-83b2-6270-a733-334b413e4600.jpg` | Közös infrastrukturális projekt Chease Younggal | hu, en |
-| 42 | `gate-story-1.jpg` | Közös infrastrukturális projekt Chease Younggal | hu, en |
-| 43 | `gate-story-2.jpg` | Közös infrastrukturális projekt Chease Younggal | hu, en |
-| 44 | `gate-story-3.jpg` | Közös infrastrukturális projekt Chease Younggal | hu, en |
+| 42 | `gate-story-1-X.jpg` | Közös infrastrukturális projekt Chease Younggal | hu, en |
+| 43 | `gate-story-2-X.jpg` | Közös infrastrukturális projekt Chease Younggal | hu, en |
+| 44 | `gate-story-3-X.jpg` | Közös infrastrukturális projekt Chease Younggal | hu, en |
 | 45 | `UniversalUpscaler_Legacy_Cinematic_2_087e6836-5255-4ca8-b777-f15ee175c62b.jpg` | A szenátus megszavazza a Mega Buildings projektet | hu, en |
 | 46 | `UniversalUpscaler_Legacy_Cinematic_2_b2b0db7c-1994-4ec1-9a88-185663f0bd48.jpg` | A szenátus megszavazza a Mega Buildings projektet | hu, en |
 | 47 | `UniversalUpscaler_Legacy_Cinematic_2_c9be27b8-12e9-482e-98be-2c62099ea31f.jpg` | Trump elnöki beiktatása | hu, en |
@@ -138,8 +138,8 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 112 | `scholarships-family-3.jpg` | Közös ifjúsági alapítvány Jennifer Chease-zel | hu, en |
 | 113 | `angelina-taylor-ashford-castle.jpg` | Írországi látogatás | hu, en |
 | 114 | `UniversalUpscaler_27e1191e-b9b5-4294-a2de-5064f54e8205.jpg` | Írországi látogatás | hu, en |
-| 115 | `halaszati-egyeztetes-1.jpg` | Parti halászszövetkezetek egyeztetése az ívóhelyekről | hu |
-| 116 | `halaszati-egyeztetes-2.jpg` | Parti halászszövetkezetek egyeztetése az ívóhelyekről | hu |
+| 115 | `halaszati-egyeztetes-1-X.jpg` | Parti halászszövetkezetek egyeztetése az ívóhelyekről | hu |
+| 116 | `halaszati-egyeztetes-2-X.jpg` | Parti halászszövetkezetek egyeztetése az ívóhelyekről | hu |
 | 117 | `UniversalUpscaler_Legacy_General_1f15bfde-38ce-6030-bd40-b7b3ff903b89.jpg` | További események 2019-ben | hu, en |
 | 118 | `UniversalUpscaler_Legacy_General_1f15da9e-fbe2-6c30-8a04-752121e9e882.jpg` | További események 2019-ben | hu, en |
 | 119 | `UniversalUpscaler_3e66937d-833e-418a-813a-657429070523.jpg` | A Covid-járvány és oltási program | hu, en |
@@ -234,20 +234,20 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 208 | `taiwan-talks.jpg` | Védelmi tárgyalások Tajvannal | hu, en |
 | 209 | `angelina-and-taylor-state-session-opening-053-X.jpg` | Szenátusi egyeztetés a Tajvani-szoros kereskedelmi forgalmáról | hu, en |
 | 210 | `angelina-and-taylor-contemporary-economy-yacht-building-096-X.jpg` | Szenátusi egyeztetés a Tajvani-szoros kereskedelmi forgalmáról | hu, en |
-| 211 | `folyami-dij-1.jpg` | Perui hajósok és az amazóniai kikötői díjak | hu |
-| 212 | `folyami-dij-2.jpg` | Perui hajósok és az amazóniai kikötői díjak | hu |
+| 211 | `folyami-dij-1-X.jpg` | Perui hajósok és az amazóniai kikötői díjak | hu |
+| 212 | `folyami-dij-2-X.jpg` | Perui hajósok és az amazóniai kikötői díjak | hu |
 | 213 | `UniversalUpscaler_Legacy_Cinematic_2_1f183517-0941-6aa0-91aa-6665749504d0.jpg` | A Kék Öv Egyezmény mediterrán kiterjesztése | hu, en |
 | 214 | `UniversalUpscaler_Legacy_Cinematic_2_1f183513-62dd-6900-a0c0-772e7eab1193.jpg` | A Kék Öv Egyezmény mediterrán kiterjesztése | hu, en |
 | 215 | `venezuela-senate.jpg` | A venezuelai hadművelet és Angelina szenátusi szerepvállalása | hu, en |
 | 216 | `venezuela-press.jpg` | A venezuelai hadművelet és Angelina szenátusi szerepvállalása | hu, en |
-| 217 | `garden-wedding.jpg` | Raimondo és Selena esküvője | hu, en |
+| 217 | `garden-wedding-X.jpg` | Raimondo és Selena esküvője | hu, en |
 | 218 | `reception-dance.jpg` | Raimondo és Selena esküvője | hu, en |
-| 219 | `iran-debate.jpg` | Az iráni konfliktus és a szenátusi vita | hu, en |
+| 219 | `iran-debate-X.jpg` | Az iráni konfliktus és a szenátusi vita | hu, en |
 | 220 | `senate-vote.jpg` | Az iráni konfliktus és a szenátusi vita | hu, en |
 | 221 | `biztositas-1-X.jpg` | Szenátusi meghallgatás a Vörös-tengert elkerülő hajók biztosításáról | hu |
 | 222 | `biztositas-2-X.jpg` | Szenátusi meghallgatás a Vörös-tengert elkerülő hajók biztosításáról | hu |
-| 223 | `embassy-reception.jpg` | Az Egyesült Államok 250. évfordulója | hu, en |
-| 224 | `embassy-fireworks.jpg` | Az Egyesült Államok 250. évfordulója | hu, en |
+| 223 | `embassy-reception-X.jpg` | Az Egyesült Államok 250. évfordulója | hu, en |
+| 224 | `embassy-fireworks-X.jpg` | Az Egyesült Államok 250. évfordulója | hu, en |
 | 225 | `003-opening-night-of-an-outdoor-silent-film-with-a-hand-cranked-projector-X.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
 | 226 | `007-acoustic-folk-festival-in-a-shell-shaped-amphitheatre-X.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
 | 227 | `011-historic-sailmaking-demonstration-in-a-loft-filled-with-canvas-X.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
@@ -411,9 +411,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/rehearsal-family-1.jpg`
 - `images/rehearsal-family-2.jpg`
 - `images/rehearsal-family-3.jpg`
-- `images/gate-story-1.jpg`
-- `images/gate-story-2.jpg`
-- `images/gate-story-3.jpg`
+- `images/gate-story-1-X.jpg`
+- `images/gate-story-2-X.jpg`
+- `images/gate-story-3-X.jpg`
 - `images/arvizvedelmi-szemle-1-X.jpg`
 - `images/arvizvedelmi-szemle-2-X.jpg`
 - `images/angelina-and-taylor-contemporary-policy-market-renewal-023-X.jpg`
@@ -436,8 +436,8 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/scholarships-family-2.jpg`
 - `images/scholarships-family-3.jpg`
 - `images/angelina-taylor-ashford-castle.jpg`
-- `images/halaszati-egyeztetes-1.jpg`
-- `images/halaszati-egyeztetes-2.jpg`
+- `images/halaszati-egyeztetes-1-X.jpg`
+- `images/halaszati-egyeztetes-2-X.jpg`
 - `images/ocean-research-1.jpg`
 - `images/ocean-research-2.jpg`
 - `images/ocean-research-3.jpg`
@@ -477,18 +477,18 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/taiwan-talks.jpg`
 - `images/angelina-and-taylor-state-session-opening-053-X.jpg`
 - `images/angelina-and-taylor-contemporary-economy-yacht-building-096-X.jpg`
-- `images/folyami-dij-1.jpg`
-- `images/folyami-dij-2.jpg`
+- `images/folyami-dij-1-X.jpg`
+- `images/folyami-dij-2-X.jpg`
 - `images/venezuela-senate.jpg`
 - `images/venezuela-press.jpg`
-- `images/garden-wedding.jpg`
+- `images/garden-wedding-X.jpg`
 - `images/reception-dance.jpg`
-- `images/iran-debate.jpg`
+- `images/iran-debate-X.jpg`
 - `images/senate-vote.jpg`
 - `images/biztositas-1-X.jpg`
 - `images/biztositas-2-X.jpg`
-- `images/embassy-reception.jpg`
-- `images/embassy-fireworks.jpg`
+- `images/embassy-reception-X.jpg`
+- `images/embassy-fireworks-X.jpg`
 - `images/003-opening-night-of-an-outdoor-silent-film-with-a-hand-cranked-projector-X.jpg`
 - `images/007-acoustic-folk-festival-in-a-shell-shaped-amphitheatre-X.jpg`
 - `images/011-historic-sailmaking-demonstration-in-a-loft-filled-with-canvas-X.jpg`
