@@ -12,8 +12,8 @@ Audit of image files referenced on `en/angelina-and-taylor-detailed.html` and `h
 | — `UniversalUpscaler_*.jpg` (without `-U`) | 132 |
 | — `image-*.jpg` (without `-U`) | 8 |
 | — other `images/` filenames (without `-U`) | 90 |
-| — Ending with `-X` | 59 |
-| — Without `-U` or `-X` suffix | 171 |
+| — Ending with `-X` | 58 |
+| — Without `-U` or `-X` suffix | 172 |
 | Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 276 (230 non-`-U`, 46 `-U`); `en/` has 260 (214 non-`-U`, 46 `-U`). All `en/` images are a subset of `hu/`. |
 
 > **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 230 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
@@ -190,7 +190,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 164 | `UniversalUpscaler_Legacy_Cinematic_2_1f172539-e443-6c00-b62e-4c95203e6b8a.jpg` | Látogatás a waikiki antarktiszi kutatóállomáson | hu, en |
 | 165 | `UniversalUpscaler_4a89005a-d976-43ba-8f92-90267adbe8dd.jpg` | Angelina aktív szerepet vállal nemzetközi tárgyalásokban | hu, en |
 | 166 | `UniversalUpscaler_aa7ec5b0-1267-452e-85ea-2888bf0590a4.jpg` | Angelina aktív szerepet vállal nemzetközi tárgyalásokban | hu, en |
-| 167 | `angelina-and-taylor-diplomacy-charter-roundtable-038-X.jpg` | Argentin–waikiki tárgyalások az energiaimport finanszírozásáról | hu, en |
+| 167 | `angelina-and-taylor-diplomacy-charter-roundtable-038.jpg` | Argentin–waikiki tárgyalások az energiaimport finanszírozásáról | hu, en |
 | 168 | `angelina-and-taylor-economy-fund-infrastructure-084-X.jpg` | Argentin–waikiki tárgyalások az energiaimport finanszírozásáról | hu, en |
 | 169 | `UniversalUpscaler_bfa3d7b7-d29e-439e-8eb7-acf9e5234eb4.jpg` | NATO tagság | hu, en |
 | 170 | `UniversalUpscaler_02d11787-a96f-49fc-91a4-0cef7e8a2e31.jpg` | NATO tagság | hu, en |
@@ -454,7 +454,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/naturpark-atadas-1-X.jpg`
 - `images/naturpark-atadas-2-X.jpg`
 - `images/angelina-chameleon-islands.jpg`
-- `images/angelina-and-taylor-diplomacy-charter-roundtable-038-X.jpg`
+- `images/angelina-and-taylor-diplomacy-charter-roundtable-038.jpg`
 - `images/angelina-and-taylor-economy-fund-infrastructure-084-X.jpg`
 - `images/council-preparation-1-X.jpg`
 - `images/council-preparation-2-X.jpg`
