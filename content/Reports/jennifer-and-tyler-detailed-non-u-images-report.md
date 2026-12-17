@@ -6,15 +6,15 @@ Audit of image files referenced on `en/jennifer-and-tyler-detailed.html` and `hu
 
 | Metric | Count |
 | :--- | ---: |
-| Total content image references (`../images/`) | 130 |
+| Total content image references (`../images/`) | 129 |
 | Images ending with `-U` | 0 |
-| **Images NOT ending with `-U`** | **130** |
-| — other `images/` filenames (without `-U`) | 130 |
-| — Ending with `-X` | 70 |
+| **Images NOT ending with `-U`** | **129** |
+| — other `images/` filenames (without `-U`) | 129 |
+| — Ending with `-X` | 69 |
 | — Without `-U` or `-X` suffix | 60 |
-| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 130 (130 non-`-U`, 0 `-U`); `en/` has 2 (2 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
+| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 129 (129 non-`-U`, 0 `-U`); `en/` has 2 (2 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
 
-> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 130 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
+> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 129 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
 
 ## Complete List (Page Order)
 
@@ -76,86 +76,85 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 52 | `bekezdes-24-1-companion.jpg` | A párizsi divathét kulisszái mögött | hu |
 | 53 | `parizsi-szinproba-1-X.jpg` | Milyen színű a selyem? | hu |
 | 54 | `parizsi-szinproba-2-X.jpg` | Milyen színű a selyem? | hu |
-| 55 | `parizsi-szinproba-3-X.jpg` | Milyen színű a selyem? | hu |
-| 56 | `jennifer-and-tyler-contemporary-economy-linen-workshop-100-X.jpg` | Waikiki lenszövet egy nemzetközi kapszulakollekcióban | hu |
-| 57 | `jennifer-and-tyler-contemporary-state-craft-patronage-093-X.jpg` | Waikiki lenszövet egy nemzetközi kapszulakollekcióban | hu |
-| 58 | `jennifer-and-tyler-contemporary-diplomacy-design-biennale-070-X.jpg` | Ülő ruhapróba a waikiki formatervezési biennálén | hu |
-| 59 | `jennifer-and-tyler-contemporary-diplomacy-design-biennale-070-companion.jpg` | Ülő ruhapróba a waikiki formatervezési biennálén | hu |
-| 60 | `udvari-textilarchivum-1-X.jpg` | Díszkabát kerül az állami textilgyűjteménybe | hu |
-| 61 | `udvari-textilarchivum-2-X.jpg` | Díszkabát kerül az állami textilgyűjteménybe | hu |
-| 62 | `bekezdes-25-1.jpg` | Éjszakai próba az optikai hálózaton | hu |
-| 63 | `bekezdes-25-1-X-companion.jpg` | Éjszakai próba az optikai hálózaton | hu |
-| 64 | `jennifer-tyler-thaifold.jpg` | A család Thaiföldön | hu |
-| 65 | `jennifer-tyler-thaifold-companion.jpg` | A család Thaiföldön | hu |
-| 66 | `bekezdes-28-1-X.jpg` | A család Thaiföldön | hu |
-| 67 | `bekezdes-28-1-X-companion.jpg` | A család Thaiföldön | hu |
-| 68 | `ajutthajai-hangok-1.jpg` | Ajutthaja hangos képeslapja | hu |
-| 69 | `ajutthajai-hangok-2.jpg` | Ajutthaja hangos képeslapja | hu |
-| 70 | `ajutthajai-hangok-3-X.jpg` | Ajutthaja hangos képeslapja | hu |
-| 71 | `jennifer-tyler-cannes-X.jpg` | Vacsora a cannes-i öbölben | hu |
-| 72 | `jennifer-tyler-cannes-companion.jpg` | Vacsora a cannes-i öbölben | hu |
-| 73 | `bekezdes-30-1.jpg` | Vacsora a cannes-i öbölben | hu |
-| 74 | `bekezdes-30-1-X-companion.jpg` | Vacsora a cannes-i öbölben | hu |
-| 75 | `cannes-i-sajtoszoba-1.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
-| 76 | `cannes-i-sajtoszoba-2-X.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
-| 77 | `cannes-i-sajtoszoba-3.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
-| 78 | `jennifer-tyler-tancproba-X.jpg` | Nyílt próba az ösztöndíjasokkal | hu |
-| 79 | `jennifer-tyler-tancproba-companion.jpg` | Nyílt próba az ösztöndíjasokkal | hu |
-| 80 | `jennifer-tyler-levegominoseg-X.jpg` | Tizenötmillió dollár a városi levegőért | hu |
-| 81 | `jennifer-tyler-levegominoseg-companion.jpg` | Tizenötmillió dollár a városi levegőért | hu |
-| 82 | `mobil-kormanyablak-1-X.jpg` | Mobil kormányablak indul a külső szigeteken | hu |
-| 83 | `mobil-kormanyablak-2.jpg` | Mobil kormányablak indul a külső szigeteken | hu |
-| 84 | `jennifer-tyler-iskola-X.jpg` | Tanóra egy vidéki iskolában | hu |
-| 85 | `jennifer-tyler-iskola-companion.jpg` | Tanóra egy vidéki iskolában | hu |
-| 86 | `jennifer-and-tyler-state-session-opening-077-X.jpg` | A tokiói fejlesztési tárgyalások szenátusi beszámolója | hu |
-| 87 | `jennifer-and-tyler-economy-fund-infrastructure-012-X.jpg` | A tokiói fejlesztési tárgyalások szenátusi beszámolója | hu |
-| 88 | `jennifer-tyler-dubrovnik-X.jpg` | Londonból Dubrovnikba | hu |
-| 89 | `jennifer-tyler-dubrovnik-companion.jpg` | Londonból Dubrovnikba | hu |
-| 90 | `dubrovniki-kepcsere-1-X.jpg` | Két kikötő egy digitális tárlaton | hu |
-| 91 | `dubrovniki-kepcsere-2-X.jpg` | Két kikötő egy digitális tárlaton | hu |
-| 92 | `jennifer-and-tyler-diplomacy-heritage-exchange-058.jpg` | Horvát-waikiki egyeztetés a digitális műtárgykölcsönzésről | hu |
-| 93 | `jennifer-and-tyler-contemporary-diplomacy-ceramics-loan-054-X.jpg` | Horvát-waikiki egyeztetés a digitális műtárgykölcsönzésről | hu |
-| 94 | `jennifer-tyler-rendelo-X.jpg` | Orvosi vizit az utazás előtt | hu |
-| 95 | `jennifer-tyler-szorf-X.jpg` | Szörfdeszka a mérnökök műhelyéből | hu |
-| 96 | `jennifer-tyler-dronverseny-X.jpg` | Drónverseny a szerelőpad mellől | hu |
-| 97 | `jennifer-tyler-dronverseny-companion.jpg` | Drónverseny a szerelőpad mellől | hu |
-| 98 | `kozvetites-jelnyelven-1-X.jpg` | Jelnyelvi közvetítés az állami televízióban | hu |
-| 99 | `kozvetites-jelnyelven-2-X.jpg` | Jelnyelvi közvetítés az állami televízióban | hu |
-| 100 | `kabattesztek-1-X.jpg` | Kabátpróba a követők kérésére | hu |
-| 101 | `kabattesztek-2-X.jpg` | Kabátpróba a követők kérésére | hu |
-| 102 | `jennifer-and-tyler-contemporary-economy-jeweller-export-012-X.jpg` | Élő ékszerbemutató és nyilvános helyesbítés | hu |
-| 103 | `jennifer-and-tyler-economy-small-enterprise-finance-008-X.jpg` | Élő ékszerbemutató és nyilvános helyesbítés | hu |
-| 104 | `jennifer-and-tyler-port-cold-chain-084-X.jpg` | Nemzetbiztonsági ellátási gyakorlat a gyógyszerraktárban | hu |
-| 105 | `divatlicenc-1-X.jpg` | Szenegáli tervezők és a waikiki divatházak licencmegállapodása | hu |
-| 106 | `divatlicenc-2-X.jpg` | Szenegáli tervezők és a waikiki divatházak licencmegállapodása | hu |
-| 107 | `jennifer-tyler-office.jpg` | Hazatérés Nova Aureliába | hu |
-| 108 | `jennifer-tyler-office-companion.jpg` | Hazatérés Nova Aureliába | hu |
-| 109 | `jennifer-tyler-terrace-breakfast.jpg` | Hazatérés Nova Aureliába | hu |
-| 110 | `vamportal-1-X.jpg` | Digitális vámügyintézés a külföldre értékesítő kis műhelyeknek | hu |
-| 111 | `vamportal-2-X.jpg` | Digitális vámügyintézés a külföldre értékesítő kis műhelyeknek | hu |
-| 112 | `jennifer-and-tyler-economy-reserve-audit-004-X.jpg` | Az AUREX aranyfedezetének bemutatása az exportőröknek | hu |
-| 113 | `jennifer-and-tyler-economy-digital-banking-020-X.jpg` | Az AUREX aranyfedezetének bemutatása az exportőröknek | hu |
-| 114 | `konzuli-video-1-X.jpg` | Többnyelvű konzuli videók a karibi kikötők utasainak | hu |
-| 115 | `konzuli-video-2-X.jpg` | Többnyelvű konzuli videók a karibi kikötők utasainak | hu |
-| 116 | `jennifer-and-tyler-diplomacy-maritime-cooperation-070-X.jpg` | Nemzetbiztonsági gyakorlat a hamis kikötői riasztások felismerésére | hu |
-| 117 | `jennifer-and-tyler-state-provincial-delegations-085.jpg` | Nemzetbiztonsági gyakorlat a hamis kikötői riasztások felismerésére | hu |
-| 118 | `jennifer-and-tyler-contemporary-state-speaker-reception-077-X.jpg` | Nyílt forrású hírszerzési jelentés a szenátus előtt | hu |
-| 119 | `jennifer-and-tyler-contemporary-state-speaker-reception-077-companion.jpg` | Nyílt forrású hírszerzési jelentés a szenátus előtt | hu |
-| 120 | `szenatusi-iratmegorzes-1-X.jpg` | Feloldott minősítésű hírszerzési jelentések a szenátusi irattárban | hu |
-| 121 | `szenatusi-iratmegorzes-2-X.jpg` | Feloldott minősítésű hírszerzési jelentések a szenátusi irattárban | hu |
-| 122 | `jennifer-and-tyler-contemporary-diplomacy-maritime-luncheon-066-X.jpg` | A grönlandi kikötők polgári használata az észak-atlanti tárgyalásokon | hu |
-| 123 | `jennifer-and-tyler-economy-harbor-investment-100-X.jpg` | A grönlandi kikötők polgári használata az észak-atlanti tárgyalásokon | hu |
-| 124 | `kabeljelentes-1-X.jpg` | Az atlanti adatkábelek gazdasági szerepe a nemzetbiztonsági bizottság előtt | hu |
-| 125 | `kabeljelentes-2-X.jpg` | Az atlanti adatkábelek gazdasági szerepe a nemzetbiztonsági bizottság előtt | hu |
-| 126 | `004-orchard-harvest-fair-weighing-a-giant-breadfruit.jpg` | Kenyérgyümölcs a mérlegen | hu |
-| 127 | `008-school-ceramics-firing-day-outside-a-hillside-kiln-X.jpg` | Iskolai kerámiák a domboldali kemencénél | hu |
-| 128 | `012-children-s-book-fair-inside-a-mobile-library-bus.jpg` | Gyerekkönyvek a könyvtárbuszon | hu |
-| 129 | `020-first-night-of-a-shadow-puppet-theatre-X.jpg` | Az árnyjáték első estéje | hu |
-| 130 | `jennifer-tyler-gallery-hero.jpg` | Az árnyjáték első estéje | hu, en |
+| 55 | `jennifer-and-tyler-contemporary-economy-linen-workshop-100-X.jpg` | Waikiki lenszövet egy nemzetközi kapszulakollekcióban | hu |
+| 56 | `jennifer-and-tyler-contemporary-state-craft-patronage-093-X.jpg` | Waikiki lenszövet egy nemzetközi kapszulakollekcióban | hu |
+| 57 | `jennifer-and-tyler-contemporary-diplomacy-design-biennale-070-X.jpg` | Ülő ruhapróba a waikiki formatervezési biennálén | hu |
+| 58 | `jennifer-and-tyler-contemporary-diplomacy-design-biennale-070-companion.jpg` | Ülő ruhapróba a waikiki formatervezési biennálén | hu |
+| 59 | `udvari-textilarchivum-1-X.jpg` | Díszkabát kerül az állami textilgyűjteménybe | hu |
+| 60 | `udvari-textilarchivum-2-X.jpg` | Díszkabát kerül az állami textilgyűjteménybe | hu |
+| 61 | `bekezdes-25-1.jpg` | Éjszakai próba az optikai hálózaton | hu |
+| 62 | `bekezdes-25-1-X-companion.jpg` | Éjszakai próba az optikai hálózaton | hu |
+| 63 | `jennifer-tyler-thaifold.jpg` | A család Thaiföldön | hu |
+| 64 | `jennifer-tyler-thaifold-companion.jpg` | A család Thaiföldön | hu |
+| 65 | `bekezdes-28-1-X.jpg` | A család Thaiföldön | hu |
+| 66 | `bekezdes-28-1-X-companion.jpg` | A család Thaiföldön | hu |
+| 67 | `ajutthajai-hangok-1.jpg` | Ajutthaja hangos képeslapja | hu |
+| 68 | `ajutthajai-hangok-2.jpg` | Ajutthaja hangos képeslapja | hu |
+| 69 | `ajutthajai-hangok-3-X.jpg` | Ajutthaja hangos képeslapja | hu |
+| 70 | `jennifer-tyler-cannes-X.jpg` | Vacsora a cannes-i öbölben | hu |
+| 71 | `jennifer-tyler-cannes-companion.jpg` | Vacsora a cannes-i öbölben | hu |
+| 72 | `bekezdes-30-1.jpg` | Vacsora a cannes-i öbölben | hu |
+| 73 | `bekezdes-30-1-X-companion.jpg` | Vacsora a cannes-i öbölben | hu |
+| 74 | `cannes-i-sajtoszoba-1.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
+| 75 | `cannes-i-sajtoszoba-2-X.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
+| 76 | `cannes-i-sajtoszoba-3.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
+| 77 | `jennifer-tyler-tancproba-X.jpg` | Nyílt próba az ösztöndíjasokkal | hu |
+| 78 | `jennifer-tyler-tancproba-companion.jpg` | Nyílt próba az ösztöndíjasokkal | hu |
+| 79 | `jennifer-tyler-levegominoseg-X.jpg` | Tizenötmillió dollár a városi levegőért | hu |
+| 80 | `jennifer-tyler-levegominoseg-companion.jpg` | Tizenötmillió dollár a városi levegőért | hu |
+| 81 | `mobil-kormanyablak-1-X.jpg` | Mobil kormányablak indul a külső szigeteken | hu |
+| 82 | `mobil-kormanyablak-2.jpg` | Mobil kormányablak indul a külső szigeteken | hu |
+| 83 | `jennifer-tyler-iskola-X.jpg` | Tanóra egy vidéki iskolában | hu |
+| 84 | `jennifer-tyler-iskola-companion.jpg` | Tanóra egy vidéki iskolában | hu |
+| 85 | `jennifer-and-tyler-state-session-opening-077-X.jpg` | A tokiói fejlesztési tárgyalások szenátusi beszámolója | hu |
+| 86 | `jennifer-and-tyler-economy-fund-infrastructure-012-X.jpg` | A tokiói fejlesztési tárgyalások szenátusi beszámolója | hu |
+| 87 | `jennifer-tyler-dubrovnik-X.jpg` | Londonból Dubrovnikba | hu |
+| 88 | `jennifer-tyler-dubrovnik-companion.jpg` | Londonból Dubrovnikba | hu |
+| 89 | `dubrovniki-kepcsere-1-X.jpg` | Két kikötő egy digitális tárlaton | hu |
+| 90 | `dubrovniki-kepcsere-2-X.jpg` | Két kikötő egy digitális tárlaton | hu |
+| 91 | `jennifer-and-tyler-diplomacy-heritage-exchange-058.jpg` | Horvát-waikiki egyeztetés a digitális műtárgykölcsönzésről | hu |
+| 92 | `jennifer-and-tyler-contemporary-diplomacy-ceramics-loan-054-X.jpg` | Horvát-waikiki egyeztetés a digitális műtárgykölcsönzésről | hu |
+| 93 | `jennifer-tyler-rendelo-X.jpg` | Orvosi vizit az utazás előtt | hu |
+| 94 | `jennifer-tyler-szorf-X.jpg` | Szörfdeszka a mérnökök műhelyéből | hu |
+| 95 | `jennifer-tyler-dronverseny-X.jpg` | Drónverseny a szerelőpad mellől | hu |
+| 96 | `jennifer-tyler-dronverseny-companion.jpg` | Drónverseny a szerelőpad mellől | hu |
+| 97 | `kozvetites-jelnyelven-1-X.jpg` | Jelnyelvi közvetítés az állami televízióban | hu |
+| 98 | `kozvetites-jelnyelven-2-X.jpg` | Jelnyelvi közvetítés az állami televízióban | hu |
+| 99 | `kabattesztek-1-X.jpg` | Kabátpróba a követők kérésére | hu |
+| 100 | `kabattesztek-2-X.jpg` | Kabátpróba a követők kérésére | hu |
+| 101 | `jennifer-and-tyler-contemporary-economy-jeweller-export-012-X.jpg` | Élő ékszerbemutató és nyilvános helyesbítés | hu |
+| 102 | `jennifer-and-tyler-economy-small-enterprise-finance-008-X.jpg` | Élő ékszerbemutató és nyilvános helyesbítés | hu |
+| 103 | `jennifer-and-tyler-port-cold-chain-084-X.jpg` | Nemzetbiztonsági ellátási gyakorlat a gyógyszerraktárban | hu |
+| 104 | `divatlicenc-1-X.jpg` | Szenegáli tervezők és a waikiki divatházak licencmegállapodása | hu |
+| 105 | `divatlicenc-2-X.jpg` | Szenegáli tervezők és a waikiki divatházak licencmegállapodása | hu |
+| 106 | `jennifer-tyler-office.jpg` | Hazatérés Nova Aureliába | hu |
+| 107 | `jennifer-tyler-office-companion.jpg` | Hazatérés Nova Aureliába | hu |
+| 108 | `jennifer-tyler-terrace-breakfast.jpg` | Hazatérés Nova Aureliába | hu |
+| 109 | `vamportal-1-X.jpg` | Digitális vámügyintézés a külföldre értékesítő kis műhelyeknek | hu |
+| 110 | `vamportal-2-X.jpg` | Digitális vámügyintézés a külföldre értékesítő kis műhelyeknek | hu |
+| 111 | `jennifer-and-tyler-economy-reserve-audit-004-X.jpg` | Az AUREX aranyfedezetének bemutatása az exportőröknek | hu |
+| 112 | `jennifer-and-tyler-economy-digital-banking-020-X.jpg` | Az AUREX aranyfedezetének bemutatása az exportőröknek | hu |
+| 113 | `konzuli-video-1-X.jpg` | Többnyelvű konzuli videók a karibi kikötők utasainak | hu |
+| 114 | `konzuli-video-2-X.jpg` | Többnyelvű konzuli videók a karibi kikötők utasainak | hu |
+| 115 | `jennifer-and-tyler-diplomacy-maritime-cooperation-070-X.jpg` | Nemzetbiztonsági gyakorlat a hamis kikötői riasztások felismerésére | hu |
+| 116 | `jennifer-and-tyler-state-provincial-delegations-085.jpg` | Nemzetbiztonsági gyakorlat a hamis kikötői riasztások felismerésére | hu |
+| 117 | `jennifer-and-tyler-contemporary-state-speaker-reception-077-X.jpg` | Nyílt forrású hírszerzési jelentés a szenátus előtt | hu |
+| 118 | `jennifer-and-tyler-contemporary-state-speaker-reception-077-companion.jpg` | Nyílt forrású hírszerzési jelentés a szenátus előtt | hu |
+| 119 | `szenatusi-iratmegorzes-1-X.jpg` | Feloldott minősítésű hírszerzési jelentések a szenátusi irattárban | hu |
+| 120 | `szenatusi-iratmegorzes-2-X.jpg` | Feloldott minősítésű hírszerzési jelentések a szenátusi irattárban | hu |
+| 121 | `jennifer-and-tyler-contemporary-diplomacy-maritime-luncheon-066-X.jpg` | A grönlandi kikötők polgári használata az észak-atlanti tárgyalásokon | hu |
+| 122 | `jennifer-and-tyler-economy-harbor-investment-100-X.jpg` | A grönlandi kikötők polgári használata az észak-atlanti tárgyalásokon | hu |
+| 123 | `kabeljelentes-1-X.jpg` | Az atlanti adatkábelek gazdasági szerepe a nemzetbiztonsági bizottság előtt | hu |
+| 124 | `kabeljelentes-2-X.jpg` | Az atlanti adatkábelek gazdasági szerepe a nemzetbiztonsági bizottság előtt | hu |
+| 125 | `004-orchard-harvest-fair-weighing-a-giant-breadfruit.jpg` | Kenyérgyümölcs a mérlegen | hu |
+| 126 | `008-school-ceramics-firing-day-outside-a-hillside-kiln-X.jpg` | Iskolai kerámiák a domboldali kemencénél | hu |
+| 127 | `012-children-s-book-fair-inside-a-mobile-library-bus.jpg` | Gyerekkönyvek a könyvtárbuszon | hu |
+| 128 | `020-first-night-of-a-shadow-puppet-theatre-X.jpg` | Az árnyjáték első estéje | hu |
+| 129 | `jennifer-tyler-gallery-hero.jpg` | Az árnyjáték első estéje | hu, en |
 
 ## Breakdown by Filename Pattern
 
-### other `images/` filenames without `-U` (130 files)
+### other `images/` filenames without `-U` (129 files)
 
 - `images/jennifer-tyler-roma-X.jpg`
 - `images/bekezdes-01-1-X-companion.jpg`
@@ -211,7 +210,6 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/bekezdes-24-1-companion.jpg`
 - `images/parizsi-szinproba-1-X.jpg`
 - `images/parizsi-szinproba-2-X.jpg`
-- `images/parizsi-szinproba-3-X.jpg`
 - `images/jennifer-and-tyler-contemporary-economy-linen-workshop-100-X.jpg`
 - `images/jennifer-and-tyler-contemporary-state-craft-patronage-093-X.jpg`
 - `images/jennifer-and-tyler-contemporary-diplomacy-design-biennale-070-X.jpg`
