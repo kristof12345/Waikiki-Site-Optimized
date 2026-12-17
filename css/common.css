@@ -461,12 +461,6 @@ html.no-reveal .page-curtain {
   transform: none;
 }
 
-/* Legacy fade-in sections: children animate instead of whole section */
-.fade-in {
-  opacity: 1;
-  transform: none;
-}
-
 /* 4. PAGE CURTAIN */
 .page-curtain {
   position: fixed;
