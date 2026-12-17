@@ -385,11 +385,6 @@
   color: var(--heading);
 }
 
-.island-spec-note {
-  font-size: 0.82rem;
-  color: var(--text-secondary);
-}
-
 /* Island Map Container */
 .island-map-container {
   position: relative;

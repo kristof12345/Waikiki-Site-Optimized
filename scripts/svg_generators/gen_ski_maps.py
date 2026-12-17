@@ -236,7 +236,7 @@ def draw_glacier_bowl(points, ice_fill):
 
 def draw_conifer_forest(clusters):
     """Layered 3-tier alpine spruce trees with trunks, shadows, and snow-draped boughs (depth sorted)."""
-    out = ['<g class="alpine-forest">']
+    out = ['<g>']
     for cx, cy, count, spread_x, spread_y, scale_base, seed in clusters:
         trees = []
         for i in range(count):
@@ -1330,7 +1330,7 @@ def build_haiti_svg() -> str:
             f'<path d="{" ".join(rim_parts)}" fill="none" stroke="{rim_col}" stroke-width="1.4" stroke-linecap="round" opacity="0.65" />'
         )
 
-    o.append('<g class="emergent-crowns">')
+    o.append('<g>')
     for ex, ey, erx, ery, ecol, elcol in [
         (145, 452, 22, 11, "#166534", "#4ade80"),
         (265, 476, 25, 12, "#14532d", "#22c55e"),

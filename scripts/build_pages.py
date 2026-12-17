@@ -687,9 +687,9 @@ def process(path: Path, meta: dict) -> str:
     if "<!-- @chrome:header -->" not in text:
         text = convert_legacy(page, text)
 
-    # Body hooks used by CSS/JS.
-    body_classes = f"page-{page.slug.replace('/', '-')} group-{page.group}"
-    text = re.sub(r"<body[^>]*>", f'<body class="{body_classes}">', text, count=1)
+    # Only emit body class hooks actively targeted by CSS.
+    body_tag = '<body class="page-wealth-fund">' if page.slug == "wealth-fund" else "<body>"
+    text = re.sub(r"<body[^>]*>", body_tag, text, count=1)
 
     text = replace_block(text, "head", build_head(page))
     text = replace_block(text, "header", build_header(page))
@@ -743,7 +743,7 @@ def create_empty_page(
     <link href="{root_prefix}manifest.json" rel="manifest" />
     <link rel="stylesheet" href="{root_prefix}css/common.css" />
 </head>
-<body class="page-{slug.replace('/', '-')} group-{group}">
+<body>
     <!-- @chrome:header --><!-- /@chrome:header -->
     <main id="main">
         <section class="hero hero--compact" data-hero>

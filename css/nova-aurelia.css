@@ -31,31 +31,3 @@
 .city-district-body h3 {
     margin-bottom: 0.75rem;
 }
-
-/* Animations */
-@media (prefers-reduced-motion: no-preference) {
-    .illustration .flow {
-        animation: cityFlowDash 2.6s linear infinite;
-    }
-
-    .illustration .bob {
-        animation: cityBob 3.8s ease-in-out infinite;
-    }
-}
-
-@keyframes cityFlowDash {
-    to {
-        stroke-dashoffset: -48;
-    }
-}
-
-@keyframes cityBob {
-    0%,
-    100% {
-        transform: translateY(0);
-    }
-
-    50% {
-        transform: translateY(-2.5px);
-    }
-}

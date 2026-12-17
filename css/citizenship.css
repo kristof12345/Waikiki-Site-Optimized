@@ -1,10 +1,5 @@
 /* Citizenship and Immigration Stylesheet */
 
-.page-citizenship,
-.group-prosperity {
-    display: block;
-}
-
 /* Screening Tier Cards */
 .tier-card {
     text-align: center;

@@ -12,8 +12,8 @@ Audit of image files referenced on `en/angelina-and-taylor-detailed.html` and `h
 | — `UniversalUpscaler_*.jpg` (without `-U`) | 132 |
 | — `image-*.jpg` (without `-U`) | 8 |
 | — other `images/` filenames (without `-U`) | 90 |
-| — Ending with `-X` | 46 |
-| — Without `-U` or `-X` suffix | 184 |
+| — Ending with `-X` | 79 |
+| — Without `-U` or `-X` suffix | 151 |
 | Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 276 (230 non-`-U`, 46 `-U`); `en/` has 260 (214 non-`-U`, 46 `-U`). All `en/` images are a subset of `hu/`. |
 
 > **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 230 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
@@ -24,9 +24,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 
 | # | Filename | Section (HU) | Locales |
 | ---: | :--- | :--- | :--- |
-| 1 | `stadium-story-1.jpg` | Olimpiai játékok Nova Aureliában | hu, en |
-| 2 | `stadium-story-2.jpg` | Olimpiai játékok Nova Aureliában | hu, en |
-| 3 | `stadium-story-3.jpg` | Olimpiai játékok Nova Aureliában | hu, en |
+| 1 | `stadium-story-1-X.jpg` | Olimpiai játékok Nova Aureliában | hu, en |
+| 2 | `stadium-story-2-X.jpg` | Olimpiai játékok Nova Aureliában | hu, en |
+| 3 | `stadium-story-3-X.jpg` | Olimpiai játékok Nova Aureliában | hu, en |
 | 4 | `UniversalUpscaler_Legacy_Cinematic_2_de29ee91-7474-48b7-bf7e-ef1db27b8765.jpg` | Ösztöndíjas tanulmányok Barcelonában | hu, en |
 | 5 | `UniversalUpscaler_Legacy_Cinematic_2_891d9918-11de-4f81-ad7e-f3be9bece164.jpg` | Ösztöndíjas tanulmányok Barcelonában | hu, en |
 | 6 | `UniversalUpscaler_Legacy_Cinematic_2_de730fff-2e96-4556-9363-ad4c79e83392.jpg` | Angelina palotája | hu, en |
@@ -36,9 +36,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 10 | `image-99.jpg` | Miss Supranational nemzetközi szépségverseny | hu, en |
 | 11 | `image-96.jpg` | Miss Supranational nemzetközi szépségverseny | hu, en |
 | 12 | `image-10.jpg` | Miss Supranational nemzetközi szépségverseny | hu, en |
-| 13 | `rehearsal-family-1.jpg` | Miss Supranational nemzetközi szépségverseny | hu, en |
-| 14 | `rehearsal-family-2.jpg` | Miss Supranational nemzetközi szépségverseny | hu, en |
-| 15 | `rehearsal-family-3.jpg` | Miss Supranational nemzetközi szépségverseny | hu, en |
+| 13 | `rehearsal-family-1-X.jpg` | Miss Supranational nemzetközi szépségverseny | hu, en |
+| 14 | `rehearsal-family-2-X.jpg` | Miss Supranational nemzetközi szépségverseny | hu, en |
+| 15 | `rehearsal-family-3-X.jpg` | Miss Supranational nemzetközi szépségverseny | hu, en |
 | 16 | `UniversalUpscaler_Legacy_Cinematic_2_5d757bae-1be1-429a-8583-bae5675fc4fe.jpg` | Ázsiai körutazás | hu, en |
 | 17 | `UniversalUpscaler_Legacy_Cinematic_2_039f812f-c865-45a1-b4a2-32db55cee1a6.jpg` | Ázsiai körutazás | hu, en |
 | 18 | `UniversalUpscaler_Legacy_Cinematic_2_484a5832-b698-4b6e-a6be-3d38febc472f.jpg` | Ázsiai körutazás | hu, en |
@@ -106,7 +106,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 80 | `angelina-and-taylor-cerrado-seed-exchange-071-X.jpg` | A Nemzeti Parkok 2030 program helyi vetőmagcseréje | hu, en |
 | 81 | `angelina-and-taylor-policy-watershed-review-023-X.jpg` | A Nemzeti Parkok 2030 program helyi vetőmagcseréje | hu, en |
 | 82 | `szakmai-vizsga-1.jpg` | Állami szakvizsga a napelemszerelő tanműhelyben | hu |
-| 83 | `szakmai-vizsga-2.jpg` | Állami szakvizsga a napelemszerelő tanműhelyben | hu |
+| 83 | `szakmai-vizsga-2-X.jpg` | Állami szakvizsga a napelemszerelő tanműhelyben | hu |
 | 84 | `UniversalUpscaler_a5a7513b-f2c2-46b6-a569-aec5b189f7b9.jpg` | Az első Hyperloop vonal alapkőletétele | hu, en |
 | 85 | `UniversalUpscaler_b76b97d3-093b-4f79-8e43-55b9637b208b.jpg` | Az első Hyperloop vonal alapkőletétele | hu, en |
 | 86 | `UniversalUpscaler_Legacy_Cinematic_2_1f1618dd-0233-6f90-b6a2-41e662623bdb.jpg` | A Chease testvérek közös thaiföldi nyaralása | hu, en |
@@ -117,9 +117,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 91 | `UniversalUpscaler_Legacy_General_2_1f1624d2-e0b1-6c80-bff3-8d919d8b290c.jpg` | Angelina gazdasági érdekeltségei | hu, en |
 | 92 | `UniversalUpscaler_Legacy_General_2_1f1624d2-7973-61e0-9887-e18d6e569041.jpg` | Angelina gazdasági érdekeltségei | hu, en |
 | 93 | `UniversalUpscaler_Legacy_Cinematic_2_1f1624e9-bf71-6b30-b42b-18e2a981240c.jpg` | Angelina gazdasági érdekeltségei | hu, en |
-| 94 | `simulation-family-1.jpg` | Angelina gazdasági érdekeltségei | hu, en |
-| 95 | `simulation-family-2.jpg` | Angelina gazdasági érdekeltségei | hu, en |
-| 96 | `simulation-family-3.jpg` | Angelina gazdasági érdekeltségei | hu, en |
+| 94 | `simulation-family-1-X.jpg` | Angelina gazdasági érdekeltségei | hu, en |
+| 95 | `simulation-family-2-X.jpg` | Angelina gazdasági érdekeltségei | hu, en |
+| 96 | `simulation-family-3-X.jpg` | Angelina gazdasági érdekeltségei | hu, en |
 | 97 | `UniversalUpscaler_Legacy_Cinematic_2_1f162580-c0a1-6ef0-9bd4-7bc4f766669b.jpg` | Angelina részt vesz a 2018-as népszavazási kampányban | hu, en |
 | 98 | `UniversalUpscaler_Legacy_Cinematic_2_1f16257b-99dc-6f40-abd6-4ad411134779.jpg` | Angelina részt vesz a 2018-as népszavazási kampányban | hu, en |
 | 99 | `UniversalUpscaler_Legacy_Cinematic_2_1f1624fd-dbf0-6d60-834a-93d548825418.jpg` | Részvétel a Women in Power fórumon | hu, en |
@@ -148,22 +148,22 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 122 | `UniversalUpscaler_Legacy_Cinematic_2_1f1739b5-9567-6740-82b0-ba07bf794038.jpg` | A Digitális Oktatási Híd program elindítása | hu, en |
 | 123 | `UniversalUpscaler_Legacy_Cinematic_2_1f17f8d2-dbd8-6f30-823f-1043a55ceb5c.jpg` | Virtuális diplomáciai csúcstalálkozó a G20-akkal | hu, en |
 | 124 | `UniversalUpscaler_Legacy_Cinematic_2_1f17f8ef-2865-6710-8f5c-6aaa113a8ec4.jpg` | Virtuális diplomáciai csúcstalálkozó a G20-akkal | hu, en |
-| 125 | `ocean-research-1.jpg` | Az óceánkutatás támogatása | hu, en |
-| 126 | `ocean-research-2.jpg` | Az óceánkutatás támogatása | hu, en |
-| 127 | `ocean-research-3.jpg` | Az óceánkutatás támogatása | hu, en |
+| 125 | `ocean-research-1-X.jpg` | Az óceánkutatás támogatása | hu, en |
+| 126 | `ocean-research-2-X.jpg` | Az óceánkutatás támogatása | hu, en |
+| 127 | `ocean-research-3-X.jpg` | Az óceánkutatás támogatása | hu, en |
 | 128 | `angelina-and-taylor-contemporary-policy-coastal-restoration-015-X.jpg` | A Blue Future Fund part menti hulladékfelmérése | hu, en |
 | 129 | `angelina-and-taylor-island-ferry-launch-043-X.jpg` | A Blue Future Fund part menti hulladékfelmérése | hu, en |
 | 130 | `UniversalUpscaler_Legacy_Cinematic_2_1f181143-b62d-6d60-9569-791020e56ae5.jpg` | Londoni látogatás Jessicával és Jenniferrel | hu, en |
-| 131 | `park-story-1.jpg` | Londoni látogatás Jessicával és Jenniferrel | hu, en |
-| 132 | `park-story-2.jpg` | Londoni látogatás Jessicával és Jenniferrel | hu, en |
-| 133 | `park-story-3.jpg` | Londoni látogatás Jessicával és Jenniferrel | hu, en |
+| 131 | `park-story-1-X.jpg` | Londoni látogatás Jessicával és Jenniferrel | hu, en |
+| 132 | `park-story-2-X.jpg` | Londoni látogatás Jessicával és Jenniferrel | hu, en |
+| 133 | `park-story-3-X.jpg` | Londoni látogatás Jessicával és Jenniferrel | hu, en |
 | 134 | `UniversalUpscaler_5aaef22a-4ed7-4dc7-a9c5-92ae653b112e.jpg` | Diplomáciai küldetés Japánba | hu, en |
 | 135 | `UniversalUpscaler_Legacy_Cinematic_2_1f18117e-e315-6f40-8e31-1813ce8528c6.jpg` | Kelet-afrikai diplomáciai körút | hu, en |
 | 136 | `UniversalUpscaler_Legacy_Cinematic_2_1f181181-f212-64a0-874f-a4e9794a5fb6.jpg` | Kelet-afrikai diplomáciai körút | hu, en |
 | 137 | `UniversalUpscaler_Legacy_Cinematic_2_1f181180-af87-67d0-b32e-b2bf6047c970.jpg` | Kelet-afrikai diplomáciai körút | hu, en |
-| 138 | `trail-story-1.jpg` | Kelet-afrikai diplomáciai körút | hu, en |
-| 139 | `trail-story-2.jpg` | Kelet-afrikai diplomáciai körút | hu, en |
-| 140 | `trail-story-3.jpg` | Kelet-afrikai diplomáciai körút | hu, en |
+| 138 | `trail-story-1-X.jpg` | Kelet-afrikai diplomáciai körút | hu, en |
+| 139 | `trail-story-2-X.jpg` | Kelet-afrikai diplomáciai körút | hu, en |
+| 140 | `trail-story-3-X.jpg` | Kelet-afrikai diplomáciai körút | hu, en |
 | 141 | `UniversalUpscaler_Legacy_Cinematic_2_1f181314-1859-6490-ae5f-70b7feafb218.jpg` | Mediterrán Gazdasági Fórum | hu, en |
 | 142 | `UniversalUpscaler_Legacy_Cinematic_2_1f181315-5cf0-6fd0-81e8-967c1eb7e9fc.jpg` | Mediterrán Gazdasági Fórum | hu, en |
 | 143 | `angelina-and-taylor-contemporary-diplomacy-maritime-luncheon-042-X.jpg` | Dubrovniki kikötői egyeztetés a szigetek téli ellátásáról | hu, en |
@@ -181,8 +181,8 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 155 | `UniversalUpscaler_efc68b67-cf5f-401d-a513-999de03a83bg.jpg` | Angelina és Taylor Spanyolországban nyaralnak | hu, en |
 | 156 | `UniversalUpscaler_3f868bbc-a266-4b1f-bbc0-6f5bccc4492f.jpg` | Angelina és Taylor Spanyolországban nyaralnak | hu, en |
 | 157 | `UniversalUpscaler_c91c6c1a-3010-4ad0-84e8-55ea750bf271.jpg` | Angelina és Taylor Spanyolországban nyaralnak | hu, en |
-| 158 | `naturpark-atadas-1.jpg` | A láperdő új pallóútjának átadása | hu |
-| 159 | `naturpark-atadas-2.jpg` | A láperdő új pallóútjának átadása | hu |
+| 158 | `naturpark-atadas-1-X.jpg` | A láperdő új pallóútjának átadása | hu |
+| 159 | `naturpark-atadas-2-X.jpg` | A láperdő új pallóútjának átadása | hu |
 | 160 | `angelina-chameleon-islands.jpg` | A Kaméleon mesterséges szigetcsoport | hu, en |
 | 161 | `UniversalUpscaler_Legacy_Cinematic_2_1f16667c-938b-6f00-9626-bf8150b06eb1.jpg` | A Kaméleon mesterséges szigetcsoport | hu, en |
 | 162 | `UniversalUpscaler_Legacy_Cinematic_2_1f16667c-1791-6a80-8dfb-43c78896e598.jpg` | A Kaméleon mesterséges szigetcsoport | hu, en |
@@ -214,11 +214,11 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 188 | `angelina-and-taylor-contemporary-economy-infrastructure-fund-092-X.jpg` | A Zöld Kötvény Program beruházásainak ellenőrzése | hu, en |
 | 189 | `UniversalUpscaler_c39a3628-0535-4bd9-a64e-0a7f41881622.jpg` | Szenátusi vitaműsor | hu, en |
 | 190 | `UniversalUpscaler_5731b338-8568-4492-805c-a171f36399c6.jpg` | Szenátusi vitaműsor | hu, en |
-| 191 | `water-story-1.jpg` | Szenátusi vitaműsor | hu, en |
-| 192 | `water-story-2.jpg` | Szenátusi vitaműsor | hu, en |
-| 193 | `water-story-3.jpg` | Szenátusi vitaműsor | hu, en |
-| 194 | `rizs-tartalek-1.jpg` | Megállapodás Guyanával a szigetek rizstartalékáról | hu |
-| 195 | `rizs-tartalek-2.jpg` | Megállapodás Guyanával a szigetek rizstartalékáról | hu |
+| 191 | `water-story-1-X.jpg` | Szenátusi vitaműsor | hu, en |
+| 192 | `water-story-2-X.jpg` | Szenátusi vitaműsor | hu, en |
+| 193 | `water-story-3-X.jpg` | Szenátusi vitaműsor | hu, en |
+| 194 | `rizs-tartalek-1-X.jpg` | Megállapodás Guyanával a szigetek rizstartalékáról | hu |
+| 195 | `rizs-tartalek-2-X.jpg` | Megállapodás Guyanával a szigetek rizstartalékáról | hu |
 | 196 | `UniversalUpscaler_3e99e397-7fdd-44a4-a4c9-7f6ea2c4d839.jpg` | Amazóniai expedíció | hu, en |
 | 197 | `UniversalUpscaler_44055dab-1d3c-4169-a92f-1e5c375caf46.jpg` | Amazóniai expedíció | hu, en |
 | 198 | `angelina-taylor-amazon-expedition.jpg` | Amazóniai expedíció | hu, en |
@@ -226,24 +226,24 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 200 | `UniversalUpscaler_Legacy_Cinematic_2_1f181e80-2b94-6c90-8df2-8caaf6eccd91.jpg` | Angelina és Taylor esküvője | hu, en |
 | 201 | `toast-family-1.jpg` | Angelina és Taylor esküvője | hu, en |
 | 202 | `toast-family-2.jpg` | Angelina és Taylor esküvője | hu, en |
-| 203 | `toast-family-3.jpg` | Angelina és Taylor esküvője | hu, en |
+| 203 | `toast-family-3-X.jpg` | Angelina és Taylor esküvője | hu, en |
 | 204 | `UniversalUpscaler_67c33b3a-6b41-487d-9521-9534412b1504.jpg` | Királyi karácsonyi ünnepség | hu, en |
 | 205 | `UniversalUpscaler_Legacy_Cinematic_2_1f183485-d364-6e00-9014-e9335555b67b.jpg` | Waikiki csatlakozása a NATO-hoz | hu, en |
 | 206 | `UniversalUpscaler_Legacy_General_1f15da38-a422-6880-9844-90d8430d44d8.jpg` | Waikiki csatlakozása a NATO-hoz | hu, en |
-| 207 | `taiwan-welcome.jpg` | Védelmi tárgyalások Tajvannal | hu, en |
-| 208 | `taiwan-talks.jpg` | Védelmi tárgyalások Tajvannal | hu, en |
+| 207 | `taiwan-welcome-X.jpg` | Védelmi tárgyalások Tajvannal | hu, en |
+| 208 | `taiwan-talks-X.jpg` | Védelmi tárgyalások Tajvannal | hu, en |
 | 209 | `angelina-and-taylor-state-session-opening-053-X.jpg` | Szenátusi egyeztetés a Tajvani-szoros kereskedelmi forgalmáról | hu, en |
 | 210 | `angelina-and-taylor-contemporary-economy-yacht-building-096-X.jpg` | Szenátusi egyeztetés a Tajvani-szoros kereskedelmi forgalmáról | hu, en |
 | 211 | `folyami-dij-1-X.jpg` | Perui hajósok és az amazóniai kikötői díjak | hu |
 | 212 | `folyami-dij-2-X.jpg` | Perui hajósok és az amazóniai kikötői díjak | hu |
 | 213 | `UniversalUpscaler_Legacy_Cinematic_2_1f183517-0941-6aa0-91aa-6665749504d0.jpg` | A Kék Öv Egyezmény mediterrán kiterjesztése | hu, en |
 | 214 | `UniversalUpscaler_Legacy_Cinematic_2_1f183513-62dd-6900-a0c0-772e7eab1193.jpg` | A Kék Öv Egyezmény mediterrán kiterjesztése | hu, en |
-| 215 | `venezuela-senate.jpg` | A venezuelai hadművelet és Angelina szenátusi szerepvállalása | hu, en |
-| 216 | `venezuela-press.jpg` | A venezuelai hadművelet és Angelina szenátusi szerepvállalása | hu, en |
+| 215 | `venezuela-senate-X.jpg` | A venezuelai hadművelet és Angelina szenátusi szerepvállalása | hu, en |
+| 216 | `venezuela-press-X.jpg` | A venezuelai hadművelet és Angelina szenátusi szerepvállalása | hu, en |
 | 217 | `garden-wedding-X.jpg` | Raimondo és Selena esküvője | hu, en |
-| 218 | `reception-dance.jpg` | Raimondo és Selena esküvője | hu, en |
+| 218 | `reception-dance-X.jpg` | Raimondo és Selena esküvője | hu, en |
 | 219 | `iran-debate-X.jpg` | Az iráni konfliktus és a szenátusi vita | hu, en |
-| 220 | `senate-vote.jpg` | Az iráni konfliktus és a szenátusi vita | hu, en |
+| 220 | `senate-vote-X.jpg` | Az iráni konfliktus és a szenátusi vita | hu, en |
 | 221 | `biztositas-1-X.jpg` | Szenátusi meghallgatás a Vörös-tengert elkerülő hajók biztosításáról | hu |
 | 222 | `biztositas-2-X.jpg` | Szenátusi meghallgatás a Vörös-tengert elkerülő hajók biztosításáról | hu |
 | 223 | `embassy-reception-X.jpg` | Az Egyesült Államok 250. évfordulója | hu, en |
@@ -405,12 +405,12 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 
 ### other `images/` filenames without `-U` (90 files)
 
-- `images/stadium-story-1.jpg`
-- `images/stadium-story-2.jpg`
-- `images/stadium-story-3.jpg`
-- `images/rehearsal-family-1.jpg`
-- `images/rehearsal-family-2.jpg`
-- `images/rehearsal-family-3.jpg`
+- `images/stadium-story-1-X.jpg`
+- `images/stadium-story-2-X.jpg`
+- `images/stadium-story-3-X.jpg`
+- `images/rehearsal-family-1-X.jpg`
+- `images/rehearsal-family-2-X.jpg`
+- `images/rehearsal-family-3-X.jpg`
 - `images/gate-story-1-X.jpg`
 - `images/gate-story-2-X.jpg`
 - `images/gate-story-3-X.jpg`
@@ -428,31 +428,31 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/angelina-and-taylor-cerrado-seed-exchange-071-X.jpg`
 - `images/angelina-and-taylor-policy-watershed-review-023-X.jpg`
 - `images/szakmai-vizsga-1.jpg`
-- `images/szakmai-vizsga-2.jpg`
-- `images/simulation-family-1.jpg`
-- `images/simulation-family-2.jpg`
-- `images/simulation-family-3.jpg`
+- `images/szakmai-vizsga-2-X.jpg`
+- `images/simulation-family-1-X.jpg`
+- `images/simulation-family-2-X.jpg`
+- `images/simulation-family-3-X.jpg`
 - `images/scholarships-family-1.jpg`
 - `images/scholarships-family-2.jpg`
 - `images/scholarships-family-3.jpg`
 - `images/angelina-taylor-ashford-castle.jpg`
 - `images/halaszati-egyeztetes-1-X.jpg`
 - `images/halaszati-egyeztetes-2-X.jpg`
-- `images/ocean-research-1.jpg`
-- `images/ocean-research-2.jpg`
-- `images/ocean-research-3.jpg`
+- `images/ocean-research-1-X.jpg`
+- `images/ocean-research-2-X.jpg`
+- `images/ocean-research-3-X.jpg`
 - `images/angelina-and-taylor-contemporary-policy-coastal-restoration-015-X.jpg`
 - `images/angelina-and-taylor-island-ferry-launch-043-X.jpg`
-- `images/park-story-1.jpg`
-- `images/park-story-2.jpg`
-- `images/park-story-3.jpg`
-- `images/trail-story-1.jpg`
-- `images/trail-story-2.jpg`
-- `images/trail-story-3.jpg`
+- `images/park-story-1-X.jpg`
+- `images/park-story-2-X.jpg`
+- `images/park-story-3-X.jpg`
+- `images/trail-story-1-X.jpg`
+- `images/trail-story-2-X.jpg`
+- `images/trail-story-3-X.jpg`
 - `images/angelina-and-taylor-contemporary-diplomacy-maritime-luncheon-042-X.jpg`
 - `images/angelina-and-taylor-contemporary-economy-harbor-bond-076-X.jpg`
-- `images/naturpark-atadas-1.jpg`
-- `images/naturpark-atadas-2.jpg`
+- `images/naturpark-atadas-1-X.jpg`
+- `images/naturpark-atadas-2-X.jpg`
 - `images/angelina-chameleon-islands.jpg`
 - `images/angelina-and-taylor-diplomacy-charter-roundtable-038-X.jpg`
 - `images/angelina-and-taylor-economy-fund-infrastructure-084-X.jpg`
@@ -463,28 +463,28 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/litium-ujra-2.jpg`
 - `images/angelina-and-taylor-contemporary-policy-water-reuse-099-X.jpg`
 - `images/angelina-and-taylor-contemporary-economy-infrastructure-fund-092-X.jpg`
-- `images/water-story-1.jpg`
-- `images/water-story-2.jpg`
-- `images/water-story-3.jpg`
-- `images/rizs-tartalek-1.jpg`
-- `images/rizs-tartalek-2.jpg`
+- `images/water-story-1-X.jpg`
+- `images/water-story-2-X.jpg`
+- `images/water-story-3-X.jpg`
+- `images/rizs-tartalek-1-X.jpg`
+- `images/rizs-tartalek-2-X.jpg`
 - `images/angelina-taylor-amazon-expedition.jpg`
 - `images/angelina-taylor-wedding-dance.jpg`
 - `images/toast-family-1.jpg`
 - `images/toast-family-2.jpg`
-- `images/toast-family-3.jpg`
-- `images/taiwan-welcome.jpg`
-- `images/taiwan-talks.jpg`
+- `images/toast-family-3-X.jpg`
+- `images/taiwan-welcome-X.jpg`
+- `images/taiwan-talks-X.jpg`
 - `images/angelina-and-taylor-state-session-opening-053-X.jpg`
 - `images/angelina-and-taylor-contemporary-economy-yacht-building-096-X.jpg`
 - `images/folyami-dij-1-X.jpg`
 - `images/folyami-dij-2-X.jpg`
-- `images/venezuela-senate.jpg`
-- `images/venezuela-press.jpg`
+- `images/venezuela-senate-X.jpg`
+- `images/venezuela-press-X.jpg`
 - `images/garden-wedding-X.jpg`
-- `images/reception-dance.jpg`
+- `images/reception-dance-X.jpg`
 - `images/iran-debate-X.jpg`
-- `images/senate-vote.jpg`
+- `images/senate-vote-X.jpg`
 - `images/biztositas-1-X.jpg`
 - `images/biztositas-2-X.jpg`
 - `images/embassy-reception-X.jpg`

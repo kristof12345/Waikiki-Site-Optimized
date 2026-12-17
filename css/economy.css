@@ -6,22 +6,6 @@
   line-height: 1.1;
 }
 
-.stat-title {
-  margin-bottom: 0.8rem;
-  color: var(--accent);
-  font-size: 0.74rem;
-  font-weight: 700;
-  letter-spacing: 0.24em;
-  text-transform: uppercase;
-}
-
-.stat-info {
-  color: var(--muted);
-  font-family: var(--font-display);
-  font-style: italic;
-  font-size: 1.05rem;
-}
-
 /* Chart Wrapper for Chart.js */
 .chart-wrapper {
     position: relative;
