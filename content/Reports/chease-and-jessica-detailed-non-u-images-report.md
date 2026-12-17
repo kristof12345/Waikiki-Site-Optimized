@@ -11,8 +11,8 @@ Audit of image files referenced on `en/chease-and-jessica-detailed.html` and `hu
 | **Images NOT ending with `-U`** | **403** |
 | — `UniversalUpscaler_*.jpg` (without `-U`) | 3 |
 | — other `images/` filenames (without `-U`) | 400 |
-| — Ending with `-X` | 298 |
-| — Without `-U` or `-X` suffix | 105 |
+| — Ending with `-X` | 287 |
+| — Without `-U` or `-X` suffix | 116 |
 | Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 403 (403 non-`-U`, 0 `-U`); `en/` has 2 (2 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
 
 > **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 403 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
@@ -37,7 +37,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 12 | `chease-jessica-hu-004-2-X.jpg` | Házasság és nászút | hu |
 | 13 | `chease-jessica-hu-005-1.png` | Waikiki megalapítása | hu |
 | 14 | `chease-jessica-hu-005-2-v2.png` | Waikiki megalapítása | hu |
-| 15 | `p006-1-X.jpg` | Első demokratikus választások | hu |
+| 15 | `p006-1.png` | Első demokratikus választások | hu |
 | 16 | `p006-2-X.jpg` | Első demokratikus választások | hu |
 | 17 | `chease-and-jessica-contemporary-state-constitutional-collection-017.jpg` | A 2000-es alkotmányos népszavazás | hu |
 | 18 | `chease-and-jessica-state-session-opening-005-X.jpg` | A 2000-es alkotmányos népszavazás | hu |
@@ -62,7 +62,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 37 | `chease-and-jessica-economy-fund-infrastructure-036.jpg` | A New York-i béke és a háborús jóvátétel | hu |
 | 38 | `p015-1-X.jpg` | Chease Young megkoronázása | hu |
 | 39 | `p015-2-X.jpg` | Chease Young megkoronázása | hu |
-| 40 | `p016-1-X.jpg` | Chease Young megkoronázása | hu |
+| 40 | `p016-1.png` | Chease Young megkoronázása | hu |
 | 41 | `p016-2-X.jpg` | Chease Young megkoronázása | hu |
 | 42 | `p017-1-X.jpg` | Waikiki fejlődése | hu |
 | 43 | `p017-2.png` | Waikiki fejlődése | hu |
@@ -75,31 +75,31 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 50 | `allami-pecset-2-X.jpg` | Az első állami pecsétnyomó a levéltárba kerül | hu |
 | 51 | `csaladi-pillanat-utkozteto-X.jpg` | Tudományos fejlesztések | hu |
 | 52 | `p020-1-X.jpg` | Tudományos fejlesztések | hu |
-| 53 | `p020-2-X.jpg` | Tudományos fejlesztések | hu |
+| 53 | `p020-2.png` | Tudományos fejlesztések | hu |
 | 54 | `csaladi-pillanat-korhazi-eszkoz-X.jpg` | Állami befektetések | hu |
-| 55 | `p021-1-X.jpg` | Állami befektetések | hu |
+| 55 | `p021-1.png` | Állami befektetések | hu |
 | 56 | `p021-2-X.jpg` | Állami befektetések | hu |
 | 57 | `csaladi-kronika-allomasmodul.jpg` | Tudományos kutatások 2007-től | hu |
-| 58 | `p022-1-X.jpg` | Tudományos kutatások 2007-től | hu |
+| 58 | `p022-1.png` | Tudományos kutatások 2007-től | hu |
 | 59 | `p022-2-X.jpg` | Tudományos kutatások 2007-től | hu |
 | 60 | `p023-1-X.jpg` | Waikiki Űrállomása | hu |
 | 61 | `p023-2-X.jpg` | Waikiki Űrállomása | hu |
 | 62 | `csaladi-pillanat-vetitoszoba.jpg` | Jessica Walker filmszerepei | hu |
 | 63 | `p024-1-X.jpg` | Jessica Walker filmszerepei | hu |
-| 64 | `p024-2-X.jpg` | Jessica Walker filmszerepei | hu |
+| 64 | `p024-2.png` | Jessica Walker filmszerepei | hu |
 | 65 | `chease-and-jessica-economy-reserve-audit-028.jpg` | Jessica Walker első jegybankelnöki kinevezése | hu |
 | 66 | `chease-and-jessica-economy-digital-banking-044.jpg` | Jessica Walker első jegybankelnöki kinevezése | hu |
 | 67 | `p025-1-X.jpg` | A 2008-as gazdasági válság hatása Waikikin | hu |
 | 68 | `p025-2-X.jpg` | A 2008-as gazdasági válság hatása Waikikin | hu |
 | 69 | `p026-1-X.jpg` | A válság kitörése | hu |
-| 70 | `p026-2-X.jpg` | A válság kitörése | hu |
+| 70 | `p026-2.png` | A válság kitörése | hu |
 | 71 | `p027-1-v2-X.jpg` | Válságkezelés | hu |
 | 72 | `p027-2-X.jpg` | Válságkezelés | hu |
 | 73 | `chease-and-jessica-economy-small-enterprise-finance-032.jpg` | A waikiki export finanszírozása a 2009-es londoni G20-csúcs után | hu |
 | 74 | `chease-and-jessica-diplomacy-sustainable-trade-078-X.jpg` | A waikiki export finanszírozása a 2009-es londoni G20-csúcs után | hu |
 | 75 | `csaladi-pillanat-bankreform.jpg` | Új banktörvény | hu |
 | 76 | `p028-1-X.jpg` | Új banktörvény | hu |
-| 77 | `p028-2-X.jpg` | Új banktörvény | hu |
+| 77 | `p028-2.png` | Új banktörvény | hu |
 | 78 | `csaladi-pillanat-penzugyi-oktatas-X.jpg` | Chease és Jessica Nobel-díjat kapnak | hu |
 | 79 | `csaladi-kronika-dijatado-X.jpg` | Chease és Jessica Nobel-díjat kapnak | hu |
 | 80 | `chease-jessica-economics-prize-2009-X.jpg` | Chease és Jessica Nobel-díjat kapnak | hu |
@@ -164,7 +164,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 139 | `p042-2-X.jpg` | Jelentős események 2016-ban | hu |
 | 140 | `csaladi-pillanat-muszakvaltas-X.jpg` | Helyszíni bejárás a kereskedelmi kikötőben | hu |
 | 141 | `kikotobejaras-csalad-1-X.jpg` | Helyszíni bejárás a kereskedelmi kikötőben | hu |
-| 142 | `kikotobejaras-csalad-2-X.jpg` | Helyszíni bejárás a kereskedelmi kikötőben | hu |
+| 142 | `kikotobejaras-csalad-2.jpg` | Helyszíni bejárás a kereskedelmi kikötőben | hu |
 | 143 | `kikotobejaras-csalad-3-X.jpg` | Helyszíni bejárás a kereskedelmi kikötőben | hu |
 | 144 | `csaladi-pillanat-hajohid.jpg` | Az MSC Atlantica | hu |
 | 145 | `csaladi-kronika-probahajozas-X.jpg` | Az MSC Atlantica | hu |
@@ -174,7 +174,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 149 | `p044-1-X.jpg` | Népszavazás 2016 | hu |
 | 150 | `nepszavazas-2016-1-X.jpg` | Népszavazás 2016 | hu |
 | 151 | `nepszavazas-2016-1-companion-X.jpg` | Népszavazás 2016 | hu |
-| 152 | `koreai-csucstalalkozo-1-X.jpg` | Koreai csúcstalálkozó | hu |
+| 152 | `koreai-csucstalalkozo-1.jpg` | Koreai csúcstalálkozó | hu |
 | 153 | `koreai-csucstalalkozo-1-companion.jpg` | Koreai csúcstalálkozó | hu |
 | 154 | `beruhazasok-elon-muskkal-es-warren-buffettel-1-X.jpg` | Beruházások Elon Muskkal és Warren Buffettel | hu |
 | 155 | `beruhazasok-elon-muskkal-es-warren-buffettel-1-companion-X.jpg` | Beruházások Elon Muskkal és Warren Buffettel | hu |
@@ -378,7 +378,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 353 | `palazzo-csalad-1-X.jpg` | Családi vacsora a Palazzo Versacében | hu |
 | 354 | `palazzo-csalad-2-X.jpg` | Családi vacsora a Palazzo Versacében | hu |
 | 355 | `palazzo-csalad-3-X.jpg` | Családi vacsora a Palazzo Versacében | hu |
-| 356 | `konzuli-egyezseg-1-X.jpg` | Közös karibi konzuli ügyelet a hurrikánszezonban | hu |
+| 356 | `konzuli-egyezseg-1.jpg` | Közös karibi konzuli ügyelet a hurrikánszezonban | hu |
 | 357 | `konzuli-egyezseg-2-X.jpg` | Közös karibi konzuli ügyelet a hurrikánszezonban | hu |
 | 358 | `2024-es-kulpolitikai-evertekelo-1-X.jpg` | 2024-es külpolitikai évértékelő | hu |
 | 359 | `2024-es-kulpolitikai-evertekelo-1-companion-X.jpg` | 2024-es külpolitikai évértékelő | hu |
@@ -450,7 +450,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/chease-jessica-hu-004-2-X.jpg`
 - `images/chease-jessica-hu-005-1.png`
 - `images/chease-jessica-hu-005-2-v2.png`
-- `images/p006-1-X.jpg`
+- `images/p006-1.png`
 - `images/p006-2-X.jpg`
 - `images/chease-and-jessica-contemporary-state-constitutional-collection-017.jpg`
 - `images/chease-and-jessica-state-session-opening-005-X.jpg`
@@ -475,7 +475,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/chease-and-jessica-economy-fund-infrastructure-036.jpg`
 - `images/p015-1-X.jpg`
 - `images/p015-2-X.jpg`
-- `images/p016-1-X.jpg`
+- `images/p016-1.png`
 - `images/p016-2-X.jpg`
 - `images/p017-1-X.jpg`
 - `images/p017-2.png`
@@ -488,31 +488,31 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/allami-pecset-2-X.jpg`
 - `images/csaladi-pillanat-utkozteto-X.jpg`
 - `images/p020-1-X.jpg`
-- `images/p020-2-X.jpg`
+- `images/p020-2.png`
 - `images/csaladi-pillanat-korhazi-eszkoz-X.jpg`
-- `images/p021-1-X.jpg`
+- `images/p021-1.png`
 - `images/p021-2-X.jpg`
 - `images/csaladi-kronika-allomasmodul.jpg`
-- `images/p022-1-X.jpg`
+- `images/p022-1.png`
 - `images/p022-2-X.jpg`
 - `images/p023-1-X.jpg`
 - `images/p023-2-X.jpg`
 - `images/csaladi-pillanat-vetitoszoba.jpg`
 - `images/p024-1-X.jpg`
-- `images/p024-2-X.jpg`
+- `images/p024-2.png`
 - `images/chease-and-jessica-economy-reserve-audit-028.jpg`
 - `images/chease-and-jessica-economy-digital-banking-044.jpg`
 - `images/p025-1-X.jpg`
 - `images/p025-2-X.jpg`
 - `images/p026-1-X.jpg`
-- `images/p026-2-X.jpg`
+- `images/p026-2.png`
 - `images/p027-1-v2-X.jpg`
 - `images/p027-2-X.jpg`
 - `images/chease-and-jessica-economy-small-enterprise-finance-032.jpg`
 - `images/chease-and-jessica-diplomacy-sustainable-trade-078-X.jpg`
 - `images/csaladi-pillanat-bankreform.jpg`
 - `images/p028-1-X.jpg`
-- `images/p028-2-X.jpg`
+- `images/p028-2.png`
 - `images/csaladi-pillanat-penzugyi-oktatas-X.jpg`
 - `images/csaladi-kronika-dijatado-X.jpg`
 - `images/chease-jessica-economics-prize-2009-X.jpg`
@@ -577,7 +577,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/p042-2-X.jpg`
 - `images/csaladi-pillanat-muszakvaltas-X.jpg`
 - `images/kikotobejaras-csalad-1-X.jpg`
-- `images/kikotobejaras-csalad-2-X.jpg`
+- `images/kikotobejaras-csalad-2.jpg`
 - `images/kikotobejaras-csalad-3-X.jpg`
 - `images/csaladi-pillanat-hajohid.jpg`
 - `images/csaladi-kronika-probahajozas-X.jpg`
@@ -587,7 +587,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/p044-1-X.jpg`
 - `images/nepszavazas-2016-1-X.jpg`
 - `images/nepszavazas-2016-1-companion-X.jpg`
-- `images/koreai-csucstalalkozo-1-X.jpg`
+- `images/koreai-csucstalalkozo-1.jpg`
 - `images/koreai-csucstalalkozo-1-companion.jpg`
 - `images/beruhazasok-elon-muskkal-es-warren-buffettel-1-X.jpg`
 - `images/beruhazasok-elon-muskkal-es-warren-buffettel-1-companion-X.jpg`
@@ -790,7 +790,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/palazzo-csalad-1-X.jpg`
 - `images/palazzo-csalad-2-X.jpg`
 - `images/palazzo-csalad-3-X.jpg`
-- `images/konzuli-egyezseg-1-X.jpg`
+- `images/konzuli-egyezseg-1.jpg`
 - `images/konzuli-egyezseg-2-X.jpg`
 - `images/2024-es-kulpolitikai-evertekelo-1-X.jpg`
 - `images/2024-es-kulpolitikai-evertekelo-1-companion-X.jpg`

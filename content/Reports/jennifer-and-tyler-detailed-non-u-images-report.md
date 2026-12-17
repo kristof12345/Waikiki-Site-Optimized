@@ -10,8 +10,8 @@ Audit of image files referenced on `en/jennifer-and-tyler-detailed.html` and `hu
 | Images ending with `-U` | 0 |
 | **Images NOT ending with `-U`** | **134** |
 | — other `images/` filenames (without `-U`) | 134 |
-| — Ending with `-X` | 82 |
-| — Without `-U` or `-X` suffix | 52 |
+| — Ending with `-X` | 74 |
+| — Without `-U` or `-X` suffix | 60 |
 | Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 134 (134 non-`-U`, 0 `-U`); `en/` has 2 (2 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
 
 > **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 134 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
@@ -55,13 +55,13 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 31 | `bekezdes-15-1-X-companion.jpg` | Beruházási meghallgatások a szenátusban | hu |
 | 32 | `bekezdes-16-1-X.jpg` | Beruházási meghallgatások a szenátusban | hu |
 | 33 | `bekezdes-16-1-X-companion.jpg` | Beruházási meghallgatások a szenátusban | hu |
-| 34 | `jennifer-and-tyler-policy-public-hearing-027-X.jpg` | Meghatalmazás próbája a digitális ügyfélszolgálaton | hu |
+| 34 | `jennifer-and-tyler-policy-public-hearing-027.jpg` | Meghatalmazás próbája a digitális ügyfélszolgálaton | hu |
 | 35 | `jennifer-and-tyler-state-archives-presentation-093-X.jpg` | Meghatalmazás próbája a digitális ügyfélszolgálaton | hu |
-| 36 | `jennifer-and-tyler-state-citizenship-reception-081-X.jpg` | Az elektronikus kézbesítés próbája két azonos nevű ügyféllel | hu |
+| 36 | `jennifer-and-tyler-state-citizenship-reception-081.jpg` | Az elektronikus kézbesítés próbája két azonos nevű ügyféllel | hu |
 | 37 | `jennifer-and-tyler-state-citizenship-reception-081-companion.jpg` | Az elektronikus kézbesítés próbája két azonos nevű ügyféllel | hu |
 | 38 | `bekezdes-17-1-X.jpg` | A januári évértékelő és az üdülő kulcsa | hu |
 | 39 | `bekezdes-17-1-X-companion.jpg` | A januári évértékelő és az üdülő kulcsa | hu |
-| 40 | `jennifer-tyler-piac-X.jpg` | Próbanap a piaci árusokkal | hu |
+| 40 | `jennifer-tyler-piac.jpg` | Próbanap a piaci árusokkal | hu |
 | 41 | `jennifer-tyler-piac-companion.jpg` | Próbanap a piaci árusokkal | hu |
 | 42 | `bekezdes-19-1-X.jpg` | Próbanap a piaci árusokkal | hu |
 | 43 | `bekezdes-19-1-X-companion.jpg` | Próbanap a piaci árusokkal | hu |
@@ -86,7 +86,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 62 | `udvari-textilarchivum-2-X.jpg` | Díszkabát kerül az állami textilgyűjteménybe | hu |
 | 63 | `bekezdes-25-1.jpg` | Éjszakai próba az optikai hálózaton | hu |
 | 64 | `bekezdes-25-1-X-companion.jpg` | Éjszakai próba az optikai hálózaton | hu |
-| 65 | `jennifer-tyler-thaifold-X.jpg` | A család Thaiföldön | hu |
+| 65 | `jennifer-tyler-thaifold.jpg` | A család Thaiföldön | hu |
 | 66 | `jennifer-tyler-thaifold-companion.jpg` | A család Thaiföldön | hu |
 | 67 | `bekezdes-28-1-X.jpg` | A család Thaiföldön | hu |
 | 68 | `bekezdes-28-1-X-companion.jpg` | A család Thaiföldön | hu |
@@ -105,7 +105,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 81 | `jennifer-tyler-levegominoseg-X.jpg` | Tizenötmillió dollár a városi levegőért | hu |
 | 82 | `jennifer-tyler-levegominoseg-companion.jpg` | Tizenötmillió dollár a városi levegőért | hu |
 | 83 | `mobil-kormanyablak-1-X.jpg` | Mobil kormányablak indul a külső szigeteken | hu |
-| 84 | `mobil-kormanyablak-2-X.jpg` | Mobil kormányablak indul a külső szigeteken | hu |
+| 84 | `mobil-kormanyablak-2.jpg` | Mobil kormányablak indul a külső szigeteken | hu |
 | 85 | `jennifer-tyler-iskola-X.jpg` | Tanóra egy vidéki iskolában | hu |
 | 86 | `jennifer-tyler-iskola-companion.jpg` | Tanóra egy vidéki iskolában | hu |
 | 87 | `jennifer-and-tyler-state-session-opening-077-X.jpg` | A tokiói fejlesztési tárgyalások szenátusi beszámolója | hu |
@@ -115,7 +115,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 91 | `dubrovniki-kepcsere-1-X.jpg` | Két kikötő egy digitális tárlaton | hu |
 | 92 | `dubrovniki-kepcsere-2-X.jpg` | Két kikötő egy digitális tárlaton | hu |
 | 93 | `dubrovniki-kepcsere-3-X.jpg` | Két kikötő egy digitális tárlaton | hu |
-| 94 | `jennifer-and-tyler-diplomacy-heritage-exchange-058-X.jpg` | Horvát-waikiki egyeztetés a digitális műtárgykölcsönzésről | hu |
+| 94 | `jennifer-and-tyler-diplomacy-heritage-exchange-058.jpg` | Horvát-waikiki egyeztetés a digitális műtárgykölcsönzésről | hu |
 | 95 | `jennifer-and-tyler-contemporary-diplomacy-ceramics-loan-054-X.jpg` | Horvát-waikiki egyeztetés a digitális műtárgykölcsönzésről | hu |
 | 96 | `jennifer-tyler-rendelo-X.jpg` | Orvosi vizit az utazás előtt | hu |
 | 97 | `jennifer-tyler-szorf-X.jpg` | Szörfdeszka a mérnökök műhelyéből | hu |
@@ -142,7 +142,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 118 | `konzuli-video-1-X.jpg` | Többnyelvű konzuli videók a karibi kikötők utasainak | hu |
 | 119 | `konzuli-video-2-X.jpg` | Többnyelvű konzuli videók a karibi kikötők utasainak | hu |
 | 120 | `jennifer-and-tyler-diplomacy-maritime-cooperation-070-X.jpg` | Nemzetbiztonsági gyakorlat a hamis kikötői riasztások felismerésére | hu |
-| 121 | `jennifer-and-tyler-state-provincial-delegations-085-X.jpg` | Nemzetbiztonsági gyakorlat a hamis kikötői riasztások felismerésére | hu |
+| 121 | `jennifer-and-tyler-state-provincial-delegations-085.jpg` | Nemzetbiztonsági gyakorlat a hamis kikötői riasztások felismerésére | hu |
 | 122 | `jennifer-and-tyler-contemporary-state-speaker-reception-077-X.jpg` | Nyílt forrású hírszerzési jelentés a szenátus előtt | hu |
 | 123 | `jennifer-and-tyler-contemporary-state-speaker-reception-077-companion.jpg` | Nyílt forrású hírszerzési jelentés a szenátus előtt | hu |
 | 124 | `szenatusi-iratmegorzes-1-X.jpg` | Feloldott minősítésű hírszerzési jelentések a szenátusi irattárban | hu |
@@ -155,7 +155,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 131 | `008-school-ceramics-firing-day-outside-a-hillside-kiln-X.jpg` | Iskolai kerámiák a domboldali kemencénél | hu |
 | 132 | `012-children-s-book-fair-inside-a-mobile-library-bus.png` | Gyerekkönyvek a könyvtárbuszon | hu |
 | 133 | `020-first-night-of-a-shadow-puppet-theatre-X.jpg` | Az árnyjáték első estéje | hu |
-| 134 | `jennifer-tyler-gallery-hero-X.jpg` | Az árnyjáték első estéje | hu, en |
+| 134 | `jennifer-tyler-gallery-hero.jpg` | Az árnyjáték első estéje | hu, en |
 
 ## Breakdown by Filename Pattern
 
@@ -194,13 +194,13 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/bekezdes-15-1-X-companion.jpg`
 - `images/bekezdes-16-1-X.jpg`
 - `images/bekezdes-16-1-X-companion.jpg`
-- `images/jennifer-and-tyler-policy-public-hearing-027-X.jpg`
+- `images/jennifer-and-tyler-policy-public-hearing-027.jpg`
 - `images/jennifer-and-tyler-state-archives-presentation-093-X.jpg`
-- `images/jennifer-and-tyler-state-citizenship-reception-081-X.jpg`
+- `images/jennifer-and-tyler-state-citizenship-reception-081.jpg`
 - `images/jennifer-and-tyler-state-citizenship-reception-081-companion.jpg`
 - `images/bekezdes-17-1-X.jpg`
 - `images/bekezdes-17-1-X-companion.jpg`
-- `images/jennifer-tyler-piac-X.jpg`
+- `images/jennifer-tyler-piac.jpg`
 - `images/jennifer-tyler-piac-companion.jpg`
 - `images/bekezdes-19-1-X.jpg`
 - `images/bekezdes-19-1-X-companion.jpg`
@@ -225,7 +225,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/udvari-textilarchivum-2-X.jpg`
 - `images/bekezdes-25-1.jpg`
 - `images/bekezdes-25-1-X-companion.jpg`
-- `images/jennifer-tyler-thaifold-X.jpg`
+- `images/jennifer-tyler-thaifold.jpg`
 - `images/jennifer-tyler-thaifold-companion.jpg`
 - `images/bekezdes-28-1-X.jpg`
 - `images/bekezdes-28-1-X-companion.jpg`
@@ -244,7 +244,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/jennifer-tyler-levegominoseg-X.jpg`
 - `images/jennifer-tyler-levegominoseg-companion.jpg`
 - `images/mobil-kormanyablak-1-X.jpg`
-- `images/mobil-kormanyablak-2-X.jpg`
+- `images/mobil-kormanyablak-2.jpg`
 - `images/jennifer-tyler-iskola-X.jpg`
 - `images/jennifer-tyler-iskola-companion.jpg`
 - `images/jennifer-and-tyler-state-session-opening-077-X.jpg`
@@ -254,7 +254,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/dubrovniki-kepcsere-1-X.jpg`
 - `images/dubrovniki-kepcsere-2-X.jpg`
 - `images/dubrovniki-kepcsere-3-X.jpg`
-- `images/jennifer-and-tyler-diplomacy-heritage-exchange-058-X.jpg`
+- `images/jennifer-and-tyler-diplomacy-heritage-exchange-058.jpg`
 - `images/jennifer-and-tyler-contemporary-diplomacy-ceramics-loan-054-X.jpg`
 - `images/jennifer-tyler-rendelo-X.jpg`
 - `images/jennifer-tyler-szorf-X.jpg`
@@ -281,7 +281,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/konzuli-video-1-X.jpg`
 - `images/konzuli-video-2-X.jpg`
 - `images/jennifer-and-tyler-diplomacy-maritime-cooperation-070-X.jpg`
-- `images/jennifer-and-tyler-state-provincial-delegations-085-X.jpg`
+- `images/jennifer-and-tyler-state-provincial-delegations-085.jpg`
 - `images/jennifer-and-tyler-contemporary-state-speaker-reception-077-X.jpg`
 - `images/jennifer-and-tyler-contemporary-state-speaker-reception-077-companion.jpg`
 - `images/szenatusi-iratmegorzes-1-X.jpg`
@@ -294,4 +294,4 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/008-school-ceramics-firing-day-outside-a-hillside-kiln-X.jpg`
 - `images/012-children-s-book-fair-inside-a-mobile-library-bus.png`
 - `images/020-first-night-of-a-shadow-puppet-theatre-X.jpg`
-- `images/jennifer-tyler-gallery-hero-X.jpg`
+- `images/jennifer-tyler-gallery-hero.jpg`
