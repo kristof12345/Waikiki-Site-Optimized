@@ -12,8 +12,8 @@ Audit of image files referenced on `en/angelina-and-taylor-detailed.html` and `h
 | — `UniversalUpscaler_*.jpg` (without `-U`) | 132 |
 | — `image-*.jpg` (without `-U`) | 8 |
 | — other `images/` filenames (without `-U`) | 90 |
-| — Ending with `-X` | 79 |
-| — Without `-U` or `-X` suffix | 151 |
+| — Ending with `-X` | 59 |
+| — Without `-U` or `-X` suffix | 171 |
 | Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 276 (230 non-`-U`, 46 `-U`); `en/` has 260 (214 non-`-U`, 46 `-U`). All `en/` images are a subset of `hu/`. |
 
 > **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 230 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
@@ -65,9 +65,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 39 | `UniversalUpscaler_Legacy_Cinematic_2_1f17181d-dbb5-6e40-95c5-5ac26d92aea2.jpg` | Közös infrastrukturális projekt Chease Younggal | hu, en |
 | 40 | `UniversalUpscaler_Legacy_Cinematic_2_1f17181e-a693-67c0-b866-56e3725dd196.jpg` | Közös infrastrukturális projekt Chease Younggal | hu, en |
 | 41 | `UniversalUpscaler_Legacy_Cinematic_2_1f17181d-83b2-6270-a733-334b413e4600.jpg` | Közös infrastrukturális projekt Chease Younggal | hu, en |
-| 42 | `gate-story-1-X.jpg` | Közös infrastrukturális projekt Chease Younggal | hu, en |
-| 43 | `gate-story-2-X.jpg` | Közös infrastrukturális projekt Chease Younggal | hu, en |
-| 44 | `gate-story-3-X.jpg` | Közös infrastrukturális projekt Chease Younggal | hu, en |
+| 42 | `gate-story-1.jpg` | Közös infrastrukturális projekt Chease Younggal | hu, en |
+| 43 | `gate-story-2.jpg` | Közös infrastrukturális projekt Chease Younggal | hu, en |
+| 44 | `gate-story-3.jpg` | Közös infrastrukturális projekt Chease Younggal | hu, en |
 | 45 | `UniversalUpscaler_Legacy_Cinematic_2_087e6836-5255-4ca8-b777-f15ee175c62b.jpg` | A szenátus megszavazza a Mega Buildings projektet | hu, en |
 | 46 | `UniversalUpscaler_Legacy_Cinematic_2_b2b0db7c-1994-4ec1-9a88-185663f0bd48.jpg` | A szenátus megszavazza a Mega Buildings projektet | hu, en |
 | 47 | `UniversalUpscaler_Legacy_Cinematic_2_c9be27b8-12e9-482e-98be-2c62099ea31f.jpg` | Trump elnöki beiktatása | hu, en |
@@ -75,11 +75,11 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 49 | `image-38-X.jpg` | Jelentős beruházások | hu, en |
 | 50 | `image-39-X.jpg` | Jelentős beruházások | hu, en |
 | 51 | `image-40-X.jpg` | Jelentős beruházások | hu, en |
-| 52 | `arvizvedelmi-szemle-1-X.jpg` | Árvízvédelmi bejárás az iskola gyaloghídjánál | hu |
+| 52 | `arvizvedelmi-szemle-1.jpg` | Árvízvédelmi bejárás az iskola gyaloghídjánál | hu |
 | 53 | `arvizvedelmi-szemle-2-X.jpg` | Árvízvédelmi bejárás az iskola gyaloghídjánál | hu |
 | 54 | `UniversalUpscaler_Legacy_Cinematic_2_e5409657-5c16-498c-87d4-ca1d0f58be6f.jpg` | Környezetvédelmi kezdeményezések | hu, en |
 | 55 | `UniversalUpscaler_Legacy_General_1f15dbc2-83dc-6e50-9aca-af3755578399.jpg` | Környezetvédelmi kezdeményezések | hu, en |
-| 56 | `angelina-and-taylor-contemporary-policy-market-renewal-023-X.jpg` | Piaci komposztálás a Zéró Hulladék Városok programban | hu, en |
+| 56 | `angelina-and-taylor-contemporary-policy-market-renewal-023.jpg` | Piaci komposztálás a Zéró Hulladék Városok programban | hu, en |
 | 57 | `angelina-and-taylor-economy-orchard-market-080-X.jpg` | Piaci komposztálás a Zéró Hulladék Városok programban | hu, en |
 | 58 | `UniversalUpscaler_Legacy_General_1f15b88f-a2da-6010-bb90-27c19a1578ad.jpg` | Amerikai gazdasági kapcsolatok | hu, en |
 | 59 | `UniversalUpscaler_39e82033-8a55-468a-9cf6-2b4936a738cf.jpg` | Amerikai gazdasági kapcsolatok | hu, en |
@@ -92,7 +92,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 66 | `angelina-taylor-canadian-rockies.jpg` | Látogatás Kanadába | hu, en |
 | 67 | `angelina-taylor-toronto.jpg` | Látogatás Kanadába | hu, en |
 | 68 | `angelina-and-taylor-economy-export-cooperative-088-X.jpg` | Kanadai egyeztetés a waikiki exportőrök piacra jutásáról | hu, en |
-| 69 | `angelina-and-taylor-diplomacy-sustainable-trade-030-X.jpg` | Kanadai egyeztetés a waikiki exportőrök piacra jutásáról | hu, en |
+| 69 | `angelina-and-taylor-diplomacy-sustainable-trade-030.jpg` | Kanadai egyeztetés a waikiki exportőrök piacra jutásáról | hu, en |
 | 70 | `UniversalUpscaler_Legacy_General_1f15dc43-6e53-6440-9512-64c2fe377ce8.jpg` | Hercegi koronázás | hu, en |
 | 71 | `UniversalUpscaler_Legacy_General_1f15dc47-2604-6140-8191-86794e80a361.jpg` | Hercegi koronázás | hu, en |
 | 72 | `UniversalUpscaler_5dbcc39b-a44b-4dd4-8fa5-3c3b191f9c4f.jpg` | Hercegi koronázás | hu, en |
@@ -103,8 +103,8 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 77 | `UniversalUpscaler_3d3ae59c-1ffb-4a77-b95d-b9041fc61fae.jpg` | Önkéntes munka az óceánok megvédéséért | hu, en |
 | 78 | `UniversalUpscaler_Legacy_Cinematic_2_1f1617e9-34c2-62d0-ace3-f20de18abd41.jpg` | Taylor támogatja az ifjúsági sportmotivációs kezdeményezést | hu, en |
 | 79 | `UniversalUpscaler_Legacy_Cinematic_2_1f1617de-07dc-60a0-9477-62916e1d0283.jpg` | Taylor támogatja az ifjúsági sportmotivációs kezdeményezést | hu, en |
-| 80 | `angelina-and-taylor-cerrado-seed-exchange-071-X.jpg` | A Nemzeti Parkok 2030 program helyi vetőmagcseréje | hu, en |
-| 81 | `angelina-and-taylor-policy-watershed-review-023-X.jpg` | A Nemzeti Parkok 2030 program helyi vetőmagcseréje | hu, en |
+| 80 | `angelina-and-taylor-cerrado-seed-exchange-071.jpg` | A Nemzeti Parkok 2030 program helyi vetőmagcseréje | hu, en |
+| 81 | `angelina-and-taylor-policy-watershed-review-023.jpg` | A Nemzeti Parkok 2030 program helyi vetőmagcseréje | hu, en |
 | 82 | `szakmai-vizsga-1.jpg` | Állami szakvizsga a napelemszerelő tanműhelyben | hu |
 | 83 | `szakmai-vizsga-2-X.jpg` | Állami szakvizsga a napelemszerelő tanműhelyben | hu |
 | 84 | `UniversalUpscaler_a5a7513b-f2c2-46b6-a569-aec5b189f7b9.jpg` | Az első Hyperloop vonal alapkőletétele | hu, en |
@@ -151,8 +151,8 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 125 | `ocean-research-1-X.jpg` | Az óceánkutatás támogatása | hu, en |
 | 126 | `ocean-research-2-X.jpg` | Az óceánkutatás támogatása | hu, en |
 | 127 | `ocean-research-3-X.jpg` | Az óceánkutatás támogatása | hu, en |
-| 128 | `angelina-and-taylor-contemporary-policy-coastal-restoration-015-X.jpg` | A Blue Future Fund part menti hulladékfelmérése | hu, en |
-| 129 | `angelina-and-taylor-island-ferry-launch-043-X.jpg` | A Blue Future Fund part menti hulladékfelmérése | hu, en |
+| 128 | `angelina-and-taylor-contemporary-policy-coastal-restoration-015.jpg` | A Blue Future Fund part menti hulladékfelmérése | hu, en |
+| 129 | `angelina-and-taylor-island-ferry-launch-043.jpg` | A Blue Future Fund part menti hulladékfelmérése | hu, en |
 | 130 | `UniversalUpscaler_Legacy_Cinematic_2_1f181143-b62d-6d60-9569-791020e56ae5.jpg` | Londoni látogatás Jessicával és Jenniferrel | hu, en |
 | 131 | `park-story-1-X.jpg` | Londoni látogatás Jessicával és Jenniferrel | hu, en |
 | 132 | `park-story-2-X.jpg` | Londoni látogatás Jessicával és Jenniferrel | hu, en |
@@ -166,8 +166,8 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 140 | `trail-story-3-X.jpg` | Kelet-afrikai diplomáciai körút | hu, en |
 | 141 | `UniversalUpscaler_Legacy_Cinematic_2_1f181314-1859-6490-ae5f-70b7feafb218.jpg` | Mediterrán Gazdasági Fórum | hu, en |
 | 142 | `UniversalUpscaler_Legacy_Cinematic_2_1f181315-5cf0-6fd0-81e8-967c1eb7e9fc.jpg` | Mediterrán Gazdasági Fórum | hu, en |
-| 143 | `angelina-and-taylor-contemporary-diplomacy-maritime-luncheon-042-X.jpg` | Dubrovniki kikötői egyeztetés a szigetek téli ellátásáról | hu, en |
-| 144 | `angelina-and-taylor-contemporary-economy-harbor-bond-076-X.jpg` | Dubrovniki kikötői egyeztetés a szigetek téli ellátásáról | hu, en |
+| 143 | `angelina-and-taylor-contemporary-diplomacy-maritime-luncheon-042.jpg` | Dubrovniki kikötői egyeztetés a szigetek téli ellátásáról | hu, en |
+| 144 | `angelina-and-taylor-contemporary-economy-harbor-bond-076.jpg` | Dubrovniki kikötői egyeztetés a szigetek téli ellátásáról | hu, en |
 | 145 | `UniversalUpscaler_Legacy_Cinematic_2_1f16644f-f5a6-6700-8ea6-3792f5b39562.jpg` | Űrutazás | hu, en |
 | 146 | `UniversalUpscaler_Legacy_Cinematic_2_1f16644f-3e3d-6500-bd87-a47d845a1171.jpg` | Űrutazás | hu, en |
 | 147 | `UniversalUpscaler_9db98aa0-b0a1-4a8e-aaf9-6a3da259c422.jpg` | Űrutazás | hu, en |
@@ -207,11 +207,11 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 181 | `UniversalUpscaler_Legacy_Cinematic_2_1f172cae-9566-66b0-84a3-c3918d74ad75.jpg` | Pénzügyi mentorálás Jessica Walker irányításával | hu, en |
 | 182 | `council-preparation-1-X.jpg` | Pénzügyi mentorálás Jessica Walker irányításával | hu, en |
 | 183 | `council-preparation-2-X.jpg` | Pénzügyi mentorálás Jessica Walker irányításával | hu, en |
-| 184 | `council-preparation-3-X.jpg` | Pénzügyi mentorálás Jessica Walker irányításával | hu, en |
+| 184 | `council-preparation-3.jpg` | Pénzügyi mentorálás Jessica Walker irányításával | hu, en |
 | 185 | `litium-ujra-1.jpg` | Chilei együttműködés az akkumulátorok újrahasznosításában | hu |
 | 186 | `litium-ujra-2.jpg` | Chilei együttműködés az akkumulátorok újrahasznosításában | hu |
 | 187 | `angelina-and-taylor-contemporary-policy-water-reuse-099-X.jpg` | A Zöld Kötvény Program beruházásainak ellenőrzése | hu, en |
-| 188 | `angelina-and-taylor-contemporary-economy-infrastructure-fund-092-X.jpg` | A Zöld Kötvény Program beruházásainak ellenőrzése | hu, en |
+| 188 | `angelina-and-taylor-contemporary-economy-infrastructure-fund-092.jpg` | A Zöld Kötvény Program beruházásainak ellenőrzése | hu, en |
 | 189 | `UniversalUpscaler_c39a3628-0535-4bd9-a64e-0a7f41881622.jpg` | Szenátusi vitaműsor | hu, en |
 | 190 | `UniversalUpscaler_5731b338-8568-4492-805c-a171f36399c6.jpg` | Szenátusi vitaműsor | hu, en |
 | 191 | `water-story-1-X.jpg` | Szenátusi vitaműsor | hu, en |
@@ -244,16 +244,16 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 218 | `reception-dance-X.jpg` | Raimondo és Selena esküvője | hu, en |
 | 219 | `iran-debate-X.jpg` | Az iráni konfliktus és a szenátusi vita | hu, en |
 | 220 | `senate-vote-X.jpg` | Az iráni konfliktus és a szenátusi vita | hu, en |
-| 221 | `biztositas-1-X.jpg` | Szenátusi meghallgatás a Vörös-tengert elkerülő hajók biztosításáról | hu |
+| 221 | `biztositas-1.jpg` | Szenátusi meghallgatás a Vörös-tengert elkerülő hajók biztosításáról | hu |
 | 222 | `biztositas-2-X.jpg` | Szenátusi meghallgatás a Vörös-tengert elkerülő hajók biztosításáról | hu |
 | 223 | `embassy-reception-X.jpg` | Az Egyesült Államok 250. évfordulója | hu, en |
-| 224 | `embassy-fireworks-X.jpg` | Az Egyesült Államok 250. évfordulója | hu, en |
-| 225 | `003-opening-night-of-an-outdoor-silent-film-with-a-hand-cranked-projector-X.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
+| 224 | `embassy-fireworks.jpg` | Az Egyesült Államok 250. évfordulója | hu, en |
+| 225 | `003-opening-night-of-an-outdoor-silent-film-with-a-hand-cranked-projector.png` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
 | 226 | `007-acoustic-folk-festival-in-a-shell-shaped-amphitheatre-X.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
-| 227 | `011-historic-sailmaking-demonstration-in-a-loft-filled-with-canvas-X.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
+| 227 | `011-historic-sailmaking-demonstration-in-a-loft-filled-with-canvas.png` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
 | 228 | `015-vintage-bicycle-rally-outside-an-old-post-office-X.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
-| 229 | `019-city-kite-festival-on-a-windswept-ridge-X.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
-| 230 | `023-restored-carousel-s-first-ride-at-twilight-X.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
+| 229 | `019-city-kite-festival-on-a-windswept-ridge.png` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
+| 230 | `023-restored-carousel-s-first-ride-at-twilight.png` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
 
 ## Breakdown by Filename Pattern
 
@@ -411,22 +411,22 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/rehearsal-family-1-X.jpg`
 - `images/rehearsal-family-2-X.jpg`
 - `images/rehearsal-family-3-X.jpg`
-- `images/gate-story-1-X.jpg`
-- `images/gate-story-2-X.jpg`
-- `images/gate-story-3-X.jpg`
-- `images/arvizvedelmi-szemle-1-X.jpg`
+- `images/gate-story-1.jpg`
+- `images/gate-story-2.jpg`
+- `images/gate-story-3.jpg`
+- `images/arvizvedelmi-szemle-1.jpg`
 - `images/arvizvedelmi-szemle-2-X.jpg`
-- `images/angelina-and-taylor-contemporary-policy-market-renewal-023-X.jpg`
+- `images/angelina-and-taylor-contemporary-policy-market-renewal-023.jpg`
 - `images/angelina-and-taylor-economy-orchard-market-080-X.jpg`
 - `images/angelina-taylor-canadian-rockies.jpg`
 - `images/angelina-taylor-toronto.jpg`
 - `images/angelina-and-taylor-economy-export-cooperative-088-X.jpg`
-- `images/angelina-and-taylor-diplomacy-sustainable-trade-030-X.jpg`
+- `images/angelina-and-taylor-diplomacy-sustainable-trade-030.jpg`
 - `images/coronation-family-1-X.jpg`
 - `images/coronation-family-2-X.jpg`
 - `images/coronation-family-3-X.jpg`
-- `images/angelina-and-taylor-cerrado-seed-exchange-071-X.jpg`
-- `images/angelina-and-taylor-policy-watershed-review-023-X.jpg`
+- `images/angelina-and-taylor-cerrado-seed-exchange-071.jpg`
+- `images/angelina-and-taylor-policy-watershed-review-023.jpg`
 - `images/szakmai-vizsga-1.jpg`
 - `images/szakmai-vizsga-2-X.jpg`
 - `images/simulation-family-1-X.jpg`
@@ -441,16 +441,16 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/ocean-research-1-X.jpg`
 - `images/ocean-research-2-X.jpg`
 - `images/ocean-research-3-X.jpg`
-- `images/angelina-and-taylor-contemporary-policy-coastal-restoration-015-X.jpg`
-- `images/angelina-and-taylor-island-ferry-launch-043-X.jpg`
+- `images/angelina-and-taylor-contemporary-policy-coastal-restoration-015.jpg`
+- `images/angelina-and-taylor-island-ferry-launch-043.jpg`
 - `images/park-story-1-X.jpg`
 - `images/park-story-2-X.jpg`
 - `images/park-story-3-X.jpg`
 - `images/trail-story-1-X.jpg`
 - `images/trail-story-2-X.jpg`
 - `images/trail-story-3-X.jpg`
-- `images/angelina-and-taylor-contemporary-diplomacy-maritime-luncheon-042-X.jpg`
-- `images/angelina-and-taylor-contemporary-economy-harbor-bond-076-X.jpg`
+- `images/angelina-and-taylor-contemporary-diplomacy-maritime-luncheon-042.jpg`
+- `images/angelina-and-taylor-contemporary-economy-harbor-bond-076.jpg`
 - `images/naturpark-atadas-1-X.jpg`
 - `images/naturpark-atadas-2-X.jpg`
 - `images/angelina-chameleon-islands.jpg`
@@ -458,11 +458,11 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/angelina-and-taylor-economy-fund-infrastructure-084-X.jpg`
 - `images/council-preparation-1-X.jpg`
 - `images/council-preparation-2-X.jpg`
-- `images/council-preparation-3-X.jpg`
+- `images/council-preparation-3.jpg`
 - `images/litium-ujra-1.jpg`
 - `images/litium-ujra-2.jpg`
 - `images/angelina-and-taylor-contemporary-policy-water-reuse-099-X.jpg`
-- `images/angelina-and-taylor-contemporary-economy-infrastructure-fund-092-X.jpg`
+- `images/angelina-and-taylor-contemporary-economy-infrastructure-fund-092.jpg`
 - `images/water-story-1-X.jpg`
 - `images/water-story-2-X.jpg`
 - `images/water-story-3-X.jpg`
@@ -485,13 +485,13 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/reception-dance-X.jpg`
 - `images/iran-debate-X.jpg`
 - `images/senate-vote-X.jpg`
-- `images/biztositas-1-X.jpg`
+- `images/biztositas-1.jpg`
 - `images/biztositas-2-X.jpg`
 - `images/embassy-reception-X.jpg`
-- `images/embassy-fireworks-X.jpg`
-- `images/003-opening-night-of-an-outdoor-silent-film-with-a-hand-cranked-projector-X.jpg`
+- `images/embassy-fireworks.jpg`
+- `images/003-opening-night-of-an-outdoor-silent-film-with-a-hand-cranked-projector.png`
 - `images/007-acoustic-folk-festival-in-a-shell-shaped-amphitheatre-X.jpg`
-- `images/011-historic-sailmaking-demonstration-in-a-loft-filled-with-canvas-X.jpg`
+- `images/011-historic-sailmaking-demonstration-in-a-loft-filled-with-canvas.png`
 - `images/015-vintage-bicycle-rally-outside-an-old-post-office-X.jpg`
-- `images/019-city-kite-festival-on-a-windswept-ridge-X.jpg`
-- `images/023-restored-carousel-s-first-ride-at-twilight-X.jpg`
+- `images/019-city-kite-festival-on-a-windswept-ridge.png`
+- `images/023-restored-carousel-s-first-ride-at-twilight.png`

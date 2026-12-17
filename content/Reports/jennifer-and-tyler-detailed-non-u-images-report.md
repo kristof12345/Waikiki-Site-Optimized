@@ -10,8 +10,8 @@ Audit of image files referenced on `en/jennifer-and-tyler-detailed.html` and `hu
 | Images ending with `-U` | 0 |
 | **Images NOT ending with `-U`** | **134** |
 | — other `images/` filenames (without `-U`) | 134 |
-| — Ending with `-X` | 92 |
-| — Without `-U` or `-X` suffix | 42 |
+| — Ending with `-X` | 82 |
+| — Without `-U` or `-X` suffix | 52 |
 | Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 134 (134 non-`-U`, 0 `-U`); `en/` has 2 (2 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
 
 > **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 134 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
@@ -37,7 +37,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 13 | `bekezdes-06-1-X-companion.jpg` | Tyler útja a forgatástól a műhelyig | hu |
 | 14 | `jennifer-tyler-egyetem-X.jpg` | Találkozás az egyetemen | hu |
 | 15 | `jennifer-tyler-egyetem-companion.jpg` | Találkozás az egyetemen | hu |
-| 16 | `bekezdes-08-1-X.jpg` | Találkozás az egyetemen | hu |
+| 16 | `bekezdes-08-1.jpg` | Találkozás az egyetemen | hu |
 | 17 | `bekezdes-08-1-X-companion.jpg` | Találkozás az egyetemen | hu |
 | 18 | `jennifer-tyler-gepatadas-X.jpg` | Az első iskolai számítógépek átadása | hu |
 | 19 | `jennifer-tyler-gepatadas-companion.jpg` | Az első iskolai számítógépek átadása | hu |
@@ -49,7 +49,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 25 | `bekezdes-12-1-X-companion.jpg` | A Miss Supranational döntője | hu |
 | 26 | `bekezdes-13-1-X.jpg` | Két hely a szenátusban | hu |
 | 27 | `bekezdes-13-1-X-companion.jpg` | Két hely a szenátusban | hu |
-| 28 | `bekezdes-14-1-X.jpg` | Két hely a szenátusban | hu |
+| 28 | `bekezdes-14-1.jpg` | Két hely a szenátusban | hu |
 | 29 | `bekezdes-14-1-X-companion.jpg` | Két hely a szenátusban | hu |
 | 30 | `bekezdes-15-1-X.jpg` | Beruházási meghallgatások a szenátusban | hu |
 | 31 | `bekezdes-15-1-X-companion.jpg` | Beruházási meghallgatások a szenátusban | hu |
@@ -84,22 +84,22 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 60 | `jennifer-and-tyler-contemporary-diplomacy-design-biennale-070-companion.jpg` | Ülő ruhapróba a waikiki formatervezési biennálén | hu |
 | 61 | `udvari-textilarchivum-1-X.jpg` | Díszkabát kerül az állami textilgyűjteménybe | hu |
 | 62 | `udvari-textilarchivum-2-X.jpg` | Díszkabát kerül az állami textilgyűjteménybe | hu |
-| 63 | `bekezdes-25-1-X.jpg` | Éjszakai próba az optikai hálózaton | hu |
+| 63 | `bekezdes-25-1.jpg` | Éjszakai próba az optikai hálózaton | hu |
 | 64 | `bekezdes-25-1-X-companion.jpg` | Éjszakai próba az optikai hálózaton | hu |
 | 65 | `jennifer-tyler-thaifold-X.jpg` | A család Thaiföldön | hu |
 | 66 | `jennifer-tyler-thaifold-companion.jpg` | A család Thaiföldön | hu |
 | 67 | `bekezdes-28-1-X.jpg` | A család Thaiföldön | hu |
 | 68 | `bekezdes-28-1-X-companion.jpg` | A család Thaiföldön | hu |
-| 69 | `ajutthajai-hangok-1-X.jpg` | Ajutthaja hangos képeslapja | hu |
-| 70 | `ajutthajai-hangok-2-X.jpg` | Ajutthaja hangos képeslapja | hu |
+| 69 | `ajutthajai-hangok-1.jpg` | Ajutthaja hangos képeslapja | hu |
+| 70 | `ajutthajai-hangok-2.jpg` | Ajutthaja hangos képeslapja | hu |
 | 71 | `ajutthajai-hangok-3-X.jpg` | Ajutthaja hangos képeslapja | hu |
 | 72 | `jennifer-tyler-cannes-X.jpg` | Vacsora a cannes-i öbölben | hu |
 | 73 | `jennifer-tyler-cannes-companion.jpg` | Vacsora a cannes-i öbölben | hu |
-| 74 | `bekezdes-30-1-X.jpg` | Vacsora a cannes-i öbölben | hu |
+| 74 | `bekezdes-30-1.jpg` | Vacsora a cannes-i öbölben | hu |
 | 75 | `bekezdes-30-1-X-companion.jpg` | Vacsora a cannes-i öbölben | hu |
-| 76 | `cannes-i-sajtoszoba-1-X.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
+| 76 | `cannes-i-sajtoszoba-1.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
 | 77 | `cannes-i-sajtoszoba-2-X.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
-| 78 | `cannes-i-sajtoszoba-3-X.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
+| 78 | `cannes-i-sajtoszoba-3.jpg` | Egy rövidfilm képe a cannes-i sajtóanyagban | hu |
 | 79 | `jennifer-tyler-tancproba-X.jpg` | Nyílt próba az ösztöndíjasokkal | hu |
 | 80 | `jennifer-tyler-tancproba-companion.jpg` | Nyílt próba az ösztöndíjasokkal | hu |
 | 81 | `jennifer-tyler-levegominoseg-X.jpg` | Tizenötmillió dollár a városi levegőért | hu |
@@ -151,9 +151,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 127 | `jennifer-and-tyler-economy-harbor-investment-100-X.jpg` | A grönlandi kikötők polgári használata az észak-atlanti tárgyalásokon | hu |
 | 128 | `kabeljelentes-1-X.jpg` | Az atlanti adatkábelek gazdasági szerepe a nemzetbiztonsági bizottság előtt | hu |
 | 129 | `kabeljelentes-2-X.jpg` | Az atlanti adatkábelek gazdasági szerepe a nemzetbiztonsági bizottság előtt | hu |
-| 130 | `004-orchard-harvest-fair-weighing-a-giant-breadfruit-X.jpg` | Kenyérgyümölcs a mérlegen | hu |
+| 130 | `004-orchard-harvest-fair-weighing-a-giant-breadfruit.png` | Kenyérgyümölcs a mérlegen | hu |
 | 131 | `008-school-ceramics-firing-day-outside-a-hillside-kiln-X.jpg` | Iskolai kerámiák a domboldali kemencénél | hu |
-| 132 | `012-children-s-book-fair-inside-a-mobile-library-bus-X.jpg` | Gyerekkönyvek a könyvtárbuszon | hu |
+| 132 | `012-children-s-book-fair-inside-a-mobile-library-bus.png` | Gyerekkönyvek a könyvtárbuszon | hu |
 | 133 | `020-first-night-of-a-shadow-puppet-theatre-X.jpg` | Az árnyjáték első estéje | hu |
 | 134 | `jennifer-tyler-gallery-hero-X.jpg` | Az árnyjáték első estéje | hu, en |
 
@@ -176,7 +176,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/bekezdes-06-1-X-companion.jpg`
 - `images/jennifer-tyler-egyetem-X.jpg`
 - `images/jennifer-tyler-egyetem-companion.jpg`
-- `images/bekezdes-08-1-X.jpg`
+- `images/bekezdes-08-1.jpg`
 - `images/bekezdes-08-1-X-companion.jpg`
 - `images/jennifer-tyler-gepatadas-X.jpg`
 - `images/jennifer-tyler-gepatadas-companion.jpg`
@@ -188,7 +188,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/bekezdes-12-1-X-companion.jpg`
 - `images/bekezdes-13-1-X.jpg`
 - `images/bekezdes-13-1-X-companion.jpg`
-- `images/bekezdes-14-1-X.jpg`
+- `images/bekezdes-14-1.jpg`
 - `images/bekezdes-14-1-X-companion.jpg`
 - `images/bekezdes-15-1-X.jpg`
 - `images/bekezdes-15-1-X-companion.jpg`
@@ -223,22 +223,22 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/jennifer-and-tyler-contemporary-diplomacy-design-biennale-070-companion.jpg`
 - `images/udvari-textilarchivum-1-X.jpg`
 - `images/udvari-textilarchivum-2-X.jpg`
-- `images/bekezdes-25-1-X.jpg`
+- `images/bekezdes-25-1.jpg`
 - `images/bekezdes-25-1-X-companion.jpg`
 - `images/jennifer-tyler-thaifold-X.jpg`
 - `images/jennifer-tyler-thaifold-companion.jpg`
 - `images/bekezdes-28-1-X.jpg`
 - `images/bekezdes-28-1-X-companion.jpg`
-- `images/ajutthajai-hangok-1-X.jpg`
-- `images/ajutthajai-hangok-2-X.jpg`
+- `images/ajutthajai-hangok-1.jpg`
+- `images/ajutthajai-hangok-2.jpg`
 - `images/ajutthajai-hangok-3-X.jpg`
 - `images/jennifer-tyler-cannes-X.jpg`
 - `images/jennifer-tyler-cannes-companion.jpg`
-- `images/bekezdes-30-1-X.jpg`
+- `images/bekezdes-30-1.jpg`
 - `images/bekezdes-30-1-X-companion.jpg`
-- `images/cannes-i-sajtoszoba-1-X.jpg`
+- `images/cannes-i-sajtoszoba-1.jpg`
 - `images/cannes-i-sajtoszoba-2-X.jpg`
-- `images/cannes-i-sajtoszoba-3-X.jpg`
+- `images/cannes-i-sajtoszoba-3.jpg`
 - `images/jennifer-tyler-tancproba-X.jpg`
 - `images/jennifer-tyler-tancproba-companion.jpg`
 - `images/jennifer-tyler-levegominoseg-X.jpg`
@@ -290,8 +290,8 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/jennifer-and-tyler-economy-harbor-investment-100-X.jpg`
 - `images/kabeljelentes-1-X.jpg`
 - `images/kabeljelentes-2-X.jpg`
-- `images/004-orchard-harvest-fair-weighing-a-giant-breadfruit-X.jpg`
+- `images/004-orchard-harvest-fair-weighing-a-giant-breadfruit.png`
 - `images/008-school-ceramics-firing-day-outside-a-hillside-kiln-X.jpg`
-- `images/012-children-s-book-fair-inside-a-mobile-library-bus-X.jpg`
+- `images/012-children-s-book-fair-inside-a-mobile-library-bus.png`
 - `images/020-first-night-of-a-shadow-puppet-theatre-X.jpg`
 - `images/jennifer-tyler-gallery-hero-X.jpg`
