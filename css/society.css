@@ -349,7 +349,7 @@
 
 .cities-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(var(--grid-col-chip), 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(var(--grid-min-2xs), 1fr));
     gap: 0.85rem;
 }
 

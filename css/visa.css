@@ -344,7 +344,7 @@
 /* 3. Four-Step Arrival Flow */
 .process-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(var(--grid-col-step), 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(var(--grid-col-fact), 1fr));
     gap: 1.5rem;
     margin-top: 2.5rem;
     position: relative;

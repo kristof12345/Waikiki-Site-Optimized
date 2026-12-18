@@ -201,9 +201,7 @@
   --grid-min-2xl: 620px;
   --grid-min-3xl: 800px;
 
-  --grid-col-chip: 200px;
-  --grid-col-fact: 230px;
-  --grid-col-step: 240px;
+  --grid-col-fact: 240px;
   --grid-col-stat: 260px;
   --grid-col-showcase: 300px;
 
