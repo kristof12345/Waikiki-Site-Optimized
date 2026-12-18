@@ -187,6 +187,7 @@
   --section-pad: clamp(4.5rem, 9vw, 8.5rem);
   --card-padding: 2.25rem;
   --card-gap: clamp(1.25rem, 2.2vw, 2rem);
+  --gallery-gap: clamp(0.9rem, 1.8vw, 1.5rem);
   --btn-height: 52px;
   --btn-padding-x: 1.6rem;
 
