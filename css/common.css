@@ -756,6 +756,7 @@ html.menu-open .site-header.menu-scrolled {
 }
 
 .menu-toggle {
+  width: 120px;
   gap: 0.7rem;
   padding: 0 1.1rem 0 1rem;
 }
