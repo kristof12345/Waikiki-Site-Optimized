@@ -1,8 +1,8 @@
 /* Common Stylesheet */
 
-/* 1. TOKENS */
+/* TOKENS */
 :root {
-  /* 1.1 Color Palette (Primary, Secondary, Tertiary, Accent, Gold, Neutrals) */
+  /* Color Palette (Primary, Secondary, Tertiary, Accent, Gold, Neutrals) */
   /* Primary */
   --primary: #003366;
   --primary-hover: #002244;
@@ -71,7 +71,7 @@
   --adventure: #123f43;
   --milestones: #010f3a;
 
-  /* 1.2 Semantic Theme Tokens (Overridden in Night Mode) */
+  /* Semantic Theme Tokens (Overridden in Night Mode) */
   --bg: var(--neutral-150);
   --surface: #fffdf9;
   --surface-2: var(--neutral-200);
@@ -170,7 +170,7 @@
   --slate-500: #64748b;
   --status-danger: #f87171;
 
-  /* 1.3 Content widths */
+  /* Content widths */
   --width-full: 2560px;
   --width-xl: 2000px;
   --width-l: 1800px;
@@ -179,7 +179,7 @@
   --width-xs: 1000px;
   --width-video: 1080px;
 
-  /* 1.4 Layout */
+  /* Layout */
   --header-h: 84px;
   --header-h-compact: 68px;
   --subnav-h: 58px;
@@ -190,7 +190,7 @@
   --btn-height: 52px;
   --btn-padding-x: 1.6rem;
 
-  /* 1.5 Grid Sizing */
+  /* Grid Sizing */
   --grid-min-3xs: 180px;
   --grid-min-2xs: 220px;
   --grid-min-xs: 280px;
@@ -209,7 +209,7 @@
   --grid-season-label-sm: 96px;
   --grid-season-label-xs: 82px;
 
-  /* 1.6 Radius */
+  /* Radius */
   --radius-3xs: 2px;
   --radius-2xs: 4px;
   --radius-xs: 6px;
@@ -220,7 +220,7 @@
   --radius-xl: 36px;
   --radius-pill: 40px;
 
-  /* 1.7 Borders */
+  /* Borders */
   --border-width-hairline: 1px;
   --border-width: 1.5px;
   --border-width-thick: 2px;
@@ -228,7 +228,7 @@
   --primary-light-border: rgba(26, 82, 143, 0.35);
   --tertiary-border: rgba(107, 164, 217, 0.2);
 
-  /* 1.8 Elevation and Shadows */
+  /* Elevation and Shadows */
   --shadow-xs: 0 1px 2px rgba(0, 34, 68, 0.05);
   --shadow-sm: 0 1px 2px rgba(0, 34, 68, 0.06), 0 8px 24px -16px rgba(0, 34, 68, 0.25);
   --shadow-md: 0 2px 6px rgba(0, 34, 68, 0.06), 0 24px 48px -28px rgba(0, 34, 68, 0.38);
@@ -238,14 +238,14 @@
   --shadow-accent-hover: 0 40px 70px -30px rgba(201, 90, 65, 0.45);
   --shadow-xl: 0 8px 24px rgba(0, 34, 68, 0.12), 0 60px 100px -40px rgba(0, 34, 68, 0.6);
 
-  /* 1.9 Blur and Filters */
+  /* Blur and Filters */
   --blur-lg: 18px;
 
-  /* 1.10 Typography */
+  /* Typography */
   --font-display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --font-sans: "Manrope", "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
 
-  /* 1.11 Motion and Timing */
+  /* Motion and Timing */
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
   --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
@@ -257,7 +257,7 @@
   --line-progress: 0;
   --hero-shift: 0;
 
-  /* 1.12 Interactive and Spatial Defaults */
+  /* Interactive and Spatial Defaults */
   --mx: 50%;
   --my: -20%;
   --cx: calc(100% - 4rem);
@@ -265,7 +265,7 @@
   --w: 0;
   --arrow-x: 50%;
 
-  /* 1.13 Z-Index */
+  /* Z-Index */
   --z-curtain: 9000;
   --z-menu: 1900;
   --z-header: 2000;
@@ -274,7 +274,7 @@
   color-scheme: light;
 }
 
-/* 2. RESET AND BASE */
+/* RESET AND BASE */
 *,
 *::before,
 *::after {
@@ -362,7 +362,7 @@ main {
   white-space: nowrap;
 }
 
-/* 3. MOTION PRIMITIVES */
+/* MOTION PRIMITIVES */
 /* Content is only hidden when JS is running (html.js), so nothing is lost without it. */
 .js [data-reveal] {
   opacity: 0;
@@ -475,7 +475,7 @@ html.no-reveal .page-curtain {
   transform: none;
 }
 
-/* 4. PAGE CURTAIN */
+/* PAGE CURTAIN */
 .page-curtain {
   position: fixed;
   inset: 0;
@@ -529,7 +529,7 @@ html.is-leaving .page-curtain .brand-mark {
   pointer-events: none;
 }
 
-/* 5. HEADER */
+/* HEADER */
 .site-header {
   position: fixed;
   inset: 0 0 auto 0;
@@ -822,7 +822,7 @@ html.menu-open .menu-label-close {
   display: inline;
 }
 
-/* 6. OVERLAY MENU */
+/* OVERLAY MENU */
 .site-menu {
   position: fixed;
   inset: 0;
@@ -1064,7 +1064,7 @@ html.menu-open .menu-aside {
   color: var(--primary-dark);
 }
 
-/* 7. HERO AND SECTIONS */
+/* HERO AND SECTIONS */
 .hero {
   position: relative;
   isolation: isolate;
@@ -1556,7 +1556,7 @@ html.no-reveal .illustration-frame--zoom:hover img {
   }
 }
 
-/* 8. CARDS AND STATS */
+/* CARDS AND STATS */
 .card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-min-sm)), 1fr));
@@ -1774,7 +1774,7 @@ html.no-reveal .illustration-frame--zoom:hover img {
   line-height: 1.65;
 }
 
-/* 9. NARRATIVE AND TABLES */
+/* NARRATIVE AND TABLES */
 #narrative {
   padding-top: clamp(3rem, 6vw, 5rem);
   padding-bottom: clamp(3rem, 6vw, 5rem);
@@ -1903,7 +1903,7 @@ html.no-reveal .illustration-frame--zoom:hover img {
   text-transform: uppercase;
 }
 
-/* 10. FAQ */
+/* FAQ */
 .faq-container {
   max-width: min(100%, var(--width-m));
   margin: 0 auto;
@@ -2075,7 +2075,7 @@ html.no-reveal .illustration-frame--zoom:hover img {
   transition: opacity 0.22s var(--ease-out), transform 0.22s var(--ease-out);
 }
 
-/* 11. BUTTONS AND LINKS */
+/* BUTTONS AND LINKS */
 .section-link-wrapper {
   display: flex;
   flex-wrap: wrap;
@@ -2186,7 +2186,7 @@ html.no-reveal .illustration-frame--zoom:hover img {
   animation: filterIn 0.6s var(--ease-out) both;
 }
 
-/* 12. MEDIA */
+/* MEDIA */
 .video-wrapper {
   width: calc(100% - 2 * (var(--section-pad) - var(--gutter)));
   max-width: var(--width-video);
@@ -2385,7 +2385,7 @@ html.no-reveal .ill .twinkle {
   animation: none !important;
 }
 
-/* 13. SUB-NAVIGATION (royal couple pages) */
+/* SUB-NAVIGATION (royal couple pages) */
 .subnav {
   position: sticky;
   top: var(--header-h-compact);
@@ -2441,7 +2441,7 @@ html.header-hidden .subnav {
   box-shadow: var(--shadow-sm);
 }
 
-/* 14. NEXT CHAPTER */
+/* NEXT CHAPTER */
 .next-chapter {
   padding: var(--gutter) var(--section-pad);
 }
@@ -2535,7 +2535,7 @@ html.header-hidden .subnav {
   border-color: var(--accent);
 }
 
-/* 15. FOOTER */
+/* FOOTER */
 .site-footer {
   position: relative;
   margin-top: 90px;
@@ -2659,7 +2659,7 @@ html.header-hidden .subnav {
   color: var(--accent);
 }
 
-/* 16. FLOATING UI */
+/* FLOATING UI */
 .section-rail {
   position: fixed;
   right: clamp(0.75rem, 1.6vw, 1.75rem);
