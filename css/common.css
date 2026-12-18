@@ -542,6 +542,12 @@ html.is-leaving .page-curtain .brand-mark {
   animation: headerIn 1.2s var(--ease-out) 0.5s both;
 }
 
+@property --menu-mask-r {
+  syntax: "<length-percentage>";
+  initial-value: 0vmax;
+  inherits: false;
+}
+
 .site-header::before {
   content: "";
   position: absolute;
@@ -551,7 +557,12 @@ html.is-leaving .page-curtain .brand-mark {
   backdrop-filter: blur(var(--blur-lg)) saturate(1.5);
   border-bottom: var(--border-width-hairline) solid var(--line);
   opacity: 0;
-  transition: opacity 0.5s var(--ease-out);
+  --menu-mask-r: 0vmax;
+  -webkit-mask-image: radial-gradient(circle at var(--cx, calc(100% - 4rem)) var(--cy, 2.5rem), transparent var(--menu-mask-r), #000 var(--menu-mask-r));
+  mask-image: radial-gradient(circle at var(--cx, calc(100% - 4rem)) var(--cy, 2.5rem), transparent var(--menu-mask-r), #000 var(--menu-mask-r));
+  transition:
+    opacity 0.5s var(--ease-out),
+    --menu-mask-r 0.9s var(--ease-in-out);
 }
 
 .site-header.is-scrolled {
@@ -576,12 +587,18 @@ html.menu-open .site-header {
 }
 
 html.menu-open:not(.menu-scrolled) .site-header::before {
-  opacity: 0;
+  --menu-mask-r: 150vmax;
+  transition:
+    opacity 0.5s var(--ease-out),
+    --menu-mask-r 1s var(--ease-in-out);
 }
 
 html.menu-open.menu-scrolled .site-header::before,
 html.menu-open .site-header.menu-scrolled::before {
   opacity: 1;
+  --menu-mask-r: 0vmax;
+  -webkit-mask-image: none;
+  mask-image: none;
   background: rgba(0, 24, 48, 0.94);
   backdrop-filter: blur(var(--blur-lg)) saturate(1.5);
   border-bottom: var(--border-width-hairline) solid var(--white-alpha-12);
@@ -835,7 +852,7 @@ html.menu-open .menu-label-close {
 }
 
 html.menu-open .site-menu {
-  clip-path: circle(150% at var(--cx, calc(100% - 4rem)) var(--cy, 2.5rem));
+  clip-path: circle(150vmax at var(--cx, calc(100% - 4rem)) var(--cy, 2.5rem));
   visibility: visible;
   transition:
     clip-path 1s var(--ease-in-out),
