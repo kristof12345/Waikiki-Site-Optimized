@@ -1371,7 +1371,7 @@ html.menu-open .menu-aside {
 }
 
 .section-intro {
-  max-width: var(--width-xs);
+  max-width: var(--width-s);
   margin: 0 auto clamp(2.5rem, 5vw, 4rem);
   color: var(--text);
   font-size: clamp(1.05rem, 1.3vw, 1.2rem);
