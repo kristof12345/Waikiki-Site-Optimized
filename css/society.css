@@ -292,7 +292,7 @@
 
 .info-stats {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(var(--grid-col-stat), 1fr));
     gap: 1.25rem;
     margin: 2rem 0;
 }
@@ -349,7 +349,7 @@
 
 .cities-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(var(--grid-col-chip), 1fr));
     gap: 0.85rem;
 }
 

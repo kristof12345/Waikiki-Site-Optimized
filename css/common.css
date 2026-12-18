@@ -191,11 +191,24 @@
   --btn-padding-x: 1.6rem;
 
   /* 1.5 Grid Sizing */
+  --grid-min-2xs: 180px;
   --grid-min-xs: 220px;
   --grid-min-sm: 280px;
   --grid-min-md: 340px;
   --grid-min-lg: 380px;
   --grid-min-xl: 480px;
+  --grid-min-2xl: 620px;
+  --grid-min-3xl: 800px;
+
+  --grid-col-chip: 200px;
+  --grid-col-fact: 230px;
+  --grid-col-step: 240px;
+  --grid-col-stat: 260px;
+  --grid-col-showcase: 300px;
+
+  --grid-season-label: 180px;
+  --grid-season-label-sm: 96px;
+  --grid-season-label-xs: 82px;
 
   /* 1.6 Radius */
   --radius-3xs: 2px;
@@ -1156,7 +1169,7 @@ html.menu-open .menu-aside {
 
 .hero-stats {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(var(--grid-min-2xs), 1fr));
   width: 100%;
   max-width: var(--width-xs);
   margin-top: 1rem;
@@ -1556,7 +1569,7 @@ html.no-reveal .illustration-frame--zoom:hover img {
 
 .landmark-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--grid-col-showcase)), 1fr));
   gap: var(--card-gap);
   max-width: var(--width-l);
   width: 100%;
@@ -1705,7 +1718,7 @@ html.no-reveal .illustration-frame--zoom:hover img {
 .milestones {
   position: relative;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-col-fact)), 1fr));
   gap: 1.5rem;
   max-width: var(--width-m);
   margin: 3rem auto 0;
@@ -2551,7 +2564,7 @@ html.header-hidden .subnav {
 
 .footer-top {
   display: grid;
-  grid-template-columns: minmax(260px, 1.4fr) repeat(5, minmax(0, 1fr));
+  grid-template-columns: minmax(var(--grid-col-stat), 1.4fr) repeat(5, minmax(0, 1fr));
   gap: 2.5rem 2rem;
   padding-bottom: 1.5rem;
 }

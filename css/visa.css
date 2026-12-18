@@ -344,7 +344,7 @@
 /* 3. Four-Step Arrival Flow */
 .process-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(var(--grid-col-step), 1fr));
     gap: 1.5rem;
     margin-top: 2.5rem;
     position: relative;
@@ -413,7 +413,7 @@
 /* Customs and Allowances Grid */
 .customs-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(var(--grid-col-stat), 1fr));
     gap: 1.5rem;
     margin-top: 2.5rem;
 }

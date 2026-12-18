@@ -13,7 +13,7 @@
 /* Essentials Tiles */
 .fact-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-col-fact)), 1fr));
   gap: 1rem;
   max-width: var(--width-m);
   margin: 0 auto;
@@ -657,7 +657,7 @@
 
 .season-row {
   display: grid;
-  grid-template-columns: 180px repeat(12, 1fr);
+  grid-template-columns: var(--grid-season-label) repeat(12, 1fr);
   gap: 6px;
   align-items: center;
   margin-bottom: 8px;
@@ -752,7 +752,7 @@
   }
 
   .season-row {
-    grid-template-columns: 96px repeat(12, 1fr);
+    grid-template-columns: var(--grid-season-label-sm) repeat(12, 1fr);
     gap: 3px;
   }
 
