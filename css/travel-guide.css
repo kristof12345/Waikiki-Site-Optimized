@@ -309,23 +309,6 @@
   object-fit: contain;
 }
 
-.hotel ul.perks {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
-  list-style: none;
-  margin-top: 0.2rem;
-}
-
-.hotel ul.perks li {
-  padding: 0.2rem 0.55rem;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-pill);
-  font-size: 0.72rem;
-  color: var(--text);
-  white-space: nowrap;
-}
-
 /* Dark Mode */
 .body-dark .fact img,
 .body-dark .hotel-loc img {

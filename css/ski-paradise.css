@@ -587,24 +587,6 @@
   object-fit: contain;
 }
 
-.hotel ul.perks {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
-  list-style: none;
-  margin-top: auto;
-  padding-top: 0.4rem;
-}
-
-.hotel ul.perks li {
-  padding: 0.2rem 0.55rem;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-pill);
-  font-size: 0.72rem;
-  color: var(--text);
-  white-space: nowrap;
-}
-
 /* Travel Info callout banners */
 .travel-callout {
   max-width: var(--width-m);

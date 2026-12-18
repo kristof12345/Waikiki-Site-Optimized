@@ -524,39 +524,11 @@ def build_fusion_grid_svg(lang: str = "en") -> str:
     </g>
     <g fill="none">
         <!-- Rotating Particle Ring 1 (Outer Fast Deuterium Stream) -->
-        <ellipse id="fg-orbit-1-{lang}" cx="{n(rcx)}" cy="{n(rcy)}" rx="120" ry="54" stroke="#fde047" stroke-width="2" class="particle-ring-cw" opacity="0.9" />
+        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="120" ry="54" stroke="#fde047" stroke-width="2" class="particle-ring-cw" opacity="0.9" />
         <!-- Rotating Particle Ring 2 (Counter-Rotating Tritium Stream) -->
-        <ellipse id="fg-orbit-2-{lang}" cx="{n(rcx)}" cy="{n(rcy)}" rx="85" ry="37" stroke="#38bdf8" stroke-width="1.8" class="particle-ring-ccw" opacity="0.9" />
+        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="85" ry="37" stroke="#38bdf8" stroke-width="1.8" class="particle-ring-ccw" opacity="0.9" />
         <!-- Rotating Particle Ring 3 (Core Alpha Heating Stream) -->
-        <ellipse id="fg-orbit-3-{lang}" cx="{n(rcx)}" cy="{n(rcy)}" rx="102" ry="45" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="10 14" class="particle-ring-cw" opacity="0.85" />
-    </g>
-    <!-- Orbiting High-Energy Fusion Ions (SMIL animateMotion) -->
-    <g filter="url(#fg-glow)">
-        <circle r="4" fill="#ffffff" stroke="#f97316" stroke-width="1.5">
-            <animateMotion dur="3.4s" repeatCount="indefinite">
-                <mpath href="#fg-orbit-1-{lang}" />
-            </animateMotion>
-        </circle>
-        <circle r="3.5" fill="#fde047">
-            <animateMotion dur="3.4s" begin="-1.7s" repeatCount="indefinite">
-                <mpath href="#fg-orbit-1-{lang}" />
-            </animateMotion>
-        </circle>
-        <circle r="3.5" fill="#38bdf8" stroke="#ffffff" stroke-width="1">
-            <animateMotion dur="2.8s" repeatCount="indefinite">
-                <mpath href="#fg-orbit-2-{lang}" />
-            </animateMotion>
-        </circle>
-        <circle r="3" fill="#e0f2fe">
-            <animateMotion dur="2.8s" begin="-1.4s" repeatCount="indefinite">
-                <mpath href="#fg-orbit-2-{lang}" />
-            </animateMotion>
-        </circle>
-        <circle r="4.2" fill="#fffbeb" stroke="#ec4899" stroke-width="1.4">
-            <animateMotion dur="2.2s" repeatCount="indefinite">
-                <mpath href="#fg-orbit-3-{lang}" />
-            </animateMotion>
-        </circle>
+        <ellipse cx="{n(rcx)}" cy="{n(rcy)}" rx="102" ry="45" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="10 14" class="particle-ring-cw" opacity="0.85" />
     </g>""")
 
     # 3g. Cutaway Cross-Sections (Left & Right D-Shaped Plasma & Blanket Cutaways)
@@ -897,15 +869,13 @@ def update_infrastructure_energy_section(file_path: Path, lang: str = "en") -> N
 
     if lang == "hu":
         cap_main = "A D-T mágneses összetartású fúziós reaktormag metszete és a három tartományt összekötő ±800 kV-os intelligens villamoshálózat."
-        cap_sub = "150M °C plazmaörvény · 18,5 T REBCO szupravezető tekercsek · 120 hibrid Powerpack állomás"
     else:
         cap_main = "Cutaway of the D-T magnetic confinement fusion core and the ±800 kV intelligent grid balancing supply across all three provinces."
-        cap_sub = "150M °C Plasma Vortex · 18.5 T REBCO Superconducting Coils · 120 Hybrid Powerpack Stations"
 
     img = f'<img class="ill" src="../icons/infrastructure/fusion-grid-{lang}.svg" width="{W}" height="{H}" />'
     panel = (
         f'<div class="ill-panel">\n{img}\n<div class="ill-caption">\n'
-        f"<span>{cap_main}</span>\n<span>{cap_sub}</span>\n</div>\n</div>\n"
+        f"<span>{cap_main}</span>\n</div>\n</div>\n"
     )
 
     existing = re.compile(
@@ -917,7 +887,7 @@ def update_infrastructure_energy_section(file_path: Path, lang: str = "en") -> N
             lambda m: (
                 m.group(1)
                 + img
-                + f'\n<div class="ill-caption">\n<span>{cap_main}</span>\n<span>{cap_sub}</span>\n</div>\n</div>'
+                + f'\n<div class="ill-caption">\n<span>{cap_main}</span>\n</div>\n</div>'
             ),
             content,
             count=1,
