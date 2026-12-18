@@ -91,7 +91,6 @@
 }
 
 .narrative-section-title {
-    max-width: 880px;
     margin: 4rem auto 1.5rem;
     color: var(--heading);
     font-size: clamp(1.7rem, 2.6vw, 2.3rem);
