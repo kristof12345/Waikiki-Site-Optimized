@@ -4,9 +4,9 @@
     font-weight: 600;
 }
 
-/* CABINET GRID */
-.card-grid {
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+/* MINISTERS GRID */
+#ministers .card-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-min-lg)), 1fr));
 }
 
 .member-role {

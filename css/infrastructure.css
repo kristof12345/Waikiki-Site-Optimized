@@ -1,5 +1,9 @@
 /* Infrastructure Stylesheet */
-.milestones,
+.milestones {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-min-sm)), 1fr));
+  max-width: var(--width-l);
+}
+
 .ill-panel {
   max-width: var(--width-l);
 }
@@ -41,7 +45,7 @@
 }
 
 #megaprojects .card-grid {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-col-showcase)), 1fr));
   gap: clamp(1rem, 1.25vw, 1.35rem);
   max-width: var(--width-l);
 }
@@ -115,7 +119,7 @@
 .feature-list {
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 620px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-min-2xl)), 1fr));
   gap: 1.1rem;
   max-width: var(--width-l);
   margin: 0 auto;
@@ -350,7 +354,7 @@
 /* Island Specs Banner */
 .island-specs-banner {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(var(--grid-min-2xs), 1fr));
   gap: 1.1rem;
   margin-bottom: 1.8rem;
 }
@@ -383,11 +387,6 @@
 .island-spec-value {
   font: 450 1.25rem/1.2 var(--font-display);
   color: var(--heading);
-}
-
-.island-spec-note {
-  font-size: 0.82rem;
-  color: var(--text-secondary);
 }
 
 /* Island Map Container */
@@ -738,7 +737,7 @@
 /* Interactive Hotspot Feature Cards Grid */
 .island-hotspots-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-min-md)), 1fr));
   gap: 1.25rem;
   margin-top: 2rem;
 }
@@ -876,6 +875,7 @@ html.no-reveal .height-chart .tower {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   .energy-seg,
   .height-chart .tower {
     transition: none !important;

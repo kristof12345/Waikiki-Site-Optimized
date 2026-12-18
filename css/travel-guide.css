@@ -1,6 +1,6 @@
 /* Travel Guide Stylesheet */
 .card-grid {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-min-xl)), 1fr));
 }
 
 .ill text {
@@ -13,7 +13,7 @@
 /* Essentials Tiles */
 .fact-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-col-fact)), 1fr));
   gap: 1rem;
   max-width: var(--width-m);
   margin: 0 auto;
@@ -66,7 +66,7 @@
 /* Steps (Before You Go) */
 .steps {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-col-fact)), 1fr));
   gap: 1.5rem;
   max-width: var(--width-m);
   margin: 0 auto;
@@ -117,7 +117,7 @@
 
 .season-row {
   display: grid;
-  grid-template-columns: 150px repeat(12, 1fr);
+  grid-template-columns: var(--grid-season-label) repeat(12, 1fr);
   gap: 6px;
   align-items: center;
   margin-bottom: 8px;
@@ -309,23 +309,6 @@
   object-fit: contain;
 }
 
-.hotel ul.perks {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
-  list-style: none;
-  margin-top: 0.2rem;
-}
-
-.hotel ul.perks li {
-  padding: 0.2rem 0.55rem;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-pill);
-  font-size: 0.72rem;
-  color: var(--text);
-  white-space: nowrap;
-}
-
 /* Dark Mode */
 .body-dark .fact img,
 .body-dark .hotel-loc img {
@@ -339,7 +322,7 @@
 /* Responsive */
 @media (max-width: 720px) {
   .season-row {
-    grid-template-columns: 82px repeat(12, 1fr);
+    grid-template-columns: var(--grid-season-label-xs) repeat(12, 1fr);
     gap: 3px;
   }
 
