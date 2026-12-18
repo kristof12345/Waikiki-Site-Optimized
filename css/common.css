@@ -179,7 +179,7 @@
   --width-xs: 1000px;
   --width-video: 1080px;
 
-  /* 1.4 Layout and Sizing */
+  /* 1.4 Layout */
   --header-h: 84px;
   --header-h-compact: 68px;
   --subnav-h: 58px;
@@ -187,15 +187,17 @@
   --section-pad: clamp(4.5rem, 9vw, 8.5rem);
   --card-padding: 2.25rem;
   --card-gap: clamp(1.25rem, 2.2vw, 2rem);
+  --btn-height: 52px;
+  --btn-padding-x: 1.6rem;
+
+  /* 1.5 Grid Sizing */
   --grid-min-xs: 220px;
   --grid-min-sm: 280px;
   --grid-min-md: 340px;
   --grid-min-lg: 380px;
   --grid-min-xl: 480px;
-  --btn-height: 52px;
-  --btn-padding-x: 1.6rem;
 
-  /* 1.5 Radius */
+  /* 1.6 Radius */
   --radius-3xs: 2px;
   --radius-2xs: 4px;
   --radius-xs: 6px;
@@ -206,7 +208,7 @@
   --radius-xl: 36px;
   --radius-pill: 40px;
 
-  /* 1.6 Borders */
+  /* 1.7 Borders */
   --border-width-hairline: 1px;
   --border-width: 1.5px;
   --border-width-thick: 2px;
@@ -214,7 +216,7 @@
   --primary-light-border: rgba(26, 82, 143, 0.35);
   --tertiary-border: rgba(107, 164, 217, 0.2);
 
-  /* 1.7 Elevation and Shadows */
+  /* 1.8 Elevation and Shadows */
   --shadow-xs: 0 1px 2px rgba(0, 34, 68, 0.05);
   --shadow-sm: 0 1px 2px rgba(0, 34, 68, 0.06), 0 8px 24px -16px rgba(0, 34, 68, 0.25);
   --shadow-md: 0 2px 6px rgba(0, 34, 68, 0.06), 0 24px 48px -28px rgba(0, 34, 68, 0.38);
@@ -224,14 +226,14 @@
   --shadow-accent-hover: 0 40px 70px -30px rgba(201, 90, 65, 0.45);
   --shadow-xl: 0 8px 24px rgba(0, 34, 68, 0.12), 0 60px 100px -40px rgba(0, 34, 68, 0.6);
 
-  /* 1.8 Blur and Filters */
+  /* 1.9 Blur and Filters */
   --blur-lg: 18px;
 
-  /* 1.9 Typography */
+  /* 1.10 Typography */
   --font-display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --font-sans: "Manrope", "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
 
-  /* 1.10 Motion and Timing */
+  /* 1.11 Motion and Timing */
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
   --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
@@ -243,7 +245,7 @@
   --line-progress: 0;
   --hero-shift: 0;
 
-  /* Interactive and Spatial Defaults */
+  /* 1.12 Interactive and Spatial Defaults */
   --mx: 50%;
   --my: -20%;
   --cx: calc(100% - 4rem);
@@ -251,7 +253,7 @@
   --w: 0;
   --arrow-x: 50%;
 
-  /* 1.11 Z-Index */
+  /* 1.13 Z-Index */
   --z-curtain: 9000;
   --z-menu: 1900;
   --z-header: 2000;

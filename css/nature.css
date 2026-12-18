@@ -4,8 +4,6 @@
     max-width: var(--width-l);
 }
 
-/* Interactive SVG Hotspots */
-
 /* Interactive Province Selector Tabs */
 .province-filter-nav {
     display: flex;
