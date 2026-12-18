@@ -31,7 +31,7 @@
 
 .aircraft-card {
   display: grid;
-  grid-template-columns: minmax(var(--grid-col-showcase), var(--grid-min-lg)) 1fr;
+  grid-template-columns: minmax(var(--grid-col-showcase), var(--grid-min-md)) 1fr;
   min-height: 560px;
   background: var(--surface);
   border-radius: var(--radius-lg);
@@ -561,7 +561,7 @@
 /* Architectural Compartment Cards Grid */
 .deckplan-zones-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-min-lg)), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-min-md)), 1fr));
   gap: 1.1rem;
 }
 

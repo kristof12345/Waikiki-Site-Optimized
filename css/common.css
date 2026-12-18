@@ -191,11 +191,12 @@
   --btn-padding-x: 1.6rem;
 
   /* 1.5 Grid Sizing */
-  --grid-min-2xs: 180px;
-  --grid-min-xs: 220px;
-  --grid-min-sm: 280px;
-  --grid-min-md: 340px;
-  --grid-min-lg: 380px;
+  --grid-min-3xs: 180px;
+  --grid-min-2xs: 220px;
+  --grid-min-xs: 280px;
+  --grid-min-sm: 340px;
+  --grid-min-md: 380px;
+  --grid-min-lg: 420px;
   --grid-min-xl: 480px;
   --grid-min-2xl: 620px;
   --grid-min-3xl: 800px;
@@ -1169,7 +1170,7 @@ html.menu-open .menu-aside {
 
 .hero-stats {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(var(--grid-min-2xs), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(var(--grid-min-3xs), 1fr));
   width: 100%;
   max-width: var(--width-xs);
   margin-top: 1rem;
@@ -1560,7 +1561,7 @@ html.no-reveal .illustration-frame--zoom:hover img {
 /* 8. CARDS AND STATS */
 .card-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-min-md)), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-min-sm)), 1fr));
   gap: var(--card-gap);
   max-width: var(--width-full);
   width: 100%;
