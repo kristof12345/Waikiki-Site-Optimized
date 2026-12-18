@@ -99,10 +99,7 @@
   --teal-alt: #081d36;
   --teal-abyss: #051224;
   --teal-lagoon: #08203d;
-  --text-slate: #283747;
   --text-slate-muted: #38495b;
-  --status-active: #2e7d32;
-  --status-active-bg: rgba(46, 125, 50, 0.15);
   --sand-badge-light: #e9dcc0;
   --sand-badge-dark: #d8c69c;
   --teal-badge-light: #2b496b;
@@ -164,11 +161,6 @@
   --ill-sun-alpha-18: rgba(227, 115, 90, 0.18);
   --coral-tint-25: rgba(244, 179, 155, 0.25);
   --neutral-150-alpha-78: rgba(251, 247, 240, 0.78);
-
-  --slate-300: #cbd5e1;
-  --slate-400: #94a3b8;
-  --slate-500: #64748b;
-  --status-danger: #f87171;
 
   /* Content widths */
   --width-full: 2560px;
@@ -236,7 +228,6 @@
   --shadow-lg: 0 4px 12px rgba(0, 34, 68, 0.08), 0 40px 80px -36px rgba(0, 34, 68, 0.5);
   --shadow-btn: 0 12px 30px -16px rgba(0, 34, 68, 0.7);
   --shadow-btn-hover: 0 18px 40px -16px rgba(201, 90, 65, 0.7);
-  --shadow-accent-hover: 0 40px 70px -30px rgba(201, 90, 65, 0.45);
   --shadow-xl: 0 8px 24px rgba(0, 34, 68, 0.12), 0 60px 100px -40px rgba(0, 34, 68, 0.6);
 
   /* Blur and Filters */
