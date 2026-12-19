@@ -6,16 +6,16 @@ Audit of image files referenced on `en/chease-and-jessica-detailed.html` and `hu
 
 | Metric | Count |
 | :--- | ---: |
-| Total content image references (`../images/`) | 387 |
+| Total content image references (`../images/`) | 390 |
 | Images ending with `-U` | 3 |
-| **Images NOT ending with `-U`** | **384** |
+| **Images NOT ending with `-U`** | **387** |
 | — `UniversalUpscaler_*.jpg` (without `-U`) | 3 |
-| — other `images/` filenames (without `-U`) | 381 |
+| — other `images/` filenames (without `-U`) | 384 |
 | — Ending with `-X` | 267 |
-| — Without `-U` or `-X` suffix | 117 |
-| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 387 (384 non-`-U`, 3 `-U`); `en/` has 2 (2 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
+| — Without `-U` or `-X` suffix | 120 |
+| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 390 (387 non-`-U`, 3 `-U`); `en/` has 2 (2 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
 
-> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 384 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
+> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 387 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
 
 ## Complete List (Page Order)
 
@@ -373,40 +373,43 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 348 | `az-international-credit-bank-felvasarlasa-1.jpg` | Az International Credit Bank felvásárlása | hu |
 | 349 | `a-made-in-america-program-beruhazasai-1-X.jpg` | A Made in America program beruházásai | hu |
 | 350 | `a-made-in-america-program-beruhazasai-1-companion-X.jpg` | A Made in America program beruházásai | hu |
-| 351 | `yemen-press-briefing.jpg` | A jemeni légicsapások | hu |
-| 352 | `a-hormuzi-szoros-es-a-panama-csatorna-1.jpg` | A Hormuzi-szoros és a Panama-csatorna | hu |
-| 353 | `csaladi-kronika-negyedik-julius-X.jpg` | Családi fénykép a washingtoni ünnepségen | hu |
-| 354 | `washingtoni-ebed-csalad-1.jpg` | Családi fénykép a washingtoni ünnepségen | hu |
-| 355 | `washingtoni-ebed-csalad-2-X.jpg` | Családi fénykép a washingtoni ünnepségen | hu |
-| 356 | `sajtobeszelgetes-sydney-sweeneyvel-1.jpg` | Sajtóbeszélgetés Sydney Sweeneyvel | hu |
-| 357 | `sajtobeszelgetes-sydney-sweeneyvel-1-companion-X.jpg` | Sajtóbeszélgetés Sydney Sweeneyvel | hu |
-| 358 | `ukrajna-elso-kotvenykibocsatasa-waikiki-dollarjaban-1-X.jpg` | Ukrajna első kötvénykibocsátása Waikiki dollárjában | hu |
-| 359 | `ukrajna-elso-kotvenykibocsatasa-waikiki-dollarjaban-1-companion-X.jpg` | Ukrajna első kötvénykibocsátása Waikiki dollárjában | hu |
-| 360 | `kakao-alap-1-X.jpg` | Ghánai kakaótermelők előfinanszírozása Waikikiben | hu |
-| 361 | `kakao-alap-2-X.jpg` | Ghánai kakaótermelők előfinanszírozása Waikikiben | hu |
-| 362 | `chease-es-jessica-davosban-1-X.jpg` | Chease és Jessica Davosban | hu |
-| 363 | `chease-es-jessica-davosban-1-companion.jpg` | Chease és Jessica Davosban | hu |
-| 364 | `csaladi-kronika-kertifogadas-X.jpg` | A vőlegény szülei a Hercegi Palotában | hu |
-| 365 | `hercegi-eskuvo-csalad-1-X.jpg` | A vőlegény szülei a Hercegi Palotában | hu |
-| 366 | `hercegi-eskuvo-csalad-3-X.jpg` | A vőlegény szülei a Hercegi Palotában | hu |
-| 367 | `apa-es-fia-a-parlamenti-vita-elott-1.jpg` | Apa és fia a parlamenti vita előtt | hu |
-| 368 | `atlanti-kabel-1-X.jpg` | Portugál és zöld-foki-szigeteki tárgyalások az atlanti adatkábelről | hu |
-| 369 | `atlanti-kabel-2-X.jpg` | Portugál és zöld-foki-szigeteki tárgyalások az atlanti adatkábelről | hu |
-| 370 | `caracas-oil-negotiations-X.jpg` | A caracasi olajmegállapodás | hu |
-| 371 | `caracas-oil-negotiations-companion-X.jpg` | A caracasi olajmegállapodás | hu |
-| 372 | `aszaly-alap-1.jpg` | Uruguayi egyeztetés az aszálykárok közös finanszírozásáról | hu |
-| 373 | `aszaly-alap-2-X.jpg` | Uruguayi egyeztetés az aszálykárok közös finanszírozásáról | hu |
-| 374 | `fuzios-eromu-terve-texasban-1-X.jpg` | Fúziós erőmű terve Texasban | hu |
-| 375 | `fuzios-eromu-terve-texasban-1-companion-X.jpg` | Fúziós erőmű terve Texasban | hu |
-| 376 | `lindsey-graham-bucsuztatasa-1-X.jpg` | Lindsey Graham búcsúztatása | hu |
-| 377 | `lindsey-graham-bucsuztatasa-1-companion-X.jpg` | Lindsey Graham búcsúztatása | hu |
-| 378 | `001-lighthouse-relighting.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
-| 379 | `005-community-mosaic-unveiling-in-a-tiled-underpass-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
-| 380 | `009-marathon-finish-at-a-cobbled-waterfront-square-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
-| 381 | `013-island-choir-rehearsal-in-a-basalt-chapel.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
-| 382 | `017-community-bread-bake-at-a-brick-courtyard-oven-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
-| 383 | `021-opening-bell-at-a-youth-rowing-regatta-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
-| 384 | `UniversalUpscaler_14c6b937-7f3c-4aa9-aaf7-e06d69d2aa25.jpg` | Chease és Jessica közösségi és kulturális programjai | hu, en |
+| 351 | `swiss-trade-talks-1.jpg` | A svájci kereskedelmi megállapodás előkészítése | hu |
+| 352 | `swiss-trade-talks-2.jpg` | A svájci kereskedelmi megállapodás előkészítése | hu |
+| 353 | `swiss-delegation-waterfront.jpg` | A svájci kereskedelmi megállapodás előkészítése | hu |
+| 354 | `yemen-press-briefing.jpg` | A jemeni légicsapások | hu |
+| 355 | `a-hormuzi-szoros-es-a-panama-csatorna-1.jpg` | A Hormuzi-szoros és a Panama-csatorna | hu |
+| 356 | `csaladi-kronika-negyedik-julius-X.jpg` | Családi fénykép a washingtoni ünnepségen | hu |
+| 357 | `washingtoni-ebed-csalad-1.jpg` | Családi fénykép a washingtoni ünnepségen | hu |
+| 358 | `washingtoni-ebed-csalad-2-X.jpg` | Családi fénykép a washingtoni ünnepségen | hu |
+| 359 | `sajtobeszelgetes-sydney-sweeneyvel-1.jpg` | Sajtóbeszélgetés Sydney Sweeneyvel | hu |
+| 360 | `sajtobeszelgetes-sydney-sweeneyvel-1-companion-X.jpg` | Sajtóbeszélgetés Sydney Sweeneyvel | hu |
+| 361 | `ukrajna-elso-kotvenykibocsatasa-waikiki-dollarjaban-1-X.jpg` | Ukrajna első kötvénykibocsátása Waikiki dollárjában | hu |
+| 362 | `ukrajna-elso-kotvenykibocsatasa-waikiki-dollarjaban-1-companion-X.jpg` | Ukrajna első kötvénykibocsátása Waikiki dollárjában | hu |
+| 363 | `kakao-alap-1-X.jpg` | Ghánai kakaótermelők előfinanszírozása Waikikiben | hu |
+| 364 | `kakao-alap-2-X.jpg` | Ghánai kakaótermelők előfinanszírozása Waikikiben | hu |
+| 365 | `chease-es-jessica-davosban-1-X.jpg` | Chease és Jessica Davosban | hu |
+| 366 | `chease-es-jessica-davosban-1-companion.jpg` | Chease és Jessica Davosban | hu |
+| 367 | `csaladi-kronika-kertifogadas-X.jpg` | A vőlegény szülei a Hercegi Palotában | hu |
+| 368 | `hercegi-eskuvo-csalad-1-X.jpg` | A vőlegény szülei a Hercegi Palotában | hu |
+| 369 | `hercegi-eskuvo-csalad-3-X.jpg` | A vőlegény szülei a Hercegi Palotában | hu |
+| 370 | `apa-es-fia-a-parlamenti-vita-elott-1.jpg` | Apa és fia a parlamenti vita előtt | hu |
+| 371 | `atlanti-kabel-1-X.jpg` | Portugál és zöld-foki-szigeteki tárgyalások az atlanti adatkábelről | hu |
+| 372 | `atlanti-kabel-2-X.jpg` | Portugál és zöld-foki-szigeteki tárgyalások az atlanti adatkábelről | hu |
+| 373 | `caracas-oil-negotiations-X.jpg` | A caracasi olajmegállapodás | hu |
+| 374 | `caracas-oil-negotiations-companion-X.jpg` | A caracasi olajmegállapodás | hu |
+| 375 | `aszaly-alap-1.jpg` | Uruguayi egyeztetés az aszálykárok közös finanszírozásáról | hu |
+| 376 | `aszaly-alap-2-X.jpg` | Uruguayi egyeztetés az aszálykárok közös finanszírozásáról | hu |
+| 377 | `fuzios-eromu-terve-texasban-1-X.jpg` | Fúziós erőmű terve Texasban | hu |
+| 378 | `fuzios-eromu-terve-texasban-1-companion-X.jpg` | Fúziós erőmű terve Texasban | hu |
+| 379 | `lindsey-graham-bucsuztatasa-1-X.jpg` | Lindsey Graham búcsúztatása | hu |
+| 380 | `lindsey-graham-bucsuztatasa-1-companion-X.jpg` | Lindsey Graham búcsúztatása | hu |
+| 381 | `001-lighthouse-relighting.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
+| 382 | `005-community-mosaic-unveiling-in-a-tiled-underpass-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
+| 383 | `009-marathon-finish-at-a-cobbled-waterfront-square-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
+| 384 | `013-island-choir-rehearsal-in-a-basalt-chapel.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
+| 385 | `017-community-bread-bake-at-a-brick-courtyard-oven-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
+| 386 | `021-opening-bell-at-a-youth-rowing-regatta-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
+| 387 | `UniversalUpscaler_14c6b937-7f3c-4aa9-aaf7-e06d69d2aa25.jpg` | Chease és Jessica közösségi és kulturális programjai | hu, en |
 
 ## Breakdown by Filename Pattern
 
@@ -416,7 +419,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/UniversalUpscaler_0065c363-bc38-4e23-8d11-1e7a57223fa0.jpg`
 - `images/UniversalUpscaler_14c6b937-7f3c-4aa9-aaf7-e06d69d2aa25.jpg`
 
-### other `images/` filenames without `-U` (381 files)
+### other `images/` filenames without `-U` (384 files)
 
 - `images/chease-early-economics-X.jpg`
 - `images/chease-stanford.jpg`
@@ -766,6 +769,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/az-international-credit-bank-felvasarlasa-1.jpg`
 - `images/a-made-in-america-program-beruhazasai-1-X.jpg`
 - `images/a-made-in-america-program-beruhazasai-1-companion-X.jpg`
+- `images/swiss-trade-talks-1.jpg`
+- `images/swiss-trade-talks-2.jpg`
+- `images/swiss-delegation-waterfront.jpg`
 - `images/yemen-press-briefing.jpg`
 - `images/a-hormuzi-szoros-es-a-panama-csatorna-1.jpg`
 - `images/csaladi-kronika-negyedik-julius-X.jpg`
