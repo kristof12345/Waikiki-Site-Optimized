@@ -7,15 +7,15 @@ Audit of image files referenced on `en/chease-and-jessica-detailed.html` and `hu
 | Metric | Count |
 | :--- | ---: |
 | Total content image references (`../images/`) | 390 |
-| Images ending with `-U` | 3 |
-| **Images NOT ending with `-U`** | **387** |
-| — `UniversalUpscaler_*.jpg` (without `-U`) | 3 |
+| Images ending with `-U` | 4 |
+| **Images NOT ending with `-U`** | **386** |
+| — `UniversalUpscaler_*.jpg` (without `-U`) | 2 |
 | — other `images/` filenames (without `-U`) | 384 |
 | — Ending with `-X` | 267 |
-| — Without `-U` or `-X` suffix | 120 |
-| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 390 (387 non-`-U`, 3 `-U`); `en/` has 2 (2 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
+| — Without `-U` or `-X` suffix | 119 |
+| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 390 (386 non-`-U`, 4 `-U`); `en/` has 2 (1 non-`-U`, 1 `-U`). All `en/` images are a subset of `hu/`. |
 
-> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 387 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
+> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. 385 of 386 content image files listed below exist on disk in `images/` (1 missing on disk) and none currently have a `-U` counterpart file on disk.
 
 ## Complete List (Page Order)
 
@@ -23,7 +23,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 
 | # | Filename | Section (HU) | Locales |
 | ---: | :--- | :--- | :--- |
-| 1 | `UniversalUpscaler_13200b7d-454a-405a-838e-f6c8924fe894.jpg` | Hero | hu, en |
+| 1 | `UniversalUpscaler_13200b7d-454a-405a-838e-f6c8924fe895.jpg` | Hero | hu, en |
 | 2 | `chease-early-economics-X.jpg` | Chease Young tanulmányai | hu |
 | 3 | `chease-stanford.jpg` | Chease Young tanulmányai | hu |
 | 4 | `chease-starlight-office.jpg` | Chease első vállalkozása | hu |
@@ -409,15 +409,13 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 384 | `013-island-choir-rehearsal-in-a-basalt-chapel.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
 | 385 | `017-community-bread-bake-at-a-brick-courtyard-oven-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
 | 386 | `021-opening-bell-at-a-youth-rowing-regatta-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
-| 387 | `UniversalUpscaler_14c6b937-7f3c-4aa9-aaf7-e06d69d2aa25.jpg` | Chease és Jessica közösségi és kulturális programjai | hu, en |
 
 ## Breakdown by Filename Pattern
 
-### `UniversalUpscaler_*.jpg` without `-U` (3 files)
+### `UniversalUpscaler_*.jpg` without `-U` (2 files)
 
-- `images/UniversalUpscaler_13200b7d-454a-405a-838e-f6c8924fe894.jpg`
+- `images/UniversalUpscaler_13200b7d-454a-405a-838e-f6c8924fe895.jpg`
 - `images/UniversalUpscaler_0065c363-bc38-4e23-8d11-1e7a57223fa0.jpg`
-- `images/UniversalUpscaler_14c6b937-7f3c-4aa9-aaf7-e06d69d2aa25.jpg`
 
 ### other `images/` filenames without `-U` (384 files)
 
