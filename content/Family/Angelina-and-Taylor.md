@@ -216,6 +216,10 @@ Amikor 2023 nyarán Chease Young először utalt arra, hogy Waikiki vizsgálhatj
 
 A 2023-as Nova Aureliában megrendezett Golden Future Forum nyitóbeszédet a királyi család közösen tartotta, a nemzetközi figyelem jelentős része Angelinára irányult, aki frissességet és modern látásmódot vitt a ceremóniába. Beszédében külön kiemelte a fiatal generációk felelősségét a fenntarthatóság és a digitális globalizáció terén, és hangsúlyozta, hogy a jövő nem csupán a politikai és gazdasági vezetők, hanem minden fiatal ember kezében van. Megjelenése és szavai egyszerre testesítették meg a hagyomány és a modernitás összhangját, elegáns, mégis fiatalos stílusával és világos, optimista üzenetével inspirációt adott mind a hazai, mind a nemzetközi közönségnek. A történelmi nyitóbeszéd után a fórum résztvevői közül számos technológiai és környezetvédelmi vezető külön dicsérte Angelinát, kiemelve, hogy üzenete a fenntarthatóság és az innováció egyensúlyáról új lendületet adhat a nemzetközi együttműködéseknek.
 
+## Diákcseréről tárgyalnak a Golden Future Forumon
+
+A 2023-ban Nova Aureliában rendezett Golden Future Forum megnyitója után Angelina és Taylor külföldi egyetemek küldötteivel vett részt egy műhelybeszélgetésen. Az udvari munkaasztalnál egy hallgató megmutatta nekik a hordozható készletet, amellyel folyóvízmintákat vizsgált. Angelina megkérdezte, tölthetnének-e a partneregyetemek hallgatói néhány hetet egy waikiki terepi kutatóállomáson, a helyi csapatok mellett. Taylort az érdekelte, mennyibe kerülne a részvétel egy diáknak. Mindketten jól emlékeztek, mennyire rá voltak utalva a kölcsönkapott eszközökre, amikor megalapították saját fenntarthatósági diákkörüket. Másnap reggel rövid javaslattal tértek vissza a fórumra. A kutatási gyakorlat mellett utazási támogatást és a szükséges felszerelés biztosítását is javasolták a küldötteknek.
+
 ## Az első Boeing 7107 átadása
 
 Az első Boeing 7107 átadása a repülőgépipar történetében egyedülálló mérföldkő volt, hiszen ez lett a világ első olyan utasszállítója, amely hat sugárhajtóművel rendelkezik. A ceremóniát Amazónia tartomány központjától, Fortalezától nem messze, a nemrég átadott repülőgépgyár hangárjában tartották, amelyet az amerikai Boeing kifejezetten a Made in America 2025 program keretében épített fel. A bemutatón részt vett Angelina Chease, aki a Waikiki királyi család fiatal, de egyre meghatározóbb alakjaként nemcsak a politikai események, hanem a tudományos és technológiai újítások iránt is élénken érdeklődik. Angelina elegáns, a Boeing színeivel harmonizáló ruhában érkezett és a sajtó beszámolói szerint különösen lenyűgözte a gép mérete és futurisztikus kialakítása. Rövid beszédében kiemelte, hogy a 7107-es széria az emberi találékonyság és a nemzetek közötti együttműködés szimbóluma, és azt is hozzátette, hogy az ilyen fejlesztésekben látja a jövő utazásainak biztonságát és kényelmét. Thomas Boone iparfejlesztési miniszter hangsúlyozta, hogy a 7107-es nem csupán technológiai áttörés, hanem geopolitikai jelentőségű lépés is, mivel a Boeing ezzel a géppel átveszi a világ legnagyobb utasszállítójának címét az Airbustól, amely évekig uralta a piacot az A380-assal. Az első darabokból egy teherszállító prototípust, valamint egy személyszállításra átalakított különleges változatot a légierő vásárolt meg.
@@ -223,6 +227,10 @@ Az első Boeing 7107 átadása a repülőgépipar történetében egyedülálló
 ## Javier Milei lesz Argentína elnöke
 
 2023 decemberében a világ figyelme Buenos Airesre irányult, ahol Javier Milei hivatalosan is elfoglalta Argentína elnöki székét. A Casa Rosada előtti ceremónián a világ számos vezetője gyűlt össze, köztük Waikiki királyi családja is, akik hivatalos vendégként vettek részt az ünnepségen. Waikiki küldöttsége, amelyben Angelina is részt vett, különösen nagy érdeklődést váltott ki, mivel Chease Young és családja az elmúlt években többször is nyilvánosan támogatta Milei reformtörekvéseit. Milei kampányában gyakran hivatkozott Waikikire mint a gyors gazdasági átalakulás és a decentralizált piacgazdaság sikeres modelljére. A beiktatás napján a Waikiki külügyminisztériuma közleményben üdvözölte az új elnök hivatalba lépését, és hangsúlyozta, hogy Argentínában stratégiai szövetségest látnak a globális szabadság, a fenntartható növekedés és a nyitott gazdasági együttműködés ügyében. A látogatás során a két ország képviselői megerősítették a kétoldalú kapcsolatok további elmélyítését. A tárgyalások középpontjában az energiagazdaság, az infrastruktúra-fejlesztés és a technológiai együttműködés állt. Angelina jelenléte különösen nagy médiafigyelmet kapott annak tükrében, hogy a királyi család fiatal generációja aktívan részt vesz a külkapcsolatok építésében, új hidakat verve Waikiki és Latin-Amerika között.
+
+## Jubileumi kirándulás a Világ-szigeteken
+
+Waikiki függetlenségének 25. évfordulóját 2024-ben országszerte ünnepelték. A jubileum idején Angelina és Taylor két napot töltött Nova Aurelia Világ-szigetein. Miközben a felvonó kabinja áthaladt a keskeny csatornák fölött, Taylor a térképen próbálta követni a régi komp útvonalát. Másnap délután felkeresték az egykori kompkikötő várótermét, amely a jubileumra kis kiállítótérként nyílt meg újra. A tárlatvezető egy sor régi papírjegyet mutatott nekik abból az időből, amikor a tömegközlekedés még fizetős volt. Angelina egy korabeli menetrendnél időzött el, és megkérdezte, melyik járat vitte haza a gyerekeket iskola után. A tárlatvezető a délutáni járat mellé írt ceruzás megjegyzésre mutatott. Visszafelé komppal mentek, és a vízről felismerték a régi kikötőhelyet.
 
 ## Franciaországi látogatás
 
@@ -243,3 +251,33 @@ Angelina és Taylor 2024 tavaszán jelentették be, hogy közösen vezetnek egy 
 ## Királyi karácsonyi ünnepség
 
 2024 karácsonyán Angelina és Taylor is különleges fényben tündökölt a Raimondo és Selena által szervezett exkluzív ünnepi vacsorán, amely az egész királyi család számára felejthetetlen élményt nyújtott. A pompás, ugyanakkor bensőséges hangulatú esemény nem csupán az év legszentebb időszakát ünnepelte, hanem a családi összetartozás és az egység szimbólumává is vált. A hatalmas, aranydíszítésekkel ékesített termekben kristálycsillárok ragyogtak, a központi dísz pedig egy monumentális, tizenöt méteres karácsonyfa volt, amelyet kézzel fújt üvegornamentumok és gyémánttal kirakott díszek ékesítettek. Angelina elegáns, aranyszálakkal átszőtt selyemruhát viselt, amely tökéletesen illett a csillogó díszítésű ünnepi terembe. Taylor szolidabb, de modern szabású öltönyben jelent meg, amely harmonizált Angelina megjelenésével, így együtt valódi királyi párt idéztek. A családi karácsony meghittségét követően Angelina és Taylor nemcsak a fényűző palota ünnepi hangulatában maradtak, hanem a két ünnep közötti időszakot arra használták, hogy aktívan kivegyék részüket a társadalmi felelősségvállalásból. December 28-án egy nagyszabású jótékonysági gálán jelentek meg, amelyet Nova Aurelia díszes operaházában rendeztek. Az esemény célja a rászoruló gyerekek támogatása volt, több száz árva és hátrányos helyzetű gyermek számára gyűjtöttek adományokat, hogy szebb jövőt biztosítsanak számukra.
+
+
+## Hiányzó korábbi és 2025–2026-os események (`angelina-and-taylor-detailed.html` és `-private.html`)
+
+### Korábbi kiegészítések (2012–2024)
+- **2012 tavasza – A WEU Fenntarthatósági Diákkörének megalapítása:** Közös diákkör alapítása Taylorral az egyetemen.
+- **2012. augusztus – Olimpiai játékok Nova Aureliában:** XXXI. nyári olimpia a Nova Auréliai Olimpiai Stadionban.
+- **2016 tavasza – Kereskedelmi kikötő digitalizációja:** Közös infrastrukturális projekt Chease Younggal a kikötő ökológiai lábnyomának csökkentésére.
+- **2017 – Jelentős beruházások és hercegi koronázás:** Új múzeumnegyed bejelentése (természettudományi és modern művészeti múzeum, tengerbiológiai akvárium); piaci komposztálás a Zéró Hulladék Városok programban; **2017. október 16-án** Taylor Lautner és Tyler Posey hercegi, Selena Gomez hercegnői koronázása; helyi vetőmagcsere a Cerrado szavannavidéken.
+- **2019 nyara – Waikiki Jövője Ifjúsági Alapítvány:** Közös ifjúsági alapítvány létrehozása Jennifer Chease-zel.
+- **2020 – Covid-járvány, Digitális Oktatási Híd és G20:** Több ezer táblagép és hordozható modem rászoruló diákoknak; virtuális G20-csúcs; **8 millió dollár** felajánlása az óceánkutatás támogatására és a *Blue Future Fund* part menti hulladékfelmérése.
+- **2021 – London, Kelet-Afrika és Dubrovnik:** Tavaszi londoni delegáció Jessicával és Jenniferrel; májusi kéthetes kelet-afrikai körút Chease Younggal (Nairobi, Uhuru Kenyatta); júniusi Mediterrán Gazdasági Fórum és dubrovniki kikötői egyeztetés.
+- **2022. december – Antarktiszi kutatóállomás:** Egyhetes expedíció a *Waikiki Aurora Tudományos Kutatóállomásra*.
+- **2023–2024 nyara:** Argentin–waikiki energiaimport-finanszírozási tárgyalások; pénzügyi mentorálás Jessica Walker irányításával a Monetáris Tanácsban; a Zöld Kötvény Program víz-újrahasznosító beruházásainak ellenőrzése.
+- **2024. október 12. – Angelina és Taylor esküvője:** A Palazzo Versace tengerparti szárnyában, üvegoltár felett, 200 vendég előtt; Chease Young kísérte az oltárhoz Angelinát, Chef Étienne Beaumont Michelin-csillagos menüt készített, Jennifer és Raimondo mondtak pohárköszöntőt.
+
+### 2025–2026-os események
+- **2025. február 3. – Waikiki csatlakozása a NATO-hoz:** Parlamenti ratifikáció elsöprő szavazataránnyal, kibervédelem és űrkutatás fókuszban.
+- **2025. július 4. – Amerikai függetlenség napja a Fehér Házban:** USA 249. évfordulója, díszebéd a keleti szárnyban, Taylor kosármeccse Trump unokáival.
+- **2025. augusztus 14. – Védelmi tárgyalások Tajvannal:** **Tsai Mei-ling** tajvani elnök fogadása Nova Aureliában, Techno Industries felderítő/védelmi drónok és rakétavédelmi rendszerek; szenátusi egyeztetés a Tajvani-szoros kereskedelméről.
+- **2025. augusztus – Kék Öv Egyezmény mediterrán kiterjesztése:** Görögország csatlakozása Szantorinin.
+- **2025. szeptember – A *WSS Leviathan* felavatása:** Több mint 420 m hosszú, atommeghajtású szuperhordozó 5 000 fős legénységgel (dokumentumfilm Taylor kezdeményezésére).
+- **2026. január 3. – Venezuelai hadművelet:** Közös waikiki–amerikai akció Nicolás Maduro elfogására; rendkívüli szenátusi ülés, Taylor a médiakommunikációs munkacsoportban.
+- **2026. február 7. – Raimondo és Selena esküvője:** A Hercegi Palota trópusi kertjében, Angelina a menyasszony kísérői között.
+- **2026. február vége – Iráni konfliktus és szenátusi vita:** Parlamenti felhatalmazás az Irán elleni beavatkozáshoz (igen szavazat).
+- **2026. július 4. – Az USA 250. évfordulója:** Ünnepség a Nova Auréliai amerikai nagykövetségen.
+- **Közösségi életképek:** Némafilm a szabad ég alatt, népzene a kagylószínpadon, vitorlavarrás a kikötői műhelyben, régi kerékpárok a posta előtt, papírsárkányok a hegygerincen, a körhinta első köre.
+
+### Magánéleti portré (`angelina-and-taylor-private.html`)
+- Tematikus esszék az egyenlő partnerségről, a közös környezetvédelmi expedíciókról, az űrutazásról, a kulturális felfedezésekről és a jövő nemzedékei iránti elhivatottságról.

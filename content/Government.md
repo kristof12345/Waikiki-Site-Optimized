@@ -97,3 +97,23 @@ Waikiki kormányzása a felülről lefelé érvényesülő stratégiai irányít
 
 ## Összegzés
 Waikiki kormányzati struktúrája a dinasztikus folytonosság, a demokratikus legitimitás és a technológiai modernizáció egyedülálló kombinációjára épül. A Chease-dinasztia tagjai - Chease Young, Raimondo, Angelina és Jennifer - a kancellári, diktátori, szenátusi és monetáris pozíciókban biztosítják az állam hosszú távú stratégiai irányát. Jessica Walker és Selena Gomez a gazdasági, pénzügyi, kulturális és humanitárius területeken erősítik a kormányzati modellt, míg a Szenátus, a Nemzeti Bank és a Világkormányban betöltött szerepek révén Waikiki a globális politika, gazdaság és biztonság egyik meghatározó szereplőjévé vált.
+
+
+## Kormányzati ügynökségek, történelmi kabinet és diktátori kabinet (`government.html`)
+
+### A jelenlegi kormány frissítése
+- **Hadügyminiszter:** **Mark Milley** (a korábbi Morgan Clark helyett).
+
+### Történelmi kormánytagok (2000–2029)
+A `government.html` hat kormányzati ciklusra (2000–2003, 2004–2007, 2008–2011, 2012–2015, 2016–2019, 2020–2029) bontva rögzíti a 20 miniszteri és elnöki pozíciót (ideértve pl. **Ayden Roberts** kereskedelmi minisztert 2000–2024 között, valamint az összes tárcavezetőt).
+
+### Diktátori kabinet (18 tanácsadó és tisztségviselő)
+A diktátor közvetlen stratégiai és operatív stábja: **Aaron Shore, Emily Whiteborough, Daniel Hardman, Christian Sewing, Roger Penrose, Harris Cochrane, Dana Scottie, Rachel Zane, Julie Stark, Mike Leavitt, Eleanor Sui Yang, Zoe Lawford, Josh Earnest, Jason Furman, Chloe Bennet, Winnefeld Daniels, Nicole Minetti, London Tipton**.
+
+### Kormányzati ügynökségek (2000–2031)
+- **Nemzeti Bank elnöke:** Robert Menéndez (2000–2007), Jessica Walker (2008–2015), Michael J. Cavanagh (2016–2023), Jessica Walker (2024–2031).
+- **Médiatanács elnöke:** Marc Benioff, Rupert Murdoch, Rupert Murdoch, **Colin Farrell**.
+- **Főbíró:** Marilyn R. Reid, Sebastian Stark (2008–2031).
+- **Főparancsnok:** Winnefeld Daniels, Logan Davis (2008–2031).
+- **Titkosszolgálat igazgatója:** Alejandro Ramirez, Elena Martinez, Elena Martinez, **Smith Edward**.
+- **Legfőbb ügyész:** Dias Toffoli, Paul Ryan, Marilyn R. Reid, **Vincent Kartheiser**.

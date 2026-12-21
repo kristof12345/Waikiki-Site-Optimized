@@ -223,7 +223,7 @@ Under the W3C SVG specification, vector graphics achieve maximum fluid responsiv
 2. **Elimination of Cumulative Layout Shift (CLS)**:
    - For linked vector images (`<img>`), dimensional reservation is shifted entirely to the **HTML markup layer**:
      ```html
-     <img class="ill" src="../icons/travel/hero-art.svg" alt="Resort Panorama" width="640" height="480" loading="eager" decoding="async">
+     <img class="ill" src="../icons/travel/hero-art.svg" width="640" height="480" loading="eager" decoding="async">
      ```
    - The browser calculates the element aspect ratio box immediately during DOM and CSSOM layout construction before network assets arrive, completely eliminating layout jumps and CLS degradation while leaving the SVG file pure and fluid.
 3. **Container-Governed Inline Sizing**:

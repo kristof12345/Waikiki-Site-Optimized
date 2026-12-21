@@ -675,8 +675,10 @@
 
         const setOrigin = () => {
             const rect = toggle.getBoundingClientRect();
-            menu.style.setProperty('--cx', `${rect.left + rect.width / 2}px`);
-            menu.style.setProperty('--cy', `${rect.top + rect.height / 2}px`);
+            const cx = `${rect.left + rect.width / 2}px`;
+            const cy = `${rect.top + rect.height / 2}px`;
+            root.style.setProperty('--cx', cx);
+            root.style.setProperty('--cy', cy);
         };
 
         const updateMenuScroll = () => {

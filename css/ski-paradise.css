@@ -1,6 +1,6 @@
 /* Ski Paradise Stylesheet */
 .card-grid {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-min-md)), 1fr));
 }
 
 .ill text {
@@ -13,7 +13,7 @@
 /* Essentials Tiles */
 .fact-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-col-fact)), 1fr));
   gap: 1rem;
   max-width: var(--width-m);
   margin: 0 auto;
@@ -139,7 +139,7 @@
 
 .island-specs-banner {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(var(--grid-min-2xs), 1fr));
   gap: 1.1rem;
   margin-bottom: 1.8rem;
 }
@@ -288,7 +288,7 @@
 
 .island-hotspots-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-min-xs)), 1fr));
   gap: 1.15rem;
 }
 
@@ -431,7 +431,7 @@
 .feature-list {
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-min-xl)), 1fr));
   gap: 1.1rem;
   max-width: var(--width-l);
   margin: 0 auto;
@@ -587,24 +587,6 @@
   object-fit: contain;
 }
 
-.hotel ul.perks {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
-  list-style: none;
-  margin-top: auto;
-  padding-top: 0.4rem;
-}
-
-.hotel ul.perks li {
-  padding: 0.2rem 0.55rem;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-pill);
-  font-size: 0.72rem;
-  color: var(--text);
-  white-space: nowrap;
-}
-
 /* Travel Info callout banners */
 .travel-callout {
   max-width: var(--width-m);
@@ -657,7 +639,7 @@
 
 .season-row {
   display: grid;
-  grid-template-columns: 185px repeat(12, 1fr);
+  grid-template-columns: var(--grid-season-label) repeat(12, 1fr);
   gap: 6px;
   align-items: center;
   margin-bottom: 8px;
@@ -752,7 +734,7 @@
   }
 
   .season-row {
-    grid-template-columns: 96px repeat(12, 1fr);
+    grid-template-columns: var(--grid-season-label-sm) repeat(12, 1fr);
     gap: 3px;
   }
 

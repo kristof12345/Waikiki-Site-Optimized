@@ -139,9 +139,6 @@ def build_offices_svg(locale: str) -> str:
         <style>
             @keyframes illPulse {{ 0% {{ transform: scale(0.65); opacity: 0.9; }} 75% {{ transform: scale(1.48); opacity: 0; }} 100% {{ opacity: 0; }} }}
             @keyframes illPulseSlow {{ 0% {{ transform: scale(0.88); opacity: 0.75; }} 75% {{ transform: scale(1.32); opacity: 0; }} 100% {{ opacity: 0; }} }}
-            @keyframes illDash {{ to {{ stroke-dashoffset: -28; }} }}
-            @keyframes illDashFast {{ to {{ stroke-dashoffset: -22; }} }}
-            @keyframes illDashRev {{ to {{ stroke-dashoffset: 28; }} }}
             @keyframes illSpin {{ to {{ transform: rotate(360deg); }} }}
             @keyframes illSpinRev {{ to {{ transform: rotate(-360deg); }} }}
             @keyframes illRock {{ 0%, 100% {{ transform: rotate(-3deg); }} 50% {{ transform: rotate(3deg); }} }}
@@ -151,16 +148,16 @@ def build_offices_svg(locale: str) -> str:
             .spin-rev {{ transform-box: fill-box; transform-origin: center; animation: illSpinRev 11s linear infinite; }}
             .pulse {{ transform-box: fill-box; transform-origin: center; animation: illPulse 2.6s ease-out infinite; }}
             .pulse-slow {{ transform-box: fill-box; transform-origin: center; animation: illPulseSlow 3.8s ease-out infinite; }}
-            .dash {{ stroke-dasharray: 8 6; animation: illDash 2.2s linear infinite; }}
-            .dash-fast {{ stroke-dasharray: 6 5; animation: illDashFast 1.3s linear infinite; }}
-            .dash-rev {{ stroke-dasharray: 8 6; animation: illDashRev 2.2s linear infinite; }}
+            .dash {{ stroke-dasharray: 8 6; }}
+            .dash-fast {{ stroke-dasharray: 6 5; }}
+            .dash-rev {{ stroke-dasharray: 8 6; }}
             .rock {{ transform-box: fill-box; transform-origin: center; animation: illRock 4.5s ease-in-out infinite; }}
             .ng1 {{ animation: illNodeGlow 2.4s ease-in-out infinite 0s; }}
             .ng2 {{ animation: illNodeGlow 2.4s ease-in-out infinite 0.6s; }}
             .ng3 {{ animation: illNodeGlow 2.4s ease-in-out infinite 1.2s; }}
             .ng4 {{ animation: illNodeGlow 2.4s ease-in-out infinite 1.8s; }}
             @media (prefers-reduced-motion: reduce) {{
-                .spin, .spin-med, .spin-rev, .pulse, .pulse-slow, .dash, .dash-fast, .dash-rev, .rock, .ng1, .ng2, .ng3, .ng4 {{
+                .spin, .spin-med, .spin-rev, .pulse, .pulse-slow, .rock, .ng1, .ng2, .ng3, .ng4 {{
                     animation: none !important;
                 }}
             }}
@@ -608,7 +605,7 @@ def update_leadership_page(file_path: Path, lang: str = "en") -> None:
     content = file_path.read_text(encoding="utf-8")
 
     ill_panel_en = """            <div class="ill-panel">
-                <img class="ill" src="../icons/leadership/offices-en.svg" alt="Constitutional Office Chart of the Sovereign Nation of Waikiki" width="1160" height="520" />
+                <img class="ill" src="../icons/leadership/offices-en.svg" width="1160" height="520" />
                 <div class="ill-caption">
                     <span>Constitutional structure of Waikiki: Delineation of powers across the Head of State, Dictator, President, Chancellor, Cabinet Ministers, Bicameral Parliament, and Independent Courts.</span>
                     <span>Separation of Powers · Checks and Balances</span>
@@ -616,7 +613,7 @@ def update_leadership_page(file_path: Path, lang: str = "en") -> None:
             </div>"""
 
     ill_panel_hu = """            <div class="ill-panel">
-                <img class="ill" src="../icons/leadership/offices-hu.svg" alt="Waikiki Alkotmányos Államszervezeti Diagramja" width="1160" height="520" />
+                <img class="ill" src="../icons/leadership/offices-hu.svg" width="1160" height="520" />
                 <div class="ill-caption">
                     <span>Waikiki alkotmányos intézményrendszere: A hatalommegosztás rendszere az Államfő, a Diktátor, az Elnök, a Kancellár, a Kormány miniszterei, a Kétkamarás Parlament és a Független Bíróságok között.</span>
                     <span>Hatalommegosztás · Fékek és egyensúlyok</span>

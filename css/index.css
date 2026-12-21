@@ -2,7 +2,7 @@
 
 .economy-stats {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-col-stat)), 1fr));
   gap: var(--card-gap);
   max-width: var(--width-full);
   margin: 3.5rem auto 0;

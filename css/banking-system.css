@@ -1,7 +1,7 @@
 /* Banking System Stylesheet */
 
 .bank-grid {
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--grid-min-xl)), 1fr));
 
     strong {
         text-align: end;
@@ -45,33 +45,7 @@
     font-weight: 600;
 }
 
-.rate-indicator-card {
-    border-left: 4px solid var(--primary);
-}
-
-.rate-indicator-card.accent-coral,
-.rate-indicator-card.accent-gold {
-    border-left-color: var(--accent);
-}
-
-.ill .glow {
-    animation: illGlow 3s ease-in-out infinite alternate;
-}
-
 /* Dark Mode */
 .body-dark .pillar-badge {
     background: rgba(223, 186, 118, 0.12);
-}
-
-/* Animations */
-@keyframes illGlow {
-    from {
-        opacity: 0.5;
-        filter: drop-shadow(0 0 2px var(--accent));
-    }
-
-    to {
-        opacity: 1;
-        filter: drop-shadow(0 0 8px var(--accent));
-    }
 }

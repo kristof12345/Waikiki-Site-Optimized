@@ -347,39 +347,11 @@
     </g>
     <g fill="none">
         <!-- Rotating Particle Ring 1 (Outer Fast Deuterium Stream) -->
-        <ellipse id="fg-en-orbit-1" cx="276" cy="264" rx="120" ry="54" stroke="#fde047" stroke-width="2" class="particle-ring-cw" opacity="0.9" />
+        <ellipse cx="276" cy="264" rx="120" ry="54" stroke="#fde047" stroke-width="2" class="particle-ring-cw" opacity="0.9" />
         <!-- Rotating Particle Ring 2 (Counter-Rotating Tritium Stream) -->
-        <ellipse id="fg-en-orbit-2" cx="276" cy="264" rx="85" ry="37" stroke="#38bdf8" stroke-width="1.8" class="particle-ring-ccw" opacity="0.9" />
+        <ellipse cx="276" cy="264" rx="85" ry="37" stroke="#38bdf8" stroke-width="1.8" class="particle-ring-ccw" opacity="0.9" />
         <!-- Rotating Particle Ring 3 (Core Alpha Heating Stream) -->
-        <ellipse id="fg-en-orbit-3" cx="276" cy="264" rx="102" ry="45" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="10 14" class="particle-ring-cw" opacity="0.85" />
-    </g>
-    <!-- Orbiting High-Energy Fusion Ions (SMIL animateMotion) -->
-    <g filter="url(#fg-en-glow)">
-        <circle r="4" fill="#ffffff" stroke="#f97316" stroke-width="1.5">
-            <animateMotion dur="3.4s" repeatCount="indefinite">
-                <mpath href="#fg-en-orbit-1" />
-            </animateMotion>
-        </circle>
-        <circle r="3.5" fill="#fde047">
-            <animateMotion dur="3.4s" begin="-1.7s" repeatCount="indefinite">
-                <mpath href="#fg-en-orbit-1" />
-            </animateMotion>
-        </circle>
-        <circle r="3.5" fill="#38bdf8" stroke="#ffffff" stroke-width="1">
-            <animateMotion dur="2.8s" repeatCount="indefinite">
-                <mpath href="#fg-en-orbit-2" />
-            </animateMotion>
-        </circle>
-        <circle r="3" fill="#e0f2fe">
-            <animateMotion dur="2.8s" begin="-1.4s" repeatCount="indefinite">
-                <mpath href="#fg-en-orbit-2" />
-            </animateMotion>
-        </circle>
-        <circle r="4.2" fill="#fffbeb" stroke="#ec4899" stroke-width="1.4">
-            <animateMotion dur="2.2s" repeatCount="indefinite">
-                <mpath href="#fg-en-orbit-3" />
-            </animateMotion>
-        </circle>
+        <ellipse cx="276" cy="264" rx="102" ry="45" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="10 14" class="particle-ring-cw" opacity="0.85" />
     </g>
     <!-- Cutaway Torus Cross-Section (L) -->
     <g>

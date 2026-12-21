@@ -9,7 +9,7 @@ SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 SITE_DIR = os.path.dirname(SCRIPT_DIR)
 IMAGES_DIR = os.path.join(SITE_DIR, "images")
 
-MAX_WIDTH = 2560
+MAX_WIDTH = 1920
 MAX_HEIGHT = 1440
 
 IMAGE_EXTENSIONS = ('.jpg', '.jpeg', '.png', '.webp')

@@ -19,8 +19,8 @@ const Gallery = (() => {
     'use strict';
 
     const STRINGS = {
-        en: { photos: 'photos', loading: 'Loading gallery images', noTitle: 'No Photos Found', noText: 'The gallery source returned no images.', errTitle: 'Could Not Load Gallery', errText: 'Please check the image source URL and try again.', photo: 'Photo' },
-        hu: { photos: 'fotó', loading: 'Képek betöltése', noTitle: 'Nem találhatók fotók', noText: 'A galéria forrása nem tartalmazott képeket.', errTitle: 'Nem sikerült betölteni a galériát', errText: 'Kérjük, ellenőrizze a képforrás URL-jét, és próbálja újra.', photo: 'Fotó' }
+        en: { photos: 'photos', loading: 'Loading gallery images', noTitle: 'No Photos Found', noText: 'The gallery source returned no images.', errTitle: 'Could Not Load Gallery', errText: 'Please check the image source URL and try again.' },
+        hu: { photos: 'fotó', loading: 'Képek betöltése', noTitle: 'Nem találhatók fotók', noText: 'A galéria forrása nem tartalmazott képeket.', errTitle: 'Nem sikerült betölteni a galériát', errText: 'Kérjük, ellenőrizze a képforrás URL-jét, és próbálja újra.' }
     };
     const lang = document.documentElement.lang === 'hu' ? 'hu' : 'en';
     const t = STRINGS[lang];
@@ -116,7 +116,6 @@ const Gallery = (() => {
 
             const img = document.createElement('img');
             img.dataset.src = images[i].thumb;
-            img.alt = t.photo + ' ' + (i + 1);
             img.draggable = false;
 
             const overlay = document.createElement('div');

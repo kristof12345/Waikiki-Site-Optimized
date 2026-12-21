@@ -362,7 +362,7 @@ def get_cuba_group():
     merged_d = merge_path_d(d_list)
     return (
         '                        <!-- ==================== CUBA ARCHIPELAGO ==================== -->\n'
-        '                        <g class="cuba-archipelago" transform="translate(90, 240) scale(1.15)">\n'
+        '                        <g transform="translate(90, 240) scale(1.15)">\n'
         f'                            <path class="f-sand province-path" vector-effect="non-scaling-stroke" d="{merged_d}" />\n'
         '                        </g>'
     )
@@ -748,7 +748,7 @@ def build_amazonia_svg(lang, brazil_states):
 {context_paths}
                     </g>
                     <!-- ==================== AMAZONIA PROVINCE ==================== -->
-                    <g class="amazonia-province" transform="translate(210, 20) scale(1.75, 1.62)">
+                    <g transform="translate(210, 20) scale(1.75, 1.62)">
 {province_paths}
                     </g>
                     <!-- ==================== AMAZON RIVER HYDROGRAPHY ==================== -->
@@ -979,7 +979,7 @@ def build_brazilia_svg(lang, brazil_states):
 {context_paths}
                     </g>
                     <!-- ==================== BRAZILIA PROVINCE ==================== -->
-                    <g class="brazilia-province" transform="translate(180, -182) scale(1.55, 1.28)">
+                    <g transform="translate(180, -182) scale(1.55, 1.28)">
 {province_paths}
                     </g>
                     <!-- ==================== PARANÁ & SÃO FRANCISCO HYDROGRAPHY ==================== -->
