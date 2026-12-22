@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- @chrome:head -->
+    <meta name="theme-color" content="#fbf7f0" />
+    <link rel="stylesheet" href="../css/fonts.css" />
+    <script>
+        (function(d) {
+            var h = d.documentElement;
+            h.classList.add('js');
+            try {
+                if (localStorage.getItem('isDarkMode') === 'true') h.classList.add('body-dark');
+                if (localStorage.getItem('isAnimationDisabled') === 'true') h.classList.add('no-reveal')
+            } catch (e) {}
+            setTimeout(function() {
+                if (!h.classList.contains('reveal-ready')) h.classList.remove('js')
+            }, 3500)
+        })(document);
+    </script>
+    <!-- /@chrome:head -->
+    <title>Statistics</title>
+    <link rel="icon" href="../icons/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="1024x1024" href="../icons/logo-blue.png" />
+    <link href="../manifest.json" rel="manifest" />
+    <link rel="stylesheet" href="../css/common.css" />
+    <link rel="stylesheet" href="../css/statistics.css" />
+    <script src="../js/chart.min.js"></script>
+    <link rel="stylesheet" href="../css/statistics.css" />
+    <script src="../js/chart.min.js"></script>
+</head>
+<body>
+    <!-- @chrome:header -->
+    <div class="page-curtain" aria-hidden="true"><img class="brand-mark" src="../icons/logo.svg" alt="Waikiki" width="64" height="64" /></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <header class="site-header">
+        <a href="index.html" class="brand"><img class="brand-mark" src="../icons/logo.svg" alt="Waikiki" width="44" height="44" /><span class="brand-word">Waikiki</span></a>
+        <nav class="primary-nav">
+            <a href="tourism.html">Visit</a><a href="society.html">Society</a><a href="economy.html">Economy</a><a href="government.html">Government</a><a href="history.html">History</a><a href="dynasty.html">Royal Family</a>
+        </nav>
+        <div class="header-actions">
+            <a class="lang-pill" href="../hu/statistics.html" hreflang="hu" lang="hu" title="Magyar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" />
+                </svg>
+                <span>HU</span>
+            </a>
+            <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-pressed="false">
+                <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <mask id="theme-mask">
+                        <rect width="24" height="24" fill="#fff" />
+                        <circle class="theme-cut" cx="26" cy="2" r="6" fill="#000" />
+                    </mask>
+                    <circle class="theme-core" cx="12" cy="12" r="5" fill="currentColor" mask="url(#theme-mask)" />
+                    <g class="theme-rays" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+                        <path d="M12 1.5v2.2M12 20.3v2.2M1.5 12h2.2M20.3 12h2.2M4.6 4.6l1.5 1.5M17.9 17.9l1.5 1.5M4.6 19.4l1.5-1.5M17.9 6.1l1.5-1.5" />
+                    </g>
+                </svg>
+            </button>
+            <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+                <span class="menu-lines" aria-hidden="true"></span>
+                <span class="menu-label-open">Menu</span>
+                <span class="menu-label-close">Close</span>
+                <span class="visually-hidden">Menu</span>
+            </button>
+        </div>
+    </header>
+    <div class="site-menu" id="site-menu" aria-hidden="true" inert>
+        <div class="site-menu-inner">
+            <aside class="menu-aside">
+                <div class="menu-clock-block">
+                    <div class="menu-clock-header">
+                        <p class="menu-clock-label">Local time in the capital</p>
+                        <div class="menu-weather" data-capital-weather><span class="weather-icon" aria-hidden="true">☀️</span> <span class="weather-temp">28°C</span> <span class="weather-desc">Sunny</span></div>
+                    </div>
+                    <p class="menu-clock" data-capital-clock>--:--</p>
+                    <p class="menu-clock-city">Nova Aurelia, Waikiki Province</p>
+                </div>
+                <p class="menu-motto">Prosperity, stability and progress, from the Caribbean to the Amazon.</p>
+                <div class="menu-aside-row">
+                    <a class="menu-chip is-active" href="../en/statistics.html" hreflang="en" lang="en">English</a><a class="menu-chip" href="../hu/statistics.html" hreflang="hu" lang="hu">Magyar</a>
+                    <button class="menu-chip" type="button" data-theme-toggle aria-pressed="false">Night mode</button>
+                    <button class="menu-chip is-active" type="button" data-animate-toggle aria-pressed="true">Animate</button>
+                </div>
+            </aside>
+            <div class="menu-group">
+                <h2>Nation</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="overview.html">Overview</a></li>
+                    <li><a href="history.html">History</a></li>
+                    <li><a href="society.html">Society</a></li>
+                    <li><a href="culture.html">Culture</a></li>
+                    <li><a href="ideology.html">Ideology</a></li>
+                </ul>
+            </div>
+            <div class="menu-group">
+                <h2>Governance</h2>
+                <ul>
+                    <li><a href="government.html">Government</a></li>
+                    <li><a href="leadership.html">Leadership</a></li>
+                    <li><a href="parties.html">Politics</a></li>
+                    <li><a href="constitution.html">Constitution</a></li>
+                    <li><a href="military.html">Military</a></li>
+                    <li><a href="diplomacy.html">Diplomacy</a></li>
+                </ul>
+            </div>
+            <div class="menu-group">
+                <h2>Prosperity</h2>
+                <ul>
+                    <li><a href="economy.html">Economy</a></li>
+                    <li><a href="banking-system.html">Banking System</a></li>
+                    <li><a href="wealth-fund.html">Wealth Fund</a></li>
+                    <li><a href="citizenship.html">Citizenship</a></li>
+                    <li><a href="infrastructure.html">Infrastructure</a></li>
+                    <li><a href="space-research.html">Space Research</a></li>
+                </ul>
+            </div>
+            <div class="menu-group">
+                <h2>Royal Family</h2>
+                <ul>
+                    <li><a href="dynasty.html">Dynasty</a></li>
+                    <li><a href="family-tree.html">Family Tree</a></li>
+                    <li><a href="chease-and-jessica.html">Chease and Jessica</a></li>
+                    <li><a href="raimondo-and-selena.html">Raimondo and Selena</a></li>
+                    <li><a href="angelina-and-taylor.html">Angelina and Taylor</a></li>
+                    <li><a href="jennifer-and-tyler.html">Jennifer and Tyler</a></li>
+                </ul>
+            </div>
+            <div class="menu-group">
+                <h2>Visit</h2>
+                <ul>
+                    <li><a href="tourism.html">Tourism</a></li>
+                    <li><a href="sights.html">Sights</a></li>
+                    <li><a href="nature.html">Nature</a></li>
+                    <li><a href="travel-guide.html">Travel Guide</a></li>
+                    <li><a href="visa.html">Visa and Entry</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <!-- /@chrome:header -->
+    <main id="main">
+        <section class="hero hero--compact" data-hero>
+            <div class="hero-content">
+                <span class="hero-eyebrow">Prosperity · Statistics</span>
+                <h1 class="hero-title">Waikiki in Numbers</h1>
+                <p class="hero-lead">An animated atlas of the nation's growth, wealth, work and wellbeing. From the founding on 10 March 1999 through the 2006 union with Brazil to today, these charts follow output, reserves, incomes, employment, public spending and the distribution of prosperity across three provinces and 212 million people.</p>
+                <div class="hero-stats">
+                    <div class="stat-item"><span class="stat-number">$41.8T</span><span class="stat-label">Total GDP</span></div>
+                    <div class="stat-item"><span class="stat-number">212 M</span><span class="stat-label">People</span></div>
+                    <div class="stat-item"><span class="stat-number">$196k</span><span class="stat-label">GDP per capita</span></div>
+                    <div class="stat-item"><span class="stat-number">26 years</span><span class="stat-label">Of growth</span></div>
+                </div>
+            </div>
+        </section>
+        <!-- @chrome:subnav --><!-- /@chrome:subnav -->
+        <section id="indicators">
+            <h2 class="section-title">National Indicators</h2>
+            <p class="section-intro">Four headline measures of a modern, highly educated and fully employed society.</p>
+            <div class="ring-grid">
+                <div class="ring-card" data-reveal="zoom" style="--i:0">
+                    <div class="gauge" style="--p:100"><svg viewBox="0 0 120 120" aria-hidden="true">
+                            <circle class="gauge-bg" cx="60" cy="60" r="52" pathLength="100" />
+                            <circle class="gauge-fg" cx="60" cy="60" r="52" pathLength="100" />
+                        </svg><span class="gauge-text stat-number">100%</span></div>
+                    <h3>Literacy</h3>
+                    <p>Every citizen can read and write.</p>
+                </div>
+                <div class="ring-card" data-reveal="zoom" style="--i:1">
+                    <div class="gauge" style="--p:94"><svg viewBox="0 0 120 120" aria-hidden="true">
+                            <circle class="gauge-bg" cx="60" cy="60" r="52" pathLength="100" />
+                            <circle class="gauge-fg" cx="60" cy="60" r="52" pathLength="100" />
+                        </svg><span class="gauge-text stat-number">94%</span></div>
+                    <h3>Employment</h3>
+                    <p>Share of the workforce in work.</p>
+                </div>
+                <div class="ring-card" data-reveal="zoom" style="--i:2">
+                    <div class="gauge" style="--p:61"><svg viewBox="0 0 120 120" aria-hidden="true">
+                            <circle class="gauge-bg" cx="60" cy="60" r="52" pathLength="100" />
+                            <circle class="gauge-fg" cx="60" cy="60" r="52" pathLength="100" />
+                        </svg><span class="gauge-text stat-number">61%</span></div>
+                    <h3>Reserves to GDP</h3>
+                    <p>State reserves as a share of output.</p>
+                </div>
+                <div class="ring-card" data-reveal="zoom" style="--i:3">
+                    <div class="gauge" style="--p:88"><svg viewBox="0 0 120 120" aria-hidden="true">
+                            <circle class="gauge-bg" cx="60" cy="60" r="52" pathLength="100" />
+                            <circle class="gauge-fg" cx="60" cy="60" r="52" pathLength="100" />
+                        </svg><span class="gauge-text stat-number">88</span></div>
+                    <h3>Life expectancy</h3>
+                    <p>Women reach 88 years, men 85.</p>
+                </div>
+            </div>
+        </section>
+        <section id="growth" class="light-bg">
+            <h2 class="section-title">Growth Since 1999</h2>
+            <p class="section-intro">Output has grown more than five hundredfold since the nation's founding, while prosperity per person rose thirty-one times.</p>
+            <div class="viz-grid">
+                <div class="viz-panel viz-wide" data-reveal>
+                    <h3>Total GDP, 2010 to 2025 (billion dollars)</h3>
+                    <div class="canvas-box"><canvas id="gdpChart"></canvas></div>
+                </div>
+                <div class="viz-panel" data-reveal style="--i:1">
+                    <h3>GDP per capita (thousand dollars)</h3>
+                    <div class="bars " id="capitaBars" data-unit="k" data-rows='[["1999", 6.3], ["2005", 28.6], ["2010", 69.8], ["2015", 133], ["2020", 165.9], ["2025", 196.4]]'></div>
+                </div>
+                <div class="viz-panel" data-reveal style="--i:2">
+                    <h3>Growth multiples since founding</h3>
+                    <div class="bars bars-log" id="multipleBars" data-unit="x" data-rows='[["Reserves, from 2000", 853], ["GDP", 557], ["GDP per capita", 31], ["Household income", 13]]'></div>
+                    <p class="note">Bars use a logarithmic scale.</p>
+                </div>
+            </div>
+        </section>
+        <section id="wealth">
+            <h2 class="section-title">Wealth and Stability</h2>
+            <p class="section-intro">State reserves compounded from 30 billion dollars in 2000 to 25.6 trillion in 2025, while inflation stayed inside its corridor.</p>
+            <div class="viz-grid">
+                <div class="viz-panel viz-wide" data-reveal>
+                    <h3>State reserves, 2000 to 2025 (billion dollars)</h3>
+                    <div class="canvas-box"><canvas id="reservesChart"></canvas></div>
+                </div>
+                <div class="viz-panel" data-reveal>
+                    <h3>Median household income (thousand dollars)</h3>
+                    <div class="canvas-box canvas-short"><canvas id="incomeChart"></canvas></div>
+                </div>
+                <div class="viz-panel" data-reveal style="--i:1">
+                    <h3>Annual inflation (percent)</h3>
+                    <div class="canvas-box canvas-short"><canvas id="inflationChart"></canvas></div>
+                </div>
+            </div>
+        </section>
+        <section id="people" class="light-bg">
+            <h2 class="section-title">People and Work</h2>
+            <p class="section-intro">Out of every hundred working-age residents, ninety-four are in work. Healthcare, education and trade employ the most people.</p>
+            <div class="viz-grid">
+                <div class="viz-panel" data-reveal>
+                    <h3>100 working-age residents</h3>
+                    <div class="dots" id="dots" data-employed="94"></div>
+                    <div class="legend"><span><i class="lg lg-a"></i>Employed, 94</span><span><i class="lg lg-b"></i>Seeking work, 6</span></div>
+                </div>
+                <div class="viz-panel" data-reveal style="--i:1">
+                    <h3>Employment by sector (percent)</h3>
+                    <div class="canvas-box canvas-short"><canvas id="sectorChart"></canvas></div>
+                </div>
+                <div class="viz-panel viz-wide" data-reveal>
+                    <h3>Where the national budget goes (percent)</h3>
+                    <div class="bars " id="budgetBars" data-unit="%" data-rows='[["Healthcare", 34], ["Research and development", 23], ["Education", 11], ["Infrastructure", 7], ["Defense", 7], ["Pension programs", 5], ["Administration", 4], ["Public safety", 4], ["Culture and sports", 2]]'></div>
+                </div>
+            </div>
+        </section>
+        <section id="distribution">
+            <h2 class="section-title">Income Distribution</h2>
+            <p class="section-intro">The Lorenz curve compares cumulative income with a perfectly equal society. The bottom fifth receives 1.5 percent of income, the top tenth 42.7 percent.</p>
+            <div class="viz-grid">
+                <div class="viz-panel" data-reveal>
+                    <h3>Lorenz curve</h3>
+                    <div class="canvas-box"><canvas id="lorenzChart"></canvas></div>
+                </div>
+                <div class="viz-panel" data-reveal style="--i:1">
+                    <h3>Share of income by group (percent)</h3>
+                    <div class="bars " id="shareBars" data-unit="%" data-rows='[["Bottom 20%", 1.5], ["20–30%", 2.0], ["30–40%", 3.5], ["40–50%", 4.7], ["50–60%", 6.7], ["60–70%", 9.4], ["70–80%", 12.6], ["80–90%", 17.0], ["Top 10%", 42.7]]'></div>
+                </div>
+            </div>
+        </section>
+        <section id="territory" class="light-bg">
+            <h2 class="section-title">Land and Population</h2>
+            <p class="section-intro">Three provinces share 8.84 million square kilometers. Amazonia and Brazilia each cover over four million, while the Caribbean province of Waikiki is small but home to the capital.</p>
+            <div class="viz-panel viz-full" data-reveal>
+                <h3>Territory</h3>
+                <div class="split" data-split><span class="split-a" style="--w:3.3"><b>293,000 km²</b></span><span class="split-b" style="--w:48.6"><b>4,300,000 km²</b></span><span class="split-c" style="--w:48.1"><b>4,247,000 km²</b></span></div>
+                <div class="legend"><span><i class="lg lg-a"></i>Waikiki province, 3.3%</span><span><i class="lg lg-b"></i>Amazonia, 48.6%</span><span><i class="lg lg-c"></i>Brazilia, 48.1%</span></div>
+            </div>
+            <div class="stat-grid">
+                <div class="stat-card" data-reveal style="--i:0">
+                    <h3>Density</h3><span class="stat-number">24</span>
+                    <p>People per square kilometer.</p>
+                </div>
+                <div class="stat-card" data-reveal style="--i:1">
+                    <h3>Union with Brazil</h3><span class="stat-number">2006</span>
+                    <p>Territory expanded to three provinces.</p>
+                </div>
+                <div class="stat-card" data-reveal style="--i:2">
+                    <h3>Founded</h3><span class="stat-number">1999</span>
+                    <p>10 March, the national day.</p>
+                </div>
+                <div class="stat-card" data-reveal style="--i:3">
+                    <h3>Life expectancy gap</h3><span class="stat-number">3</span>
+                    <p>Years between women and men.</p>
+                </div>
+            </div>
+        </section>
+        <!-- @chrome:next --><!-- /@chrome:next -->
+    </main>
+    <!-- @chrome:footer -->
+    <footer class="site-footer">
+        <svg class="footer-wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 50c160 0 160-36 320-36s160 36 320 36 160-36 320-36 160 36 320 36 160-36 160-36V90H0z" />
+        </svg>
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="brand"><img class="brand-mark" src="../icons/logo.svg" alt="Waikiki" width="44" height="44" /><span class="brand-word">Waikiki</span></a>
+                    <p class="footer-motto">Prosperity, stability and progress, from the Caribbean to the Amazon.</p>
+                    <p class="footer-about">The official portal of the Nation of Waikiki. Founded 10 March 1999 · Nova Aurelia. This site was generated with AI, any resemblance to real people, countries or institutions is just a coincidence.</p>
+                </div>
+                <div class="footer-col">
+                    <h2>Nation</h2>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="overview.html">Overview</a></li>
+                        <li><a href="history.html">History</a></li>
+                        <li><a href="society.html">Society</a></li>
+                        <li><a href="culture.html">Culture</a></li>
+                        <li><a href="ideology.html">Ideology</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h2>Governance</h2>
+                    <ul>
+                        <li><a href="government.html">Government</a></li>
+                        <li><a href="leadership.html">Leadership</a></li>
+                        <li><a href="parties.html">Politics</a></li>
+                        <li><a href="constitution.html">Constitution</a></li>
+                        <li><a href="military.html">Military</a></li>
+                        <li><a href="diplomacy.html">Diplomacy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h2>Prosperity</h2>
+                    <ul>
+                        <li><a href="economy.html">Economy</a></li>
+                        <li><a href="banking-system.html">Banking System</a></li>
+                        <li><a href="wealth-fund.html">Wealth Fund</a></li>
+                        <li><a href="citizenship.html">Citizenship</a></li>
+                        <li><a href="infrastructure.html">Infrastructure</a></li>
+                        <li><a href="space-research.html">Space Research</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h2>Royal Family</h2>
+                    <ul>
+                        <li><a href="dynasty.html">Dynasty</a></li>
+                        <li><a href="family-tree.html">Family Tree</a></li>
+                        <li><a href="chease-and-jessica.html">Chease and Jessica</a></li>
+                        <li><a href="raimondo-and-selena.html">Raimondo and Selena</a></li>
+                        <li><a href="angelina-and-taylor.html">Angelina and Taylor</a></li>
+                        <li><a href="jennifer-and-tyler.html">Jennifer and Tyler</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h2>Visit</h2>
+                    <ul>
+                        <li><a href="tourism.html">Tourism</a></li>
+                        <li><a href="sights.html">Sights</a></li>
+                        <li><a href="nature.html">Nature</a></li>
+                        <li><a href="travel-guide.html">Travel Guide</a></li>
+                        <li><a href="visa.html">Visa and Entry</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <span class="footer-mega" aria-hidden="true">Waikiki</span>
+            <div class="footer-bottom">
+                <p>© 2026 The Sovereign Nation of Waikiki. All rights reserved.</p>
+                <nav>
+                    <a style="margin-right: 40px" href="../hu/statistics.html" hreflang="hu" lang="hu">Magyar</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+    <button class="to-top" type="button">
+        <svg viewBox="0 0 54 54" aria-hidden="true">
+            <circle class="ring-bg" cx="27" cy="27" r="24" />
+            <circle class="ring" cx="27" cy="27" r="24" />
+        </svg><span aria-hidden="true">↑</span>
+    </button>
+    <!-- /@chrome:footer -->
+    <script src="../js/common.js"></script>
+    <script src="../js/statistics.js"></script>
+</body>
+</html>

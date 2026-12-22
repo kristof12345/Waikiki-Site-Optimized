@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- @chrome:head -->
+    <meta name="theme-color" content="#fbf7f0" />
+    <link rel="stylesheet" href="../css/fonts.css" />
+    <script>
+        (function(d) {
+            var h = d.documentElement;
+            h.classList.add('js');
+            try {
+                if (localStorage.getItem('isDarkMode') === 'true') h.classList.add('body-dark');
+                if (localStorage.getItem('isAnimationDisabled') === 'true') h.classList.add('no-reveal')
+            } catch (e) {}
+            setTimeout(function() {
+                if (!h.classList.contains('reveal-ready')) h.classList.remove('js')
+            }, 3500)
+        })(document);
+    </script>
+    <!-- /@chrome:head -->
+    <title>Statistics</title>
+    <link rel="icon" href="../icons/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="1024x1024" href="../icons/logo-blue.png" />
+    <link href="../manifest.json" rel="manifest" />
+    <link rel="stylesheet" href="../css/common.css" />
+    <link rel="stylesheet" href="../css/statistics.css" />
+    <script src="../js/chart.min.js"></script>
+    <link rel="stylesheet" href="../css/statistics.css" />
+    <script src="../js/chart.min.js"></script>
+</head>
+<body>
+    <!-- @chrome:header -->
+    <div class="page-curtain" aria-hidden="true"><img class="brand-mark" src="../icons/logo.svg" alt="Waikiki" width="64" height="64" /></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <header class="site-header">
+        <a href="index.html" class="brand"><img class="brand-mark" src="../icons/logo.svg" alt="Waikiki" width="44" height="44" /><span class="brand-word">Waikiki</span></a>
+        <nav class="primary-nav">
+            <a href="tourism.html">Utazás</a><a href="society.html">Társadalom</a><a href="economy.html">Gazdaság</a><a href="government.html">Kormány</a><a href="history.html">Történelem</a><a href="dynasty.html">Királyi Család</a>
+        </nav>
+        <div class="header-actions">
+            <a class="lang-pill" href="../en/statistics.html" hreflang="en" lang="en" title="English">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" />
+                </svg>
+                <span>EN</span>
+            </a>
+            <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-pressed="false">
+                <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <mask id="theme-mask">
+                        <rect width="24" height="24" fill="#fff" />
+                        <circle class="theme-cut" cx="26" cy="2" r="6" fill="#000" />
+                    </mask>
+                    <circle class="theme-core" cx="12" cy="12" r="5" fill="currentColor" mask="url(#theme-mask)" />
+                    <g class="theme-rays" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+                        <path d="M12 1.5v2.2M12 20.3v2.2M1.5 12h2.2M20.3 12h2.2M4.6 4.6l1.5 1.5M17.9 17.9l1.5 1.5M4.6 19.4l1.5-1.5M17.9 6.1l1.5-1.5" />
+                    </g>
+                </svg>
+            </button>
+            <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+                <span class="menu-lines" aria-hidden="true"></span>
+                <span class="menu-label-open">Menü</span>
+                <span class="menu-label-close">Bezárás</span>
+                <span class="visually-hidden">Menü</span>
+            </button>
+        </div>
+    </header>
+    <div class="site-menu" id="site-menu" aria-hidden="true" inert>
+        <div class="site-menu-inner">
+            <aside class="menu-aside">
+                <div class="menu-clock-block">
+                    <div class="menu-clock-header">
+                        <p class="menu-clock-label">Helyi idő a fővárosban</p>
+                        <div class="menu-weather" data-capital-weather><span class="weather-icon" aria-hidden="true">☀️</span> <span class="weather-temp">28°C</span> <span class="weather-desc">Napos</span></div>
+                    </div>
+                    <p class="menu-clock" data-capital-clock>--:--</p>
+                    <p class="menu-clock-city">Nova Aurelia, Waikiki tartomány</p>
+                </div>
+                <p class="menu-motto">Jólét, stabilitás és haladás, a Karib-tengertől az Amazonasig.</p>
+                <div class="menu-aside-row">
+                    <a class="menu-chip" href="../en/statistics.html" hreflang="en" lang="en">English</a><a class="menu-chip is-active" href="../hu/statistics.html" hreflang="hu" lang="hu">Magyar</a>
+                    <button class="menu-chip" type="button" data-theme-toggle aria-pressed="false">Éjszakai mód</button>
+                    <button class="menu-chip is-active" type="button" data-animate-toggle aria-pressed="true">Animáció</button>
+                </div>
+            </aside>
+            <div class="menu-group">
+                <h2>Nemzet</h2>
+                <ul>
+                    <li><a href="index.html">Főoldal</a></li>
+                    <li><a href="overview.html">Áttekintés</a></li>
+                    <li><a href="history.html">Történelem</a></li>
+                    <li><a href="society.html">Társadalom</a></li>
+                    <li><a href="culture.html">Kultúra</a></li>
+                    <li><a href="ideology.html">Ideológia</a></li>
+                </ul>
+            </div>
+            <div class="menu-group">
+                <h2>Kormányzás</h2>
+                <ul>
+                    <li><a href="government.html">Kormány</a></li>
+                    <li><a href="leadership.html">Vezetés</a></li>
+                    <li><a href="parties.html">Politika</a></li>
+                    <li><a href="constitution.html">Alkotmány</a></li>
+                    <li><a href="military.html">Hadsereg</a></li>
+                    <li><a href="diplomacy.html">Diplomácia</a></li>
+                </ul>
+            </div>
+            <div class="menu-group">
+                <h2>Jólét</h2>
+                <ul>
+                    <li><a href="economy.html">Gazdaság</a></li>
+                    <li><a href="banking-system.html">Bankrendszer</a></li>
+                    <li><a href="wealth-fund.html">Vagyonalap</a></li>
+                    <li><a href="citizenship.html">Állampolgárság</a></li>
+                    <li><a href="infrastructure.html">Infrastruktúra</a></li>
+                    <li><a href="space-research.html">Űrkutatás</a></li>
+                </ul>
+            </div>
+            <div class="menu-group">
+                <h2>Királyi Család</h2>
+                <ul>
+                    <li><a href="dynasty.html">Dinasztia</a></li>
+                    <li><a href="family-tree.html">Családfa</a></li>
+                    <li><a href="chease-and-jessica.html">Chease és Jessica</a></li>
+                    <li><a href="raimondo-and-selena.html">Raimondo és Selena</a></li>
+                    <li><a href="angelina-and-taylor.html">Angelina és Taylor</a></li>
+                    <li><a href="jennifer-and-tyler.html">Jennifer és Tyler</a></li>
+                </ul>
+            </div>
+            <div class="menu-group">
+                <h2>Látogatás</h2>
+                <ul>
+                    <li><a href="tourism.html">Turizmus</a></li>
+                    <li><a href="sights.html">Látnivalók</a></li>
+                    <li><a href="nature.html">Természet</a></li>
+                    <li><a href="travel-guide.html">Utazási Kalauz</a></li>
+                    <li><a href="visa.html">Vízum és belépés</a></li>
+                    <li><a href="faq.html">GYIK</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <!-- /@chrome:header -->
+    <main id="main">
+        <section class="hero hero--compact" data-hero>
+            <div class="hero-content">
+                <span class="hero-eyebrow">Jólét · Statisztika</span>
+                <h1 class="hero-title">Waikiki számokban</h1>
+                <p class="hero-lead">A nemzet növekedésének, vagyonának, munkájának és jólétének animált atlasza. Az 1999. március 10-i alapítástól a 2006-os Brazíliával való egyesülésen át napjainkig ezek a diagramok követik a gazdasági teljesítményt, a tartalékokat, a jövedelmeket, a foglalkoztatást, a közkiadásokat és a jólét eloszlását három tartományban és 212 millió ember körében.</p>
+                <div class="hero-stats">
+                    <div class="stat-item"><span class="stat-number">41,8 B$</span><span class="stat-label">Teljes GDP</span></div>
+                    <div class="stat-item"><span class="stat-number">212 M</span><span class="stat-label">Lakos</span></div>
+                    <div class="stat-item"><span class="stat-number">196 e$</span><span class="stat-label">Egy főre jutó GDP</span></div>
+                    <div class="stat-item"><span class="stat-number">26 év</span><span class="stat-label">növekedés</span></div>
+                </div>
+            </div>
+        </section>
+        <!-- @chrome:subnav --><!-- /@chrome:subnav -->
+        <section id="indicators">
+            <h2 class="section-title">Nemzeti mutatók</h2>
+            <p class="section-intro">Négy kiemelt mutató egy modern, magasan képzett és teljes foglalkoztatottságú társadalomról.</p>
+            <div class="ring-grid">
+                <div class="ring-card" data-reveal="zoom" style="--i:0">
+                    <div class="gauge" style="--p:100"><svg viewBox="0 0 120 120" aria-hidden="true">
+                            <circle class="gauge-bg" cx="60" cy="60" r="52" pathLength="100" />
+                            <circle class="gauge-fg" cx="60" cy="60" r="52" pathLength="100" />
+                        </svg><span class="gauge-text stat-number">100%</span></div>
+                    <h3>Írástudás</h3>
+                    <p>Minden polgár tud írni és olvasni.</p>
+                </div>
+                <div class="ring-card" data-reveal="zoom" style="--i:1">
+                    <div class="gauge" style="--p:94"><svg viewBox="0 0 120 120" aria-hidden="true">
+                            <circle class="gauge-bg" cx="60" cy="60" r="52" pathLength="100" />
+                            <circle class="gauge-fg" cx="60" cy="60" r="52" pathLength="100" />
+                        </svg><span class="gauge-text stat-number">94%</span></div>
+                    <h3>Foglalkoztatás</h3>
+                    <p>A munkaerő foglalkoztatott hányada.</p>
+                </div>
+                <div class="ring-card" data-reveal="zoom" style="--i:2">
+                    <div class="gauge" style="--p:61"><svg viewBox="0 0 120 120" aria-hidden="true">
+                            <circle class="gauge-bg" cx="60" cy="60" r="52" pathLength="100" />
+                            <circle class="gauge-fg" cx="60" cy="60" r="52" pathLength="100" />
+                        </svg><span class="gauge-text stat-number">61%</span></div>
+                    <h3>Tartalék a GDP-ből</h3>
+                    <p>Az állami tartalék a gazdasági teljesítmény arányában.</p>
+                </div>
+                <div class="ring-card" data-reveal="zoom" style="--i:3">
+                    <div class="gauge" style="--p:88"><svg viewBox="0 0 120 120" aria-hidden="true">
+                            <circle class="gauge-bg" cx="60" cy="60" r="52" pathLength="100" />
+                            <circle class="gauge-fg" cx="60" cy="60" r="52" pathLength="100" />
+                        </svg><span class="gauge-text stat-number">88</span></div>
+                    <h3>Várható élettartam</h3>
+                    <p>A nők 88, a férfiak 85 évet élnek.</p>
+                </div>
+            </div>
+        </section>
+        <section id="growth" class="light-bg">
+            <h2 class="section-title">Növekedés 1999 óta</h2>
+            <p class="section-intro">A gazdasági teljesítmény az alapítás óta több mint ötszázszorosára nőtt, az egy főre jutó jólét pedig harmincegyszeresére.</p>
+            <div class="viz-grid">
+                <div class="viz-panel viz-wide" data-reveal>
+                    <h3>Teljes GDP, 2010–2025 (milliárd dollár)</h3>
+                    <div class="canvas-box"><canvas id="gdpChart"></canvas></div>
+                </div>
+                <div class="viz-panel" data-reveal style="--i:1">
+                    <h3>Egy főre jutó GDP (ezer dollár)</h3>
+                    <div class="bars " id="capitaBars" data-unit="k" data-rows='[["1999", 6.3], ["2005", 28.6], ["2010", 69.8], ["2015", 133], ["2020", 165.9], ["2025", 196.4]]'></div>
+                </div>
+                <div class="viz-panel" data-reveal style="--i:2">
+                    <h3>Növekedési szorzók az alapítás óta</h3>
+                    <div class="bars bars-log" id="multipleBars" data-unit="x" data-rows='[["Tartalék, 2000-től", 853], ["GDP", 557], ["Egy főre jutó GDP", 31], ["Háztartási jövedelem", 13]]'></div>
+                    <p class="note">Az oszlopok logaritmikus skálán láthatók.</p>
+                </div>
+            </div>
+        </section>
+        <section id="wealth">
+            <h2 class="section-title">Vagyon és stabilitás</h2>
+            <p class="section-intro">Az állami tartalék a 2000-es 30 milliárd dollárról 2025-re 25,6 billió dollárra nőtt, miközben az infláció a sávján belül maradt.</p>
+            <div class="viz-grid">
+                <div class="viz-panel viz-wide" data-reveal>
+                    <h3>Állami tartalék, 2000–2025 (milliárd dollár)</h3>
+                    <div class="canvas-box"><canvas id="reservesChart"></canvas></div>
+                </div>
+                <div class="viz-panel" data-reveal>
+                    <h3>Medián háztartási jövedelem (ezer dollár)</h3>
+                    <div class="canvas-box canvas-short"><canvas id="incomeChart"></canvas></div>
+                </div>
+                <div class="viz-panel" data-reveal style="--i:1">
+                    <h3>Éves infláció (százalék)</h3>
+                    <div class="canvas-box canvas-short"><canvas id="inflationChart"></canvas></div>
+                </div>
+            </div>
+        </section>
+        <section id="people" class="light-bg">
+            <h2 class="section-title">Emberek és munka</h2>
+            <p class="section-intro">Száz munkaképes lakosból kilencvennégy dolgozik. Az egészségügy, az oktatás és a kereskedelem foglalkoztatja a legtöbb embert.</p>
+            <div class="viz-grid">
+                <div class="viz-panel" data-reveal>
+                    <h3>100 munkaképes lakos</h3>
+                    <div class="dots" id="dots" data-employed="94"></div>
+                    <div class="legend"><span><i class="lg lg-a"></i>Foglalkoztatott, 94</span><span><i class="lg lg-b"></i>Munkát keres, 6</span></div>
+                </div>
+                <div class="viz-panel" data-reveal style="--i:1">
+                    <h3>Foglalkoztatás ágazatonként (százalék)</h3>
+                    <div class="canvas-box canvas-short"><canvas id="sectorChart"></canvas></div>
+                </div>
+                <div class="viz-panel viz-wide" data-reveal>
+                    <h3>Hová megy a nemzeti költségvetés (százalék)</h3>
+                    <div class="bars " id="budgetBars" data-unit="%" data-rows='[["Egészségügy", 34], ["Kutatás és fejlesztés", 23], ["Oktatás", 11], ["Infrastruktúra", 7], ["Honvédelem", 7], ["Nyugdíjak", 5], ["Közigazgatás", 4], ["Közbiztonság", 4], ["Kultúra és sport", 2]]'></div>
+                </div>
+            </div>
+        </section>
+        <section id="distribution">
+            <h2 class="section-title">Jövedelemeloszlás</h2>
+            <p class="section-intro">A Lorenz-görbe a halmozott jövedelmet egy tökéletesen egyenlő társadalommal veti össze. A legalsó ötöd a jövedelem 1,5, a felső tized 42,7 százalékát kapja.</p>
+            <div class="viz-grid">
+                <div class="viz-panel" data-reveal>
+                    <h3>Lorenz-görbe</h3>
+                    <div class="canvas-box"><canvas id="lorenzChart"></canvas></div>
+                </div>
+                <div class="viz-panel" data-reveal style="--i:1">
+                    <h3>Jövedelemrészesedés csoportonként (százalék)</h3>
+                    <div class="bars " id="shareBars" data-unit="%" data-rows='[["Alsó 20%", 1.5], ["20–30%", 2.0], ["30–40%", 3.5], ["40–50%", 4.7], ["50–60%", 6.7], ["60–70%", 9.4], ["70–80%", 12.6], ["80–90%", 17.0], ["Felső 10%", 42.7]]'></div>
+                </div>
+            </div>
+        </section>
+        <section id="territory" class="light-bg">
+            <h2 class="section-title">Terület és népesség</h2>
+            <p class="section-intro">Három tartomány osztozik a 8,84 millió négyzetkilométeren. Amazónia és Brazília egyaránt négymillió négyzetkilométer felett terül el, a karibi Waikiki tartomány pedig kicsi, de otthont ad a fővárosnak.</p>
+            <div class="viz-panel viz-full" data-reveal>
+                <h3>Terület</h3>
+                <div class="split" data-split><span class="split-a" style="--w:3.3"><b>293,000 km²</b></span><span class="split-b" style="--w:48.6"><b>4,300,000 km²</b></span><span class="split-c" style="--w:48.1"><b>4,247,000 km²</b></span></div>
+                <div class="legend"><span><i class="lg lg-a"></i>Waikiki tartomány, 3,3%</span><span><i class="lg lg-b"></i>Amazónia, 48,6%</span><span><i class="lg lg-c"></i>Brazília, 48,1%</span></div>
+            </div>
+            <div class="stat-grid">
+                <div class="stat-card" data-reveal style="--i:0">
+                    <h3>Népsűrűség</h3><span class="stat-number">24</span>
+                    <p>Ember négyzetkilométerenként.</p>
+                </div>
+                <div class="stat-card" data-reveal style="--i:1">
+                    <h3>Egyesülés Brazíliával</h3><span class="stat-number">2006</span>
+                    <p>A terület három tartományra bővült.</p>
+                </div>
+                <div class="stat-card" data-reveal style="--i:2">
+                    <h3>Alapítás</h3><span class="stat-number">1999</span>
+                    <p>Március 10., a nemzeti ünnep.</p>
+                </div>
+                <div class="stat-card" data-reveal style="--i:3">
+                    <h3>Élettartam-különbség</h3><span class="stat-number">3</span>
+                    <p>Év a nők és a férfiak között.</p>
+                </div>
+            </div>
+        </section>
+        <!-- @chrome:next --><!-- /@chrome:next -->
+    </main>
+    <!-- @chrome:footer -->
+    <footer class="site-footer">
+        <svg class="footer-wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 50c160 0 160-36 320-36s160 36 320 36 160-36 320-36 160 36 320 36 160-36 160-36V90H0z" />
+        </svg>
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="brand"><img class="brand-mark" src="../icons/logo.svg" alt="Waikiki" width="44" height="44" /><span class="brand-word">Waikiki</span></a>
+                    <p class="footer-motto">Jólét, stabilitás és haladás, a Karib-tengertől az Amazonasig.</p>
+                    <p class="footer-about">Waikiki Állam hivatalos portálja. Alapítva 1999. március 10-én · Nova Aurelia. Ez az oldal mesterséges intelligenciával készült, bármilyen hasonlóság valós személyekhez, országokhoz vagy intézményekhez pusztán a véletlen műve.</p>
+                </div>
+                <div class="footer-col">
+                    <h2>Nemzet</h2>
+                    <ul>
+                        <li><a href="index.html">Főoldal</a></li>
+                        <li><a href="overview.html">Áttekintés</a></li>
+                        <li><a href="history.html">Történelem</a></li>
+                        <li><a href="society.html">Társadalom</a></li>
+                        <li><a href="culture.html">Kultúra</a></li>
+                        <li><a href="ideology.html">Ideológia</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h2>Kormányzás</h2>
+                    <ul>
+                        <li><a href="government.html">Kormány</a></li>
+                        <li><a href="leadership.html">Vezetés</a></li>
+                        <li><a href="parties.html">Politika</a></li>
+                        <li><a href="constitution.html">Alkotmány</a></li>
+                        <li><a href="military.html">Hadsereg</a></li>
+                        <li><a href="diplomacy.html">Diplomácia</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h2>Jólét</h2>
+                    <ul>
+                        <li><a href="economy.html">Gazdaság</a></li>
+                        <li><a href="banking-system.html">Bankrendszer</a></li>
+                        <li><a href="wealth-fund.html">Vagyonalap</a></li>
+                        <li><a href="citizenship.html">Állampolgárság</a></li>
+                        <li><a href="infrastructure.html">Infrastruktúra</a></li>
+                        <li><a href="space-research.html">Űrkutatás</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h2>Királyi Család</h2>
+                    <ul>
+                        <li><a href="dynasty.html">Dinasztia</a></li>
+                        <li><a href="family-tree.html">Családfa</a></li>
+                        <li><a href="chease-and-jessica.html">Chease és Jessica</a></li>
+                        <li><a href="raimondo-and-selena.html">Raimondo és Selena</a></li>
+                        <li><a href="angelina-and-taylor.html">Angelina és Taylor</a></li>
+                        <li><a href="jennifer-and-tyler.html">Jennifer és Tyler</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h2>Látogatás</h2>
+                    <ul>
+                        <li><a href="tourism.html">Turizmus</a></li>
+                        <li><a href="sights.html">Látnivalók</a></li>
+                        <li><a href="nature.html">Természet</a></li>
+                        <li><a href="travel-guide.html">Utazási Kalauz</a></li>
+                        <li><a href="visa.html">Vízum és belépés</a></li>
+                        <li><a href="faq.html">GYIK</a></li>
+                    </ul>
+                </div>
+            </div>
+            <span class="footer-mega" aria-hidden="true">Waikiki</span>
+            <div class="footer-bottom">
+                <p>© 2026 Waikiki Szuverén Állam. Minden jog fenntartva.</p>
+                <nav>
+                    <a style="margin-right: 40px" href="../en/statistics.html" hreflang="en" lang="en">English</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+    <button class="to-top" type="button">
+        <svg viewBox="0 0 54 54" aria-hidden="true">
+            <circle class="ring-bg" cx="27" cy="27" r="24" />
+            <circle class="ring" cx="27" cy="27" r="24" />
+        </svg><span aria-hidden="true">↑</span>
+    </button>
+    <!-- /@chrome:footer -->
+    <script src="../js/common.js"></script>
+    <script src="../js/statistics.js"></script>
+</body>
+</html>
