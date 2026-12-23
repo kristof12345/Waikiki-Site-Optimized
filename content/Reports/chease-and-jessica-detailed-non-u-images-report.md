@@ -6,16 +6,16 @@ Audit of image files referenced on `en/chease-and-jessica-detailed.html` and `hu
 
 | Metric | Count |
 | :--- | ---: |
-| Total content image references (`../images/`) | 399 |
+| Total content image references (`../images/`) | 408 |
 | Images ending with `-U` | 5 |
-| **Images NOT ending with `-U`** | **394** |
+| **Images NOT ending with `-U`** | **403** |
 | — `UniversalUpscaler_*.jpg` (without `-U`) | 1 |
-| — other `images/` filenames (without `-U`) | 393 |
+| — other `images/` filenames (without `-U`) | 402 |
 | — Ending with `-X` | 267 |
-| — Without `-U` or `-X` suffix | 127 |
-| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 399 (394 non-`-U`, 5 `-U`); `en/` has 11 (9 non-`-U`, 2 `-U`). All `en/` images are a subset of `hu/`. |
+| — Without `-U` or `-X` suffix | 136 |
+| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 408 (403 non-`-U`, 5 `-U`); `en/` has 2 (0 non-`-U`, 2 `-U`). All `en/` images are a subset of `hu/`. |
 
-> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 394 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
+> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 403 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
 
 ## Complete List (Page Order)
 
@@ -113,9 +113,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 88 | `csaladi-kronika-varosunnep-X.jpg` | Waikiki első évtizede | hu |
 | 89 | `p032-1-X.jpg` | Waikiki első évtizede | hu |
 | 90 | `p032-2.jpg` | Waikiki első évtizede | hu |
-| 91 | `haiti-1.jpg` | Port-au-Prince kikötőjének újjáépítése | hu, en |
-| 92 | `haiti-2.jpg` | Port-au-Prince kikötőjének újjáépítése | hu, en |
-| 93 | `haiti-3.jpg` | Port-au-Prince kikötőjének újjáépítése | hu, en |
+| 91 | `haiti-1.jpg` | Port-au-Prince kikötőjének újjáépítése | hu |
+| 92 | `haiti-2.jpg` | Port-au-Prince kikötőjének újjáépítése | hu |
+| 93 | `haiti-3.jpg` | Port-au-Prince kikötőjének újjáépítése | hu |
 | 94 | `csaladi-pillanat-hazateres-X.jpg` | Chease és Jessica űrutazása | hu |
 | 95 | `csaladi-kronika-urallomas-X.jpg` | Chease és Jessica űrutazása | hu |
 | 96 | `p033-1-X.jpg` | Chease és Jessica űrutazása | hu |
@@ -235,9 +235,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 210 | `csaladi-kronika-angkor-X.jpg` | Ázsiai körutazás | hu |
 | 211 | `chease-young-a-vilagkormany-elnoke-lesz-1.jpg` | Chease Young a Világkormány elnöke lesz | hu |
 | 212 | `chease-young-a-vilagkormany-elnoke-lesz-2.jpg` | Chease Young a Világkormány elnöke lesz | hu |
-| 213 | `aurelia-1.jpg` | A kis államok küldöttségei az alapító csúcstalálkozón | hu, en |
-| 214 | `aurelia-2.jpg` | A kis államok küldöttségei az alapító csúcstalálkozón | hu, en |
-| 215 | `aurelia-3.jpg` | A kis államok küldöttségei az alapító csúcstalálkozón | hu, en |
+| 213 | `aurelia-1.jpg` | A kis államok küldöttségei az alapító csúcstalálkozón | hu |
+| 214 | `aurelia-2.jpg` | A kis államok küldöttségei az alapító csúcstalálkozón | hu |
+| 215 | `aurelia-3.jpg` | A kis államok küldöttségei az alapító csúcstalálkozón | hu |
 | 216 | `csaladi-pillanat-oroksegvedelem-X.jpg` | Az első Világkormány intézkedései | hu |
 | 217 | `csaladi-pillanat-oroksegvedelem-companion-X.jpg` | Az első Világkormány intézkedései | hu |
 | 218 | `csaladi-kronika-tengerterkep.jpg` | Óceáni Partnerségi Charta | hu |
@@ -326,9 +326,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 301 | `szankciok-oroszorszaggal-szemben-1.jpg` | Szankciók Oroszországgal szemben | hu |
 | 302 | `tamogatasok-ukrajnanak-1-X.jpg` | Támogatások Ukrajnának | hu |
 | 303 | `tamogatasok-ukrajnanak-1-companion-X.jpg` | Támogatások Ukrajnának | hu |
-| 304 | `caribbean-1.jpg` | Családi pohárköszöntő az afrikai együttműködés tiszteletére | hu, en |
-| 305 | `caribbean-2.jpg` | Családi pohárköszöntő az afrikai együttműködés tiszteletére | hu, en |
-| 306 | `caribbean-3.jpg` | Családi pohárköszöntő az afrikai együttműködés tiszteletére | hu, en |
+| 304 | `caribbean-1.jpg` | Családi pohárköszöntő az afrikai együttműködés tiszteletére | hu |
+| 305 | `caribbean-2.jpg` | Családi pohárköszöntő az afrikai együttműködés tiszteletére | hu |
+| 306 | `caribbean-3.jpg` | Családi pohárköszöntő az afrikai együttműködés tiszteletére | hu |
 | 307 | `chease-talalkozik-zelenszkijjel-1-X.jpg` | Chease találkozik Zelenszkijjel | hu |
 | 308 | `chease-talalkozik-zelenszkijjel-1-companion-X.jpg` | Chease találkozik Zelenszkijjel | hu |
 | 309 | `csaladi-pillanat-elektronikai-uzem.jpg` | Made in America 2025 program | hu |
@@ -417,6 +417,15 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 392 | `013-island-choir-rehearsal-in-a-basalt-chapel.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
 | 393 | `017-community-bread-bake-at-a-brick-courtyard-oven-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
 | 394 | `021-opening-bell-at-a-youth-rowing-regatta-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
+| 395 | `royal-praia-1.jpg` | A szigeti leágazás sorsa Praiában | hu |
+| 396 | `royal-praia-2.jpg` | A szigeti leágazás sorsa Praiában | hu |
+| 397 | `royal-praia-3.jpg` | A szigeti leágazás sorsa Praiában | hu |
+| 398 | `royal-houston-1.jpg` | A texasi erőmű első tekercse | hu |
+| 399 | `royal-houston-2.jpg` | A texasi erőmű első tekercse | hu |
+| 400 | `royal-houston-3.jpg` | A texasi erőmű első tekercse | hu |
+| 401 | `royal-lisbon-1.jpg` | Lisszabon és Praia élő adásban | hu |
+| 402 | `royal-lisbon-2.jpg` | Lisszabon és Praia élő adásban | hu |
+| 403 | `royal-lisbon-3.jpg` | Lisszabon és Praia élő adásban | hu |
 
 ## Breakdown by Filename Pattern
 
@@ -424,7 +433,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 
 - `images/UniversalUpscaler_0065c363-bc38-4e23-8d11-1e7a57223fa0.jpg`
 
-### other `images/` filenames without `-U` (393 files)
+### other `images/` filenames without `-U` (402 files)
 
 - `images/chease-early-economics-X.jpg`
 - `images/chease-stanford.jpg`
@@ -516,9 +525,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/csaladi-kronika-varosunnep-X.jpg`
 - `images/p032-1-X.jpg`
 - `images/p032-2.jpg`
-- `images/royal-diplomacy-hd/haiti-1.jpg`
-- `images/royal-diplomacy-hd/haiti-2.jpg`
-- `images/royal-diplomacy-hd/haiti-3.jpg`
+- `images/haiti-1.jpg`
+- `images/haiti-2.jpg`
+- `images/haiti-3.jpg`
 - `images/csaladi-pillanat-hazateres-X.jpg`
 - `images/csaladi-kronika-urallomas-X.jpg`
 - `images/p033-1-X.jpg`
@@ -638,9 +647,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/csaladi-kronika-angkor-X.jpg`
 - `images/chease-young-a-vilagkormany-elnoke-lesz-1.jpg`
 - `images/chease-young-a-vilagkormany-elnoke-lesz-2.jpg`
-- `images/royal-diplomacy-hd/aurelia-1.jpg`
-- `images/royal-diplomacy/aurelia-2.jpg`
-- `images/royal-diplomacy-hd/aurelia-3.jpg`
+- `images/aurelia-1.jpg`
+- `images/aurelia-2.jpg`
+- `images/aurelia-3.jpg`
 - `images/csaladi-pillanat-oroksegvedelem-X.jpg`
 - `images/csaladi-pillanat-oroksegvedelem-companion-X.jpg`
 - `images/csaladi-kronika-tengerterkep.jpg`
@@ -728,9 +737,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/szankciok-oroszorszaggal-szemben-1.jpg`
 - `images/tamogatasok-ukrajnanak-1-X.jpg`
 - `images/tamogatasok-ukrajnanak-1-companion-X.jpg`
-- `images/royal-diplomacy-hd/caribbean-1.jpg`
-- `images/royal-diplomacy-hd/caribbean-2.jpg`
-- `images/royal-diplomacy-hd/caribbean-3.jpg`
+- `images/caribbean-1.jpg`
+- `images/caribbean-2.jpg`
+- `images/caribbean-3.jpg`
 - `images/chease-talalkozik-zelenszkijjel-1-X.jpg`
 - `images/chease-talalkozik-zelenszkijjel-1-companion-X.jpg`
 - `images/csaladi-pillanat-elektronikai-uzem.jpg`
@@ -819,3 +828,12 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/013-island-choir-rehearsal-in-a-basalt-chapel.jpg`
 - `images/017-community-bread-bake-at-a-brick-courtyard-oven-X.jpg`
 - `images/021-opening-bell-at-a-youth-rowing-regatta-X.jpg`
+- `images/royal-praia-1.jpg`
+- `images/royal-praia-2.jpg`
+- `images/royal-praia-3.jpg`
+- `images/royal-houston-1.jpg`
+- `images/royal-houston-2.jpg`
+- `images/royal-houston-3.jpg`
+- `images/royal-lisbon-1.jpg`
+- `images/royal-lisbon-2.jpg`
+- `images/royal-lisbon-3.jpg`

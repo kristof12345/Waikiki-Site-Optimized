@@ -6,17 +6,17 @@ Audit of image files referenced on `en/angelina-and-taylor-detailed.html` and `h
 
 | Metric | Count |
 | :--- | ---: |
-| Total content image references (`../images/`) | 280 |
+| Total content image references (`../images/`) | 289 |
 | Images ending with `-U` | 54 |
-| **Images NOT ending with `-U`** | **226** |
+| **Images NOT ending with `-U`** | **235** |
 | — `UniversalUpscaler_*.jpg` (without `-U`) | 130 |
 | — `image-*.jpg` (without `-U`) | 8 |
-| — other `images/` filenames (without `-U`) | 88 |
+| — other `images/` filenames (without `-U`) | 97 |
 | — Ending with `-X` | 40 |
-| — Without `-U` or `-X` suffix | 186 |
-| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 280 (226 non-`-U`, 54 `-U`); `en/` has 264 (211 non-`-U`, 53 `-U`). All `en/` images are a subset of `hu/`. |
+| — Without `-U` or `-X` suffix | 195 |
+| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 289 (235 non-`-U`, 54 `-U`); `en/` has 273 (220 non-`-U`, 53 `-U`). All `en/` images are a subset of `hu/`. |
 
-> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 226 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
+> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 235 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
 
 ## Complete List (Page Order)
 
@@ -250,6 +250,15 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 224 | `015-vintage-bicycle-rally-outside-an-old-post-office-X.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
 | 225 | `019-city-kite-festival-on-a-windswept-ridge.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
 | 226 | `023-restored-carousel-s-first-ride-at-twilight.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
+| 227 | `royal-bridgetown-1.jpg` | A bridgetowni csúcstalálkozó | hu, en |
+| 228 | `royal-bridgetown-2.jpg` | A bridgetowni csúcstalálkozó | hu, en |
+| 229 | `royal-bridgetown-3.jpg` | A bridgetowni csúcstalálkozó | hu, en |
+| 230 | `royal-rotterdam-1.jpg` | A kerülőút ára Rotterdamban | hu, en |
+| 231 | `royal-rotterdam-2.jpg` | A kerülőút ára Rotterdamban | hu, en |
+| 232 | `royal-rotterdam-3.jpg` | A kerülőút ára Rotterdamban | hu, en |
+| 233 | `royal-dominica-1.jpg` | Az első rádióhívás Dominikáról | hu, en |
+| 234 | `royal-dominica-2.jpg` | Az első rádióhívás Dominikáról | hu, en |
+| 235 | `royal-dominica-3.jpg` | Az első rádióhívás Dominikáról | hu, en |
 
 ## Breakdown by Filename Pattern
 
@@ -397,7 +406,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/image-39-X.jpg`
 - `images/image-40-X.jpg`
 
-### other `images/` filenames without `-U` (88 files)
+### other `images/` filenames without `-U` (97 files)
 
 - `images/stadium-story-3-X.jpg`
 - `images/gate-story-1.jpg`
@@ -418,9 +427,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/szakmai-vizsga-2-X.jpg`
 - `images/simulation-family-1-X.jpg`
 - `images/simulation-family-2-X.jpg`
-- `images/royal-diplomacy-hd/fiji-1.jpg`
-- `images/royal-diplomacy-hd/fiji-2.jpg`
-- `images/royal-diplomacy-hd/fiji-3.jpg`
+- `images/fiji-1.jpg`
+- `images/fiji-2.jpg`
+- `images/fiji-3.jpg`
 - `images/scholarships-family-1.jpg`
 - `images/scholarships-family-2.jpg`
 - `images/scholarships-family-3.jpg`
@@ -460,9 +469,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/angelina-taylor-wedding-dance.jpg`
 - `images/toast-family-1.jpg`
 - `images/toast-family-2.jpg`
-- `images/royal-diplomacy-hd/brussels-1.jpg`
-- `images/royal-diplomacy-hd/brussels-2.jpg`
-- `images/royal-diplomacy-hd/brussels-3.jpg`
+- `images/brussels-1.jpg`
+- `images/brussels-2.jpg`
+- `images/brussels-3.jpg`
 - `images/taiwan-welcome-X.jpg`
 - `images/angelina-and-taylor-state-session-opening-053-X.jpg`
 - `images/folyami-dij-1-X.jpg`
@@ -478,12 +487,21 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/biztositas-1.jpg`
 - `images/embassy-reception-X.jpg`
 - `images/embassy-fireworks.jpg`
-- `images/royal-diplomacy-hd/lisbon-1.jpg`
-- `images/royal-diplomacy-hd/lisbon-2.jpg`
-- `images/royal-diplomacy-hd/lisbon-3.jpg`
+- `images/lisbon-1.jpg`
+- `images/lisbon-2.jpg`
+- `images/lisbon-3.jpg`
 - `images/003-opening-night-of-an-outdoor-silent-film-with-a-hand-cranked-projector.jpg`
 - `images/007-acoustic-folk-festival-in-a-shell-shaped-amphitheatre-X.jpg`
 - `images/011-historic-sailmaking-demonstration-in-a-loft-filled-with-canvas.jpg`
 - `images/015-vintage-bicycle-rally-outside-an-old-post-office-X.jpg`
 - `images/019-city-kite-festival-on-a-windswept-ridge.jpg`
 - `images/023-restored-carousel-s-first-ride-at-twilight.jpg`
+- `images/royal-bridgetown-1.jpg`
+- `images/royal-bridgetown-2.jpg`
+- `images/royal-bridgetown-3.jpg`
+- `images/royal-rotterdam-1.jpg`
+- `images/royal-rotterdam-2.jpg`
+- `images/royal-rotterdam-3.jpg`
+- `images/royal-dominica-1.jpg`
+- `images/royal-dominica-2.jpg`
+- `images/royal-dominica-3.jpg`
