@@ -16,7 +16,7 @@ Audit of image files referenced on `en/angelina-and-taylor-detailed.html` and `h
 | — Without `-U` or `-X` suffix | 192 |
 | Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 286 (232 non-`-U`, 54 `-U`); `en/` has 272 (219 non-`-U`, 53 `-U`). All `en/` images are a subset of `hu/`. |
 
-> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. 222 of 232 content image files listed below exist on disk in `images/` (10 missing on disk) and none currently have a `-U` counterpart file on disk.
+> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 232 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
 
 ## Complete List (Page Order)
 
