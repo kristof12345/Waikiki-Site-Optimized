@@ -1849,7 +1849,6 @@ html.no-reveal .illustration-frame--zoom:hover img {
   color: var(--text);
   font-size: clamp(1.04rem, 1.2vw, 1.14rem);
   line-height: 1.95;
-  hyphens: auto;
 }
 
 .narrative-content>.narrative-text:first-of-type::first-letter,
