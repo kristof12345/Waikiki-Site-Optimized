@@ -430,6 +430,8 @@
 }
 
 .viz-panel {
+    display: flex;
+    flex-direction: column;
     padding: clamp(1.5rem, 3vw, 2.35rem);
     background: var(--surface-card);
     border: 1px solid var(--line);
@@ -565,6 +567,29 @@
 
 .canvas-tall {
     height: 410px;
+}
+
+.canvas-stock {
+    height: 340px;
+}
+
+.stock-readout {
+    min-height: 2.6em;
+    margin: 0 0 0.6rem;
+    padding: 0.5rem 0.8rem;
+    border-radius: var(--radius);
+    background: var(--surface-2);
+    border-left: 3px solid #2f9e6b;
+    color: var(--heading);
+    font-size: 0.8rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.5;
+    white-space: pre-wrap;
+}
+
+.stock-readout.is-down {
+    border-left-color: #d4563f;
 }
 
 .canvas-short {
@@ -734,7 +759,7 @@
 .tf-label {
     fill: var(--heading);
     font-family: var(--font-sans);
-    font-size: 12px;
+    font-size: 10px;
     font-weight: 700;
     pointer-events: none;
 }
@@ -742,7 +767,7 @@
 .tf-hub-title {
     fill: var(--primary);
     font-family: var(--font-sans);
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 800;
 }
 
@@ -763,14 +788,14 @@
 .tf-end-val {
     fill: var(--heading);
     font-family: var(--font-display);
-    font-size: 22px;
+    font-size: 20px;
     font-weight: 600;
 }
 
 .tf-end-sub {
     fill: var(--text-muted);
     font-family: var(--font-sans);
-    font-size: 11px;
+    font-size: 10px;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.08em;
@@ -829,6 +854,22 @@
 .bars {
     display: grid;
     gap: 0.8rem;
+}
+
+#capitaBars {
+    flex: 1;
+    min-height: 340px;
+    grid-auto-rows: 1fr;
+    gap: 0.9rem;
+}
+
+#capitaBars .bar-row {
+    grid-template-columns: 3.4rem 1fr 4.8rem;
+    font-size: 0.98rem;
+}
+
+#capitaBars .bar-track {
+    height: 22px;
 }
 
 .bar-row {
@@ -1275,6 +1316,11 @@
 }
 
 /* Dark Mode */
+.body-dark .stock-readout {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--dark-heading);
+}
+
 .body-dark .atlas-nav {
     background: rgba(10, 20, 32, 0.86);
     border-bottom-color: rgba(255, 255, 255, 0.08);

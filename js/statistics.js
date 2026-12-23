@@ -521,6 +521,161 @@
         });
     });
 
+    /* 1b. Stock Market Candlestick Chart (WNX) with volume */
+    const stockYearly = [
+        [1000, 1310, 960, 1240, 118], [1240, 1500, 1180, 1450, 131], [1450, 1780, 1400, 1720, 147],
+        [1720, 2100, 1650, 2040, 163], [2040, 2480, 1980, 2390, 181], [2390, 2900, 2320, 2810, 199],
+        [2810, 3350, 2700, 3270, 214], [3270, 3950, 3200, 3880, 236], [3880, 4400, 3500, 3720, 268],
+        [3720, 4600, 3650, 4510, 252], [4510, 4750, 3300, 3980, 341], [3980, 5200, 3900, 5050, 297],
+        [5050, 6300, 4950, 6180, 322], [6180, 6400, 5200, 5600, 355], [5600, 6900, 5500, 6720, 318],
+        [6720, 8100, 6600, 7900, 389]
+    ];
+
+    const stockUp = '#2f9e6b';
+    const stockDown = '#d4563f';
+    let stockChart = null;
+    const stockReadout = document.getElementById('stockReadout');
+    const stockChip = document.getElementById('stockChip');
+
+    function stockLabels() {
+        return years(2010, 2025);
+    }
+
+    function stockLine(data, label, idx) {
+        const c = data[idx];
+        const prev = idx > 0 ? data[idx - 1][3] : c[0];
+        const chg = ((c[3] - prev) / prev) * 100;
+        const sign = chg >= 0 ? '+' : '';
+        return label + '  ' + (isHu ? 'Nyitó ' : 'O ') + fmt(c[0], 0) + '  ' + (isHu ? 'Max ' : 'H ') + fmt(c[1], 0) + '  ' + (isHu ? 'Min ' : 'L ') + fmt(c[2], 0) + '  ' + (isHu ? 'Záró ' : 'C ') + fmt(c[3], 0) + '  (' + sign + fmt(chg, 1) + '%)  ' + (isHu ? 'Forgalom ' : 'Vol ') + fmt(c[4], 0) + (isHu ? ' Mrd WUD' : 'B WUD');
+    }
+
+    function setStockReadout(data, labels, idx) {
+        if (!stockReadout) return;
+        stockReadout.textContent = stockLine(data, labels[idx], idx);
+        const c = data[idx];
+        stockReadout.classList.toggle('is-down', c[3] < c[0]);
+    }
+
+    const candlePlugin = {
+        id: 'candles',
+        afterDatasetsDraw(chart) {
+            const data = chart.$candles;
+            if (!data) return;
+            const x = chart.scales.x;
+            const y = chart.scales.y;
+            const ctx = chart.ctx;
+            const step = x.getPixelForValue(1) - x.getPixelForValue(0);
+            const w = Math.max(4, Math.min(step * 0.62, 26));
+            ctx.save();
+            data.forEach((c, i) => {
+                const px = x.getPixelForValue(i);
+                const up = c[3] >= c[0];
+                const col = up ? stockUp : stockDown;
+                ctx.strokeStyle = col;
+                ctx.fillStyle = col;
+                ctx.lineWidth = 1.6;
+                ctx.beginPath();
+                ctx.moveTo(px, y.getPixelForValue(c[1]));
+                ctx.lineTo(px, y.getPixelForValue(c[2]));
+                ctx.stroke();
+                const yo = y.getPixelForValue(c[0]);
+                const yc = y.getPixelForValue(c[3]);
+                const top = Math.min(yo, yc);
+                const h = Math.max(2, Math.abs(yo - yc));
+                ctx.fillRect(px - w / 2, top, w, h);
+            });
+            /* last price line */
+            const last = data[data.length - 1][3];
+            const ly = y.getPixelForValue(last);
+            const a = chart.chartArea;
+            ctx.setLineDash([4, 4]);
+            ctx.lineWidth = 1;
+            ctx.strokeStyle = isDark() ? 'rgba(245,196,110,0.7)' : 'rgba(0,51,102,0.55)';
+            ctx.beginPath();
+            ctx.moveTo(a.left, ly);
+            ctx.lineTo(a.right, ly);
+            ctx.stroke();
+            ctx.setLineDash([]);
+            ctx.restore();
+        }
+    };
+
+    function buildStock() {
+        const canvas = document.getElementById('stockChart');
+        if (!canvas || typeof Chart === 'undefined') return;
+        if (stockChart) {
+            const k = charts.indexOf(stockChart);
+            if (k > -1) charts.splice(k, 1);
+            if (stockChart.$sweepRaf) cancelAnimationFrame(stockChart.$sweepRaf);
+            stockChart.destroy();
+            stockChart = null;
+        }
+        const data = stockYearly;
+        const labels = stockLabels();
+        const lows = data.map((c) => c[2]);
+        const highs = data.map((c) => c[1]);
+        const maxVol = Math.max.apply(null, data.map((c) => c[4]));
+        const cfg = {
+            type: 'bar',
+            data: {
+                labels,
+                datasets: [
+                    { label: 'WNX', data: data.map((c) => [c[2], c[1]]), backgroundColor: 'rgba(0,0,0,0)', borderWidth: 0, grouped: false, yAxisID: 'y', barPercentage: 0.6 },
+                    {
+                        label: isHu ? 'Forgalom' : 'Volume',
+                        data: data.map((c) => c[4]),
+                        backgroundColor: data.map((c) => (c[3] >= c[0] ? 'rgba(47,158,107,0.32)' : 'rgba(212,86,63,0.32)')),
+                        borderWidth: 0,
+                        grouped: false,
+                        yAxisID: 'yv',
+                        barPercentage: 0.6
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                animation: false,
+                interaction: { mode: 'index', intersect: false },
+                transitions: { active: { animation: { duration: 0 } } },
+                onHover(evt, els, chart) {
+                    if (els.length) setStockReadout(data, labels, els[0].index);
+                },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: {
+                        enabled: false
+                    }
+                },
+                scales: {
+                    y: {
+                        position: 'right',
+                        min: Math.floor((Math.min.apply(null, lows) * 0.82) / 100) * 100,
+                        max: Math.ceil((Math.max.apply(null, highs) * 1.04) / 100) * 100,
+                        ticks: { callback: (v) => fmt(v, 0) }
+                    },
+                    yv: { display: false, position: 'left', min: 0, max: maxVol * 4.2, grid: { display: false } },
+                    x: { grid: { display: false }, ticks: { autoSkip: false, maxRotation: 90, minRotation: 0, font: { size: 11 } } }
+                }
+            },
+            plugins: [candlePlugin, smoothSweepPlugin, crosshairPlugin]
+        };
+        themeChart(cfg);
+        stockChart = new Chart(canvas, cfg);
+        stockChart.$candles = data;
+        charts.push(stockChart);
+        const last = data[data.length - 1];
+        const first = data[0][0];
+        if (stockChip) {
+            const total = ((last[3] - first) / first) * 100;
+            stockChip.textContent = 'WNX ' + fmt(last[3], 0) + ' ▲ ' + (total >= 0 ? '+' : '') + fmt(total, 0) + '%';
+        }
+        setStockReadout(data, labels, data.length - 1);
+        startSweep(stockChart, 1900);
+    }
+
+    once(document.getElementById('stockChart'), () => buildStock(), 0.16);
+
     /* 2. State Reserves Chart + Vault Strip Interaction */
     const reservesData = [30, 140, 290, 330, 450, 610, 1180, 2070, 3300, 3970, 4930, 6190, 7440, 9580, 11240, 13130, 14900, 16630, 19060, 20910, 21390, 21290, 24150, 23550, 24530, 25580];
     const reservesReadout = document.getElementById('reservesReadout');
@@ -558,29 +713,102 @@
         });
     }
 
-    /* 3. Household Income Bar Chart */
+    /* 3. Household Income Bar Chart (Level / Annual Change) */
     const incomeData = [7.9, 10.3, 12.6, 13.5, 14.9, 17.9, 23.1, 25.8, 28.1, 35.6, 39.0, 45.4, 56.3, 63.7, 68.9, 73.0, 78.1, 82.8, 86.8, 92.5, 95.7, 86.3, 90.8, 99.2, 100.3, 103.0, 103.8];
-    makeChart('incomeChart', {
-        type: 'bar',
-        data: {
-            labels: years(1999, 2025),
-            datasets: [{
-                label: isHu ? 'Medián jövedelem (ezer $)' : 'Median Income (thousand $)',
-                data: incomeData,
-                borderRadius: 5,
-                backgroundColor(c) {
-                    const a = c.chart.chartArea;
-                    return a ? gradient(c.chart.ctx, a, COLORS.cyan, COLORS.blue) : COLORS.cyan;
-                }
-            }]
-        },
-        options: {
-            animation: { duration: 1200, delay: (c) => c.dataIndex * 32, easing: 'easeOutQuart' },
-            scales: {
-                y: { beginAtZero: true, ticks: { callback: (v) => '$' + v + (isHu ? 'e' : 'k') } },
-                x: { grid: { display: false }, ticks: { maxTicksLimit: 7 } }
-            }
+    const incomeChange = incomeData.slice(1).map((v, i) => +(((v - incomeData[i]) / incomeData[i]) * 100).toFixed(1));
+    const incomeDelta = incomeData.slice(1).map((v, i) => +(v - incomeData[i]).toFixed(1));
+    let incomeChart = null;
+    const incomeTitle = document.getElementById('incomeChartTitle');
+
+    function buildIncome(mode) {
+        const canvas = document.getElementById('incomeChart');
+        if (!canvas || typeof Chart === 'undefined') return;
+        if (incomeChart) {
+            const idx = charts.indexOf(incomeChart);
+            if (idx > -1) charts.splice(idx, 1);
+            incomeChart.destroy();
+            incomeChart = null;
         }
+        const isChange = mode === 'change';
+        if (incomeTitle) {
+            incomeTitle.textContent = isChange
+                ? (isHu ? 'Éves jövedelemváltozás, 2000-2025 (%)' : 'Annual Income Change, 2000 to 2025 (%)')
+                : (isHu ? 'Medián háztartási jövedelem (ezer dollár)' : 'Median Household Income (thousand dollars)');
+        }
+        const cfg = {
+            type: 'bar',
+            data: isChange
+                ? {
+                    labels: years(2000, 2025),
+                    datasets: [{
+                        label: isHu ? 'Éves változás (%)' : 'Annual Change (%)',
+                        data: incomeChange,
+                        borderRadius: 4,
+                        backgroundColor: incomeChange.map((v) => (v < 0 ? COLORS.coral : COLORS.teal))
+                    }]
+                }
+                : {
+                    labels: years(1999, 2025),
+                    datasets: [{
+                        label: isHu ? 'Medián jövedelem (ezer $)' : 'Median Income (thousand $)',
+                        data: incomeData,
+                        borderRadius: 5,
+                        backgroundColor(c) {
+                            const a = c.chart.chartArea;
+                            return a ? gradient(c.chart.ctx, a, COLORS.cyan, COLORS.blue) : COLORS.cyan;
+                        }
+                    }]
+                },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                animation: reduced ? false : { duration: 1100, delay: (c) => c.dataIndex * 28, easing: 'easeOutQuart' },
+                transitions: { active: { animation: { duration: 140 } } },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: {
+                        backgroundColor: 'rgba(5, 18, 36, 0.94)',
+                        titleColor: '#f5c46e',
+                        padding: 12,
+                        cornerRadius: 10,
+                        callbacks: {
+                            label(ctx) {
+                                const v = ctx.parsed.y;
+                                if (isChange) {
+                                    const d = incomeDelta[ctx.dataIndex];
+                                    const s = v >= 0 ? '+' : '';
+                                    const ds = d >= 0 ? '+' : '';
+                                    return (isHu ? 'Változás: ' : 'Change: ') + s + fmt(v, 1) + '% (' + ds + '$' + fmt(d, 1) + (isHu ? 'e)' : 'k)');
+                                }
+                                return (isHu ? 'Medián: $' : 'Median: $') + fmt(v, 1) + (isHu ? 'e' : 'k');
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    y: isChange
+                        ? { ticks: { callback: (v) => (v > 0 ? '+' : '') + v + '%' } }
+                        : { beginAtZero: true, ticks: { callback: (v) => '$' + v + (isHu ? 'e' : 'k') } },
+                    x: { grid: { display: false }, ticks: { maxTicksLimit: 7 } }
+                }
+            }
+        };
+        themeChart(cfg);
+        incomeChart = new Chart(canvas, cfg);
+        charts.push(incomeChart);
+    }
+
+    once(document.getElementById('incomeChart'), () => buildIncome('value'), 0.16);
+
+    document.querySelectorAll('[data-income-view]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+            document.querySelectorAll('[data-income-view]').forEach((b) => {
+                const on = b === btn;
+                b.classList.toggle('is-active', on);
+                b.setAttribute('aria-selected', on ? 'true' : 'false');
+            });
+            buildIncome(btn.dataset.incomeView);
+        });
     });
 
     /* 4. Inflation Corridor / Price Indices Dual Chart */
@@ -889,10 +1117,9 @@
     document.querySelectorAll('.bars').forEach((el) => {
         const rows = JSON.parse(el.dataset.rows);
         const unit = el.dataset.unit;
-        const log = el.classList.contains('bars-log');
         const max = Math.max.apply(null, rows.map((r) => r[1]));
         rows.forEach((r, n) => {
-            const pct = log ? (Math.log10(r[1] * 10) / Math.log10(max * 10)) * 100 : (r[1] / max) * 100;
+            const pct = (r[1] / max) * 100;
             const row = document.createElement('div');
             row.className = 'bar-row';
             if (r[2]) row.dataset.cat = r[2];
@@ -900,7 +1127,7 @@
             row.innerHTML = '<span class="bar-label"></span><span class="bar-track"><span class="bar-fill"></span></span><span class="bar-value"></span>';
             row.querySelector('.bar-label').textContent = r[0];
             row.querySelector('.bar-fill').style.cssText = '--w:' + pct.toFixed(1) + '%;--n:' + n;
-            const label = unit === 'x' ? '×' + fmt(r[1], 0) : unit === 'k' ? '$' + fmt(r[1]) + (isHu ? 'e' : 'k') : fmt(r[1]) + '%';
+            const label = unit === 'k' ? '$' + fmt(r[1]) + (isHu ? 'e' : 'k') : fmt(r[1]) + '%';
             row.querySelector('.bar-value').textContent = label;
             el.appendChild(row);
         });
