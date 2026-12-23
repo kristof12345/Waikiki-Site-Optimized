@@ -137,8 +137,8 @@ T = {
         "hu": "Jólét, stabilitás és haladás, a Karib-tengertől az Amazonasig.",
     },
     "about": {
-        "en": "The official portal of the Nation of Waikiki. Founded 10 March 1999 · Nova Aurelia. This site was generated with AI, any resemblance to real people, countries or institutions is just a coincidence.",
-        "hu": "Waikiki Állam hivatalos portálja. Alapítva 1999. március 10-én · Nova Aurelia. Ez az oldal mesterséges intelligenciával készült, bármilyen hasonlóság valós személyekhez, országokhoz vagy intézményekhez pusztán a véletlen műve.",
+        "en": "The official portal of the Nation of Waikiki. Founded 10 March 1999 · Nova Aurelia.",
+        "hu": "Waikiki Állam hivatalos portálja. Alapítva 1999. március 10-én · Nova Aurelia.",
     },
     "rights": {
         "en": "© 2026 The Sovereign Nation of Waikiki. All rights reserved.",

@@ -6,17 +6,17 @@ Audit of image files referenced on `en/angelina-and-taylor-detailed.html` and `h
 
 | Metric | Count |
 | :--- | ---: |
-| Total content image references (`../images/`) | 267 |
-| Images ending with `-U` | 52 |
-| **Images NOT ending with `-U`** | **215** |
-| — `UniversalUpscaler_*.jpg` (without `-U`) | 132 |
+| Total content image references (`../images/`) | 292 (289 unique) |
+| Images ending with `-U` | 56 (54 unique) |
+| **Images NOT ending with `-U`** | **236 (235 unique)** |
+| — `UniversalUpscaler_*.jpg` (without `-U`) | 131 (130 unique) |
 | — `image-*.jpg` (without `-U`) | 8 |
-| — other `images/` filenames (without `-U`) | 75 |
-| — Ending with `-X` | 175 |
-| — Without `-U` or `-X` suffix | 40 |
-| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 267 (215 non-`-U`, 52 `-U`); `en/` has 251 (200 non-`-U`, 51 `-U`). All `en/` images are a subset of `hu/`. |
+| — other `images/` filenames (without `-U`) | 97 |
+| — Ending with `-X` | 174 (173 unique) |
+| — Without `-U` or `-X` suffix | 62 |
+| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 292 (236 non-`-U`, 56 `-U`); `en/` has 276 (221 non-`-U`, 55 `-U`). All `en/` images are a subset of `hu/`. |
 
-> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 215 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
+> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 235 unique non-`-U` content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk. Note: 1 file(s) are referenced twice on the page.
 
 ## Complete List (Page Order)
 
@@ -92,7 +92,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 66 | `coronation-family-1-X.jpg` | Hercegi koronázás | hu, en |
 | 67 | `coronation-family-2-X.jpg` | Hercegi koronázás | hu, en |
 | 68 | `coronation-family-3-X.jpg` | Hercegi koronázás | hu, en |
-| 69 | `UniversalUpscaler_Legacy_General_1f15dbba-db8e-6840-8647-13d28250230d-X.jpg` | Önkéntes munka az óceánok megvédéséért | hu, en |
+| 69 | `UniversalUpscaler_3d3ae59c-1ffb-4a77-b95d-b9041fc61fae-X.jpg` | Önkéntes munka az óceánok megvédéséért | hu, en |
 | 70 | `UniversalUpscaler_3d3ae59c-1ffb-4a77-b95d-b9041fc61fae-X.jpg` | Önkéntes munka az óceánok megvédéséért | hu, en |
 | 71 | `UniversalUpscaler_Legacy_Cinematic_2_1f1617e9-34c2-62d0-ace3-f20de18abd41-X.jpg` | Taylor támogatja az ifjúsági sportmotivációs kezdeményezést | hu, en |
 | 72 | `UniversalUpscaler_Legacy_Cinematic_2_1f1617de-07dc-60a0-9477-62916e1d0283-X.jpg` | Taylor támogatja az ifjúsági sportmotivációs kezdeményezést | hu, en |
@@ -114,135 +114,156 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 88 | `simulation-family-2-X.jpg` | Angelina gazdasági érdekeltségei | hu, en |
 | 89 | `UniversalUpscaler_Legacy_Cinematic_2_1f162580-c0a1-6ef0-9bd4-7bc4f766669b-X.jpg` | Angelina részt vesz a 2018-as népszavazási kampányban | hu, en |
 | 90 | `UniversalUpscaler_Legacy_Cinematic_2_1f16257b-99dc-6f40-abd6-4ad411134779-X.jpg` | Angelina részt vesz a 2018-as népszavazási kampányban | hu, en |
-| 91 | `UniversalUpscaler_Legacy_Cinematic_2_1f1624fd-dbf0-6d60-834a-93d548825418-X.jpg` | Részvétel a Women in Power fórumon | hu, en |
-| 92 | `UniversalUpscaler_Legacy_Cinematic_2_1f1624fd-1ce6-6960-b516-a32e9fb3958f-X.jpg` | Részvétel a Women in Power fórumon | hu, en |
-| 93 | `UniversalUpscaler_4e325060-102b-422a-90fe-cc268ec60400-X.jpg` | Részvétel a Women in Power fórumon | hu, en |
-| 94 | `UniversalUpscaler_Legacy_Cinematic_2_1f16583b-2986-6910-aa44-41d774718a62-X.jpg` | Angelina bekerül a CIG igazgatótanácsába | hu, en |
-| 95 | `UniversalUpscaler_Legacy_Cinematic_2_1f16583a-660a-69f0-87d6-bd5ddd938308-X.jpg` | Angelina bekerül a CIG igazgatótanácsába | hu, en |
-| 96 | `UniversalUpscaler_Legacy_Cinematic_2_1f16583a-b28e-6060-93a1-07fbe51a7a9b-X.jpg` | Angelina bekerül a CIG igazgatótanácsába | hu, en |
-| 97 | `UniversalUpscaler_Legacy_Cinematic_2_1f1659a1-1276-6740-8cd7-bc4e464fbc3a-X.jpg` | Jubileumi ünnepségsorozat | hu, en |
-| 98 | `UniversalUpscaler_Legacy_Cinematic_2_1f16599f-c789-6a80-b7e7-478f5db733bf-X.jpg` | Jubileumi ünnepségsorozat | hu, en |
-| 99 | `UniversalUpscaler_Legacy_Cinematic_2_1f1659a3-115d-6780-9e49-a4d855267cb8-X.jpg` | Jubileumi ünnepségsorozat | hu, en |
-| 100 | `UniversalUpscaler_Legacy_Cinematic_2_1f171ff0-b096-6400-821c-df389b31dab5-X.jpg` | Közös ifjúsági alapítvány Jennifer Chease-zel | hu, en |
-| 101 | `UniversalUpscaler_Legacy_Cinematic_2_1f171fed-ebf8-6000-86d8-926ca8473374-X.jpg` | Közös ifjúsági alapítvány Jennifer Chease-zel | hu, en |
-| 102 | `scholarships-family-1.jpg` | Közös ifjúsági alapítvány Jennifer Chease-zel | hu, en |
-| 103 | `scholarships-family-2.jpg` | Közös ifjúsági alapítvány Jennifer Chease-zel | hu, en |
-| 104 | `scholarships-family-3.jpg` | Közös ifjúsági alapítvány Jennifer Chease-zel | hu, en |
-| 105 | `angelina-taylor-ashford-castle.jpg` | Írországi látogatás | hu, en |
-| 106 | `UniversalUpscaler_27e1191e-b9b5-4294-a2de-5064f54e8205-X.jpg` | Írországi látogatás | hu, en |
-| 107 | `halaszati-egyeztetes-1-X.jpg` | Parti halászszövetkezetek egyeztetése az ívóhelyekről | hu |
-| 108 | `halaszati-egyeztetes-2-X.jpg` | Parti halászszövetkezetek egyeztetése az ívóhelyekről | hu |
-| 109 | `UniversalUpscaler_Legacy_General_1f15bfde-38ce-6030-bd40-b7b3ff903b89-X.jpg` | További események 2019-ben | hu, en |
-| 110 | `UniversalUpscaler_Legacy_General_1f15da9e-fbe2-6c30-8a04-752121e9e882-X.jpg` | További események 2019-ben | hu, en |
-| 111 | `UniversalUpscaler_3e66937d-833e-418a-813a-657429070523-X.jpg` | A Covid-járvány és oltási program | hu, en |
-| 112 | `UniversalUpscaler_498bbc4c-271a-439a-a960-2de6e887c883-X.jpg` | A Covid-járvány és oltási program | hu, en |
-| 113 | `UniversalUpscaler_Legacy_Cinematic_2_1f1739b6-8ed1-68d0-b592-5cced84bfd78-X.jpg` | A Digitális Oktatási Híd program elindítása | hu, en |
-| 114 | `UniversalUpscaler_Legacy_Cinematic_2_1f1739b5-9567-6740-82b0-ba07bf794038-X.jpg` | A Digitális Oktatási Híd program elindítása | hu, en |
-| 115 | `UniversalUpscaler_Legacy_Cinematic_2_1f17f8d2-dbd8-6f30-823f-1043a55ceb5c-X.jpg` | Virtuális diplomáciai csúcstalálkozó a G20-akkal | hu, en |
-| 116 | `UniversalUpscaler_Legacy_Cinematic_2_1f17f8ef-2865-6710-8f5c-6aaa113a8ec4-X.jpg` | Virtuális diplomáciai csúcstalálkozó a G20-akkal | hu, en |
-| 117 | `ocean-research-1-X.jpg` | Az óceánkutatás támogatása | hu, en |
-| 118 | `ocean-research-2-X.jpg` | Az óceánkutatás támogatása | hu, en |
-| 119 | `ocean-research-3-X.jpg` | Az óceánkutatás támogatása | hu, en |
-| 120 | `angelina-and-taylor-contemporary-policy-coastal-restoration-015.jpg` | A Blue Future Fund part menti hulladékfelmérése | hu, en |
-| 121 | `angelina-and-taylor-island-ferry-launch-043.jpg` | A Blue Future Fund part menti hulladékfelmérése | hu, en |
-| 122 | `UniversalUpscaler_Legacy_Cinematic_2_1f181143-b62d-6d60-9569-791020e56ae5-X.jpg` | Londoni látogatás Jessicával és Jenniferrel | hu, en |
-| 123 | `park-story-1-X.jpg` | Londoni látogatás Jessicával és Jenniferrel | hu, en |
-| 124 | `UniversalUpscaler_5aaef22a-4ed7-4dc7-a9c5-92ae653b112e-X.jpg` | Diplomáciai küldetés Japánba | hu, en |
-| 125 | `UniversalUpscaler_Legacy_Cinematic_2_1f18117e-e315-6f40-8e31-1813ce8528c6-X.jpg` | Kelet-afrikai diplomáciai körút | hu, en |
-| 126 | `UniversalUpscaler_Legacy_Cinematic_2_1f181181-f212-64a0-874f-a4e9794a5fb6-X.jpg` | Kelet-afrikai diplomáciai körút | hu, en |
-| 127 | `UniversalUpscaler_Legacy_Cinematic_2_1f181180-af87-67d0-b32e-b2bf6047c970-X.jpg` | Kelet-afrikai diplomáciai körút | hu, en |
-| 128 | `trail-story-1-X.jpg` | Kelet-afrikai diplomáciai körút | hu, en |
-| 129 | `UniversalUpscaler_Legacy_Cinematic_2_1f181314-1859-6490-ae5f-70b7feafb218-X.jpg` | Mediterrán Gazdasági Fórum | hu, en |
-| 130 | `UniversalUpscaler_Legacy_Cinematic_2_1f181315-5cf0-6fd0-81e8-967c1eb7e9fc-X.jpg` | Mediterrán Gazdasági Fórum | hu, en |
-| 131 | `angelina-and-taylor-contemporary-diplomacy-maritime-luncheon-042.jpg` | Dubrovniki kikötői egyeztetés a szigetek téli ellátásáról | hu, en |
-| 132 | `angelina-and-taylor-contemporary-economy-harbor-bond-076.jpg` | Dubrovniki kikötői egyeztetés a szigetek téli ellátásáról | hu, en |
-| 133 | `UniversalUpscaler_Legacy_Cinematic_2_1f16644f-f5a6-6700-8ea6-3792f5b39562-X.jpg` | Űrutazás | hu, en |
-| 134 | `UniversalUpscaler_Legacy_Cinematic_2_1f16644f-3e3d-6500-bd87-a47d845a1171-X.jpg` | Űrutazás | hu, en |
-| 135 | `UniversalUpscaler_9db98aa0-b0a1-4a8e-aaf9-6a3da259c422-X.jpg` | Űrutazás | hu, en |
-| 136 | `UniversalUpscaler_Legacy_Cinematic_2_1f1664a6-94ca-6600-9853-57e9ad35401d-X.jpg` | Űrutazás | hu, en |
-| 137 | `UniversalUpscaler_Legacy_Cinematic_2_1f16644e-5448-6bc0-b3b0-e366fc265b96-X.jpg` | Űrutazás | hu, en |
-| 138 | `UniversalUpscaler_Legacy_Cinematic_2_1f16649f-84fe-6f70-8a1b-e741a5c28117-X.jpg` | Űrutazás | hu, en |
-| 139 | `UniversalUpscaler_Legacy_Cinematic_2_1f1666b7-bccf-6700-ae76-24d8e6f4d5e1-X.jpg` | Nyilatkozat az orosz-ukrán háború kitöréséről | hu, en |
-| 140 | `UniversalUpscaler_Legacy_Cinematic_2_1f1666b8-123f-6ff0-b2be-af9cab20edef-X.jpg` | Nyilatkozat az orosz-ukrán háború kitöréséről | hu, en |
-| 141 | `UniversalUpscaler_Legacy_Cinematic_2_1f1666c9-c62d-6560-8d3a-1afaa122e783-X.jpg` | A Moana Templomot világörökség részévé nyilvánítják | hu, en |
-| 142 | `UniversalUpscaler_Legacy_Cinematic_2_1f1666bd-8066-6e70-a671-46eb2a69a3c9-X.jpg` | A Moana Templomot világörökség részévé nyilvánítják | hu, en |
-| 143 | `UniversalUpscaler_efc68b67-cf5f-401d-a513-999de03a83bg-X.jpg` | Angelina és Taylor Spanyolországban nyaralnak | hu, en |
-| 144 | `UniversalUpscaler_3f868bbc-a266-4b1f-bbc0-6f5bccc4492f-X.jpg` | Angelina és Taylor Spanyolországban nyaralnak | hu, en |
-| 145 | `UniversalUpscaler_c91c6c1a-3010-4ad0-84e8-55ea750bf271-X.jpg` | Angelina és Taylor Spanyolországban nyaralnak | hu, en |
-| 146 | `naturpark-atadas-1-X.jpg` | A láperdő új pallóútjának átadása | hu |
-| 147 | `naturpark-atadas-2-X.jpg` | A láperdő új pallóútjának átadása | hu |
-| 148 | `angelina-chameleon-islands.jpg` | A Kaméleon mesterséges szigetcsoport | hu, en |
-| 149 | `UniversalUpscaler_Legacy_Cinematic_2_1f16667c-938b-6f00-9626-bf8150b06eb1-X.jpg` | A Kaméleon mesterséges szigetcsoport | hu, en |
-| 150 | `UniversalUpscaler_Legacy_Cinematic_2_1f16667c-1791-6a80-8dfb-43c78896e598-X.jpg` | A Kaméleon mesterséges szigetcsoport | hu, en |
-| 151 | `UniversalUpscaler_Legacy_Cinematic_2_1f172532-5137-6440-bce9-d4a6aa6e1d9b-X.jpg` | Látogatás a waikiki antarktiszi kutatóállomáson | hu, en |
-| 152 | `UniversalUpscaler_Legacy_Cinematic_2_1f172539-e443-6c00-b62e-4c95203e6b8a-X.jpg` | Látogatás a waikiki antarktiszi kutatóállomáson | hu, en |
-| 153 | `UniversalUpscaler_4a89005a-d976-43ba-8f92-90267adbe8dd-X.jpg` | Angelina aktív szerepet vállal nemzetközi tárgyalásokban | hu, en |
-| 154 | `UniversalUpscaler_aa7ec5b0-1267-452e-85ea-2888bf0590a4-X.jpg` | Angelina aktív szerepet vállal nemzetközi tárgyalásokban | hu, en |
-| 155 | `angelina-and-taylor-diplomacy-charter-roundtable-038.jpg` | Argentin–waikiki tárgyalások az energiaimport finanszírozásáról | hu, en |
-| 156 | `angelina-and-taylor-economy-fund-infrastructure-084-X.jpg` | Argentin–waikiki tárgyalások az energiaimport finanszírozásáról | hu, en |
-| 157 | `UniversalUpscaler_bfa3d7b7-d29e-439e-8eb7-acf9e5234eb4-X.jpg` | NATO tagság | hu, en |
-| 158 | `UniversalUpscaler_02d11787-a96f-49fc-91a4-0cef7e8a2e31.jpg` | NATO tagság | hu, en |
-| 159 | `UniversalUpscaler_cb151a4c-f16f-426c-99b5-4c90750a9f04-X.jpg` | NATO tagság | hu, en |
-| 160 | `UniversalUpscaler_Legacy_Cinematic_2_1f170aa6-54cf-66d0-8735-23afc0da1d1b-X.jpg` | Golden Future Forum | hu, en |
-| 161 | `UniversalUpscaler_b9143c02-5cb5-4041-917e-d31e46d097d6-X.jpg` | Az első Boeing 7107 átadása | hu, en |
-| 162 | `UniversalUpscaler_0e6a9184-55bf-4fa1-9b5b-240381c1263f-X.jpg` | Az első Boeing 7107 átadása | hu, en |
-| 163 | `UniversalUpscaler_66c913a4-c1cb-49c1-af44-1e23c818523d-X.jpg` | Javier Milei lesz Argentína elnöke | hu, en |
-| 164 | `UniversalUpscaler_4803ce8d-46c6-435f-8f5e-b4ace032763e-X.jpg` | Franciaországi látogatás | hu, en |
-| 165 | `UniversalUpscaler_a843b723-d206-40f0-a918-8535a33a2c4e-X.jpg` | Franciaországi látogatás | hu, en |
-| 166 | `UniversalUpscaler_fbcb9492-c13d-4f0f-9de3-a97be50261e6-X.jpg` | További közéleti események 2024-ben | hu, en |
-| 167 | `UniversalUpscaler_fe24035a-253a-43d3-8d8c-4cb9e33a9942-X.jpg` | További közéleti események 2024-ben | hu, en |
-| 168 | `UniversalUpscaler_Legacy_Cinematic_2_1f172cae-1842-6490-85a9-a2f31a0e0ba7-X.jpg` | Pénzügyi mentorálás Jessica Walker irányításával | hu, en |
-| 169 | `UniversalUpscaler_Legacy_Cinematic_2_1f172cae-9566-66b0-84a3-c3918d74ad75-X.jpg` | Pénzügyi mentorálás Jessica Walker irányításával | hu, en |
-| 170 | `council-preparation-1-X.jpg` | Pénzügyi mentorálás Jessica Walker irányításával | hu, en |
-| 171 | `council-preparation-2-X.jpg` | Pénzügyi mentorálás Jessica Walker irányításával | hu, en |
-| 172 | `council-preparation-3.jpg` | Pénzügyi mentorálás Jessica Walker irányításával | hu, en |
-| 173 | `litium-ujra-1.jpg` | Chilei együttműködés az akkumulátorok újrahasznosításában | hu |
-| 174 | `litium-ujra-2.jpg` | Chilei együttműködés az akkumulátorok újrahasznosításában | hu |
-| 175 | `angelina-and-taylor-contemporary-economy-infrastructure-fund-092.jpg` | A Zöld Kötvény Program beruházásainak ellenőrzése | hu, en |
-| 176 | `UniversalUpscaler_c39a3628-0535-4bd9-a64e-0a7f41881622-X.jpg` | Szenátusi vitaműsor | hu, en |
-| 177 | `UniversalUpscaler_5731b338-8568-4492-805c-a171f36399c6-X.jpg` | Szenátusi vitaműsor | hu, en |
-| 178 | `water-story-1-X.jpg` | Szenátusi vitaműsor | hu, en |
-| 179 | `water-story-2-X.jpg` | Szenátusi vitaműsor | hu, en |
-| 180 | `water-story-3-X.jpg` | Szenátusi vitaműsor | hu, en |
-| 181 | `rizs-tartalek-1-X.jpg` | Megállapodás Guyanával a szigetek rizstartalékáról | hu |
-| 182 | `rizs-tartalek-2-X.jpg` | Megállapodás Guyanával a szigetek rizstartalékáról | hu |
-| 183 | `UniversalUpscaler_3e99e397-7fdd-44a4-a4c9-7f6ea2c4d839-X.jpg` | Amazóniai expedíció | hu, en |
-| 184 | `UniversalUpscaler_44055dab-1d3c-4169-a92f-1e5c375caf46-X.jpg` | Amazóniai expedíció | hu, en |
-| 185 | `angelina-taylor-amazon-expedition.jpg` | Amazóniai expedíció | hu, en |
-| 186 | `angelina-taylor-wedding-dance.jpg` | Angelina és Taylor esküvője | hu, en |
-| 187 | `UniversalUpscaler_Legacy_Cinematic_2_1f181e80-2b94-6c90-8df2-8caaf6eccd91-X.jpg` | Angelina és Taylor esküvője | hu, en |
-| 188 | `toast-family-1.jpg` | Angelina és Taylor esküvője | hu, en |
-| 189 | `toast-family-2.jpg` | Angelina és Taylor esküvője | hu, en |
-| 190 | `UniversalUpscaler_67c33b3a-6b41-487d-9521-9534412b1504-X.jpg` | Királyi karácsonyi ünnepség | hu, en |
-| 191 | `UniversalUpscaler_Legacy_Cinematic_2_1f183485-d364-6e00-9014-e9335555b67b-X.jpg` | Waikiki csatlakozása a NATO-hoz | hu, en |
-| 192 | `UniversalUpscaler_Legacy_General_1f15da38-a422-6880-9844-90d8430d44d8-X.jpg` | Waikiki csatlakozása a NATO-hoz | hu, en |
-| 193 | `taiwan-welcome-X.jpg` | Védelmi tárgyalások Tajvannal | hu, en |
-| 194 | `angelina-and-taylor-state-session-opening-053-X.jpg` | Szenátusi egyeztetés a Tajvani-szoros kereskedelmi forgalmáról | hu, en |
-| 195 | `folyami-dij-1-X.jpg` | Perui hajósok és az amazóniai kikötői díjak | hu |
-| 196 | `folyami-dij-2-X.jpg` | Perui hajósok és az amazóniai kikötői díjak | hu |
-| 197 | `UniversalUpscaler_Legacy_Cinematic_2_1f183517-0941-6aa0-91aa-6665749504d0-X.jpg` | A Kék Öv Egyezmény mediterrán kiterjesztése | hu, en |
-| 198 | `UniversalUpscaler_Legacy_Cinematic_2_1f183513-62dd-6900-a0c0-772e7eab1193-X.jpg` | A Kék Öv Egyezmény mediterrán kiterjesztése | hu, en |
-| 199 | `blue-belt-shoreline-monitoring-1.jpg` | Közös megfigyelési adatok a Kék Övben | hu, en |
-| 200 | `blue-belt-shoreline-monitoring-2.jpg` | Közös megfigyelési adatok a Kék Övben | hu, en |
-| 201 | `santorini-marine-survey-quay.jpg` | Közös megfigyelési adatok a Kék Övben | hu, en |
-| 202 | `venezuela-senate-X.jpg` | A venezuelai hadművelet és Angelina szenátusi szerepvállalása | hu, en |
-| 203 | `venezuela-press-X.jpg` | A venezuelai hadművelet és Angelina szenátusi szerepvállalása | hu, en |
-| 204 | `reception-dance-X.jpg` | Raimondo és Selena esküvője | hu, en |
-| 205 | `iran-debate-X.jpg` | Az iráni konfliktus és a szenátusi vita | hu, en |
-| 206 | `senate-vote-X.jpg` | Az iráni konfliktus és a szenátusi vita | hu, en |
-| 207 | `biztositas-1.jpg` | Szenátusi meghallgatás a Vörös-tengert elkerülő hajók biztosításáról | hu |
-| 208 | `embassy-reception-X.jpg` | Az Egyesült Államok 250. évfordulója | hu, en |
-| 209 | `embassy-fireworks.jpg` | Az Egyesült Államok 250. évfordulója | hu, en |
-| 210 | `003-opening-night-of-an-outdoor-silent-film-with-a-hand-cranked-projector.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
-| 211 | `007-acoustic-folk-festival-in-a-shell-shaped-amphitheatre-X.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
-| 212 | `011-historic-sailmaking-demonstration-in-a-loft-filled-with-canvas.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
-| 213 | `015-vintage-bicycle-rally-outside-an-old-post-office-X.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
-| 214 | `019-city-kite-festival-on-a-windswept-ridge.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
-| 215 | `023-restored-carousel-s-first-ride-at-twilight.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
+| 91 | `fiji-1.jpg` | Átjáró a korallzátonyon | hu, en |
+| 92 | `fiji-2.jpg` | Átjáró a korallzátonyon | hu, en |
+| 93 | `fiji-3.jpg` | Átjáró a korallzátonyon | hu, en |
+| 94 | `UniversalUpscaler_Legacy_Cinematic_2_1f1624fd-dbf0-6d60-834a-93d548825418-X.jpg` | Részvétel a Women in Power fórumon | hu, en |
+| 95 | `UniversalUpscaler_Legacy_Cinematic_2_1f1624fd-1ce6-6960-b516-a32e9fb3958f-X.jpg` | Részvétel a Women in Power fórumon | hu, en |
+| 96 | `UniversalUpscaler_4e325060-102b-422a-90fe-cc268ec60400-X.jpg` | Részvétel a Women in Power fórumon | hu, en |
+| 97 | `UniversalUpscaler_Legacy_Cinematic_2_1f16583b-2986-6910-aa44-41d774718a62-X.jpg` | Angelina bekerül a CIG igazgatótanácsába | hu, en |
+| 98 | `UniversalUpscaler_Legacy_Cinematic_2_1f16583a-660a-69f0-87d6-bd5ddd938308-X.jpg` | Angelina bekerül a CIG igazgatótanácsába | hu, en |
+| 99 | `UniversalUpscaler_Legacy_Cinematic_2_1f16583a-b28e-6060-93a1-07fbe51a7a9b-X.jpg` | Angelina bekerül a CIG igazgatótanácsába | hu, en |
+| 100 | `UniversalUpscaler_Legacy_Cinematic_2_1f1659a1-1276-6740-8cd7-bc4e464fbc3a-X.jpg` | Jubileumi ünnepségsorozat | hu, en |
+| 101 | `UniversalUpscaler_Legacy_Cinematic_2_1f16599f-c789-6a80-b7e7-478f5db733bf-X.jpg` | Jubileumi ünnepségsorozat | hu, en |
+| 102 | `UniversalUpscaler_Legacy_Cinematic_2_1f1659a3-115d-6780-9e49-a4d855267cb8-X.jpg` | Jubileumi ünnepségsorozat | hu, en |
+| 103 | `UniversalUpscaler_Legacy_Cinematic_2_1f171ff0-b096-6400-821c-df389b31dab5-X.jpg` | Közös ifjúsági alapítvány Jennifer Chease-zel | hu, en |
+| 104 | `UniversalUpscaler_Legacy_Cinematic_2_1f171fed-ebf8-6000-86d8-926ca8473374-X.jpg` | Közös ifjúsági alapítvány Jennifer Chease-zel | hu, en |
+| 105 | `scholarships-family-1.jpg` | Közös ifjúsági alapítvány Jennifer Chease-zel | hu, en |
+| 106 | `scholarships-family-2.jpg` | Közös ifjúsági alapítvány Jennifer Chease-zel | hu, en |
+| 107 | `scholarships-family-3.jpg` | Közös ifjúsági alapítvány Jennifer Chease-zel | hu, en |
+| 108 | `angelina-taylor-ashford-castle.jpg` | Írországi látogatás | hu, en |
+| 109 | `halaszati-egyeztetes-1-X.jpg` | Parti halászszövetkezetek egyeztetése az ívóhelyekről | hu |
+| 110 | `halaszati-egyeztetes-2-X.jpg` | Parti halászszövetkezetek egyeztetése az ívóhelyekről | hu |
+| 111 | `UniversalUpscaler_Legacy_General_1f15bfde-38ce-6030-bd40-b7b3ff903b89-X.jpg` | További események 2019-ben | hu, en |
+| 112 | `UniversalUpscaler_Legacy_General_1f15da9e-fbe2-6c30-8a04-752121e9e882-X.jpg` | További események 2019-ben | hu, en |
+| 113 | `UniversalUpscaler_3e66937d-833e-418a-813a-657429070523-X.jpg` | A Covid-járvány és oltási program | hu, en |
+| 114 | `UniversalUpscaler_498bbc4c-271a-439a-a960-2de6e887c883-X.jpg` | A Covid-járvány és oltási program | hu, en |
+| 115 | `UniversalUpscaler_Legacy_Cinematic_2_1f1739b6-8ed1-68d0-b592-5cced84bfd78-X.jpg` | A Digitális Oktatási Híd program elindítása | hu, en |
+| 116 | `UniversalUpscaler_Legacy_Cinematic_2_1f1739b5-9567-6740-82b0-ba07bf794038-X.jpg` | A Digitális Oktatási Híd program elindítása | hu, en |
+| 117 | `UniversalUpscaler_Legacy_Cinematic_2_1f17f8d2-dbd8-6f30-823f-1043a55ceb5c-X.jpg` | Virtuális diplomáciai csúcstalálkozó a G20-akkal | hu, en |
+| 118 | `UniversalUpscaler_Legacy_Cinematic_2_1f17f8ef-2865-6710-8f5c-6aaa113a8ec4-X.jpg` | Virtuális diplomáciai csúcstalálkozó a G20-akkal | hu, en |
+| 119 | `ocean-research-1-X.jpg` | Az óceánkutatás támogatása | hu, en |
+| 120 | `ocean-research-2-X.jpg` | Az óceánkutatás támogatása | hu, en |
+| 121 | `ocean-research-3-X.jpg` | Az óceánkutatás támogatása | hu, en |
+| 122 | `angelina-and-taylor-contemporary-policy-coastal-restoration-015.jpg` | A Blue Future Fund part menti hulladékfelmérése | hu, en |
+| 123 | `angelina-and-taylor-island-ferry-launch-043.jpg` | A Blue Future Fund part menti hulladékfelmérése | hu, en |
+| 124 | `UniversalUpscaler_Legacy_Cinematic_2_1f181143-b62d-6d60-9569-791020e56ae5-X.jpg` | Londoni látogatás Jessicával és Jenniferrel | hu, en |
+| 125 | `park-story-1-X.jpg` | Londoni látogatás Jessicával és Jenniferrel | hu, en |
+| 126 | `UniversalUpscaler_5aaef22a-4ed7-4dc7-a9c5-92ae653b112e-X.jpg` | Diplomáciai küldetés Japánba | hu, en |
+| 127 | `UniversalUpscaler_Legacy_Cinematic_2_1f18117e-e315-6f40-8e31-1813ce8528c6-X.jpg` | Kelet-afrikai diplomáciai körút | hu, en |
+| 128 | `UniversalUpscaler_Legacy_Cinematic_2_1f181181-f212-64a0-874f-a4e9794a5fb6-X.jpg` | Kelet-afrikai diplomáciai körút | hu, en |
+| 129 | `UniversalUpscaler_Legacy_Cinematic_2_1f181180-af87-67d0-b32e-b2bf6047c970-X.jpg` | Kelet-afrikai diplomáciai körút | hu, en |
+| 130 | `trail-story-1-X.jpg` | Kelet-afrikai diplomáciai körút | hu, en |
+| 131 | `UniversalUpscaler_Legacy_Cinematic_2_1f181314-1859-6490-ae5f-70b7feafb218-X.jpg` | Mediterrán Gazdasági Fórum | hu, en |
+| 132 | `UniversalUpscaler_Legacy_Cinematic_2_1f181315-5cf0-6fd0-81e8-967c1eb7e9fc-X.jpg` | Mediterrán Gazdasági Fórum | hu, en |
+| 133 | `angelina-and-taylor-contemporary-diplomacy-maritime-luncheon-042.jpg` | Dubrovniki kikötői egyeztetés a szigetek téli ellátásáról | hu, en |
+| 134 | `angelina-and-taylor-contemporary-economy-harbor-bond-076.jpg` | Dubrovniki kikötői egyeztetés a szigetek téli ellátásáról | hu, en |
+| 135 | `UniversalUpscaler_Legacy_Cinematic_2_1f16644f-f5a6-6700-8ea6-3792f5b39562-X.jpg` | Űrutazás | hu, en |
+| 136 | `UniversalUpscaler_Legacy_Cinematic_2_1f16644f-3e3d-6500-bd87-a47d845a1171-X.jpg` | Űrutazás | hu, en |
+| 137 | `UniversalUpscaler_9db98aa0-b0a1-4a8e-aaf9-6a3da259c422-X.jpg` | Űrutazás | hu, en |
+| 138 | `UniversalUpscaler_Legacy_Cinematic_2_1f1664a6-94ca-6600-9853-57e9ad35401d-X.jpg` | Űrutazás | hu, en |
+| 139 | `UniversalUpscaler_Legacy_Cinematic_2_1f16644e-5448-6bc0-b3b0-e366fc265b96-X.jpg` | Űrutazás | hu, en |
+| 140 | `UniversalUpscaler_Legacy_Cinematic_2_1f16649f-84fe-6f70-8a1b-e741a5c28117-X.jpg` | Űrutazás | hu, en |
+| 141 | `UniversalUpscaler_Legacy_Cinematic_2_1f1666b7-bccf-6700-ae76-24d8e6f4d5e1-X.jpg` | Nyilatkozat az orosz-ukrán háború kitöréséről | hu, en |
+| 142 | `UniversalUpscaler_Legacy_Cinematic_2_1f1666b8-123f-6ff0-b2be-af9cab20edef-X.jpg` | Nyilatkozat az orosz-ukrán háború kitöréséről | hu, en |
+| 143 | `UniversalUpscaler_Legacy_Cinematic_2_1f1666c9-c62d-6560-8d3a-1afaa122e783-X.jpg` | A Moana Templomot világörökség részévé nyilvánítják | hu, en |
+| 144 | `UniversalUpscaler_Legacy_Cinematic_2_1f1666bd-8066-6e70-a671-46eb2a69a3c9-X.jpg` | A Moana Templomot világörökség részévé nyilvánítják | hu, en |
+| 145 | `UniversalUpscaler_efc68b67-cf5f-401d-a513-999de03a83bg-X.jpg` | Angelina és Taylor Spanyolországban nyaralnak | hu, en |
+| 146 | `UniversalUpscaler_3f868bbc-a266-4b1f-bbc0-6f5bccc4492f-X.jpg` | Angelina és Taylor Spanyolországban nyaralnak | hu, en |
+| 147 | `UniversalUpscaler_c91c6c1a-3010-4ad0-84e8-55ea750bf271-X.jpg` | Angelina és Taylor Spanyolországban nyaralnak | hu, en |
+| 148 | `naturpark-atadas-1-X.jpg` | A láperdő új pallóútjának átadása | hu |
+| 149 | `naturpark-atadas-2-X.jpg` | A láperdő új pallóútjának átadása | hu |
+| 150 | `angelina-chameleon-islands.jpg` | A Kaméleon mesterséges szigetcsoport | hu, en |
+| 151 | `UniversalUpscaler_Legacy_Cinematic_2_1f16667c-938b-6f00-9626-bf8150b06eb1-X.jpg` | A Kaméleon mesterséges szigetcsoport | hu, en |
+| 152 | `UniversalUpscaler_Legacy_Cinematic_2_1f16667c-1791-6a80-8dfb-43c78896e598-X.jpg` | A Kaméleon mesterséges szigetcsoport | hu, en |
+| 153 | `UniversalUpscaler_Legacy_Cinematic_2_1f172532-5137-6440-bce9-d4a6aa6e1d9b-X.jpg` | Látogatás a waikiki antarktiszi kutatóállomáson | hu, en |
+| 154 | `UniversalUpscaler_Legacy_Cinematic_2_1f172539-e443-6c00-b62e-4c95203e6b8a-X.jpg` | Látogatás a waikiki antarktiszi kutatóállomáson | hu, en |
+| 155 | `UniversalUpscaler_4a89005a-d976-43ba-8f92-90267adbe8dd-X.jpg` | Angelina aktív szerepet vállal nemzetközi tárgyalásokban | hu, en |
+| 156 | `UniversalUpscaler_aa7ec5b0-1267-452e-85ea-2888bf0590a4-X.jpg` | Angelina aktív szerepet vállal nemzetközi tárgyalásokban | hu, en |
+| 157 | `angelina-and-taylor-diplomacy-charter-roundtable-038.jpg` | Argentin–waikiki tárgyalások az energiaimport finanszírozásáról | hu, en |
+| 158 | `angelina-and-taylor-economy-fund-infrastructure-084-X.jpg` | Argentin–waikiki tárgyalások az energiaimport finanszírozásáról | hu, en |
+| 159 | `UniversalUpscaler_bfa3d7b7-d29e-439e-8eb7-acf9e5234eb4-X.jpg` | NATO tagság | hu, en |
+| 160 | `UniversalUpscaler_02d11787-a96f-49fc-91a4-0cef7e8a2e31.jpg` | NATO tagság | hu, en |
+| 161 | `UniversalUpscaler_cb151a4c-f16f-426c-99b5-4c90750a9f04-X.jpg` | NATO tagság | hu, en |
+| 162 | `UniversalUpscaler_Legacy_Cinematic_2_1f170aa6-54cf-66d0-8735-23afc0da1d1b-X.jpg` | Golden Future Forum | hu, en |
+| 163 | `angelina-and-taylor-golden-future-workshop.jpg` | Diákcseréről tárgyalnak a Golden Future Forumon | hu, en |
+| 164 | `angelina-and-taylor-golden-future-follow-up.jpg` | Diákcseréről tárgyalnak a Golden Future Forumon | hu, en |
+| 165 | `UniversalUpscaler_b9143c02-5cb5-4041-917e-d31e46d097d6-X.jpg` | Az első Boeing 7107 átadása | hu, en |
+| 166 | `UniversalUpscaler_0e6a9184-55bf-4fa1-9b5b-240381c1263f-X.jpg` | Az első Boeing 7107 átadása | hu, en |
+| 167 | `UniversalUpscaler_66c913a4-c1cb-49c1-af44-1e23c818523d-X.jpg` | Javier Milei lesz Argentína elnöke | hu, en |
+| 168 | `angelina-and-taylor-silver-jubilee-cable-car.jpg` | Jubileumi kirándulás a Világ-szigeteken | hu, en |
+| 169 | `angelina-and-taylor-silver-jubilee-ferry-exhibition.jpg` | Jubileumi kirándulás a Világ-szigeteken | hu, en |
+| 170 | `UniversalUpscaler_4803ce8d-46c6-435f-8f5e-b4ace032763e-X.jpg` | Franciaországi látogatás | hu, en |
+| 171 | `UniversalUpscaler_a843b723-d206-40f0-a918-8535a33a2c4e-X.jpg` | Franciaországi látogatás | hu, en |
+| 172 | `UniversalUpscaler_fbcb9492-c13d-4f0f-9de3-a97be50261e6-X.jpg` | További közéleti események 2024-ben | hu, en |
+| 173 | `UniversalUpscaler_fe24035a-253a-43d3-8d8c-4cb9e33a9942-X.jpg` | További közéleti események 2024-ben | hu, en |
+| 174 | `UniversalUpscaler_Legacy_Cinematic_2_1f172cae-1842-6490-85a9-a2f31a0e0ba7-X.jpg` | Pénzügyi mentorálás Jessica Walker irányításával | hu, en |
+| 175 | `UniversalUpscaler_Legacy_Cinematic_2_1f172cae-9566-66b0-84a3-c3918d74ad75-X.jpg` | Pénzügyi mentorálás Jessica Walker irányításával | hu, en |
+| 176 | `council-preparation-1-X.jpg` | Pénzügyi mentorálás Jessica Walker irányításával | hu, en |
+| 177 | `council-preparation-2-X.jpg` | Pénzügyi mentorálás Jessica Walker irányításával | hu, en |
+| 178 | `council-preparation-3.jpg` | Pénzügyi mentorálás Jessica Walker irányításával | hu, en |
+| 179 | `litium-ujra-1.jpg` | Chilei együttműködés az akkumulátorok újrahasznosításában | hu |
+| 180 | `litium-ujra-2.jpg` | Chilei együttműködés az akkumulátorok újrahasznosításában | hu |
+| 181 | `angelina-and-taylor-contemporary-economy-infrastructure-fund-092.jpg` | A Zöld Kötvény Program beruházásainak ellenőrzése | hu, en |
+| 182 | `UniversalUpscaler_c39a3628-0535-4bd9-a64e-0a7f41881622-X.jpg` | Szenátusi vitaműsor | hu, en |
+| 183 | `UniversalUpscaler_5731b338-8568-4492-805c-a171f36399c6-X.jpg` | Szenátusi vitaműsor | hu, en |
+| 184 | `water-story-1-X.jpg` | Szenátusi vitaműsor | hu, en |
+| 185 | `water-story-2-X.jpg` | Szenátusi vitaműsor | hu, en |
+| 186 | `water-story-3-X.jpg` | Szenátusi vitaműsor | hu, en |
+| 187 | `rizs-tartalek-1-X.jpg` | Megállapodás Guyanával a szigetek rizstartalékáról | hu |
+| 188 | `rizs-tartalek-2-X.jpg` | Megállapodás Guyanával a szigetek rizstartalékáról | hu |
+| 189 | `UniversalUpscaler_3e99e397-7fdd-44a4-a4c9-7f6ea2c4d839-X.jpg` | Amazóniai expedíció | hu, en |
+| 190 | `UniversalUpscaler_44055dab-1d3c-4169-a92f-1e5c375caf46-X.jpg` | Amazóniai expedíció | hu, en |
+| 191 | `angelina-taylor-amazon-expedition.jpg` | Amazóniai expedíció | hu, en |
+| 192 | `angelina-taylor-wedding-dance.jpg` | Angelina és Taylor esküvője | hu, en |
+| 193 | `UniversalUpscaler_Legacy_Cinematic_2_1f181e80-2b94-6c90-8df2-8caaf6eccd91-X.jpg` | Angelina és Taylor esküvője | hu, en |
+| 194 | `toast-family-1.jpg` | Angelina és Taylor esküvője | hu, en |
+| 195 | `toast-family-2.jpg` | Angelina és Taylor esküvője | hu, en |
+| 196 | `UniversalUpscaler_67c33b3a-6b41-487d-9521-9534412b1504-X.jpg` | Királyi karácsonyi ünnepség | hu, en |
+| 197 | `UniversalUpscaler_Legacy_Cinematic_2_1f183485-d364-6e00-9014-e9335555b67b-X.jpg` | Waikiki csatlakozása a NATO-hoz | hu, en |
+| 198 | `UniversalUpscaler_Legacy_General_1f15da38-a422-6880-9844-90d8430d44d8-X.jpg` | Waikiki csatlakozása a NATO-hoz | hu, en |
+| 199 | `brussels-1.jpg` | Az első tavasz a NATO tagjaként | hu, en |
+| 200 | `brussels-2.jpg` | Az első tavasz a NATO tagjaként | hu, en |
+| 201 | `brussels-3.jpg` | Az első tavasz a NATO tagjaként | hu, en |
+| 202 | `taiwan-welcome-X.jpg` | Védelmi tárgyalások Tajvannal | hu, en |
+| 203 | `angelina-and-taylor-state-session-opening-053-X.jpg` | Szenátusi egyeztetés a Tajvani-szoros kereskedelmi forgalmáról | hu, en |
+| 204 | `folyami-dij-1-X.jpg` | Perui hajósok és az amazóniai kikötői díjak | hu |
+| 205 | `folyami-dij-2-X.jpg` | Perui hajósok és az amazóniai kikötői díjak | hu |
+| 206 | `UniversalUpscaler_Legacy_Cinematic_2_1f183517-0941-6aa0-91aa-6665749504d0-X.jpg` | A Kék Öv Egyezmény mediterrán kiterjesztése | hu, en |
+| 207 | `UniversalUpscaler_Legacy_Cinematic_2_1f183513-62dd-6900-a0c0-772e7eab1193-X.jpg` | A Kék Öv Egyezmény mediterrán kiterjesztése | hu, en |
+| 208 | `blue-belt-shoreline-monitoring-1.jpg` | Közös megfigyelési adatok a Kék Övben | hu, en |
+| 209 | `blue-belt-shoreline-monitoring-2.jpg` | Közös megfigyelési adatok a Kék Övben | hu, en |
+| 210 | `santorini-marine-survey-quay.jpg` | Közös megfigyelési adatok a Kék Övben | hu, en |
+| 211 | `venezuela-senate-X.jpg` | A venezuelai hadművelet és Angelina szenátusi szerepvállalása | hu, en |
+| 212 | `venezuela-press-X.jpg` | A venezuelai hadművelet és Angelina szenátusi szerepvállalása | hu, en |
+| 213 | `reception-dance-X.jpg` | Raimondo és Selena esküvője | hu, en |
+| 214 | `iran-debate-X.jpg` | Az iráni konfliktus és a szenátusi vita | hu, en |
+| 215 | `senate-vote-X.jpg` | Az iráni konfliktus és a szenátusi vita | hu, en |
+| 216 | `biztositas-1.jpg` | Szenátusi meghallgatás a Vörös-tengert elkerülő hajók biztosításáról | hu |
+| 217 | `embassy-reception-X.jpg` | Az Egyesült Államok 250. évfordulója | hu, en |
+| 218 | `embassy-fireworks.jpg` | Az Egyesült Államok 250. évfordulója | hu, en |
+| 219 | `lisbon-1.jpg` | Családi díszvacsora a Tejo partján | hu, en |
+| 220 | `lisbon-2.jpg` | Családi díszvacsora a Tejo partján | hu, en |
+| 221 | `lisbon-3.jpg` | Családi díszvacsora a Tejo partján | hu, en |
+| 222 | `003-opening-night-of-an-outdoor-silent-film-with-a-hand-cranked-projector.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
+| 223 | `007-acoustic-folk-festival-in-a-shell-shaped-amphitheatre-X.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
+| 224 | `011-historic-sailmaking-demonstration-in-a-loft-filled-with-canvas.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
+| 225 | `015-vintage-bicycle-rally-outside-an-old-post-office-X.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
+| 226 | `019-city-kite-festival-on-a-windswept-ridge.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
+| 227 | `023-restored-carousel-s-first-ride-at-twilight.jpg` | Angelina és Taylor közösségi és kulturális programjai | hu, en |
+| 228 | `royal-bridgetown-1.jpg` | A bridgetowni csúcstalálkozó | hu, en |
+| 229 | `royal-bridgetown-2.jpg` | A bridgetowni csúcstalálkozó | hu, en |
+| 230 | `royal-bridgetown-3.jpg` | A bridgetowni csúcstalálkozó | hu, en |
+| 231 | `royal-rotterdam-1.jpg` | A kerülőút ára Rotterdamban | hu, en |
+| 232 | `royal-rotterdam-2.jpg` | A kerülőút ára Rotterdamban | hu, en |
+| 233 | `royal-rotterdam-3.jpg` | A kerülőút ára Rotterdamban | hu, en |
+| 234 | `royal-dominica-1.jpg` | Az első rádióhívás Dominikáról | hu, en |
+| 235 | `royal-dominica-2.jpg` | Az első rádióhívás Dominikáról | hu, en |
+| 236 | `royal-dominica-3.jpg` | Az első rádióhívás Dominikáról | hu, en |
 
 ## Breakdown by Filename Pattern
 
-### `UniversalUpscaler_*.jpg` without `-U` (132 files)
+### `UniversalUpscaler_*.jpg` without `-U` (130 unique files)
 
 - `images/UniversalUpscaler_Legacy_Cinematic_2_de29ee91-7474-48b7-bf7e-ef1db27b8765-X.jpg`
 - `images/UniversalUpscaler_Legacy_Cinematic_2_891d9918-11de-4f81-ad7e-f3be9bece164-X.jpg`
@@ -291,7 +312,6 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/UniversalUpscaler_Legacy_General_1f15dc43-6e53-6440-9512-64c2fe377ce8.jpg`
 - `images/UniversalUpscaler_Legacy_General_1f15dc47-2604-6140-8191-86794e80a361-X.jpg`
 - `images/UniversalUpscaler_5dbcc39b-a44b-4dd4-8fa5-3c3b191f9c4f-X.jpg`
-- `images/UniversalUpscaler_Legacy_General_1f15dbba-db8e-6840-8647-13d28250230d-X.jpg`
 - `images/UniversalUpscaler_3d3ae59c-1ffb-4a77-b95d-b9041fc61fae-X.jpg`
 - `images/UniversalUpscaler_Legacy_Cinematic_2_1f1617e9-34c2-62d0-ace3-f20de18abd41-X.jpg`
 - `images/UniversalUpscaler_Legacy_Cinematic_2_1f1617de-07dc-60a0-9477-62916e1d0283-X.jpg`
@@ -318,7 +338,6 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/UniversalUpscaler_Legacy_Cinematic_2_1f1659a3-115d-6780-9e49-a4d855267cb8-X.jpg`
 - `images/UniversalUpscaler_Legacy_Cinematic_2_1f171ff0-b096-6400-821c-df389b31dab5-X.jpg`
 - `images/UniversalUpscaler_Legacy_Cinematic_2_1f171fed-ebf8-6000-86d8-926ca8473374-X.jpg`
-- `images/UniversalUpscaler_27e1191e-b9b5-4294-a2de-5064f54e8205-X.jpg`
 - `images/UniversalUpscaler_Legacy_General_1f15bfde-38ce-6030-bd40-b7b3ff903b89-X.jpg`
 - `images/UniversalUpscaler_Legacy_General_1f15da9e-fbe2-6c30-8a04-752121e9e882-X.jpg`
 - `images/UniversalUpscaler_3e66937d-833e-418a-813a-657429070523-X.jpg`
@@ -388,7 +407,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/image-39-X.jpg`
 - `images/image-40-X.jpg`
 
-### other `images/` filenames without `-U` (75 files)
+### other `images/` filenames without `-U` (97 files)
 
 - `images/stadium-story-3-X.jpg`
 - `images/gate-story-1.jpg`
@@ -409,6 +428,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/szakmai-vizsga-2-X.jpg`
 - `images/simulation-family-1-X.jpg`
 - `images/simulation-family-2-X.jpg`
+- `images/fiji-1.jpg`
+- `images/fiji-2.jpg`
+- `images/fiji-3.jpg`
 - `images/scholarships-family-1.jpg`
 - `images/scholarships-family-2.jpg`
 - `images/scholarships-family-3.jpg`
@@ -429,6 +451,10 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/angelina-chameleon-islands.jpg`
 - `images/angelina-and-taylor-diplomacy-charter-roundtable-038.jpg`
 - `images/angelina-and-taylor-economy-fund-infrastructure-084-X.jpg`
+- `images/angelina-and-taylor-golden-future-workshop.jpg`
+- `images/angelina-and-taylor-golden-future-follow-up.jpg`
+- `images/angelina-and-taylor-silver-jubilee-cable-car.jpg`
+- `images/angelina-and-taylor-silver-jubilee-ferry-exhibition.jpg`
 - `images/council-preparation-1-X.jpg`
 - `images/council-preparation-2-X.jpg`
 - `images/council-preparation-3.jpg`
@@ -444,6 +470,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/angelina-taylor-wedding-dance.jpg`
 - `images/toast-family-1.jpg`
 - `images/toast-family-2.jpg`
+- `images/brussels-1.jpg`
+- `images/brussels-2.jpg`
+- `images/brussels-3.jpg`
 - `images/taiwan-welcome-X.jpg`
 - `images/angelina-and-taylor-state-session-opening-053-X.jpg`
 - `images/folyami-dij-1-X.jpg`
@@ -459,9 +488,21 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/biztositas-1.jpg`
 - `images/embassy-reception-X.jpg`
 - `images/embassy-fireworks.jpg`
+- `images/lisbon-1.jpg`
+- `images/lisbon-2.jpg`
+- `images/lisbon-3.jpg`
 - `images/003-opening-night-of-an-outdoor-silent-film-with-a-hand-cranked-projector.jpg`
 - `images/007-acoustic-folk-festival-in-a-shell-shaped-amphitheatre-X.jpg`
 - `images/011-historic-sailmaking-demonstration-in-a-loft-filled-with-canvas.jpg`
 - `images/015-vintage-bicycle-rally-outside-an-old-post-office-X.jpg`
 - `images/019-city-kite-festival-on-a-windswept-ridge.jpg`
 - `images/023-restored-carousel-s-first-ride-at-twilight.jpg`
+- `images/royal-bridgetown-1.jpg`
+- `images/royal-bridgetown-2.jpg`
+- `images/royal-bridgetown-3.jpg`
+- `images/royal-rotterdam-1.jpg`
+- `images/royal-rotterdam-2.jpg`
+- `images/royal-rotterdam-3.jpg`
+- `images/royal-dominica-1.jpg`
+- `images/royal-dominica-2.jpg`
+- `images/royal-dominica-3.jpg`
