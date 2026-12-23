@@ -175,7 +175,7 @@ TARGET_NEXT_IMAGES = {
     "infrastructure": "UniversalUpscaler_Pro_Precise_2_1f1c1a29-2ad2-6700-ba29-0886f847836a-U.jpg",
     "constitution": "UniversalUpscaler_Pro_Precise_2_1f1c1a2a-3682-6450-b953-3cd17cf5a1a7.jpg",
     "travel-guide": "UniversalUpscaler_Pro_Precise_2_1f1c1a3a-8488-6130-962d-09f15cdbb0eb.jpg",
-    "faq": "UniversalUpscaler_82625004-8a28-4ed6-9515-e204957d9457.jpg",
+    "faq": "UniversalUpscaler_Pro_Precise_2_1f1ec2c8-f329-68d0-bcc2-e4df7b779b66.jpg",
 }
 
 FALLBACK_IMAGE = "TODO.jpg"
