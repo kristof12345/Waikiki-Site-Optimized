@@ -149,7 +149,7 @@ function initEconomyCharts() {
                     backgroundColor: COLORS.secondary,
                     borderRadius: 8,
                     borderSkipped: false,
-                    formatter: (value) => '$' + value + 'k'
+                    formatter: (value) => '$' + value + (isHu ? 'e' : 'k')
                 }]
             },
             options: {
@@ -161,7 +161,7 @@ function initEconomyCharts() {
                         ticks: {
                             ...commonOptions.scales.y.ticks,
                             callback: function (value) {
-                                return '$' + value + 'k';
+                                return '$' + value + (isHu ? 'e' : 'k');
                             }
                         }
                     }
@@ -316,7 +316,7 @@ function initEconomyCharts() {
                     pointBackgroundColor: COLORS.tertiary,
                     pointBorderColor: '#ffffff',
                     pointBorderWidth: 2,
-                    formatter: (value) => '$' + value + 'k'
+                    formatter: (value) => '$' + value + (isHu ? 'e' : 'k')
                 }]
             },
             options: {
@@ -328,7 +328,7 @@ function initEconomyCharts() {
                         ticks: {
                             ...commonOptions.scales.y.ticks,
                             callback: function (value) {
-                                return '$' + value + 'k';
+                                return '$' + value + (isHu ? 'e' : 'k');
                             }
                         }
                     }

@@ -6,16 +6,16 @@ Audit of image files referenced on `en/chease-and-jessica-detailed.html` and `hu
 
 | Metric | Count |
 | :--- | ---: |
-| Total content image references (`../images/`) | 390 |
+| Total content image references (`../images/`) | 408 |
 | Images ending with `-U` | 5 |
-| **Images NOT ending with `-U`** | **385** |
+| **Images NOT ending with `-U`** | **403** |
 | — `UniversalUpscaler_*.jpg` (without `-U`) | 1 |
-| — other `images/` filenames (without `-U`) | 384 |
+| — other `images/` filenames (without `-U`) | 402 |
 | — Ending with `-X` | 267 |
-| — Without `-U` or `-X` suffix | 118 |
-| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 390 (385 non-`-U`, 5 `-U`); `en/` has 2 (0 non-`-U`, 2 `-U`). All `en/` images are a subset of `hu/`. |
+| — Without `-U` or `-X` suffix | 136 |
+| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 408 (403 non-`-U`, 5 `-U`); `en/` has 2 (0 non-`-U`, 2 `-U`). All `en/` images are a subset of `hu/`. |
 
-> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 385 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
+> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 403 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
 
 ## Complete List (Page Order)
 
@@ -113,301 +113,319 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 88 | `csaladi-kronika-varosunnep-X.jpg` | Waikiki első évtizede | hu |
 | 89 | `p032-1-X.jpg` | Waikiki első évtizede | hu |
 | 90 | `p032-2.jpg` | Waikiki első évtizede | hu |
-| 91 | `csaladi-pillanat-hazateres-X.jpg` | Chease és Jessica űrutazása | hu |
-| 92 | `csaladi-kronika-urallomas-X.jpg` | Chease és Jessica űrutazása | hu |
-| 93 | `p033-1-X.jpg` | Chease és Jessica űrutazása | hu |
-| 94 | `p033-2-X.jpg` | Chease és Jessica űrutazása | hu |
-| 95 | `p034-1-X.jpg` | Chease és Jessica űrutazása | hu |
-| 96 | `p034-2-X.jpg` | Chease és Jessica űrutazása | hu |
-| 97 | `p035-1.jpg` | Észak-koreai látogatás | hu |
-| 98 | `p035-2-X.jpg` | Észak-koreai látogatás | hu |
-| 99 | `p036-1-X.jpg` | Kormányzati változások 2013-ban | hu |
-| 100 | `p036-2-X.jpg` | Kormányzati változások 2013-ban | hu |
-| 101 | `tartomanyi-eskutetel-1-X.jpg` | A tartományi tisztségviselők eskütétele | hu |
-| 102 | `tartomanyi-eskutetel-2-X.jpg` | A tartományi tisztségviselők eskütétele | hu |
-| 103 | `csaladi-pillanat-addisz-abeba-X.jpg` | Az Egyesült Afrikai Nemzetek létrejötte | hu |
-| 104 | `p037-1-X.jpg` | Az Egyesült Afrikai Nemzetek létrejötte | hu |
-| 105 | `p037-2-X.jpg` | Az Egyesült Afrikai Nemzetek létrejötte | hu |
-| 106 | `csaladi-pillanat-kerteszkonyv-X.jpg` | A Hercegi Palota üvegháza | hu |
-| 107 | `csaladi-kronika-csillagvizsgalo-X.jpg` | A Hercegi Palota üvegháza | hu |
-| 108 | `uveghaz-csalad-1-X.jpg` | A Hercegi Palota üvegháza | hu |
-| 109 | `uveghaz-csalad-2-X.jpg` | A Hercegi Palota üvegháza | hu |
-| 110 | `csaladi-pillanat-svedorszag-X.jpg` | Chease és Jessica magánélete | hu |
-| 111 | `csaladi-kronika-emirsegek-X.jpg` | Chease és Jessica magánélete | hu |
-| 112 | `p038-1-X.jpg` | Chease és Jessica magánélete | hu |
-| 113 | `p038-2-X.jpg` | Chease és Jessica magánélete | hu |
-| 114 | `csaladi-pillanat-kiallitasrendezes.jpg` | Kulturális események Chease és Jessica életében | hu |
-| 115 | `csaladi-pillanat-hangstudio-X.jpg` | Kulturális események Chease és Jessica életében | hu |
-| 116 | `csaladi-kronika-villaepites.jpg` | Kulturális események Chease és Jessica életében | hu |
-| 117 | `csaladi-kronika-forgatasi-szunet-X.jpg` | Kulturális események Chease és Jessica életében | hu |
-| 118 | `p039-1-X.jpg` | Kulturális események Chease és Jessica életében | hu |
-| 119 | `p039-2-X.jpg` | Kulturális események Chease és Jessica életében | hu |
-| 120 | `p040-1-X.jpg` | Az életelixír bemutatása | hu |
-| 121 | `p040-2-X.jpg` | Az életelixír bemutatása | hu |
-| 122 | `csaladi-pillanat-elso-ulesrend-X.jpg` | A kormány átalakulása 2015-ben | hu |
-| 123 | `csaladi-kronika-szenatus.jpg` | A kormány átalakulása 2015-ben | hu |
-| 124 | `p041-1-X.jpg` | A kormány átalakulása 2015-ben | hu |
-| 125 | `p041-2-v2-X.jpg` | A kormány átalakulása 2015-ben | hu |
-| 126 | `csaladi-pillanat-szeminariumi-szunet-X.jpg` | Chease és Jessica az egyetemi katedrán | hu |
-| 127 | `csaladi-kronika-banki-gyakorlat.jpg` | Chease és Jessica az egyetemi katedrán | hu |
-| 128 | `chease-and-jessica-contemporary-policy-coastal-restoration-063.jpg` | Waikiki partvédelmi tervei a 2015-ös párizsi klímaegyezmény után | hu |
-| 129 | `udulokulcs-csalad-2.jpg` | Az üdülő kulcsa a januári évértékelőn | hu |
-| 130 | `udulokulcs-csalad-3-X.jpg` | Az üdülő kulcsa a januári évértékelőn | hu |
-| 131 | `csaladi-kronika-vilagkiallitas-X.jpg` | Jelentős események 2016-ban | hu |
-| 132 | `p042-1-X.jpg` | Jelentős események 2016-ban | hu |
-| 133 | `p042-2-X.jpg` | Jelentős események 2016-ban | hu |
-| 134 | `kikotobejaras-csalad-2.jpg` | Helyszíni bejárás a kereskedelmi kikötőben | hu |
-| 135 | `csaladi-pillanat-hajohid.jpg` | Az MSC Atlantica | hu |
-| 136 | `csaladi-kronika-probahajozas-X.jpg` | Az MSC Atlantica | hu |
-| 137 | `p043-1-X.jpg` | Az MSC Atlantica | hu |
-| 138 | `p043-2-X.jpg` | Az MSC Atlantica | hu |
-| 139 | `csaladi-kronika-nepszavazas-X.jpg` | Népszavazás 2016 | hu |
-| 140 | `p044-1-X.jpg` | Népszavazás 2016 | hu |
-| 141 | `nepszavazas-2016-1-X.jpg` | Népszavazás 2016 | hu |
-| 142 | `nepszavazas-2016-1-companion-X.jpg` | Népszavazás 2016 | hu |
-| 143 | `koreai-csucstalalkozo-1.jpg` | Koreai csúcstalálkozó | hu |
-| 144 | `koreai-csucstalalkozo-1-companion.jpg` | Koreai csúcstalálkozó | hu |
-| 145 | `beruhazasok-elon-muskkal-es-warren-buffettel-1-X.jpg` | Beruházások Elon Muskkal és Warren Buffettel | hu |
-| 146 | `beruhazasok-elon-muskkal-es-warren-buffettel-1-companion-X.jpg` | Beruházások Elon Muskkal és Warren Buffettel | hu |
-| 147 | `beruhazasok-elon-muskkal-es-warren-buffettel-2-X.jpg` | Beruházások Elon Muskkal és Warren Buffettel | hu |
-| 148 | `beruhazasok-elon-muskkal-es-warren-buffettel-2-companion-X.jpg` | Beruházások Elon Muskkal és Warren Buffettel | hu |
-| 149 | `travel-expo-2016-1.jpg` | Travel Expo 2016 | hu |
-| 150 | `travel-expo-2016-1-companion-X.jpg` | Travel Expo 2016 | hu |
-| 151 | `csaladi-pillanat-urkabinszimulator.jpg` | Travel Expo 2016 | hu |
-| 152 | `csaladi-kronika-utazasiexpo.jpg` | Travel Expo 2016 | hu |
-| 153 | `csaladi-pillanat-egyetemi-dij-X.jpg` | Raimondo Chease | hu |
-| 154 | `csaladi-pillanat-egyetemi-dij-companion.jpg` | Raimondo Chease | hu |
-| 155 | `csaladi-pillanat-hazimozi.jpg` | Angelina Chease | hu |
-| 156 | `csaladi-kronika-angelina-tanulmanyai.jpg` | Angelina Chease | hu |
-| 157 | `csaladi-pillanat-hangproba-X.jpg` | Jennifer Chease | hu |
-| 158 | `csaladi-kronika-muhely-X.jpg` | Jennifer Chease | hu |
-| 159 | `csaladi-pillanat-miapolis.jpg` | Nagyszabású építkezések | hu |
-| 160 | `csaladi-pillanat-miapolis-companion-X.jpg` | Nagyszabású építkezések | hu |
-| 161 | `donald-trump-lett-az-usa-elnoke-1-X.jpg` | Donald Trump lett az USA elnöke | hu |
-| 162 | `donald-trump-lett-az-usa-elnoke-1-companion-X.jpg` | Donald Trump lett az USA elnöke | hu |
-| 163 | `donald-trump-lett-az-usa-elnoke-2-X.jpg` | Donald Trump lett az USA elnöke | hu |
-| 164 | `donald-trump-lett-az-usa-elnoke-2-companion.jpg` | Donald Trump lett az USA elnöke | hu |
-| 165 | `donald-trump-intezkedesei-1-X.jpg` | Donald Trump intézkedései | hu |
-| 166 | `donald-trump-intezkedesei-1-companion-X.jpg` | Donald Trump intézkedései | hu |
-| 167 | `klimapolitika-1-X.jpg` | Klímapolitika | hu |
-| 168 | `klimapolitika-1-companion-X.jpg` | Klímapolitika | hu |
-| 169 | `hadaszati-merfoldkovek-2017-ben-1-X.jpg` | Hadászati mérföldkövek 2017-ben | hu |
-| 170 | `hadaszati-merfoldkovek-2017-ben-1-companion-X.jpg` | Hadászati mérföldkövek 2017-ben | hu |
-| 171 | `vedelmi-koltsegvetes-1-X.jpg` | Védelmi költségvetés | hu |
-| 172 | `vedelmi-koltsegvetes-1-companion-X.jpg` | Védelmi költségvetés | hu |
-| 173 | `csaladi-pillanat-esti-beszed-X.jpg` | Raimondo lett Waikiki diktátora | hu |
-| 174 | `csaladi-kronika-eskutetel-X.jpg` | Raimondo lett Waikiki diktátora | hu |
-| 175 | `csaladi-kronika-kinevezes.jpg` | Új kormánytagok kinevezése | hu |
-| 176 | `csaladi-kronika-kinevezes-companion.jpg` | Új kormánytagok kinevezése | hu |
-| 177 | `csaladi-pillanat-tolmacsfulke-X.jpg` | Jessica és Selena első konzuli munkanapja | hu |
-| 178 | `konzulpar-csalad-1-X.jpg` | Jessica és Selena első konzuli munkanapja | hu |
-| 179 | `konzulpar-csalad-2-X.jpg` | Jessica és Selena első konzuli munkanapja | hu |
-| 180 | `konzulpar-csalad-3-X.jpg` | Jessica és Selena első konzuli munkanapja | hu |
-| 181 | `csaladi-kronika-luxemburg-X.jpg` | Luxemburgi látogatás | hu |
-| 182 | `csaladi-kronika-luxemburg-companion-X.jpg` | Luxemburgi látogatás | hu |
-| 183 | `csaladi-pillanat-egyetemi-muhely-X.jpg` | Magánegyetemek Waikikin | hu |
-| 184 | `csaladi-pillanat-egyetemi-muhely-companion-X.jpg` | Magánegyetemek Waikikin | hu |
-| 185 | `csaladi-kronika-hajogyar.jpg` | Kormányzati beruházások 2017-től | hu |
-| 186 | `csaladi-kronika-hajogyar-companion-X.jpg` | Kormányzati beruházások 2017-től | hu |
-| 187 | `csaladi-kronika-alagutterv-X.jpg` | Alagutak a Karib-tenger alatt | hu |
-| 188 | `csaladi-kronika-alagutterv-companion-X.jpg` | Alagutak a Karib-tenger alatt | hu |
-| 189 | `nepszavazas-2017-1-X.jpg` | Népszavazás 2017 | hu |
-| 190 | `nepszavazas-2017-1-companion-X.jpg` | Népszavazás 2017 | hu |
-| 191 | `megbizolevelek-1-X.jpg` | Két szigetország nagykövetének fogadása | hu |
-| 192 | `megbizolevelek-2-X.jpg` | Két szigetország nagykövetének fogadása | hu |
-| 193 | `csaladi-kronika-kereskedelmi-ut.jpg` | Szabadkereskedelmi Egyezmény | hu |
-| 194 | `csaladi-kronika-kereskedelmi-ut-companion.jpg` | Szabadkereskedelmi Egyezmény | hu |
-| 195 | `csaladi-pillanat-negy-nap.jpg` | Négynapos munkahét | hu |
-| 196 | `csaladi-pillanat-negy-nap-companion-X.jpg` | Négynapos munkahét | hu |
-| 197 | `csaladi-pillanat-allampolgarsag-X.jpg` | Bevándorlás szigorítása | hu |
-| 198 | `csaladi-pillanat-allampolgarsag-companion-X.jpg` | Bevándorlás szigorítása | hu |
-| 199 | `csaladi-kronika-urseta-elott.jpg` | Waikiki űrprogramja 2018-ban | hu |
-| 200 | `csaladi-kronika-urseta-elott-companion-X.jpg` | Waikiki űrprogramja 2018-ban | hu |
-| 201 | `csaladi-kronika-urfelvetel-X.jpg` | A Columbus útja a családi fényképalbumban | hu |
-| 202 | `columbus-csalad-1.jpg` | A Columbus útja a családi fényképalbumban | hu |
-| 203 | `columbus-csalad-2.jpg` | A Columbus útja a családi fényképalbumban | hu |
-| 204 | `csaladi-pillanat-marsjaro-X.jpg` | Chease Young és Elon Musk űrkutatási együttműködése | hu |
-| 205 | `csaladi-pillanat-marsjaro-companion-X.jpg` | Chease Young és Elon Musk űrkutatási együttműködése | hu |
-| 206 | `csaladi-pillanat-tokio-vacsora-X.jpg` | Ázsiai körutazás | hu |
-| 207 | `csaladi-kronika-angkor-X.jpg` | Ázsiai körutazás | hu |
-| 208 | `chease-young-a-vilagkormany-elnoke-lesz-1.jpg` | Chease Young a Világkormány elnöke lesz | hu |
-| 209 | `chease-young-a-vilagkormany-elnoke-lesz-2.jpg` | Chease Young a Világkormány elnöke lesz | hu |
-| 210 | `csaladi-pillanat-oroksegvedelem-X.jpg` | Az első Világkormány intézkedései | hu |
-| 211 | `csaladi-pillanat-oroksegvedelem-companion-X.jpg` | Az első Világkormány intézkedései | hu |
-| 212 | `csaladi-kronika-tengerterkep.jpg` | Óceáni Partnerségi Charta | hu |
-| 213 | `csaladi-kronika-oceanpart.jpg` | Óceáni Partnerségi Charta | hu |
-| 214 | `chease-and-jessica-diplomacy-charter-roundtable-086-X.jpg` | A segélyszállítmányok fogadása az Óceáni Partnerségi Charta keretében | hu |
-| 215 | `chease-and-jessica-contemporary-diplomacy-island-forum-082-X.jpg` | A segélyszállítmányok fogadása az Óceáni Partnerségi Charta keretében | hu |
-| 216 | `chease-and-jessica-diplomacy-maritime-cooperation-094-X.jpg` | A segélyszállítmányok fogadása az Óceáni Partnerségi Charta keretében | hu |
-| 217 | `csaladi-pillanat-kibocsatas-X.jpg` | Gazdaságpolitikai események 2018-ban | hu |
-| 218 | `csaladi-pillanat-kibocsatas-companion.jpg` | Gazdaságpolitikai események 2018-ban | hu |
-| 219 | `gazdasagpolitikai-esemenyek-2018-ban-1-X.jpg` | Gazdaságpolitikai események 2018-ban | hu |
-| 220 | `gazdasagpolitikai-esemenyek-2018-ban-1-companion-X.jpg` | Gazdaságpolitikai események 2018-ban | hu |
-| 221 | `csaladi-pillanat-szavazas-utan.jpg` | Népszavazás 2018 | hu |
-| 222 | `csaladi-pillanat-szavazas-utan-companion-X.jpg` | Népszavazás 2018 | hu |
-| 223 | `nepszavazas-2018-1-X.jpg` | Népszavazás 2018 | hu |
-| 224 | `nepszavazas-2018-1-companion-X.jpg` | Népszavazás 2018 | hu |
-| 225 | `nepszavazas-2018-2-X.jpg` | Népszavazás 2018 | hu |
-| 226 | `nepszavazas-2018-2-companion-X.jpg` | Népszavazás 2018 | hu |
-| 227 | `csaladi-pillanat-muholdteszt.jpg` | Újabb waikiki cégek az űrkutatásban | hu |
-| 228 | `ujabb-waikiki-cegek-az-urkutatasban-1-X.jpg` | Újabb waikiki cégek az űrkutatásban | hu |
-| 229 | `ujabb-waikiki-cegek-az-urkutatasban-1-companion-X.jpg` | Újabb waikiki cégek az űrkutatásban | hu |
-| 230 | `lockheed-martin-1-X.jpg` | Lockheed Martin | hu |
-| 231 | `lockheed-martin-1-companion-X.jpg` | Lockheed Martin | hu |
-| 232 | `arca-space-1-X.jpg` | Arca Space | hu |
-| 233 | `arca-space-1-companion-X.jpg` | Arca Space | hu |
-| 234 | `rocket-lab-1-X.jpg` | Rocket Lab | hu |
-| 235 | `rocket-lab-1-companion-X.jpg` | Rocket Lab | hu |
-| 236 | `lepesek-a-globalis-felmelegedes-ellen-1-X.jpg` | Lépések a globális felmelegedés ellen | hu |
-| 237 | `lepesek-a-globalis-felmelegedes-ellen-1-companion-X.jpg` | Lépések a globális felmelegedés ellen | hu |
-| 238 | `csaladi-pillanat-gat-X.jpg` | Kormányzati beruházások 2019-ben | hu |
-| 239 | `csaladi-pillanat-gat-companion-X.jpg` | Kormányzati beruházások 2019-ben | hu |
-| 240 | `csaladi-pillanat-villamosmegallo-X.jpg` | Waikiki fennállásának 20. évfordulója | hu |
-| 241 | `csaladi-kronika-evfordulo-X.jpg` | Waikiki fennállásának 20. évfordulója | hu |
-| 242 | `chease-and-jessica-contemporary-diplomacy-ceramics-loan-078-X.jpg` | A Nemzeti Múzeum műtárgykölcsönzései a huszadik évfordulón | hu |
-| 243 | `chease-and-jessica-contemporary-state-conservation-medal-013-X.jpg` | A Nemzeti Múzeum műtárgykölcsönzései a huszadik évfordulón | hu |
-| 244 | `csaladi-kronika-portfoliomakett.jpg` | Angelina első iratcsomója az igazgatótanácsban | hu |
-| 245 | `igazgatotanacs-csalad-1-X.jpg` | Angelina első iratcsomója az igazgatótanácsban | hu |
-| 246 | `igazgatotanacs-csalad-2-X.jpg` | Angelina első iratcsomója az igazgatótanácsban | hu |
-| 247 | `igazgatotanacs-csalad-3-X.jpg` | Angelina első iratcsomója az igazgatótanácsban | hu |
-| 248 | `csaladi-kronika-velence.jpg` | Itáliai körút | hu |
-| 249 | `csaladi-pillanat-jelmeztar.jpg` | A Nova Aurelia Királyi Operaház megnyitója | hu |
-| 250 | `a-nova-aurelia-kiralyi-operahaz-megnyitoja-1-X.jpg` | A Nova Aurelia Királyi Operaház megnyitója | hu |
-| 251 | `a-nova-aurelia-kiralyi-operahaz-megnyitoja-1-companion-X.jpg` | A Nova Aurelia Királyi Operaház megnyitója | hu |
-| 252 | `uj-politikai-programterv-1.jpg` | Új politikai programterv | hu |
-| 253 | `fokozott-nemzetkozi-szerepvallalas-1.jpg` | Fokozott nemzetközi szerepvállalás | hu |
-| 254 | `csaladi-pillanat-legikozlekedes-companion-X.jpg` | Környezetvédelem | hu |
-| 255 | `jegybanki-letet-1.jpg` | A jegybank nyilvános tartalékbemutatója | hu |
-| 256 | `jegybanki-letet-2-X.jpg` | A jegybank nyilvános tartalékbemutatója | hu |
-| 257 | `penzugyi-stabilitas-1-companion-X.jpg` | Pénzügyi stabilitás | hu |
-| 258 | `csaladi-pillanat-tanartovabbkepzes.jpg` | Csúcsszínvonalú oktatás | hu |
-| 259 | `csaladi-kronika-iskolai-bemutato-X.jpg` | Csúcsszínvonalú oktatás | hu |
-| 260 | `csaladi-kronika-iskolai-bemutato-companion-X.jpg` | Csúcsszínvonalú oktatás | hu |
-| 261 | `koronavirus-jarvany-1.jpg` | Koronavírus járvány | hu |
-| 262 | `koronavirus-jarvany-1-companion-X.jpg` | Koronavírus járvány | hu |
-| 263 | `kormanyzati-tamogatasok-es-segitsegnyujtas-1.jpg` | Kormányzati támogatások és segítségnyújtás | hu |
-| 264 | `csaladi-kronika-levego-es-erdo.jpg` | Jessica a facsemeték nyomában | hu |
-| 265 | `facsemetek-csalad-1.jpg` | Jessica a facsemeték nyomában | hu |
-| 266 | `facsemetek-csalad-2-X.jpg` | Jessica a facsemeték nyomában | hu |
-| 267 | `facsemetek-csalad-3-X.jpg` | Jessica a facsemeték nyomában | hu |
-| 268 | `csaladi-pillanat-nyari-talalkozo.jpg` | Külföldi látogatások | hu |
-| 269 | `csaladi-kronika-tokio-X.jpg` | Külföldi látogatások | hu |
-| 270 | `UniversalUpscaler_0065c363-bc38-4e23-8d11-1e7a57223fa0.jpg` | Külföldi látogatások | hu |
-| 271 | `csaladi-pillanat-tower.jpg` | Jessica és lányai a Hyde Parkban | hu |
-| 272 | `hyde-park-csalad-1-X.jpg` | Jessica és lányai a Hyde Parkban | hu |
-| 273 | `hyde-park-csalad-2.jpg` | Jessica és lányai a Hyde Parkban | hu |
-| 274 | `csaladi-pillanat-egyetemi-eloadas.jpg` | Chease és Angelina a Szimien-hegységben | hu |
-| 275 | `csaladi-kronika-nairobi.jpg` | Chease és Angelina a Szimien-hegységben | hu |
-| 276 | `szimien-csalad-1-X.jpg` | Chease és Angelina a Szimien-hegységben | hu |
-| 277 | `szimien-csalad-3-X.jpg` | Chease és Angelina a Szimien-hegységben | hu |
-| 278 | `csaladi-kronika-evertekelo-X.jpg` | State of the Nation 2021 | hu |
-| 279 | `csaladi-kronika-evertekelo-companion-X.jpg` | State of the Nation 2021 | hu |
-| 280 | `az-orosz-ukran-haboru-kitorese-1-X.jpg` | Az orosz-ukrán háború kitörése | hu |
-| 281 | `az-orosz-ukran-haboru-kitorese-1-companion-X.jpg` | Az orosz-ukrán háború kitörése | hu |
-| 282 | `waikiki-reakcioja-az-ukrajnai-haborura-1.jpg` | Waikiki reakciója az ukrajnai háborúra | hu |
-| 283 | `gazdasagpolitika-2022-1-X.jpg` | Gazdaságpolitika 2022 | hu |
-| 284 | `gazdasagpolitika-2022-1-companion-X.jpg` | Gazdaságpolitika 2022 | hu |
-| 285 | `koolajexport-es-uzemanyagarstop-1.jpg` | Kőolajexport és üzemanyagárstop | hu |
-| 286 | `csaladi-pillanat-aranytartalek.jpg` | Jegybanki műveletek | hu |
-| 287 | `jegybanki-muveletek-1-X.jpg` | Jegybanki műveletek | hu |
-| 288 | `jegybanki-muveletek-1-companion-X.jpg` | Jegybanki műveletek | hu |
-| 289 | `csaladi-pillanat-gyumolcsimport.jpg` | Élelmiszerimport támogatás | hu |
-| 290 | `elelmiszerimport-tamogatas-1.jpg` | Élelmiszerimport támogatás | hu |
-| 291 | `elelmiszerimport-tamogatas-1-companion-X.jpg` | Élelmiszerimport támogatás | hu |
-| 292 | `chease-and-jessica-contemporary-economy-harbor-bond-028.jpg` | A 2022-es fekete-tengeri gabonamegállapodás és Waikiki élelmiszerimportja | hu |
-| 293 | `stabil-koltsegvetes-1-X.jpg` | Stabil költségvetés | hu |
-| 294 | `stabil-koltsegvetes-1-companion-X.jpg` | Stabil költségvetés | hu |
-| 295 | `szankciok-oroszorszaggal-szemben-1.jpg` | Szankciók Oroszországgal szemben | hu |
-| 296 | `tamogatasok-ukrajnanak-1-X.jpg` | Támogatások Ukrajnának | hu |
-| 297 | `tamogatasok-ukrajnanak-1-companion-X.jpg` | Támogatások Ukrajnának | hu |
-| 298 | `chease-talalkozik-zelenszkijjel-1-X.jpg` | Chease találkozik Zelenszkijjel | hu |
-| 299 | `chease-talalkozik-zelenszkijjel-1-companion-X.jpg` | Chease találkozik Zelenszkijjel | hu |
-| 300 | `csaladi-pillanat-elektronikai-uzem.jpg` | Made in America 2025 program | hu |
-| 301 | `made-in-america-2025-program-1-X.jpg` | Made in America 2025 program | hu |
-| 302 | `made-in-america-2025-program-1-companion-X.jpg` | Made in America 2025 program | hu |
-| 303 | `state-of-the-nation-2023-1.jpg` | State of the Nation 2023 | hu |
-| 304 | `state-of-the-nation-2023-1-companion-X.jpg` | State of the Nation 2023 | hu |
-| 305 | `egyeb-esemenyek-2023-ban-1-X.jpg` | Egyéb események 2023-ban | hu |
-| 306 | `egyeb-esemenyek-2023-ban-1-companion-X.jpg` | Egyéb események 2023-ban | hu |
-| 307 | `csaladi-pillanat-kotvenyek.jpg` | Nemzeti tartalékok átstrukturálása | hu |
-| 308 | `nemzeti-tartalekok-atstrukturalasa-1-companion-X.jpg` | Nemzeti tartalékok átstrukturálása | hu |
-| 309 | `szankciok-kinaval-szemben-1-X.jpg` | Szankciók Kínával szemben | hu |
-| 310 | `szankciok-kinaval-szemben-1-companion-X.jpg` | Szankciók Kínával szemben | hu |
-| 311 | `a-hamas-tamadasa-izrael-ellen-1-X.jpg` | A Hamas támadása Izrael ellen | hu |
-| 312 | `a-hamas-tamadasa-izrael-ellen-1-companion-X.jpg` | A Hamas támadása Izrael ellen | hu |
-| 313 | `waikiki-elso-lepesei-a-nato-fele-1-X.jpg` | Waikiki első lépései a NATO felé | hu |
-| 314 | `waikiki-elso-lepesei-a-nato-fele-1-companion.jpg` | Waikiki első lépései a NATO felé | hu |
-| 315 | `csaladi-kronika-forumcsalad-X.jpg` | Golden Future Forum | hu |
-| 316 | `csaladi-kronika-forumcsalad-companion.jpg` | Golden Future Forum | hu |
-| 317 | `forum-csalad-1.jpg` | Jennifer példája a családi megnyitón | hu |
-| 318 | `forum-csalad-2-X.jpg` | Jennifer példája a családi megnyitón | hu |
-| 319 | `forum-csalad-3-X.jpg` | Jennifer példája a családi megnyitón | hu |
-| 320 | `csaladi-kronika-argentina.jpg` | Javier Milei beiktatása | hu |
-| 321 | `csaladi-kronika-argentina-companion.jpg` | Javier Milei beiktatása | hu |
-| 322 | `csaladi-pillanat-kabinmodell.jpg` | Boeing 7107 repülőgép | hu |
-| 323 | `boeing-7107-repulogep-1-X.jpg` | Boeing 7107 repülőgép | hu |
-| 324 | `csaladi-kronika-aszalyhitel.jpg` | Anya és lánya a Monetáris Tanácsban | hu |
-| 325 | `tanacs-csalad-1-X.jpg` | Anya és lánya a Monetáris Tanácsban | hu |
-| 326 | `tanacs-csalad-2-X.jpg` | Anya és lánya a Monetáris Tanácsban | hu |
-| 327 | `tanacs-csalad-3-X.jpg` | Anya és lánya a Monetáris Tanácsban | hu |
-| 328 | `nato-csatlakozasi-targyalasok-1.jpg` | NATO csatlakozási tárgyalások | hu |
-| 329 | `nato-csatlakozasi-targyalasok-1-companion-X.jpg` | NATO csatlakozási tárgyalások | hu |
-| 330 | `chease-young-es-donald-trump-a-cpac-international-on-1-X.jpg` | Chease Young és Donald Trump a CPAC Internationalön | hu |
-| 331 | `chease-young-es-donald-trump-a-cpac-international-on-1-companion.jpg` | Chease Young és Donald Trump a CPAC Internationalön | hu |
-| 332 | `csaladi-kronika-bazsarozsa-X.jpg` | Családi vacsora a Palazzo Versacében | hu |
-| 333 | `palazzo-csalad-1-X.jpg` | Családi vacsora a Palazzo Versacében | hu |
-| 334 | `palazzo-csalad-2-X.jpg` | Családi vacsora a Palazzo Versacében | hu |
-| 335 | `palazzo-csalad-3-X.jpg` | Családi vacsora a Palazzo Versacében | hu |
-| 336 | `konzuli-egyezseg-1.jpg` | Közös karibi konzuli ügyelet a hurrikánszezonban | hu |
-| 337 | `konzuli-egyezseg-2-X.jpg` | Közös karibi konzuli ügyelet a hurrikánszezonban | hu |
-| 338 | `2024-es-kulpolitikai-evertekelo-1-X.jpg` | 2024-es külpolitikai évértékelő | hu |
-| 339 | `2024-es-kulpolitikai-evertekelo-1-companion-X.jpg` | 2024-es külpolitikai évértékelő | hu |
-| 340 | `izraeli-latogatas-1-X.jpg` | Izraeli látogatás | hu |
-| 341 | `izraeli-latogatas-1-companion-X.jpg` | Izraeli látogatás | hu |
-| 342 | `csaladi-kronika-floridai-est-X.jpg` | Chease és Jessica Mar-a-Lagóba látogatnak | hu |
-| 343 | `csaladi-kronika-floridai-est-companion-X.jpg` | Chease és Jessica Mar-a-Lagóba látogatnak | hu |
-| 344 | `a-koolajkitermeles-kornyezethasznalati-dija-1.jpg` | A kőolajkitermelés környezethasználati díja | hu |
-| 345 | `targyalasok-ukrajnarol-nova-aureliaban-1-X.jpg` | Tárgyalások Ukrajnáról Nova Aureliában | hu |
-| 346 | `targyalasok-ukrajnarol-nova-aureliaban-1-companion-X.jpg` | Tárgyalások Ukrajnáról Nova Aureliában | hu |
-| 347 | `az-international-credit-bank-felvasarlasa-1.jpg` | Az International Credit Bank felvásárlása | hu |
-| 348 | `a-made-in-america-program-beruhazasai-1-X.jpg` | A Made in America program beruházásai | hu |
-| 349 | `a-made-in-america-program-beruhazasai-1-companion-X.jpg` | A Made in America program beruházásai | hu |
-| 350 | `swiss-trade-talks-1.jpg` | A svájci kereskedelmi megállapodás előkészítése | hu |
-| 351 | `swiss-trade-talks-2.jpg` | A svájci kereskedelmi megállapodás előkészítése | hu |
-| 352 | `swiss-delegation-waterfront.jpg` | A svájci kereskedelmi megállapodás előkészítése | hu |
-| 353 | `yemen-press-briefing.jpg` | A jemeni légicsapások | hu |
-| 354 | `a-hormuzi-szoros-es-a-panama-csatorna-1.jpg` | A Hormuzi-szoros és a Panama-csatorna | hu |
-| 355 | `csaladi-kronika-negyedik-julius-X.jpg` | Családi fénykép a washingtoni ünnepségen | hu |
-| 356 | `washingtoni-ebed-csalad-1.jpg` | Családi fénykép a washingtoni ünnepségen | hu |
-| 357 | `washingtoni-ebed-csalad-2-X.jpg` | Családi fénykép a washingtoni ünnepségen | hu |
-| 358 | `sajtobeszelgetes-sydney-sweeneyvel-1.jpg` | Sajtóbeszélgetés Sydney Sweeneyvel | hu |
-| 359 | `sajtobeszelgetes-sydney-sweeneyvel-1-companion-X.jpg` | Sajtóbeszélgetés Sydney Sweeneyvel | hu |
-| 360 | `ukrajna-elso-kotvenykibocsatasa-waikiki-dollarjaban-1-X.jpg` | Ukrajna első kötvénykibocsátása Waikiki dollárjában | hu |
-| 361 | `ukrajna-elso-kotvenykibocsatasa-waikiki-dollarjaban-1-companion-X.jpg` | Ukrajna első kötvénykibocsátása Waikiki dollárjában | hu |
-| 362 | `kakao-alap-1-X.jpg` | Ghánai kakaótermelők előfinanszírozása Waikikiben | hu |
-| 363 | `kakao-alap-2-X.jpg` | Ghánai kakaótermelők előfinanszírozása Waikikiben | hu |
-| 364 | `chease-es-jessica-davosban-1-X.jpg` | Chease és Jessica Davosban | hu |
-| 365 | `chease-es-jessica-davosban-1-companion.jpg` | Chease és Jessica Davosban | hu |
-| 366 | `csaladi-kronika-kertifogadas-X.jpg` | A vőlegény szülei a Hercegi Palotában | hu |
-| 367 | `hercegi-eskuvo-csalad-1-X.jpg` | A vőlegény szülei a Hercegi Palotában | hu |
-| 368 | `hercegi-eskuvo-csalad-3-X.jpg` | A vőlegény szülei a Hercegi Palotában | hu |
-| 369 | `apa-es-fia-a-parlamenti-vita-elott-1.jpg` | Apa és fia a parlamenti vita előtt | hu |
-| 370 | `atlanti-kabel-1-X.jpg` | Portugál és zöld-foki-szigeteki tárgyalások az atlanti adatkábelről | hu |
-| 371 | `atlanti-kabel-2-X.jpg` | Portugál és zöld-foki-szigeteki tárgyalások az atlanti adatkábelről | hu |
-| 372 | `caracas-oil-negotiations-X.jpg` | A caracasi olajmegállapodás | hu |
-| 373 | `caracas-oil-negotiations-companion-X.jpg` | A caracasi olajmegállapodás | hu |
-| 374 | `aszaly-alap-1.jpg` | Uruguayi egyeztetés az aszálykárok közös finanszírozásáról | hu |
-| 375 | `aszaly-alap-2-X.jpg` | Uruguayi egyeztetés az aszálykárok közös finanszírozásáról | hu |
-| 376 | `fuzios-eromu-terve-texasban-1-X.jpg` | Fúziós erőmű terve Texasban | hu |
-| 377 | `fuzios-eromu-terve-texasban-1-companion-X.jpg` | Fúziós erőmű terve Texasban | hu |
-| 378 | `lindsey-graham-bucsuztatasa-1-X.jpg` | Lindsey Graham búcsúztatása | hu |
-| 379 | `lindsey-graham-bucsuztatasa-1-companion-X.jpg` | Lindsey Graham búcsúztatása | hu |
-| 380 | `001-lighthouse-relighting.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
-| 381 | `005-community-mosaic-unveiling-in-a-tiled-underpass-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
-| 382 | `009-marathon-finish-at-a-cobbled-waterfront-square-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
-| 383 | `013-island-choir-rehearsal-in-a-basalt-chapel.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
-| 384 | `017-community-bread-bake-at-a-brick-courtyard-oven-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
-| 385 | `021-opening-bell-at-a-youth-rowing-regatta-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
+| 91 | `haiti-1.jpg` | Port-au-Prince kikötőjének újjáépítése | hu |
+| 92 | `haiti-2.jpg` | Port-au-Prince kikötőjének újjáépítése | hu |
+| 93 | `haiti-3.jpg` | Port-au-Prince kikötőjének újjáépítése | hu |
+| 94 | `csaladi-pillanat-hazateres-X.jpg` | Chease és Jessica űrutazása | hu |
+| 95 | `csaladi-kronika-urallomas-X.jpg` | Chease és Jessica űrutazása | hu |
+| 96 | `p033-1-X.jpg` | Chease és Jessica űrutazása | hu |
+| 97 | `p033-2-X.jpg` | Chease és Jessica űrutazása | hu |
+| 98 | `p034-1-X.jpg` | Chease és Jessica űrutazása | hu |
+| 99 | `p034-2-X.jpg` | Chease és Jessica űrutazása | hu |
+| 100 | `p035-1.jpg` | Észak-koreai látogatás | hu |
+| 101 | `p035-2-X.jpg` | Észak-koreai látogatás | hu |
+| 102 | `p036-1-X.jpg` | Kormányzati változások 2013-ban | hu |
+| 103 | `p036-2-X.jpg` | Kormányzati változások 2013-ban | hu |
+| 104 | `tartomanyi-eskutetel-1-X.jpg` | A tartományi tisztségviselők eskütétele | hu |
+| 105 | `tartomanyi-eskutetel-2-X.jpg` | A tartományi tisztségviselők eskütétele | hu |
+| 106 | `csaladi-pillanat-addisz-abeba-X.jpg` | Az Egyesült Afrikai Nemzetek létrejötte | hu |
+| 107 | `p037-1-X.jpg` | Az Egyesült Afrikai Nemzetek létrejötte | hu |
+| 108 | `p037-2-X.jpg` | Az Egyesült Afrikai Nemzetek létrejötte | hu |
+| 109 | `csaladi-pillanat-kerteszkonyv-X.jpg` | A Hercegi Palota üvegháza | hu |
+| 110 | `csaladi-kronika-csillagvizsgalo-X.jpg` | A Hercegi Palota üvegháza | hu |
+| 111 | `uveghaz-csalad-1-X.jpg` | A Hercegi Palota üvegháza | hu |
+| 112 | `uveghaz-csalad-2-X.jpg` | A Hercegi Palota üvegháza | hu |
+| 113 | `csaladi-pillanat-svedorszag-X.jpg` | Chease és Jessica magánélete | hu |
+| 114 | `csaladi-kronika-emirsegek-X.jpg` | Chease és Jessica magánélete | hu |
+| 115 | `p038-1-X.jpg` | Chease és Jessica magánélete | hu |
+| 116 | `p038-2-X.jpg` | Chease és Jessica magánélete | hu |
+| 117 | `csaladi-pillanat-kiallitasrendezes.jpg` | Kulturális események Chease és Jessica életében | hu |
+| 118 | `csaladi-pillanat-hangstudio-X.jpg` | Kulturális események Chease és Jessica életében | hu |
+| 119 | `csaladi-kronika-villaepites.jpg` | Kulturális események Chease és Jessica életében | hu |
+| 120 | `csaladi-kronika-forgatasi-szunet-X.jpg` | Kulturális események Chease és Jessica életében | hu |
+| 121 | `p039-1-X.jpg` | Kulturális események Chease és Jessica életében | hu |
+| 122 | `p039-2-X.jpg` | Kulturális események Chease és Jessica életében | hu |
+| 123 | `p040-1-X.jpg` | Az életelixír bemutatása | hu |
+| 124 | `p040-2-X.jpg` | Az életelixír bemutatása | hu |
+| 125 | `csaladi-pillanat-elso-ulesrend-X.jpg` | A kormány átalakulása 2015-ben | hu |
+| 126 | `csaladi-kronika-szenatus.jpg` | A kormány átalakulása 2015-ben | hu |
+| 127 | `p041-1-X.jpg` | A kormány átalakulása 2015-ben | hu |
+| 128 | `p041-2-v2-X.jpg` | A kormány átalakulása 2015-ben | hu |
+| 129 | `csaladi-pillanat-szeminariumi-szunet-X.jpg` | Chease és Jessica az egyetemi katedrán | hu |
+| 130 | `csaladi-kronika-banki-gyakorlat.jpg` | Chease és Jessica az egyetemi katedrán | hu |
+| 131 | `chease-and-jessica-contemporary-policy-coastal-restoration-063.jpg` | Waikiki partvédelmi tervei a 2015-ös párizsi klímaegyezmény után | hu |
+| 132 | `udulokulcs-csalad-2.jpg` | Az üdülő kulcsa a januári évértékelőn | hu |
+| 133 | `udulokulcs-csalad-3-X.jpg` | Az üdülő kulcsa a januári évértékelőn | hu |
+| 134 | `csaladi-kronika-vilagkiallitas-X.jpg` | Jelentős események 2016-ban | hu |
+| 135 | `p042-1-X.jpg` | Jelentős események 2016-ban | hu |
+| 136 | `p042-2-X.jpg` | Jelentős események 2016-ban | hu |
+| 137 | `kikotobejaras-csalad-2.jpg` | Helyszíni bejárás a kereskedelmi kikötőben | hu |
+| 138 | `csaladi-pillanat-hajohid.jpg` | Az MSC Atlantica | hu |
+| 139 | `csaladi-kronika-probahajozas-X.jpg` | Az MSC Atlantica | hu |
+| 140 | `p043-1-X.jpg` | Az MSC Atlantica | hu |
+| 141 | `p043-2-X.jpg` | Az MSC Atlantica | hu |
+| 142 | `csaladi-kronika-nepszavazas-X.jpg` | Népszavazás 2016 | hu |
+| 143 | `p044-1-X.jpg` | Népszavazás 2016 | hu |
+| 144 | `nepszavazas-2016-1-X.jpg` | Népszavazás 2016 | hu |
+| 145 | `nepszavazas-2016-1-companion-X.jpg` | Népszavazás 2016 | hu |
+| 146 | `koreai-csucstalalkozo-1.jpg` | Koreai csúcstalálkozó | hu |
+| 147 | `koreai-csucstalalkozo-1-companion.jpg` | Koreai csúcstalálkozó | hu |
+| 148 | `beruhazasok-elon-muskkal-es-warren-buffettel-1-X.jpg` | Beruházások Elon Muskkal és Warren Buffettel | hu |
+| 149 | `beruhazasok-elon-muskkal-es-warren-buffettel-1-companion-X.jpg` | Beruházások Elon Muskkal és Warren Buffettel | hu |
+| 150 | `beruhazasok-elon-muskkal-es-warren-buffettel-2-X.jpg` | Beruházások Elon Muskkal és Warren Buffettel | hu |
+| 151 | `beruhazasok-elon-muskkal-es-warren-buffettel-2-companion-X.jpg` | Beruházások Elon Muskkal és Warren Buffettel | hu |
+| 152 | `travel-expo-2016-1.jpg` | Travel Expo 2016 | hu |
+| 153 | `travel-expo-2016-1-companion-X.jpg` | Travel Expo 2016 | hu |
+| 154 | `csaladi-pillanat-urkabinszimulator.jpg` | Travel Expo 2016 | hu |
+| 155 | `csaladi-kronika-utazasiexpo.jpg` | Travel Expo 2016 | hu |
+| 156 | `csaladi-pillanat-egyetemi-dij-X.jpg` | Raimondo Chease | hu |
+| 157 | `csaladi-pillanat-egyetemi-dij-companion.jpg` | Raimondo Chease | hu |
+| 158 | `csaladi-pillanat-hazimozi.jpg` | Angelina Chease | hu |
+| 159 | `csaladi-kronika-angelina-tanulmanyai.jpg` | Angelina Chease | hu |
+| 160 | `csaladi-pillanat-hangproba-X.jpg` | Jennifer Chease | hu |
+| 161 | `csaladi-kronika-muhely-X.jpg` | Jennifer Chease | hu |
+| 162 | `csaladi-pillanat-miapolis.jpg` | Nagyszabású építkezések | hu |
+| 163 | `csaladi-pillanat-miapolis-companion-X.jpg` | Nagyszabású építkezések | hu |
+| 164 | `donald-trump-lett-az-usa-elnoke-1-X.jpg` | Donald Trump lett az USA elnöke | hu |
+| 165 | `donald-trump-lett-az-usa-elnoke-1-companion-X.jpg` | Donald Trump lett az USA elnöke | hu |
+| 166 | `donald-trump-lett-az-usa-elnoke-2-X.jpg` | Donald Trump lett az USA elnöke | hu |
+| 167 | `donald-trump-lett-az-usa-elnoke-2-companion.jpg` | Donald Trump lett az USA elnöke | hu |
+| 168 | `donald-trump-intezkedesei-1-X.jpg` | Donald Trump intézkedései | hu |
+| 169 | `donald-trump-intezkedesei-1-companion-X.jpg` | Donald Trump intézkedései | hu |
+| 170 | `klimapolitika-1-X.jpg` | Klímapolitika | hu |
+| 171 | `klimapolitika-1-companion-X.jpg` | Klímapolitika | hu |
+| 172 | `hadaszati-merfoldkovek-2017-ben-1-X.jpg` | Hadászati mérföldkövek 2017-ben | hu |
+| 173 | `hadaszati-merfoldkovek-2017-ben-1-companion-X.jpg` | Hadászati mérföldkövek 2017-ben | hu |
+| 174 | `vedelmi-koltsegvetes-1-X.jpg` | Védelmi költségvetés | hu |
+| 175 | `vedelmi-koltsegvetes-1-companion-X.jpg` | Védelmi költségvetés | hu |
+| 176 | `csaladi-pillanat-esti-beszed-X.jpg` | Raimondo lett Waikiki diktátora | hu |
+| 177 | `csaladi-kronika-eskutetel-X.jpg` | Raimondo lett Waikiki diktátora | hu |
+| 178 | `csaladi-kronika-kinevezes.jpg` | Új kormánytagok kinevezése | hu |
+| 179 | `csaladi-kronika-kinevezes-companion.jpg` | Új kormánytagok kinevezése | hu |
+| 180 | `csaladi-pillanat-tolmacsfulke-X.jpg` | Jessica és Selena első konzuli munkanapja | hu |
+| 181 | `konzulpar-csalad-1-X.jpg` | Jessica és Selena első konzuli munkanapja | hu |
+| 182 | `konzulpar-csalad-2-X.jpg` | Jessica és Selena első konzuli munkanapja | hu |
+| 183 | `konzulpar-csalad-3-X.jpg` | Jessica és Selena első konzuli munkanapja | hu |
+| 184 | `csaladi-kronika-luxemburg-X.jpg` | Luxemburgi látogatás | hu |
+| 185 | `csaladi-kronika-luxemburg-companion-X.jpg` | Luxemburgi látogatás | hu |
+| 186 | `csaladi-pillanat-egyetemi-muhely-X.jpg` | Magánegyetemek Waikikin | hu |
+| 187 | `csaladi-pillanat-egyetemi-muhely-companion-X.jpg` | Magánegyetemek Waikikin | hu |
+| 188 | `csaladi-kronika-hajogyar.jpg` | Kormányzati beruházások 2017-től | hu |
+| 189 | `csaladi-kronika-hajogyar-companion-X.jpg` | Kormányzati beruházások 2017-től | hu |
+| 190 | `csaladi-kronika-alagutterv-X.jpg` | Alagutak a Karib-tenger alatt | hu |
+| 191 | `csaladi-kronika-alagutterv-companion-X.jpg` | Alagutak a Karib-tenger alatt | hu |
+| 192 | `nepszavazas-2017-1-X.jpg` | Népszavazás 2017 | hu |
+| 193 | `nepszavazas-2017-1-companion-X.jpg` | Népszavazás 2017 | hu |
+| 194 | `megbizolevelek-1-X.jpg` | Két szigetország nagykövetének fogadása | hu |
+| 195 | `megbizolevelek-2-X.jpg` | Két szigetország nagykövetének fogadása | hu |
+| 196 | `csaladi-kronika-kereskedelmi-ut.jpg` | Szabadkereskedelmi Egyezmény | hu |
+| 197 | `csaladi-kronika-kereskedelmi-ut-companion.jpg` | Szabadkereskedelmi Egyezmény | hu |
+| 198 | `csaladi-pillanat-negy-nap.jpg` | Négynapos munkahét | hu |
+| 199 | `csaladi-pillanat-negy-nap-companion-X.jpg` | Négynapos munkahét | hu |
+| 200 | `csaladi-pillanat-allampolgarsag-X.jpg` | Bevándorlás szigorítása | hu |
+| 201 | `csaladi-pillanat-allampolgarsag-companion-X.jpg` | Bevándorlás szigorítása | hu |
+| 202 | `csaladi-kronika-urseta-elott.jpg` | Waikiki űrprogramja 2018-ban | hu |
+| 203 | `csaladi-kronika-urseta-elott-companion-X.jpg` | Waikiki űrprogramja 2018-ban | hu |
+| 204 | `csaladi-kronika-urfelvetel-X.jpg` | A Columbus útja a családi fényképalbumban | hu |
+| 205 | `columbus-csalad-1.jpg` | A Columbus útja a családi fényképalbumban | hu |
+| 206 | `columbus-csalad-2.jpg` | A Columbus útja a családi fényképalbumban | hu |
+| 207 | `csaladi-pillanat-marsjaro-X.jpg` | Chease Young és Elon Musk űrkutatási együttműködése | hu |
+| 208 | `csaladi-pillanat-marsjaro-companion-X.jpg` | Chease Young és Elon Musk űrkutatási együttműködése | hu |
+| 209 | `csaladi-pillanat-tokio-vacsora-X.jpg` | Ázsiai körutazás | hu |
+| 210 | `csaladi-kronika-angkor-X.jpg` | Ázsiai körutazás | hu |
+| 211 | `chease-young-a-vilagkormany-elnoke-lesz-1.jpg` | Chease Young a Világkormány elnöke lesz | hu |
+| 212 | `chease-young-a-vilagkormany-elnoke-lesz-2.jpg` | Chease Young a Világkormány elnöke lesz | hu |
+| 213 | `aurelia-1.jpg` | A kis államok küldöttségei az alapító csúcstalálkozón | hu |
+| 214 | `aurelia-2.jpg` | A kis államok küldöttségei az alapító csúcstalálkozón | hu |
+| 215 | `aurelia-3.jpg` | A kis államok küldöttségei az alapító csúcstalálkozón | hu |
+| 216 | `csaladi-pillanat-oroksegvedelem-X.jpg` | Az első Világkormány intézkedései | hu |
+| 217 | `csaladi-pillanat-oroksegvedelem-companion-X.jpg` | Az első Világkormány intézkedései | hu |
+| 218 | `csaladi-kronika-tengerterkep.jpg` | Óceáni Partnerségi Charta | hu |
+| 219 | `csaladi-kronika-oceanpart.jpg` | Óceáni Partnerségi Charta | hu |
+| 220 | `chease-and-jessica-diplomacy-charter-roundtable-086-X.jpg` | A segélyszállítmányok fogadása az Óceáni Partnerségi Charta keretében | hu |
+| 221 | `chease-and-jessica-contemporary-diplomacy-island-forum-082-X.jpg` | A segélyszállítmányok fogadása az Óceáni Partnerségi Charta keretében | hu |
+| 222 | `chease-and-jessica-diplomacy-maritime-cooperation-094-X.jpg` | A segélyszállítmányok fogadása az Óceáni Partnerségi Charta keretében | hu |
+| 223 | `csaladi-pillanat-kibocsatas-X.jpg` | Gazdaságpolitikai események 2018-ban | hu |
+| 224 | `csaladi-pillanat-kibocsatas-companion.jpg` | Gazdaságpolitikai események 2018-ban | hu |
+| 225 | `gazdasagpolitikai-esemenyek-2018-ban-1-X.jpg` | Gazdaságpolitikai események 2018-ban | hu |
+| 226 | `gazdasagpolitikai-esemenyek-2018-ban-1-companion-X.jpg` | Gazdaságpolitikai események 2018-ban | hu |
+| 227 | `csaladi-pillanat-szavazas-utan.jpg` | Népszavazás 2018 | hu |
+| 228 | `csaladi-pillanat-szavazas-utan-companion-X.jpg` | Népszavazás 2018 | hu |
+| 229 | `nepszavazas-2018-1-X.jpg` | Népszavazás 2018 | hu |
+| 230 | `nepszavazas-2018-1-companion-X.jpg` | Népszavazás 2018 | hu |
+| 231 | `nepszavazas-2018-2-X.jpg` | Népszavazás 2018 | hu |
+| 232 | `nepszavazas-2018-2-companion-X.jpg` | Népszavazás 2018 | hu |
+| 233 | `csaladi-pillanat-muholdteszt.jpg` | Újabb waikiki cégek az űrkutatásban | hu |
+| 234 | `ujabb-waikiki-cegek-az-urkutatasban-1-X.jpg` | Újabb waikiki cégek az űrkutatásban | hu |
+| 235 | `ujabb-waikiki-cegek-az-urkutatasban-1-companion-X.jpg` | Újabb waikiki cégek az űrkutatásban | hu |
+| 236 | `lockheed-martin-1-X.jpg` | Lockheed Martin | hu |
+| 237 | `lockheed-martin-1-companion-X.jpg` | Lockheed Martin | hu |
+| 238 | `arca-space-1-X.jpg` | Arca Space | hu |
+| 239 | `arca-space-1-companion-X.jpg` | Arca Space | hu |
+| 240 | `rocket-lab-1-X.jpg` | Rocket Lab | hu |
+| 241 | `rocket-lab-1-companion-X.jpg` | Rocket Lab | hu |
+| 242 | `lepesek-a-globalis-felmelegedes-ellen-1-X.jpg` | Lépések a globális felmelegedés ellen | hu |
+| 243 | `lepesek-a-globalis-felmelegedes-ellen-1-companion-X.jpg` | Lépések a globális felmelegedés ellen | hu |
+| 244 | `csaladi-pillanat-gat-X.jpg` | Kormányzati beruházások 2019-ben | hu |
+| 245 | `csaladi-pillanat-gat-companion-X.jpg` | Kormányzati beruházások 2019-ben | hu |
+| 246 | `csaladi-pillanat-villamosmegallo-X.jpg` | Waikiki fennállásának 20. évfordulója | hu |
+| 247 | `csaladi-kronika-evfordulo-X.jpg` | Waikiki fennállásának 20. évfordulója | hu |
+| 248 | `chease-and-jessica-contemporary-diplomacy-ceramics-loan-078-X.jpg` | A Nemzeti Múzeum műtárgykölcsönzései a huszadik évfordulón | hu |
+| 249 | `chease-and-jessica-contemporary-state-conservation-medal-013-X.jpg` | A Nemzeti Múzeum műtárgykölcsönzései a huszadik évfordulón | hu |
+| 250 | `csaladi-kronika-portfoliomakett.jpg` | Angelina első iratcsomója az igazgatótanácsban | hu |
+| 251 | `igazgatotanacs-csalad-1-X.jpg` | Angelina első iratcsomója az igazgatótanácsban | hu |
+| 252 | `igazgatotanacs-csalad-2-X.jpg` | Angelina első iratcsomója az igazgatótanácsban | hu |
+| 253 | `igazgatotanacs-csalad-3-X.jpg` | Angelina első iratcsomója az igazgatótanácsban | hu |
+| 254 | `csaladi-kronika-velence.jpg` | Itáliai körút | hu |
+| 255 | `csaladi-pillanat-jelmeztar.jpg` | A Nova Aurelia Királyi Operaház megnyitója | hu |
+| 256 | `a-nova-aurelia-kiralyi-operahaz-megnyitoja-1-X.jpg` | A Nova Aurelia Királyi Operaház megnyitója | hu |
+| 257 | `a-nova-aurelia-kiralyi-operahaz-megnyitoja-1-companion-X.jpg` | A Nova Aurelia Királyi Operaház megnyitója | hu |
+| 258 | `uj-politikai-programterv-1.jpg` | Új politikai programterv | hu |
+| 259 | `fokozott-nemzetkozi-szerepvallalas-1.jpg` | Fokozott nemzetközi szerepvállalás | hu |
+| 260 | `csaladi-pillanat-legikozlekedes-companion-X.jpg` | Környezetvédelem | hu |
+| 261 | `jegybanki-letet-1.jpg` | A jegybank nyilvános tartalékbemutatója | hu |
+| 262 | `jegybanki-letet-2-X.jpg` | A jegybank nyilvános tartalékbemutatója | hu |
+| 263 | `penzugyi-stabilitas-1-companion-X.jpg` | Pénzügyi stabilitás | hu |
+| 264 | `csaladi-pillanat-tanartovabbkepzes.jpg` | Csúcsszínvonalú oktatás | hu |
+| 265 | `csaladi-kronika-iskolai-bemutato-X.jpg` | Csúcsszínvonalú oktatás | hu |
+| 266 | `csaladi-kronika-iskolai-bemutato-companion-X.jpg` | Csúcsszínvonalú oktatás | hu |
+| 267 | `koronavirus-jarvany-1.jpg` | Koronavírus járvány | hu |
+| 268 | `koronavirus-jarvany-1-companion-X.jpg` | Koronavírus járvány | hu |
+| 269 | `kormanyzati-tamogatasok-es-segitsegnyujtas-1.jpg` | Kormányzati támogatások és segítségnyújtás | hu |
+| 270 | `csaladi-kronika-levego-es-erdo.jpg` | Jessica a facsemeték nyomában | hu |
+| 271 | `facsemetek-csalad-1.jpg` | Jessica a facsemeték nyomában | hu |
+| 272 | `facsemetek-csalad-2-X.jpg` | Jessica a facsemeték nyomában | hu |
+| 273 | `facsemetek-csalad-3-X.jpg` | Jessica a facsemeték nyomában | hu |
+| 274 | `csaladi-pillanat-nyari-talalkozo.jpg` | Külföldi látogatások | hu |
+| 275 | `csaladi-kronika-tokio-X.jpg` | Külföldi látogatások | hu |
+| 276 | `UniversalUpscaler_0065c363-bc38-4e23-8d11-1e7a57223fa0.jpg` | Külföldi látogatások | hu |
+| 277 | `csaladi-pillanat-tower.jpg` | Jessica és lányai a Hyde Parkban | hu |
+| 278 | `hyde-park-csalad-1-X.jpg` | Jessica és lányai a Hyde Parkban | hu |
+| 279 | `hyde-park-csalad-2.jpg` | Jessica és lányai a Hyde Parkban | hu |
+| 280 | `csaladi-pillanat-egyetemi-eloadas.jpg` | Chease és Angelina a Szimien-hegységben | hu |
+| 281 | `csaladi-kronika-nairobi.jpg` | Chease és Angelina a Szimien-hegységben | hu |
+| 282 | `szimien-csalad-1-X.jpg` | Chease és Angelina a Szimien-hegységben | hu |
+| 283 | `szimien-csalad-3-X.jpg` | Chease és Angelina a Szimien-hegységben | hu |
+| 284 | `csaladi-kronika-evertekelo-X.jpg` | State of the Nation 2021 | hu |
+| 285 | `csaladi-kronika-evertekelo-companion-X.jpg` | State of the Nation 2021 | hu |
+| 286 | `az-orosz-ukran-haboru-kitorese-1-X.jpg` | Az orosz-ukrán háború kitörése | hu |
+| 287 | `az-orosz-ukran-haboru-kitorese-1-companion-X.jpg` | Az orosz-ukrán háború kitörése | hu |
+| 288 | `waikiki-reakcioja-az-ukrajnai-haborura-1.jpg` | Waikiki reakciója az ukrajnai háborúra | hu |
+| 289 | `gazdasagpolitika-2022-1-X.jpg` | Gazdaságpolitika 2022 | hu |
+| 290 | `gazdasagpolitika-2022-1-companion-X.jpg` | Gazdaságpolitika 2022 | hu |
+| 291 | `koolajexport-es-uzemanyagarstop-1.jpg` | Kőolajexport és üzemanyagárstop | hu |
+| 292 | `csaladi-pillanat-aranytartalek.jpg` | Jegybanki műveletek | hu |
+| 293 | `jegybanki-muveletek-1-X.jpg` | Jegybanki műveletek | hu |
+| 294 | `jegybanki-muveletek-1-companion-X.jpg` | Jegybanki műveletek | hu |
+| 295 | `csaladi-pillanat-gyumolcsimport.jpg` | Élelmiszerimport támogatás | hu |
+| 296 | `elelmiszerimport-tamogatas-1.jpg` | Élelmiszerimport támogatás | hu |
+| 297 | `elelmiszerimport-tamogatas-1-companion-X.jpg` | Élelmiszerimport támogatás | hu |
+| 298 | `chease-and-jessica-contemporary-economy-harbor-bond-028.jpg` | A 2022-es fekete-tengeri gabonamegállapodás és Waikiki élelmiszerimportja | hu |
+| 299 | `stabil-koltsegvetes-1-X.jpg` | Stabil költségvetés | hu |
+| 300 | `stabil-koltsegvetes-1-companion-X.jpg` | Stabil költségvetés | hu |
+| 301 | `szankciok-oroszorszaggal-szemben-1.jpg` | Szankciók Oroszországgal szemben | hu |
+| 302 | `tamogatasok-ukrajnanak-1-X.jpg` | Támogatások Ukrajnának | hu |
+| 303 | `tamogatasok-ukrajnanak-1-companion-X.jpg` | Támogatások Ukrajnának | hu |
+| 304 | `caribbean-1.jpg` | Családi pohárköszöntő az afrikai együttműködés tiszteletére | hu |
+| 305 | `caribbean-2.jpg` | Családi pohárköszöntő az afrikai együttműködés tiszteletére | hu |
+| 306 | `caribbean-3.jpg` | Családi pohárköszöntő az afrikai együttműködés tiszteletére | hu |
+| 307 | `chease-talalkozik-zelenszkijjel-1-X.jpg` | Chease találkozik Zelenszkijjel | hu |
+| 308 | `chease-talalkozik-zelenszkijjel-1-companion-X.jpg` | Chease találkozik Zelenszkijjel | hu |
+| 309 | `csaladi-pillanat-elektronikai-uzem.jpg` | Made in America 2025 program | hu |
+| 310 | `made-in-america-2025-program-1-X.jpg` | Made in America 2025 program | hu |
+| 311 | `made-in-america-2025-program-1-companion-X.jpg` | Made in America 2025 program | hu |
+| 312 | `state-of-the-nation-2023-1.jpg` | State of the Nation 2023 | hu |
+| 313 | `state-of-the-nation-2023-1-companion-X.jpg` | State of the Nation 2023 | hu |
+| 314 | `egyeb-esemenyek-2023-ban-1-X.jpg` | Egyéb események 2023-ban | hu |
+| 315 | `egyeb-esemenyek-2023-ban-1-companion-X.jpg` | Egyéb események 2023-ban | hu |
+| 316 | `csaladi-pillanat-kotvenyek.jpg` | Nemzeti tartalékok átstrukturálása | hu |
+| 317 | `nemzeti-tartalekok-atstrukturalasa-1-companion-X.jpg` | Nemzeti tartalékok átstrukturálása | hu |
+| 318 | `szankciok-kinaval-szemben-1-X.jpg` | Szankciók Kínával szemben | hu |
+| 319 | `szankciok-kinaval-szemben-1-companion-X.jpg` | Szankciók Kínával szemben | hu |
+| 320 | `a-hamas-tamadasa-izrael-ellen-1-X.jpg` | A Hamas támadása Izrael ellen | hu |
+| 321 | `a-hamas-tamadasa-izrael-ellen-1-companion-X.jpg` | A Hamas támadása Izrael ellen | hu |
+| 322 | `waikiki-elso-lepesei-a-nato-fele-1-X.jpg` | Waikiki első lépései a NATO felé | hu |
+| 323 | `waikiki-elso-lepesei-a-nato-fele-1-companion.jpg` | Waikiki első lépései a NATO felé | hu |
+| 324 | `csaladi-kronika-forumcsalad-X.jpg` | Golden Future Forum | hu |
+| 325 | `csaladi-kronika-forumcsalad-companion.jpg` | Golden Future Forum | hu |
+| 326 | `forum-csalad-1.jpg` | Jennifer példája a családi megnyitón | hu |
+| 327 | `forum-csalad-2-X.jpg` | Jennifer példája a családi megnyitón | hu |
+| 328 | `forum-csalad-3-X.jpg` | Jennifer példája a családi megnyitón | hu |
+| 329 | `csaladi-kronika-argentina.jpg` | Javier Milei beiktatása | hu |
+| 330 | `csaladi-kronika-argentina-companion.jpg` | Javier Milei beiktatása | hu |
+| 331 | `csaladi-pillanat-kabinmodell.jpg` | Boeing 7107 repülőgép | hu |
+| 332 | `boeing-7107-repulogep-1-X.jpg` | Boeing 7107 repülőgép | hu |
+| 333 | `csaladi-kronika-aszalyhitel.jpg` | Anya és lánya a Monetáris Tanácsban | hu |
+| 334 | `tanacs-csalad-1-X.jpg` | Anya és lánya a Monetáris Tanácsban | hu |
+| 335 | `tanacs-csalad-2-X.jpg` | Anya és lánya a Monetáris Tanácsban | hu |
+| 336 | `tanacs-csalad-3-X.jpg` | Anya és lánya a Monetáris Tanácsban | hu |
+| 337 | `nato-csatlakozasi-targyalasok-1.jpg` | NATO csatlakozási tárgyalások | hu |
+| 338 | `nato-csatlakozasi-targyalasok-1-companion-X.jpg` | NATO csatlakozási tárgyalások | hu |
+| 339 | `chease-young-es-donald-trump-a-cpac-international-on-1-X.jpg` | Chease Young és Donald Trump a CPAC Internationalön | hu |
+| 340 | `chease-young-es-donald-trump-a-cpac-international-on-1-companion.jpg` | Chease Young és Donald Trump a CPAC Internationalön | hu |
+| 341 | `csaladi-kronika-bazsarozsa-X.jpg` | Családi vacsora a Palazzo Versacében | hu |
+| 342 | `palazzo-csalad-1-X.jpg` | Családi vacsora a Palazzo Versacében | hu |
+| 343 | `palazzo-csalad-2-X.jpg` | Családi vacsora a Palazzo Versacében | hu |
+| 344 | `palazzo-csalad-3-X.jpg` | Családi vacsora a Palazzo Versacében | hu |
+| 345 | `konzuli-egyezseg-1.jpg` | Közös karibi konzuli ügyelet a hurrikánszezonban | hu |
+| 346 | `konzuli-egyezseg-2-X.jpg` | Közös karibi konzuli ügyelet a hurrikánszezonban | hu |
+| 347 | `2024-es-kulpolitikai-evertekelo-1-X.jpg` | 2024-es külpolitikai évértékelő | hu |
+| 348 | `2024-es-kulpolitikai-evertekelo-1-companion-X.jpg` | 2024-es külpolitikai évértékelő | hu |
+| 349 | `izraeli-latogatas-1-X.jpg` | Izraeli látogatás | hu |
+| 350 | `izraeli-latogatas-1-companion-X.jpg` | Izraeli látogatás | hu |
+| 351 | `csaladi-kronika-floridai-est-X.jpg` | Chease és Jessica Mar-a-Lagóba látogatnak | hu |
+| 352 | `csaladi-kronika-floridai-est-companion-X.jpg` | Chease és Jessica Mar-a-Lagóba látogatnak | hu |
+| 353 | `a-koolajkitermeles-kornyezethasznalati-dija-1.jpg` | A kőolajkitermelés környezethasználati díja | hu |
+| 354 | `targyalasok-ukrajnarol-nova-aureliaban-1-X.jpg` | Tárgyalások Ukrajnáról Nova Aureliában | hu |
+| 355 | `targyalasok-ukrajnarol-nova-aureliaban-1-companion-X.jpg` | Tárgyalások Ukrajnáról Nova Aureliában | hu |
+| 356 | `az-international-credit-bank-felvasarlasa-1.jpg` | Az International Credit Bank felvásárlása | hu |
+| 357 | `a-made-in-america-program-beruhazasai-1-X.jpg` | A Made in America program beruházásai | hu |
+| 358 | `a-made-in-america-program-beruhazasai-1-companion-X.jpg` | A Made in America program beruházásai | hu |
+| 359 | `swiss-trade-talks-1.jpg` | A svájci kereskedelmi megállapodás előkészítése | hu |
+| 360 | `swiss-trade-talks-2.jpg` | A svájci kereskedelmi megállapodás előkészítése | hu |
+| 361 | `swiss-delegation-waterfront.jpg` | A svájci kereskedelmi megállapodás előkészítése | hu |
+| 362 | `yemen-press-briefing.jpg` | A jemeni légicsapások | hu |
+| 363 | `a-hormuzi-szoros-es-a-panama-csatorna-1.jpg` | A Hormuzi-szoros és a Panama-csatorna | hu |
+| 364 | `csaladi-kronika-negyedik-julius-X.jpg` | Családi fénykép a washingtoni ünnepségen | hu |
+| 365 | `washingtoni-ebed-csalad-1.jpg` | Családi fénykép a washingtoni ünnepségen | hu |
+| 366 | `washingtoni-ebed-csalad-2-X.jpg` | Családi fénykép a washingtoni ünnepségen | hu |
+| 367 | `sajtobeszelgetes-sydney-sweeneyvel-1.jpg` | Sajtóbeszélgetés Sydney Sweeneyvel | hu |
+| 368 | `sajtobeszelgetes-sydney-sweeneyvel-1-companion-X.jpg` | Sajtóbeszélgetés Sydney Sweeneyvel | hu |
+| 369 | `ukrajna-elso-kotvenykibocsatasa-waikiki-dollarjaban-1-X.jpg` | Ukrajna első kötvénykibocsátása Waikiki dollárjában | hu |
+| 370 | `ukrajna-elso-kotvenykibocsatasa-waikiki-dollarjaban-1-companion-X.jpg` | Ukrajna első kötvénykibocsátása Waikiki dollárjában | hu |
+| 371 | `kakao-alap-1-X.jpg` | Ghánai kakaótermelők előfinanszírozása Waikikiben | hu |
+| 372 | `kakao-alap-2-X.jpg` | Ghánai kakaótermelők előfinanszírozása Waikikiben | hu |
+| 373 | `chease-es-jessica-davosban-1-X.jpg` | Chease és Jessica Davosban | hu |
+| 374 | `chease-es-jessica-davosban-1-companion.jpg` | Chease és Jessica Davosban | hu |
+| 375 | `csaladi-kronika-kertifogadas-X.jpg` | A vőlegény szülei a Hercegi Palotában | hu |
+| 376 | `hercegi-eskuvo-csalad-1-X.jpg` | A vőlegény szülei a Hercegi Palotában | hu |
+| 377 | `hercegi-eskuvo-csalad-3-X.jpg` | A vőlegény szülei a Hercegi Palotában | hu |
+| 378 | `apa-es-fia-a-parlamenti-vita-elott-1.jpg` | Apa és fia a parlamenti vita előtt | hu |
+| 379 | `atlanti-kabel-1-X.jpg` | Portugál és zöld-foki-szigeteki tárgyalások az atlanti adatkábelről | hu |
+| 380 | `atlanti-kabel-2-X.jpg` | Portugál és zöld-foki-szigeteki tárgyalások az atlanti adatkábelről | hu |
+| 381 | `caracas-oil-negotiations-X.jpg` | A caracasi olajmegállapodás | hu |
+| 382 | `caracas-oil-negotiations-companion-X.jpg` | A caracasi olajmegállapodás | hu |
+| 383 | `aszaly-alap-1.jpg` | Uruguayi egyeztetés az aszálykárok közös finanszírozásáról | hu |
+| 384 | `aszaly-alap-2-X.jpg` | Uruguayi egyeztetés az aszálykárok közös finanszírozásáról | hu |
+| 385 | `fuzios-eromu-terve-texasban-1-X.jpg` | Fúziós erőmű terve Texasban | hu |
+| 386 | `fuzios-eromu-terve-texasban-1-companion-X.jpg` | Fúziós erőmű terve Texasban | hu |
+| 387 | `lindsey-graham-bucsuztatasa-1-X.jpg` | Lindsey Graham búcsúztatása | hu |
+| 388 | `lindsey-graham-bucsuztatasa-1-companion-X.jpg` | Lindsey Graham búcsúztatása | hu |
+| 389 | `001-lighthouse-relighting.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
+| 390 | `005-community-mosaic-unveiling-in-a-tiled-underpass-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
+| 391 | `009-marathon-finish-at-a-cobbled-waterfront-square-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
+| 392 | `013-island-choir-rehearsal-in-a-basalt-chapel.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
+| 393 | `017-community-bread-bake-at-a-brick-courtyard-oven-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
+| 394 | `021-opening-bell-at-a-youth-rowing-regatta-X.jpg` | Chease és Jessica közösségi és kulturális programjai | hu |
+| 395 | `royal-praia-1.jpg` | A szigeti leágazás sorsa Praiában | hu |
+| 396 | `royal-praia-2.jpg` | A szigeti leágazás sorsa Praiában | hu |
+| 397 | `royal-praia-3.jpg` | A szigeti leágazás sorsa Praiában | hu |
+| 398 | `royal-houston-1.jpg` | A texasi erőmű első tekercse | hu |
+| 399 | `royal-houston-2.jpg` | A texasi erőmű első tekercse | hu |
+| 400 | `royal-houston-3.jpg` | A texasi erőmű első tekercse | hu |
+| 401 | `royal-lisbon-1.jpg` | Lisszabon és Praia élő adásban | hu |
+| 402 | `royal-lisbon-2.jpg` | Lisszabon és Praia élő adásban | hu |
+| 403 | `royal-lisbon-3.jpg` | Lisszabon és Praia élő adásban | hu |
 
 ## Breakdown by Filename Pattern
 
@@ -415,7 +433,7 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 
 - `images/UniversalUpscaler_0065c363-bc38-4e23-8d11-1e7a57223fa0.jpg`
 
-### other `images/` filenames without `-U` (384 files)
+### other `images/` filenames without `-U` (402 files)
 
 - `images/chease-early-economics-X.jpg`
 - `images/chease-stanford.jpg`
@@ -507,6 +525,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/csaladi-kronika-varosunnep-X.jpg`
 - `images/p032-1-X.jpg`
 - `images/p032-2.jpg`
+- `images/haiti-1.jpg`
+- `images/haiti-2.jpg`
+- `images/haiti-3.jpg`
 - `images/csaladi-pillanat-hazateres-X.jpg`
 - `images/csaladi-kronika-urallomas-X.jpg`
 - `images/p033-1-X.jpg`
@@ -626,6 +647,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/csaladi-kronika-angkor-X.jpg`
 - `images/chease-young-a-vilagkormany-elnoke-lesz-1.jpg`
 - `images/chease-young-a-vilagkormany-elnoke-lesz-2.jpg`
+- `images/aurelia-1.jpg`
+- `images/aurelia-2.jpg`
+- `images/aurelia-3.jpg`
 - `images/csaladi-pillanat-oroksegvedelem-X.jpg`
 - `images/csaladi-pillanat-oroksegvedelem-companion-X.jpg`
 - `images/csaladi-kronika-tengerterkep.jpg`
@@ -713,6 +737,9 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/szankciok-oroszorszaggal-szemben-1.jpg`
 - `images/tamogatasok-ukrajnanak-1-X.jpg`
 - `images/tamogatasok-ukrajnanak-1-companion-X.jpg`
+- `images/caribbean-1.jpg`
+- `images/caribbean-2.jpg`
+- `images/caribbean-3.jpg`
 - `images/chease-talalkozik-zelenszkijjel-1-X.jpg`
 - `images/chease-talalkozik-zelenszkijjel-1-companion-X.jpg`
 - `images/csaladi-pillanat-elektronikai-uzem.jpg`
@@ -801,3 +828,12 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/013-island-choir-rehearsal-in-a-basalt-chapel.jpg`
 - `images/017-community-bread-bake-at-a-brick-courtyard-oven-X.jpg`
 - `images/021-opening-bell-at-a-youth-rowing-regatta-X.jpg`
+- `images/royal-praia-1.jpg`
+- `images/royal-praia-2.jpg`
+- `images/royal-praia-3.jpg`
+- `images/royal-houston-1.jpg`
+- `images/royal-houston-2.jpg`
+- `images/royal-houston-3.jpg`
+- `images/royal-lisbon-1.jpg`
+- `images/royal-lisbon-2.jpg`
+- `images/royal-lisbon-3.jpg`
