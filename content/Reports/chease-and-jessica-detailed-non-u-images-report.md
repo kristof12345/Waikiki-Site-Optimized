@@ -6,16 +6,16 @@ Audit of image files referenced on `en/chease-and-jessica-detailed.html` and `hu
 
 | Metric | Count |
 | :--- | ---: |
-| Total content image references (`../images/`) | 410 |
-| Images ending with `-U` | 6 |
-| **Images NOT ending with `-U`** | **404** |
-| — `UniversalUpscaler_*.jpg` (without `-U`) | 2 |
+| Total content image references (`../images/`) | 408 |
+| Images ending with `-U` | 5 |
+| **Images NOT ending with `-U`** | **403** |
+| — `UniversalUpscaler_*.jpg` (without `-U`) | 1 |
 | — other `images/` filenames (without `-U`) | 402 |
-| — Ending with `-X` | 268 |
+| — Ending with `-X` | 267 |
 | — Without `-U` or `-X` suffix | 136 |
-| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 410 (404 non-`-U`, 6 `-U`); `en/` has 4 (1 non-`-U`, 3 `-U`). All `en/` images are a subset of `hu/`. |
+| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 408 (403 non-`-U`, 5 `-U`); `en/` has 2 (0 non-`-U`, 2 `-U`). All `en/` images are a subset of `hu/`. |
 
-> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 404 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
+> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 403 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
 
 ## Complete List (Page Order)
 
@@ -426,14 +426,12 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 401 | `royal-lisbon-1.jpg` | Lisszabon és Praia élő adásban | hu |
 | 402 | `royal-lisbon-2.jpg` | Lisszabon és Praia élő adásban | hu |
 | 403 | `royal-lisbon-3.jpg` | Lisszabon és Praia élő adásban | hu |
-| 404 | `UniversalUpscaler_14c6b937-7f3c-4aa9-aaf7-e06d69d2aa25-X.jpg` | Lisszabon és Praia élő adásban | hu, en |
 
 ## Breakdown by Filename Pattern
 
-### `UniversalUpscaler_*.jpg` without `-U` (2 files)
+### `UniversalUpscaler_*.jpg` without `-U` (1 file)
 
 - `images/UniversalUpscaler_0065c363-bc38-4e23-8d11-1e7a57223fa0.jpg`
-- `images/UniversalUpscaler_14c6b937-7f3c-4aa9-aaf7-e06d69d2aa25-X.jpg`
 
 ### other `images/` filenames without `-U` (402 files)
 
