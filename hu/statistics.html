@@ -7,14 +7,14 @@
     <meta name="theme-color" content="#fbf7f0" />
     <link rel="stylesheet" href="../css/fonts.css" />
     <script>
-        (function(d) {
+        (function (d) {
             var h = d.documentElement;
             h.classList.add('js');
             try {
                 if (localStorage.getItem('isDarkMode') === 'true') h.classList.add('body-dark');
                 if (localStorage.getItem('isAnimationDisabled') === 'true') h.classList.add('no-reveal')
-            } catch (e) {}
-            setTimeout(function() {
+            } catch (e) { }
+            setTimeout(function () {
                 if (!h.classList.contains('reveal-ready')) h.classList.remove('js')
             }, 3500)
         })(document);
@@ -146,7 +146,7 @@
             <div class="hero-content">
                 <span class="hero-eyebrow">Jólét · Statisztika</span>
                 <h1 class="hero-title">Waikiki számokban</h1>
-                <p class="hero-lead">A nemzet növekedésének, vagyonának, munkájának és jólétének animált atlasza. Az 1999. március 10-i alapítástól a 2006-os Brazíliával való egyesülésen át napjainkig ezek a diagramok követik a gazdasági teljesítményt, a tartalékokat, a jövedelmeket, a foglalkoztatást, a közkiadásokat és a jólét eloszlását három tartományban és 212 millió ember körében.</p>
+                <p class="hero-lead">A nemzet növekedésének, vagyonának, munkájának és jólétének interaktív atlasza. Az 1999. március 10-i alapítástól a 2006-os Brazíliával való egyesülésen át napjainkig ezek a diagramok nyomonkövetik a gazdasági teljesítményt, az állami tartalékokat, a jövedelmeket, a foglalkoztatást, a közkiadásokat és a jólét eloszlását három tartományban és 212 millió ember körében.</p>
                 <div class="hero-stats">
                     <div class="stat-item"><span class="stat-number">$41,8T</span><span class="stat-label">Teljes GDP</span></div>
                     <div class="stat-item"><span class="stat-number">212M</span><span class="stat-label">Népesség</span></div>
@@ -169,7 +169,7 @@
         </nav>
         <section id="pulse">
             <h2 class="section-title">Huszonhat év <em>mozgásban</em></h2>
-            <p class="section-intro">Húzza az időcsúszkát vagy indítsa el a lejátszást, és kövesse végig, hogyan vált Waikiki az 1999-ben alapított szigetállamból 41,8 billió dolláros világgazdasági éllovassá.</p>
+            <p class="section-intro">Kövesse végig, hogyan vált Waikiki az 1999-ben alapított szigetállamból 41,8 billió dolláros világgazdasági éllovassá. Az interaktív idővonal azt is megmutatja, hogyan járt együtt a gyors növekedés teljes írástudással, magas foglalkoztatottsággal és hosszú élettartammal.</p>
             <div class="timemachine spotlight-card" id="timeMachine" data-reveal>
                 <div class="tm-header">
                     <div class="tm-year-wrap">
@@ -293,10 +293,10 @@
                             <circle class="gauge-bg" cx="70" cy="70" r="54" pathLength="100" />
                             <circle class="gauge-fg" cx="70" cy="70" r="54" pathLength="100" stroke="url(#gGrad4)" />
                         </svg>
-                        <span class="gauge-text stat-number">88</span>
+                        <span class="gauge-text stat-number">88 év</span>
                     </div>
                     <h3>Várható élettartam</h3>
-                    <p>A nők 88, a férfiak 85 évet élnek az univerzális egészségügy mellett.</p>
+                    <p>A nők 88, a férfiak 85 éves várható élettartama a világ élvonalába tartozik.</p>
                 </div>
             </div>
         </section>
@@ -321,17 +321,15 @@
                 <div class="viz-panel spotlight-card" data-reveal style="--i:1">
                     <div class="panel-head-compact">
                         <h3>Egy főre jutó GDP mérföldkövek (ezer dollár)</h3>
-                        <span class="kpi-chip">+3 028% 1999 óta</span>
                     </div>
                     <div class="bars " id="capitaBars" data-unit="k" data-rows='[["1999", 6.3], ["2005", 28.6], ["2010", 69.8], ["2015", 133], ["2020", 165.9], ["2025", 196.4]]'></div>
                 </div>
                 <div class="viz-panel spotlight-card" data-reveal style="--i:2">
                     <div class="panel-head-compact">
-                        <h3>Növekedési szorzók az alapítás óta</h3>
-                        <span class="kpi-chip kpi-chip--gold">Log skála</span>
+                        <h3>Waikiki Nemzeti Tőzsdeindex (WNX)</h3>
                     </div>
-                    <div class="bars bars-log" id="multipleBars" data-unit="x" data-rows='[["Tartalék (2000-től)", 853], ["Teljes GDP", 557], ["Egy főre jutó GDP", 31], ["Háztartási jövedelem", 13]]'></div>
-                    <p class="note">Az oszlopok logaritmikus skálán jelenítik meg a 13-szoros jövedelem- és a 853-szoros tartalékbővülést.</p>
+                    <p class="stock-readout" id="stockReadout"></p>
+                    <div class="canvas-box canvas-stock"><canvas id="stockChart"></canvas></div>
                 </div>
             </div>
         </section>
@@ -369,7 +367,7 @@
                             <div class="vault-item" data-vault="currencies"><span class="lg lg-d"></span>
                                 <div><strong>359Mrd WUD · Devizák</strong><small>Hitelek, devizák és likviditás</small></div>
                             </div>
-                            <div class="vault-item" data-vault="gold"><span class="lg lg-b"></span>
+                            <div class="vault-item" data-vault="gold"><span class="lg lg-gold"></span>
                                 <div><strong>125Mrd WUD · Arany</strong><small>4 000 tonna fizikai arany</small></div>
                             </div>
                         </div>
@@ -377,8 +375,11 @@
                 </div>
                 <div class="viz-panel spotlight-card" data-reveal>
                     <div class="panel-head-compact">
-                        <h3>Medián háztartási jövedelem (ezer dollár)</h3>
-                        <span class="kpi-chip">$7,9e → $103,8e</span>
+                        <h3 id="incomeChartTitle">Medián háztartási jövedelem (ezer dollár)</h3>
+                        <div class="segmented segmented--sm" role="tablist" aria-label="Háztartási jövedelem diagram nézete">
+                            <button type="button" class="seg-btn is-active" data-income-view="value" role="tab" aria-selected="true">Érték</button>
+                            <button type="button" class="seg-btn" data-income-view="change" role="tab" aria-selected="false">Változás (%)</button>
+                        </div>
                     </div>
                     <div class="canvas-box canvas-short"><canvas id="incomeChart"></canvas></div>
                 </div>
@@ -423,44 +424,44 @@
                                 </linearGradient>
                             </defs>
                             <g class="tf-streams">
-                                <path class="tf-path" data-export="electronics" d="M 188 38 C 310 38, 330 96, 446 96" stroke="#2a8c83" stroke-width="26" fill="none" />
-                                <path class="tf-pulse" data-export="electronics" d="M 188 38 C 310 38, 330 96, 446 96" stroke="#a6f0e8" stroke-width="3" fill="none" />
-                                <path class="tf-path" data-export="energy" d="M 188 88 C 310 88, 330 118, 446 118" stroke="#20a4c8" stroke-width="20" fill="none" />
-                                <path class="tf-pulse" data-export="energy" d="M 188 88 C 310 88, 330 118, 446 118" stroke="#c4f2ff" stroke-width="2.5" fill="none" />
-                                <path class="tf-path" data-export="pharma" d="M 188 134 C 310 134, 330 134, 446 134" stroke="#c95a41" stroke-width="11" fill="none" />
-                                <path class="tf-pulse" data-export="pharma" d="M 188 134 C 310 134, 330 134, 446 134" stroke="#ffd2c4" stroke-width="2" fill="none" />
-                                <path class="tf-path" data-export="aerospace" d="M 188 174 C 310 174, 330 146, 446 146" stroke="#c28a29" stroke-width="11" fill="none" />
-                                <path class="tf-pulse" data-export="aerospace" d="M 188 174 C 310 174, 330 146, 446 146" stroke="#ffe7b3" stroke-width="2" fill="none" />
-                                <path class="tf-path" data-export="machinery" d="M 188 214 C 310 214, 330 158, 446 158" stroke="#1a528f" stroke-width="10" fill="none" />
-                                <path class="tf-pulse" data-export="machinery" d="M 188 214 C 310 214, 330 158, 446 158" stroke="#b8d7f2" stroke-width="2" fill="none" />
-                                <path class="tf-path" data-export="other" d="M 188 260 C 310 260, 330 172, 446 172" stroke="#4e8b5a" stroke-width="18" fill="none" />
-                                <path class="tf-pulse" data-export="other" d="M 188 260 C 310 260, 330 172, 446 172" stroke="#c2f0cc" stroke-width="2.5" fill="none" />
-                                <path class="tf-out-surplus" d="M 464 114 C 560 114, 580 88, 676 88" stroke="url(#tfSurplus)" stroke-width="34" fill="none" />
-                                <path class="tf-pulse tf-pulse-gold" d="M 464 114 C 560 114, 580 88, 676 88" stroke="#fff2cc" stroke-width="3.5" fill="none" />
-                                <path class="tf-out-imports" d="M 464 162 C 560 162, 580 226, 676 226" stroke="url(#tfImports)" stroke-width="48" fill="none" />
-                                <path class="tf-pulse" d="M 464 162 C 560 162, 580 226, 676 226" stroke="#d8ecff" stroke-width="3" fill="none" />
+                                <path class="tf-path" data-export="electronics" d="M 188 40 C 310 40, 330 124, 446 124" stroke="#2a8c83" stroke-width="28" fill="none" />
+                                <path class="tf-pulse" data-export="electronics" d="M 188 40 C 310 40, 330 124, 446 124" stroke="#a6f0e8" stroke-width="3" fill="none" />
+                                <path class="tf-path" data-export="energy" d="M 188 88 C 310 88, 330 148.5, 446 148.5" stroke="#20a4c8" stroke-width="21" fill="none" />
+                                <path class="tf-pulse" data-export="energy" d="M 188 88 C 310 88, 330 148.5, 446 148.5" stroke="#c4f2ff" stroke-width="2.5" fill="none" />
+                                <path class="tf-path" data-export="pharma" d="M 188 136 C 310 136, 330 164.5, 446 164.5" stroke="#c95a41" stroke-width="11" fill="none" />
+                                <path class="tf-pulse" data-export="pharma" d="M 188 136 C 310 136, 330 164.5, 446 164.5" stroke="#ffd2c4" stroke-width="2" fill="none" />
+                                <path class="tf-path" data-export="aerospace" d="M 188 184 C 310 184, 330 175.5, 446 175.5" stroke="#c28a29" stroke-width="11" fill="none" />
+                                <path class="tf-pulse" data-export="aerospace" d="M 188 184 C 310 184, 330 175.5, 446 175.5" stroke="#ffe7b3" stroke-width="2" fill="none" />
+                                <path class="tf-path" data-export="machinery" d="M 188 232 C 310 232, 330 186, 446 186" stroke="#1a528f" stroke-width="10" fill="none" />
+                                <path class="tf-pulse" data-export="machinery" d="M 188 232 C 310 232, 330 186, 446 186" stroke="#b8d7f2" stroke-width="2" fill="none" />
+                                <path class="tf-path" data-export="other" d="M 188 280 C 310 280, 330 200.5, 446 200.5" stroke="#4e8b5a" stroke-width="19" fill="none" />
+                                <path class="tf-pulse" data-export="other" d="M 188 280 C 310 280, 330 200.5, 446 200.5" stroke="#c2f0cc" stroke-width="2.5" fill="none" />
+                                <path class="tf-out-surplus" d="M 464 130.5 C 560 130.5, 580 88, 676 88" stroke="url(#tfSurplus)" stroke-width="41" fill="none" />
+                                <path class="tf-pulse tf-pulse-gold" d="M 464 130.5 C 560 130.5, 580 88, 676 88" stroke="#fff2cc" stroke-width="3.5" fill="none" />
+                                <path class="tf-out-imports" d="M 464 180.5 C 560 180.5, 580 232, 676 232" stroke="url(#tfImports)" stroke-width="59" fill="none" />
+                                <path class="tf-pulse" d="M 464 180.5 C 560 180.5, 580 232, 676 232" stroke="#d8ecff" stroke-width="3" fill="none" />
                             </g>
                             <g class="tf-nodes">
-                                <rect x="14" y="20" width="174" height="36" rx="10" class="tf-node" data-export="electronics" />
-                                <text x="26" y="42" class="tf-label">Elektronika · 28%</text>
-                                <rect x="14" y="70" width="174" height="36" rx="10" class="tf-node" data-export="energy" />
+                                <rect x="14" y="22" width="174" height="36" rx="5" class="tf-node" data-export="electronics" />
+                                <text x="26" y="44" class="tf-label">Elektronika · 28%</text>
+                                <rect x="14" y="70" width="174" height="36" rx="5" class="tf-node" data-export="energy" />
                                 <text x="26" y="92" class="tf-label">Energia · 21%</text>
-                                <rect x="14" y="116" width="174" height="36" rx="10" class="tf-node" data-export="pharma" />
-                                <text x="26" y="138" class="tf-label">Gyógyszer · 11%</text>
-                                <rect x="14" y="156" width="174" height="36" rx="10" class="tf-node" data-export="aerospace" />
-                                <text x="26" y="178" class="tf-label">Űripar és repülés · 11%</text>
-                                <rect x="14" y="196" width="174" height="36" rx="10" class="tf-node" data-export="machinery" />
-                                <text x="26" y="218" class="tf-label">Gépipar · 10%</text>
-                                <rect x="14" y="242" width="174" height="36" rx="10" class="tf-node" data-export="other" />
-                                <text x="26" y="264" class="tf-label">Egyéb · 19%</text>
-                                <rect x="446" y="78" width="18" height="114" rx="9" fill="url(#tfExports)" />
-                                <text x="455" y="64" text-anchor="middle" class="tf-hub-title">Export $1,94T</text>
+                                <rect x="14" y="118" width="174" height="36" rx="5" class="tf-node" data-export="pharma" />
+                                <text x="26" y="140" class="tf-label">Gyógyszer · 11%</text>
+                                <rect x="14" y="166" width="174" height="36" rx="5" class="tf-node" data-export="aerospace" />
+                                <text x="26" y="188" class="tf-label">Űripar és repülés · 11%</text>
+                                <rect x="14" y="214" width="174" height="36" rx="5" class="tf-node" data-export="machinery" />
+                                <text x="26" y="236" class="tf-label">Gépipar · 10%</text>
+                                <rect x="14" y="262" width="174" height="36" rx="5" class="tf-node" data-export="other" />
+                                <text x="26" y="284" class="tf-label">Egyéb · 19%</text>
+                                <rect x="446" y="110" width="18" height="100" rx="0" fill="url(#tfExports)" />
+                                <text x="455" y="96" text-anchor="middle" class="tf-hub-title">Export $1,94T</text>
                                 <rect x="676" y="54" width="170" height="68" rx="14" class="tf-end tf-end-surplus" />
                                 <text x="761" y="84" text-anchor="middle" class="tf-end-val">+$0,80T</text>
                                 <text x="761" y="106" text-anchor="middle" class="tf-end-sub">Kereskedelmi többlet</text>
-                                <rect x="676" y="192" width="170" height="68" rx="14" class="tf-end tf-end-imports" />
-                                <text x="761" y="222" text-anchor="middle" class="tf-end-val">$1,14T</text>
-                                <text x="761" y="244" text-anchor="middle" class="tf-end-sub">Teljes import</text>
+                                <rect x="676" y="198" width="170" height="68" rx="14" class="tf-end tf-end-imports" />
+                                <text x="761" y="228" text-anchor="middle" class="tf-end-val">$1,14T</text>
+                                <text x="761" y="250" text-anchor="middle" class="tf-end-sub">Teljes import</text>
                             </g>
                         </svg>
                     </div>
@@ -507,7 +508,7 @@
                         <span><i class="lg lg-a"></i>Foglalkoztatott · 94%</span>
                         <span><i class="lg lg-b"></i>Álláskereső · 6%</span>
                     </div>
-                    <p class="note center-note" id="dotsReadout">Vigye az egeret bármelyik pont fölé a munkaerő-szerkezet részleteiért.</p>
+                    <p class="note center-note" id="dotsReadout">Vigye az egeret bármelyik ikon fölé a munkaerő-szerkezet részleteiért.</p>
                 </div>
                 <div class="viz-panel spotlight-card" data-reveal style="--i:1">
                     <div class="panel-head-compact">
@@ -560,7 +561,6 @@
                         <span class="kpi-chip">Gini 0,44 · Megtakarítás 32%</span>
                     </div>
                     <div class="bars bars-interactive" id="shareBars" data-unit="%" data-rows='[["Alsó 20%", 1.5], ["20-30%", 2.0], ["30-40%", 3.5], ["40-50%", 4.7], ["50-60%", 6.7], ["60-70%", 9.4], ["70-80%", 12.6], ["80-90%", 17.0], ["Felső 10%", 42.7]]'></div>
-                    <p class="note">Az alsó húsz százalék a nemzeti vagyon 1,5 százalékát birtokolja, miközben a megtakarítási ráta 2000 és 2025 között 16-ról 32 százalékra duplázódott.</p>
                 </div>
             </div>
         </section>

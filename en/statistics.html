@@ -498,32 +498,19 @@
             <h2 class="section-title">People, Workforce and <em>Society</em></h2>
             <p class="section-intro">Out of every hundred working-age residents, ninety-four are actively employed across public institutions and a dynamic service economy, while 212 million residents span three legal tiers.</p>
             <div class="viz-grid">
-                <div class="viz-panel spotlight-card" data-reveal>
+                <div class="viz-panel viz-wide spotlight-card" data-reveal>
                     <div class="panel-head-compact">
                         <h3>100 Working-Age Residents</h3>
                         <div class="segmented segmented--sm" role="tablist" aria-label="Workforce matrix mode">
                             <button type="button" class="seg-btn is-active" data-dots-mode="status" role="tab" aria-selected="true">Status</button>
                             <button type="button" class="seg-btn" data-dots-mode="sector" role="tab" aria-selected="false">Public / Private</button>
+                            <button type="button" class="seg-btn" data-dots-mode="industry" role="tab" aria-selected="false">By Sector</button>
                         </div>
                     </div>
                     <div class="dots" id="dots" data-employed="94" data-public="36"></div>
                     <div class="legend" id="dotsLegend">
                         <span><i class="lg lg-a"></i>Employed · 94%</span>
                         <span><i class="lg lg-b"></i>Seeking work · 6%</span>
-                    </div>
-                    <p class="note center-note" id="dotsReadout">Hover any resident dot to inspect workforce composition.</p>
-                </div>
-                <div class="viz-panel spotlight-card" data-reveal style="--i:1">
-                    <div class="panel-head-compact">
-                        <h3>Employment by Sector (percent)</h3>
-                        <span class="kpi-chip">Services > 60%</span>
-                    </div>
-                    <div class="doughnut-stage">
-                        <div class="canvas-box canvas-short"><canvas id="sectorChart"></canvas></div>
-                        <div class="doughnut-center" id="sectorCenter" aria-hidden="true">
-                            <strong>94%</strong>
-                            <span>Employed</span>
-                        </div>
                     </div>
                 </div>
                 <div class="viz-panel viz-wide spotlight-card" data-reveal>

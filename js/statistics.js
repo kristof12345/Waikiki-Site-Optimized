@@ -956,49 +956,6 @@
         });
     })();
 
-    /* 6. Sector Doughnut with Dynamic Center KPI */
-    const sectorCenter = document.getElementById('sectorCenter');
-    const sectorLabels = isHu
-        ? ['Egészségügy és oktatás', 'Kereskedelem és logisztika', 'Közigazgatás', 'Egyéb szolgáltatások', 'Infokommunikáció', 'Pénzügyek', 'Ipar', 'Egyéb']
-        : ['Healthcare and Education', 'Trade and Logistics', 'Administration', 'Other Services', 'Infocommunication', 'Finance', 'Manufacturing', 'Other'];
-    const sectorValues = [22.4, 18.1, 13.9, 11.0, 10.4, 9.0, 7.7, 7.5];
-
-    makeChart('sectorChart', {
-        type: 'doughnut',
-        data: {
-            labels: sectorLabels,
-            datasets: [{
-                data: sectorValues,
-                backgroundColor: [COLORS.teal, COLORS.cyan, COLORS.blue, COLORS.gold, COLORS.sky, COLORS.green, COLORS.coral, '#8697a8'],
-                borderWidth: 2,
-                borderColor: 'transparent',
-                hoverOffset: 10
-            }]
-        },
-        options: {
-            cutout: '62%',
-            animation: { animateRotate: true, animateScale: true, duration: 1500, easing: 'easeOutQuart' },
-            onHover(evt, els) {
-                if (!sectorCenter) return;
-                if (els.length) {
-                    const idx = els[0].index;
-                    sectorCenter.querySelector('strong').textContent = fmt(sectorValues[idx], 1) + '%';
-                    sectorCenter.querySelector('span').textContent = sectorLabels[idx];
-                } else {
-                    sectorCenter.querySelector('strong').textContent = '94%';
-                    sectorCenter.querySelector('span').textContent = isHu ? 'Foglalkoztatott' : 'Employed';
-                }
-            },
-            plugins: {
-                legend: {
-                    display: true,
-                    position: window.innerWidth <= 860 ? 'bottom' : 'right',
-                    labels: { boxWidth: 10, padding: 12 }
-                }
-            }
-        }
-    });
-
     /* 7. Lorenz Curve (with 10% included!) + Gini/Savings Switcher */
     const lorenzVals = [0, 0.5, 1.5, 3.5, 7.0, 11.7, 18.4, 27.8, 40.4, 57.4, 100];
     const lorenzX = [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100];
@@ -1197,38 +1154,36 @@
     (function initWorkforceDots() {
         const dots = document.getElementById('dots');
         const legend = document.getElementById('dotsLegend');
-        const readout = document.getElementById('dotsReadout');
         if (!dots) return;
 
         const employed = Number(dots.dataset.employed) || 94;
         const pub = Number(dots.dataset.public) || 36;
         let mode = 'status';
 
+        const industries = [
+            { name: isHu ? 'Egészségügy és oktatás' : 'Healthcare and Education', pct: 22.4, count: 22, color: COLORS.teal },
+            { name: isHu ? 'Kereskedelem és logisztika' : 'Trade and Logistics', pct: 18.1, count: 18, color: COLORS.cyan },
+            { name: isHu ? 'Közigazgatás' : 'Administration', pct: 13.9, count: 14, color: '#3b82c4' },
+            { name: isHu ? 'Egyéb szolgáltatások' : 'Other Services', pct: 11.0, count: 11, color: COLORS.gold },
+            { name: isHu ? 'Infokommunikáció' : 'Infocommunication', pct: 10.4, count: 10, color: COLORS.sky },
+            { name: isHu ? 'Pénzügyek' : 'Finance', pct: 9.0, count: 9, color: COLORS.green },
+            { name: isHu ? 'Ipar' : 'Manufacturing', pct: 7.7, count: 8, color: COLORS.coral },
+            { name: isHu ? 'Egyéb' : 'Other', pct: 7.5, count: 8, color: '#8697a8' }
+        ];
+        const industryByIdx = [];
+        industries.forEach((sec) => {
+            for (let k = 0; k < sec.count; k++) industryByIdx.push(sec);
+        });
+
+        const personSvg = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6.2" r="3.6" /><path d="M5.5 21v-2.4c0-3.2 2.9-5.6 6.5-5.6s6.5 2.4 6.5 5.6V21H5.5z" /></svg>';
+
         for (let i = 0; i < 100; i++) {
             const d = document.createElement('span');
             d.className = 'dot' + (i >= employed ? ' off' : '');
             d.dataset.idx = String(i);
             d.style.setProperty('--n', String(i));
-            d.addEventListener('mouseenter', () => {
-                if (!readout) return;
-                if (i >= employed) {
-                    readout.textContent = isHu
-                        ? 'Álláskereső (a munkaképes korúak 6%-a) — átmeneti mobilitás és továbbképzés.'
-                        : 'Seeking work (6% of working-age residents) — transitional mobility and retraining.';
-                } else if (mode === 'sector' && i < pub) {
-                    readout.textContent = isHu
-                        ? 'Állami szektor (36%) — egészségügy, oktatás, kutatás és közigazgatás.'
-                        : 'Public sector (36%) — healthcare, education, research and civil administration.';
-                } else if (mode === 'sector') {
-                    readout.textContent = isHu
-                        ? 'Magán- és szolgáltató szektor (58%) — technológia, pénzügy, kereskedelem és ipar.'
-                        : 'Private and service sector (58%) — technology, finance, trade and manufacturing.';
-                } else {
-                    readout.textContent = isHu
-                        ? 'Aktív foglalkoztatott (94%) — garantált munkalehetőség és magas termelékenység.'
-                        : 'Actively employed (94%) — supported by guaranteed employment and modern industry.';
-                }
-            });
+            d.style.setProperty('--dot-color', industryByIdx[i].color);
+            d.innerHTML = personSvg;
             dots.appendChild(d);
         }
 
@@ -1244,10 +1199,16 @@
                 });
                 dots.querySelectorAll('.dot').forEach((d) => {
                     const idx = Number(d.dataset.idx);
+                    d.classList.toggle('is-industry', mode === 'industry');
                     d.classList.toggle('is-private', mode === 'sector' && idx >= pub && idx < employed);
+                    d.classList.toggle('off', mode !== 'industry' && idx >= employed);
                 });
                 if (legend) {
-                    if (mode === 'sector') {
+                    if (mode === 'industry') {
+                        legend.innerHTML = industries
+                            .map((s) => '<span><i class="lg" style="background:' + s.color + '"></i>' + s.name + ' · ' + fmt(s.pct, 1) + '%</span>')
+                            .join('');
+                    } else if (mode === 'sector') {
                         legend.innerHTML = isHu
                             ? '<span><i class="lg lg-a"></i>Állami · 36%</span><span><i class="lg lg-c"></i>Magán · 58%</span><span><i class="lg lg-b"></i>Álláskereső · 6%</span>'
                             : '<span><i class="lg lg-a"></i>Public · 36%</span><span><i class="lg lg-c"></i>Private · 58%</span><span><i class="lg lg-b"></i>Seeking work · 6%</span>';
