@@ -20,13 +20,11 @@
         })(document);
     </script>
     <!-- /@chrome:head -->
-    <title>Statistics</title>
+    <title>Waikiki Statistics</title>
     <link rel="icon" href="../icons/favicon.ico" />
     <link rel="apple-touch-icon" sizes="1024x1024" href="../icons/logo-blue.png" />
     <link href="../manifest.json" rel="manifest" />
     <link rel="stylesheet" href="../css/common.css" />
-    <link rel="stylesheet" href="../css/statistics.css" />
-    <script src="../js/chart.min.js"></script>
     <link rel="stylesheet" href="../css/statistics.css" />
     <script src="../js/chart.min.js"></script>
 </head>
@@ -151,145 +149,508 @@
                 <p class="hero-lead">An animated atlas of the nation's growth, wealth, work and wellbeing. From the founding on 10 March 1999 through the 2006 union with Brazil to today, these charts follow output, reserves, incomes, employment, public spending and the distribution of prosperity across three provinces and 212 million people.</p>
                 <div class="hero-stats">
                     <div class="stat-item"><span class="stat-number">$41.8T</span><span class="stat-label">Total GDP</span></div>
-                    <div class="stat-item"><span class="stat-number">212 M</span><span class="stat-label">People</span></div>
-                    <div class="stat-item"><span class="stat-number">$196k</span><span class="stat-label">GDP per capita</span></div>
-                    <div class="stat-item"><span class="stat-number">26 years</span><span class="stat-label">Of growth</span></div>
+                    <div class="stat-item"><span class="stat-number">212M</span><span class="stat-label">Population</span></div>
+                    <div class="stat-item"><span class="stat-number">$196k</span><span class="stat-label">GDP Per Capita</span></div>
+                    <div class="stat-item"><span class="stat-number">26</span><span class="stat-label">Years of Growth</span></div>
                 </div>
             </div>
         </section>
         <!-- @chrome:subnav --><!-- /@chrome:subnav -->
-        <section id="indicators">
-            <h2 class="section-title">National Indicators</h2>
-            <p class="section-intro">Four headline measures of a modern, highly educated and fully employed society.</p>
+        <nav class="atlas-nav" id="atlasNav" aria-label="Statistics sections">
+            <div class="atlas-nav-inner">
+                <a class="atlas-pill is-active" href="#pulse">Timeline</a>
+                <a class="atlas-pill" href="#growth">Growth</a>
+                <a class="atlas-pill" href="#wealth">Wealth</a>
+                <a class="atlas-pill" href="#trade">Trade and Budget</a>
+                <a class="atlas-pill" href="#people">Workforce</a>
+                <a class="atlas-pill" href="#distribution">Distribution</a>
+                <a class="atlas-pill" href="#territory">Provinces</a>
+            </div>
+        </nav>
+        <section id="pulse">
+            <h2 class="section-title">Twenty-Six Years in <em>Motion</em></h2>
+            <p class="section-intro">Scrub through time or press play to watch how Waikiki evolved from a newly founded island state in 1999 into a 41.8 trillion dollar global leader.</p>
+            <div class="timemachine spotlight-card" id="timeMachine" data-reveal>
+                <div class="tm-header">
+                    <div class="tm-year-wrap">
+                        <span class="tm-eyebrow">Interactive Historical Replay</span>
+                        <div class="tm-year-line">
+                            <span class="tm-year" id="tmYear">2025</span>
+                            <span class="tm-era-badge" id="tmEra">Global Peak · Fusion and Space Era</span>
+                        </div>
+                    </div>
+                    <div class="tm-controls">
+                        <button class="tm-play-btn" id="tmPlayBtn" type="button" aria-pressed="false">
+                            <span class="tm-play-icon" aria-hidden="true">▶</span>
+                            <span class="tm-play-label">Play 1999-2025</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="tm-slider-wrap">
+                    <input class="tm-slider" id="tmSlider" type="range" min="1999" max="2025" step="1" value="2025" aria-label="Select year from 1999 to 2025" />
+                    <div class="tm-milestones" id="tmMilestones">
+                        <button type="button" class="tm-mark" data-year="1999"><b>1999</b><span>Founding</span></button>
+                        <button type="button" class="tm-mark" data-year="2006"><b>2006</b><span>Union</span></button>
+                        <button type="button" class="tm-mark" data-year="2012"><b>2012</b><span>Acceleration</span></button>
+                        <button type="button" class="tm-mark" data-year="2018"><b>2018</b><span>Expansion</span></button>
+                        <button type="button" class="tm-mark is-active" data-year="2025"><b>2025</b><span>Today</span></button>
+                    </div>
+                </div>
+                <div class="tm-metrics">
+                    <div class="tm-metric">
+                        <span class="tm-metric-label">Total GDP</span>
+                        <strong class="tm-metric-val" id="tmGdp">$41.8T</strong>
+                        <span class="tm-bar"><i id="tmGdpBar" style="width:100%"></i></span>
+                    </div>
+                    <div class="tm-metric">
+                        <span class="tm-metric-label">GDP Per Capita</span>
+                        <strong class="tm-metric-val" id="tmCapita">$196,415</strong>
+                        <span class="tm-bar"><i id="tmCapitaBar" style="width:100%"></i></span>
+                    </div>
+                    <div class="tm-metric">
+                        <span class="tm-metric-label">State Reserves</span>
+                        <strong class="tm-metric-val" id="tmReserves">$25.58T</strong>
+                        <span class="tm-bar"><i id="tmReservesBar" style="width:100%"></i></span>
+                    </div>
+                    <div class="tm-metric">
+                        <span class="tm-metric-label">Median Household</span>
+                        <strong class="tm-metric-val" id="tmIncome">$103,755</strong>
+                        <span class="tm-bar"><i id="tmIncomeBar" style="width:100%"></i></span>
+                    </div>
+                    <div class="tm-metric">
+                        <span class="tm-metric-label">Savings Rate</span>
+                        <strong class="tm-metric-val" id="tmSavings">32%</strong>
+                        <span class="tm-bar"><i id="tmSavingsBar" style="width:100%"></i></span>
+                    </div>
+                </div>
+                <p class="tm-story" id="tmStory">By 2025, Waikiki leads the world in GDP per capita, clean fusion-backed infrastructure and sovereign reserves exceeding 61 percent of annual output.</p>
+            </div>
             <div class="ring-grid">
-                <div class="ring-card" data-reveal="zoom" style="--i:0">
-                    <div class="gauge" style="--p:100"><svg viewBox="0 0 120 120" aria-hidden="true">
-                            <circle class="gauge-bg" cx="60" cy="60" r="52" pathLength="100" />
-                            <circle class="gauge-fg" cx="60" cy="60" r="52" pathLength="100" />
-                        </svg><span class="gauge-text stat-number">100%</span></div>
-                    <h3>Literacy</h3>
-                    <p>Every citizen can read and write.</p>
+                <div class="ring-card spotlight-card" data-reveal="zoom" style="--i:0">
+                    <div class="gauge" style="--p:100">
+                        <svg viewBox="0 0 140 140" aria-hidden="true">
+                            <defs>
+                                <linearGradient id="gGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#2a8c83" />
+                                    <stop offset="100%" stop-color="#20a4c8" />
+                                </linearGradient>
+                            </defs>
+                            <circle class="gauge-orbit" cx="70" cy="70" r="65" />
+                            <circle class="gauge-bg" cx="70" cy="70" r="54" pathLength="100" />
+                            <circle class="gauge-fg" cx="70" cy="70" r="54" pathLength="100" stroke="url(#gGrad1)" />
+                        </svg>
+                        <span class="gauge-text stat-number">100%</span>
+                    </div>
+                    <h3>Literacy Rate</h3>
+                    <p>Universal reading and digital literacy across all three provinces.</p>
                 </div>
-                <div class="ring-card" data-reveal="zoom" style="--i:1">
-                    <div class="gauge" style="--p:94"><svg viewBox="0 0 120 120" aria-hidden="true">
-                            <circle class="gauge-bg" cx="60" cy="60" r="52" pathLength="100" />
-                            <circle class="gauge-fg" cx="60" cy="60" r="52" pathLength="100" />
-                        </svg><span class="gauge-text stat-number">94%</span></div>
-                    <h3>Employment</h3>
-                    <p>Share of the workforce in work.</p>
+                <div class="ring-card spotlight-card" data-reveal="zoom" style="--i:1">
+                    <div class="gauge" style="--p:94">
+                        <svg viewBox="0 0 140 140" aria-hidden="true">
+                            <defs>
+                                <linearGradient id="gGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#1a528f" />
+                                    <stop offset="100%" stop-color="#20a4c8" />
+                                </linearGradient>
+                            </defs>
+                            <circle class="gauge-orbit" cx="70" cy="70" r="65" />
+                            <circle class="gauge-bg" cx="70" cy="70" r="54" pathLength="100" />
+                            <circle class="gauge-fg" cx="70" cy="70" r="54" pathLength="100" stroke="url(#gGrad2)" />
+                        </svg>
+                        <span class="gauge-text stat-number">94%</span>
+                    </div>
+                    <h3>Employment Rate</h3>
+                    <p>Guaranteed work framework keeping active employment above 90 percent.</p>
                 </div>
-                <div class="ring-card" data-reveal="zoom" style="--i:2">
-                    <div class="gauge" style="--p:61"><svg viewBox="0 0 120 120" aria-hidden="true">
-                            <circle class="gauge-bg" cx="60" cy="60" r="52" pathLength="100" />
-                            <circle class="gauge-fg" cx="60" cy="60" r="52" pathLength="100" />
-                        </svg><span class="gauge-text stat-number">61%</span></div>
+                <div class="ring-card spotlight-card" data-reveal="zoom" style="--i:2">
+                    <div class="gauge" style="--p:61">
+                        <svg viewBox="0 0 140 140" aria-hidden="true">
+                            <defs>
+                                <linearGradient id="gGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#c28a29" />
+                                    <stop offset="100%" stop-color="#f5c46e" />
+                                </linearGradient>
+                            </defs>
+                            <circle class="gauge-orbit" cx="70" cy="70" r="65" />
+                            <circle class="gauge-bg" cx="70" cy="70" r="54" pathLength="100" />
+                            <circle class="gauge-fg" cx="70" cy="70" r="54" pathLength="100" stroke="url(#gGrad3)" />
+                        </svg>
+                        <span class="gauge-text stat-number">61%</span>
+                    </div>
                     <h3>Reserves to GDP</h3>
-                    <p>State reserves as a share of output.</p>
+                    <p>Sovereign Wealth Fund holdings shielding long-term national stability.</p>
                 </div>
-                <div class="ring-card" data-reveal="zoom" style="--i:3">
-                    <div class="gauge" style="--p:88"><svg viewBox="0 0 120 120" aria-hidden="true">
-                            <circle class="gauge-bg" cx="60" cy="60" r="52" pathLength="100" />
-                            <circle class="gauge-fg" cx="60" cy="60" r="52" pathLength="100" />
-                        </svg><span class="gauge-text stat-number">88</span></div>
-                    <h3>Life expectancy</h3>
-                    <p>Women reach 88 years, men 85.</p>
+                <div class="ring-card spotlight-card" data-reveal="zoom" style="--i:3">
+                    <div class="gauge" style="--p:88">
+                        <svg viewBox="0 0 140 140" aria-hidden="true">
+                            <defs>
+                                <linearGradient id="gGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#4e8b5a" />
+                                    <stop offset="100%" stop-color="#88d49e" />
+                                </linearGradient>
+                            </defs>
+                            <circle class="gauge-orbit" cx="70" cy="70" r="65" />
+                            <circle class="gauge-bg" cx="70" cy="70" r="54" pathLength="100" />
+                            <circle class="gauge-fg" cx="70" cy="70" r="54" pathLength="100" stroke="url(#gGrad4)" />
+                        </svg>
+                        <span class="gauge-text stat-number">88</span>
+                    </div>
+                    <h3>Life Expectancy</h3>
+                    <p>Women reach 88 years and men 85 years under universal healthcare.</p>
                 </div>
             </div>
         </section>
         <section id="growth" class="light-bg">
-            <h2 class="section-title">Growth Since 1999</h2>
-            <p class="section-intro">Output has grown more than five hundredfold since the nation's founding, while prosperity per person rose thirty-one times.</p>
+            <h2 class="section-title">Macroeconomic <em>Ascent</em></h2>
+            <p class="section-intro">Output expanded more than five hundredfold since founding while prosperity per resident grew thirty-one times. Switch views below to inspect nominal output, per-capita gains or indexed trajectories.</p>
             <div class="viz-grid">
-                <div class="viz-panel viz-wide" data-reveal>
-                    <h3>Total GDP, 2010 to 2025 (billion dollars)</h3>
-                    <div class="canvas-box"><canvas id="gdpChart"></canvas></div>
+                <div class="viz-panel viz-wide spotlight-card" data-reveal>
+                    <div class="panel-head">
+                        <div>
+                            <h3 id="growthChartTitle">Total GDP, 2010 to 2025 (billion dollars)</h3>
+                            <p class="panel-sub" id="growthChartReadout">Hover across the timeline to inspect annual figures.</p>
+                        </div>
+                        <div class="segmented" role="tablist" aria-label="Growth chart view">
+                            <button type="button" class="seg-btn is-active" data-growth-view="gdp" role="tab" aria-selected="true">Total GDP</button>
+                            <button type="button" class="seg-btn" data-growth-view="capita" role="tab" aria-selected="false">Per Capita</button>
+                            <button type="button" class="seg-btn" data-growth-view="indexed" role="tab" aria-selected="false">Indexed 2010=100</button>
+                        </div>
+                    </div>
+                    <div class="canvas-box canvas-tall"><canvas id="gdpChart"></canvas></div>
                 </div>
-                <div class="viz-panel" data-reveal style="--i:1">
-                    <h3>GDP per capita (thousand dollars)</h3>
+                <div class="viz-panel spotlight-card" data-reveal style="--i:1">
+                    <div class="panel-head-compact">
+                        <h3>GDP Per Capita Milestones (thousand dollars)</h3>
+                        <span class="kpi-chip">+3,028% since 1999</span>
+                    </div>
                     <div class="bars " id="capitaBars" data-unit="k" data-rows='[["1999", 6.3], ["2005", 28.6], ["2010", 69.8], ["2015", 133], ["2020", 165.9], ["2025", 196.4]]'></div>
                 </div>
-                <div class="viz-panel" data-reveal style="--i:2">
-                    <h3>Growth multiples since founding</h3>
-                    <div class="bars bars-log" id="multipleBars" data-unit="x" data-rows='[["Reserves, from 2000", 853], ["GDP", 557], ["GDP per capita", 31], ["Household income", 13]]'></div>
-                    <p class="note">Bars use a logarithmic scale.</p>
+                <div class="viz-panel spotlight-card" data-reveal style="--i:2">
+                    <div class="panel-head-compact">
+                        <h3>Compounding Multiples Since Founding</h3>
+                        <span class="kpi-chip kpi-chip--gold">Log Scale</span>
+                    </div>
+                    <div class="bars bars-log" id="multipleBars" data-unit="x" data-rows='[["Reserves (from 2000)", 853], ["Total GDP", 557], ["GDP Per Capita", 31], ["Household Income", 13]]'></div>
+                    <p class="note">Bars use a logarithmic scale to compare 13-fold household gains alongside 853-fold reserve accumulation.</p>
                 </div>
             </div>
         </section>
         <section id="wealth">
-            <h2 class="section-title">Wealth and Stability</h2>
-            <p class="section-intro">State reserves compounded from 30 billion dollars in 2000 to 25.6 trillion in 2025, while inflation stayed inside its corridor.</p>
+            <h2 class="section-title">Sovereign Wealth and <em>Stability</em></h2>
+            <p class="section-intro">State reserves compounded from 30 billion dollars in 2000 to 25.58 trillion in 2025, anchored by a diversified Wealth Fund and strict monetary discipline that keeps inflation below one percent.</p>
             <div class="viz-grid">
-                <div class="viz-panel viz-wide" data-reveal>
-                    <h3>State reserves, 2000 to 2025 (billion dollars)</h3>
-                    <div class="canvas-box"><canvas id="reservesChart"></canvas></div>
+                <div class="viz-panel viz-wide spotlight-card" data-reveal>
+                    <div class="panel-head">
+                        <div>
+                            <h3>State Reserves, 2000 to 2025 (billion dollars)</h3>
+                            <p class="panel-sub" id="reservesReadout">61 percent of GDP held in diversified sovereign assets and 4,000 tonnes of gold.</p>
+                        </div>
+                        <div class="mini-kpi-row">
+                            <div class="mini-kpi"><span>Wealth Fund</span><strong>₩11.12T</strong></div>
+                            <div class="mini-kpi"><span>Annual Return</span><strong>24%</strong></div>
+                            <div class="mini-kpi"><span>Gold Reserves</span><strong>4,000t</strong></div>
+                        </div>
+                    </div>
+                    <div class="canvas-box canvas-tall"><canvas id="reservesChart"></canvas></div>
+                    <div class="vault-strip" id="vaultStrip">
+                        <div class="vault-bar" data-split>
+                            <span class="vault-seg vault-a" data-vault="equities" style="--w:68.2"><b>68.2%</b></span>
+                            <span class="vault-seg vault-b" data-vault="bonds" style="--w:26.7"><b>26.7%</b></span>
+                            <span class="vault-seg vault-c" data-vault="currencies" style="--w:3.8"><b>3.8%</b></span>
+                            <span class="vault-seg vault-d" data-vault="gold" style="--w:1.3"><b>1.3%</b></span>
+                        </div>
+                        <div class="vault-cards">
+                            <div class="vault-item" data-vault="equities"><span class="lg lg-a"></span>
+                                <div><strong>6.46T WUD · Equities</strong><small>Domestic and global stocks</small></div>
+                            </div>
+                            <div class="vault-item" data-vault="bonds"><span class="lg lg-c"></span>
+                                <div><strong>2.53T WUD · Bonds</strong><small>Sovereign and corporate bonds</small></div>
+                            </div>
+                            <div class="vault-item" data-vault="currencies"><span class="lg lg-d"></span>
+                                <div><strong>359B WUD · Securities</strong><small>Loans, currencies and liquidity</small></div>
+                            </div>
+                            <div class="vault-item" data-vault="gold"><span class="lg lg-b"></span>
+                                <div><strong>125B WUD · Gold</strong><small>4,000t physical bullion</small></div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <div class="viz-panel" data-reveal>
-                    <h3>Median household income (thousand dollars)</h3>
+                <div class="viz-panel spotlight-card" data-reveal>
+                    <div class="panel-head-compact">
+                        <h3>Median Household Income (thousand dollars)</h3>
+                        <span class="kpi-chip">$7.9k → $103.8k</span>
+                    </div>
                     <div class="canvas-box canvas-short"><canvas id="incomeChart"></canvas></div>
                 </div>
-                <div class="viz-panel" data-reveal style="--i:1">
-                    <h3>Annual inflation (percent)</h3>
+                <div class="viz-panel spotlight-card" data-reveal style="--i:1">
+                    <div class="panel-head-compact">
+                        <h3 id="stabilityChartTitle">Inflation Corridor, 2000 to 2025 (%)</h3>
+                        <div class="segmented segmented--sm" role="tablist" aria-label="Price stability chart view">
+                            <button type="button" class="seg-btn is-active" data-stability-view="inflation" role="tab" aria-selected="true">Inflation</button>
+                            <button type="button" class="seg-btn" data-stability-view="indices" role="tab" aria-selected="false">Price Indices</button>
+                        </div>
+                    </div>
                     <div class="canvas-box canvas-short"><canvas id="inflationChart"></canvas></div>
                 </div>
             </div>
         </section>
-        <section id="people" class="light-bg">
-            <h2 class="section-title">People and Work</h2>
-            <p class="section-intro">Out of every hundred working-age residents, ninety-four are in work. Healthcare, education and trade employ the most people.</p>
+        <section id="trade" class="light-bg">
+            <h2 class="section-title">Global Trade and <em>Public Investment</em></h2>
+            <p class="section-intro">High-value technology and energy exports generate an 800 billion dollar annual trade surplus, while public spending channels over half the budget into healthcare and research.</p>
             <div class="viz-grid">
-                <div class="viz-panel" data-reveal>
-                    <h3>100 working-age residents</h3>
-                    <div class="dots" id="dots" data-employed="94"></div>
-                    <div class="legend"><span><i class="lg lg-a"></i>Employed, 94</span><span><i class="lg lg-b"></i>Seeking work, 6</span></div>
+                <div class="viz-panel viz-wide spotlight-card" data-reveal>
+                    <div class="panel-head">
+                        <div>
+                            <h3>International Trade Flows and Surplus</h3>
+                            <p class="panel-sub" id="tradeReadout">Hover any export sector below to isolate its contribution to the 1.94 trillion dollar export engine.</p>
+                        </div>
+                        <span class="kpi-chip kpi-chip--gold">+$800B Surplus · 41% Margin</span>
+                    </div>
+                    <div class="trade-flow-wrap">
+                        <svg class="trade-svg" id="tradeFlowSvg" viewBox="0 0 860 320" role="img" aria-label="International trade flow from exports and imports to surplus">
+                            <defs>
+                                <linearGradient id="tfExports" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#2a8c83" />
+                                    <stop offset="100%" stop-color="#20a4c8" />
+                                </linearGradient>
+                                <linearGradient id="tfImports" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#1a528f" />
+                                    <stop offset="100%" stop-color="#6ba4d9" />
+                                </linearGradient>
+                                <linearGradient id="tfSurplus" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#c28a29" />
+                                    <stop offset="100%" stop-color="#f5c46e" />
+                                </linearGradient>
+                            </defs>
+                            <g class="tf-streams">
+                                <path class="tf-path" data-export="electronics" d="M 188 38 C 310 38, 330 96, 446 96" stroke="#2a8c83" stroke-width="26" fill="none" />
+                                <path class="tf-pulse" data-export="electronics" d="M 188 38 C 310 38, 330 96, 446 96" stroke="#a6f0e8" stroke-width="3" fill="none" />
+                                <path class="tf-path" data-export="energy" d="M 188 88 C 310 88, 330 118, 446 118" stroke="#20a4c8" stroke-width="20" fill="none" />
+                                <path class="tf-pulse" data-export="energy" d="M 188 88 C 310 88, 330 118, 446 118" stroke="#c4f2ff" stroke-width="2.5" fill="none" />
+                                <path class="tf-path" data-export="pharma" d="M 188 134 C 310 134, 330 134, 446 134" stroke="#c95a41" stroke-width="11" fill="none" />
+                                <path class="tf-pulse" data-export="pharma" d="M 188 134 C 310 134, 330 134, 446 134" stroke="#ffd2c4" stroke-width="2" fill="none" />
+                                <path class="tf-path" data-export="aerospace" d="M 188 174 C 310 174, 330 146, 446 146" stroke="#c28a29" stroke-width="11" fill="none" />
+                                <path class="tf-pulse" data-export="aerospace" d="M 188 174 C 310 174, 330 146, 446 146" stroke="#ffe7b3" stroke-width="2" fill="none" />
+                                <path class="tf-path" data-export="machinery" d="M 188 214 C 310 214, 330 158, 446 158" stroke="#1a528f" stroke-width="10" fill="none" />
+                                <path class="tf-pulse" data-export="machinery" d="M 188 214 C 310 214, 330 158, 446 158" stroke="#b8d7f2" stroke-width="2" fill="none" />
+                                <path class="tf-path" data-export="other" d="M 188 260 C 310 260, 330 172, 446 172" stroke="#4e8b5a" stroke-width="18" fill="none" />
+                                <path class="tf-pulse" data-export="other" d="M 188 260 C 310 260, 330 172, 446 172" stroke="#c2f0cc" stroke-width="2.5" fill="none" />
+                                <path class="tf-out-surplus" d="M 464 114 C 560 114, 580 88, 676 88" stroke="url(#tfSurplus)" stroke-width="34" fill="none" />
+                                <path class="tf-pulse tf-pulse-gold" d="M 464 114 C 560 114, 580 88, 676 88" stroke="#fff2cc" stroke-width="3.5" fill="none" />
+                                <path class="tf-out-imports" d="M 464 162 C 560 162, 580 226, 676 226" stroke="url(#tfImports)" stroke-width="48" fill="none" />
+                                <path class="tf-pulse" d="M 464 162 C 560 162, 580 226, 676 226" stroke="#d8ecff" stroke-width="3" fill="none" />
+                            </g>
+                            <g class="tf-nodes">
+                                <rect x="14" y="20" width="174" height="36" rx="10" class="tf-node" data-export="electronics" />
+                                <text x="26" y="42" class="tf-label">Electronics · 28%</text>
+                                <rect x="14" y="70" width="174" height="36" rx="10" class="tf-node" data-export="energy" />
+                                <text x="26" y="92" class="tf-label">Fuels and Energy · 21%</text>
+                                <rect x="14" y="116" width="174" height="36" rx="10" class="tf-node" data-export="pharma" />
+                                <text x="26" y="138" class="tf-label">Pharma · 11%</text>
+                                <rect x="14" y="156" width="174" height="36" rx="10" class="tf-node" data-export="aerospace" />
+                                <text x="26" y="178" class="tf-label">Aerospace · 11%</text>
+                                <rect x="14" y="196" width="174" height="36" rx="10" class="tf-node" data-export="machinery" />
+                                <text x="26" y="218" class="tf-label">Machinery · 10%</text>
+                                <rect x="14" y="242" width="174" height="36" rx="10" class="tf-node" data-export="other" />
+                                <text x="26" y="264" class="tf-label">Other Goods · 19%</text>
+                                <rect x="446" y="78" width="18" height="114" rx="9" fill="url(#tfExports)" />
+                                <text x="455" y="64" text-anchor="middle" class="tf-hub-title">Exports $1.94T</text>
+                                <rect x="676" y="54" width="170" height="68" rx="14" class="tf-end tf-end-surplus" />
+                                <text x="761" y="84" text-anchor="middle" class="tf-end-val">+$0.80T</text>
+                                <text x="761" y="106" text-anchor="middle" class="tf-end-sub">Trade Surplus</text>
+                                <rect x="676" y="192" width="170" height="68" rx="14" class="tf-end tf-end-imports" />
+                                <text x="761" y="222" text-anchor="middle" class="tf-end-val">$1.14T</text>
+                                <text x="761" y="244" text-anchor="middle" class="tf-end-sub">Total Imports</text>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="export-pills" id="exportPills">
+                        <button type="button" class="exp-pill" data-export="electronics"><span>Electronics</span><b>28% · $543B</b></button>
+                        <button type="button" class="exp-pill" data-export="energy"><span>Fuels and Energy</span><b>21% · $407B</b></button>
+                        <button type="button" class="exp-pill" data-export="pharma"><span>Pharmaceuticals</span><b>11% · $213B</b></button>
+                        <button type="button" class="exp-pill" data-export="aerospace"><span>Aircraft and Spacecraft</span><b>11% · $213B</b></button>
+                        <button type="button" class="exp-pill" data-export="machinery"><span>Machinery</span><b>10% · $194B</b></button>
+                        <button type="button" class="exp-pill" data-export="other"><span>Other Exports</span><b>19% · $369B</b></button>
+                    </div>
                 </div>
-                <div class="viz-panel" data-reveal style="--i:1">
-                    <h3>Employment by sector (percent)</h3>
-                    <div class="canvas-box canvas-short"><canvas id="sectorChart"></canvas></div>
-                </div>
-                <div class="viz-panel viz-wide" data-reveal>
-                    <h3>Where the national budget goes (percent)</h3>
-                    <div class="bars " id="budgetBars" data-unit="%" data-rows='[["Healthcare", 34], ["Research and development", 23], ["Education", 11], ["Infrastructure", 7], ["Defense", 7], ["Pension programs", 5], ["Administration", 4], ["Public safety", 4], ["Culture and sports", 2]]'></div>
+                <div class="viz-panel viz-wide spotlight-card" data-reveal>
+                    <div class="panel-head">
+                        <div>
+                            <h3>National Budget Allocation (percent)</h3>
+                            <p class="panel-sub" id="budgetFilterNote">Showing all major allocations representing 97 percent of core public expenditure.</p>
+                        </div>
+                        <div class="segmented" role="tablist" aria-label="Budget category filter">
+                            <button type="button" class="seg-btn is-active" data-budget-cat="all" role="tab" aria-selected="true">All</button>
+                            <button type="button" class="seg-btn" data-budget-cat="human" role="tab" aria-selected="false">Human Capital</button>
+                            <button type="button" class="seg-btn" data-budget-cat="future" role="tab" aria-selected="false">Innovation</button>
+                            <button type="button" class="seg-btn" data-budget-cat="state" role="tab" aria-selected="false">State and Safety</button>
+                        </div>
+                    </div>
+                    <div class="bars " id="budgetBars" data-unit="%" data-rows='[["Healthcare", 34, "human"], ["Research and Development", 23, "future"], ["Education", 11, "human"], ["Infrastructure", 7, "future"], ["Defense", 7, "state"], ["Pension Programs", 5, "human"], ["Administration", 4, "state"], ["Public Safety", 4, "state"], ["Culture and Sports", 2, "human"]]'></div>
                 </div>
             </div>
         </section>
-        <section id="distribution">
-            <h2 class="section-title">Income Distribution</h2>
-            <p class="section-intro">The Lorenz curve compares cumulative income with a perfectly equal society. The bottom fifth receives 1.5 percent of income, the top tenth 42.7 percent.</p>
+        <section id="people">
+            <h2 class="section-title">People, Workforce and <em>Society</em></h2>
+            <p class="section-intro">Out of every hundred working-age residents, ninety-four are actively employed across public institutions and a dynamic service economy, while 212 million residents span three legal tiers.</p>
             <div class="viz-grid">
-                <div class="viz-panel" data-reveal>
-                    <h3>Lorenz curve</h3>
+                <div class="viz-panel spotlight-card" data-reveal>
+                    <div class="panel-head-compact">
+                        <h3>100 Working-Age Residents</h3>
+                        <div class="segmented segmented--sm" role="tablist" aria-label="Workforce matrix mode">
+                            <button type="button" class="seg-btn is-active" data-dots-mode="status" role="tab" aria-selected="true">Status</button>
+                            <button type="button" class="seg-btn" data-dots-mode="sector" role="tab" aria-selected="false">Public / Private</button>
+                        </div>
+                    </div>
+                    <div class="dots" id="dots" data-employed="94" data-public="36"></div>
+                    <div class="legend" id="dotsLegend">
+                        <span><i class="lg lg-a"></i>Employed · 94%</span>
+                        <span><i class="lg lg-b"></i>Seeking work · 6%</span>
+                    </div>
+                    <p class="note center-note" id="dotsReadout">Hover any resident dot to inspect workforce composition.</p>
+                </div>
+                <div class="viz-panel spotlight-card" data-reveal style="--i:1">
+                    <div class="panel-head-compact">
+                        <h3>Employment by Sector (percent)</h3>
+                        <span class="kpi-chip">Services > 60%</span>
+                    </div>
+                    <div class="doughnut-stage">
+                        <div class="canvas-box canvas-short"><canvas id="sectorChart"></canvas></div>
+                        <div class="doughnut-center" id="sectorCenter" aria-hidden="true">
+                            <strong>94%</strong>
+                            <span>Employed</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="viz-panel viz-wide spotlight-card" data-reveal>
+                    <div class="panel-head-compact">
+                        <h3>Population by Residency Status (212 Million)</h3>
+                        <span class="kpi-chip kpi-chip--gold">3 Tiers · 100% Literate</span>
+                    </div>
+                    <div class="residency-bar" data-split>
+                        <span class="res-seg res-a" style="--w:61.3"><b>130M Citizens</b></span>
+                        <span class="res-seg res-b" style="--w:32.5"><b>69M Permanent Residents</b></span>
+                        <span class="res-seg res-c" style="--w:6.2"><b>13M</b></span>
+                    </div>
+                    <div class="residency-grid">
+                        <div class="res-card"><span class="lg lg-a"></span><strong>130 Million</strong><small>Full Citizens (61.3%)</small></div>
+                        <div class="res-card"><span class="lg lg-c"></span><strong>69 Million</strong><small>Permanent Residents (32.5%)</small></div>
+                        <div class="res-card"><span class="lg lg-b"></span><strong>13 Million</strong><small>Guest Workers (6.1%)</small></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="distribution" class="light-bg">
+            <h2 class="section-title">Wealth Distribution and <em>Savings</em></h2>
+            <p class="section-intro">The Lorenz curve maps cumulative wealth from the 10th to the 100th percentile against perfect equality. Hover any wealth bracket to highlight its exact position along the curve.</p>
+            <div class="viz-grid">
+                <div class="viz-panel spotlight-card" data-reveal>
+                    <div class="panel-head-compact">
+                        <h3 id="distChartTitle">Lorenz Curve (Wealth Distribution)</h3>
+                        <div class="segmented segmented--sm" role="tablist" aria-label="Distribution chart view">
+                            <button type="button" class="seg-btn is-active" data-dist-view="lorenz" role="tab" aria-selected="true">Lorenz Curve</button>
+                            <button type="button" class="seg-btn" data-dist-view="gini" role="tab" aria-selected="false">Gini and Savings</button>
+                        </div>
+                    </div>
                     <div class="canvas-box"><canvas id="lorenzChart"></canvas></div>
                 </div>
-                <div class="viz-panel" data-reveal style="--i:1">
-                    <h3>Share of income by group (percent)</h3>
-                    <div class="bars " id="shareBars" data-unit="%" data-rows='[["Bottom 20%", 1.5], ["20–30%", 2.0], ["30–40%", 3.5], ["40–50%", 4.7], ["50–60%", 6.7], ["60–70%", 9.4], ["70–80%", 12.6], ["80–90%", 17.0], ["Top 10%", 42.7]]'></div>
+                <div class="viz-panel spotlight-card" data-reveal style="--i:1">
+                    <div class="panel-head-compact">
+                        <h3>Wealth Share by Population Group (percent)</h3>
+                        <span class="kpi-chip">Gini 0.44 · Savings 32%</span>
+                    </div>
+                    <div class="bars bars-interactive" id="shareBars" data-unit="%" data-rows='[["Bottom 20%", 1.5], ["20-30%", 2.0], ["30-40%", 3.5], ["40-50%", 4.7], ["50-60%", 6.7], ["60-70%", 9.4], ["70-80%", 12.6], ["80-90%", 17.0], ["Top 10%", 42.7]]'></div>
+                    <p class="note">The bottom fifth holds 1.5 percent of national wealth, while the national savings rate doubled from 16 to 32 percent between 2000 and 2025.</p>
                 </div>
             </div>
         </section>
-        <section id="territory" class="light-bg">
-            <h2 class="section-title">Land and Population</h2>
-            <p class="section-intro">Three provinces share 8.84 million square kilometers. Amazonia and Brazilia each cover over four million, while the Caribbean province of Waikiki is small but home to the capital.</p>
-            <div class="viz-panel viz-full" data-reveal>
-                <h3>Territory</h3>
-                <div class="split" data-split><span class="split-a" style="--w:3.3"><b>293,000 km²</b></span><span class="split-b" style="--w:48.6"><b>4,300,000 km²</b></span><span class="split-c" style="--w:48.1"><b>4,247,000 km²</b></span></div>
-                <div class="legend"><span><i class="lg lg-a"></i>Waikiki province, 3.3%</span><span><i class="lg lg-b"></i>Amazonia, 48.6%</span><span><i class="lg lg-c"></i>Brazilia, 48.1%</span></div>
+        <section id="territory">
+            <h2 class="section-title">Three Provinces, One <em>Commonwealth</em></h2>
+            <p class="section-intro">Spanning 8.84 million square kilometers from the Caribbean archipelago to the Amazon basin and southern industrial hubs, compare how territory, people and economic output balance across all three provinces.</p>
+            <div class="viz-panel viz-full spotlight-card" data-reveal>
+                <div class="panel-head">
+                    <div>
+                        <h3 id="provBarTitle">Territory Distribution (8,840,000 km²)</h3>
+                        <p class="panel-sub" id="provBarSub">Waikiki Province anchors the capital while Amazonia and Brazilia span the South American mainland.</p>
+                    </div>
+                    <div class="segmented" role="tablist" aria-label="Province comparison metric">
+                        <button type="button" class="seg-btn is-active" data-prov-metric="area" role="tab" aria-selected="true">Territory</button>
+                        <button type="button" class="seg-btn" data-prov-metric="pop" role="tab" aria-selected="false">Population</button>
+                        <button type="button" class="seg-btn" data-prov-metric="gdp" role="tab" aria-selected="false">GDP Output</button>
+                    </div>
+                </div>
+                <div class="split" id="provinceSplit" data-split>
+                    <span class="split-a" data-prov="waikiki" style="--w:3.3"><b>293,000 km²</b></span>
+                    <span class="split-b" data-prov="amazonia" style="--w:48.7"><b>4,305,000 km²</b></span>
+                    <span class="split-c" data-prov="brazilia" style="--w:48.0"><b>4,242,000 km²</b></span>
+                </div>
+                <div class="legend" id="provinceLegend">
+                    <span><i class="lg lg-waikiki"></i>Waikiki Province · 3.3%</span>
+                    <span><i class="lg lg-amazonia"></i>Amazonia · 48.7%</span>
+                    <span><i class="lg lg-brazilia"></i>Brazilia · 48.0%</span>
+                </div>
+            </div>
+            <div class="province-grid">
+                <article class="province-card province-card--waikiki spotlight-card" data-prov="waikiki" data-reveal style="--i:0">
+                    <div class="prov-top">
+                        <span class="prov-badge">Caribbean Capital Core</span>
+                        <h3>Waikiki Province</h3>
+                    </div>
+                    <div class="prov-metrics">
+                        <div><span>Area</span><strong>293,000 km²</strong></div>
+                        <div><span>Population</span><strong>13.5M</strong></div>
+                        <div><span>Density</span><strong>46 / km²</strong></div>
+                        <div><span>GDP / Capita</span><strong>$229,532</strong></div>
+                    </div>
+                    <p class="prov-desc">Home to Nova Aurelia, the Royal Court, Sky City and the nation's financial and diplomatic hub.</p>
+                </article>
+                <article class="province-card province-card--amazonia spotlight-card" data-prov="amazonia" data-reveal style="--i:1">
+                    <div class="prov-top">
+                        <span class="prov-badge">Ecological Powerhouse</span>
+                        <h3>Amazonia</h3>
+                    </div>
+                    <div class="prov-metrics">
+                        <div><span>Area</span><strong>4,305,000 km²</strong></div>
+                        <div><span>Population</span><strong>92.3M</strong></div>
+                        <div><span>Density</span><strong>21 / km²</strong></div>
+                        <div><span>GDP / Capita</span><strong>$202,586</strong></div>
+                    </div>
+                    <p class="prov-desc">Global model for biodiversity conservation, green industry, renewable energy and ecological science.</p>
+                </article>
+                <article class="province-card province-card--brazilia spotlight-card" data-prov="brazilia" data-reveal style="--i:2">
+                    <div class="prov-top">
+                        <span class="prov-badge">Industrial Engine</span>
+                        <h3>Brazilia</h3>
+                    </div>
+                    <div class="prov-metrics">
+                        <div><span>Area</span><strong>4,242,000 km²</strong></div>
+                        <div><span>Population</span><strong>106.2M</strong></div>
+                        <div><span>Density</span><strong>25 / km²</strong></div>
+                        <div><span>GDP / Capita</span><strong>$186,842</strong></div>
+                    </div>
+                    <p class="prov-desc">Joined by referendum in 2006, generating nearly 48 percent of national GDP across vibrant metropolitan hubs.</p>
+                </article>
             </div>
             <div class="stat-grid">
-                <div class="stat-card" data-reveal style="--i:0">
-                    <h3>Density</h3><span class="stat-number">24</span>
-                    <p>People per square kilometer.</p>
+                <div class="stat-card spotlight-card" data-reveal style="--i:0">
+                    <h3>National Density</h3>
+                    <span class="stat-number">24</span>
+                    <p>Residents per square kilometer nationwide.</p>
                 </div>
-                <div class="stat-card" data-reveal style="--i:1">
-                    <h3>Union with Brazil</h3><span class="stat-number">2006</span>
-                    <p>Territory expanded to three provinces.</p>
+                <div class="stat-card spotlight-card" data-reveal style="--i:1">
+                    <h3>Union With Brazil</h3>
+                    <span class="stat-number">2006</span>
+                    <p>Expanded the commonwealth to three provinces.</p>
                 </div>
-                <div class="stat-card" data-reveal style="--i:2">
-                    <h3>Founded</h3><span class="stat-number">1999</span>
-                    <p>10 March, the national day.</p>
+                <div class="stat-card spotlight-card" data-reveal style="--i:2">
+                    <h3>Clean Energy</h3>
+                    <span class="stat-number">90%</span>
+                    <p>Share of national power from clean and fusion sources.</p>
                 </div>
-                <div class="stat-card" data-reveal style="--i:3">
-                    <h3>Life expectancy gap</h3><span class="stat-number">3</span>
-                    <p>Years between women and men.</p>
+                <div class="stat-card spotlight-card" data-reveal style="--i:3">
+                    <h3>Annual Visitors</h3>
+                    <span class="stat-number">45M</span>
+                    <p>International guests generating 200 billion dollars yearly.</p>
                 </div>
             </div>
         </section>
