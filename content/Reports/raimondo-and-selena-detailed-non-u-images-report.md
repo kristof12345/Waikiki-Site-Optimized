@@ -6,15 +6,16 @@ Audit of image files referenced on `en/raimondo-and-selena-detailed.html` and `h
 
 | Metric | Count |
 | :--- | ---: |
-| Total content image references (`../images/`) | 273 |
+| Total content image references (`../images/`) | 282 |
 | Images ending with `-U` | 200 |
-| **Images NOT ending with `-U`** | **73** |
+| **Images NOT ending with `-U`** | **82** |
 | — `image-*.jpg` (without `-U`) | 73 |
+| — other `images/` filenames (without `-U`) | 9 |
 | — Ending with `-X` | 49 |
-| — Without `-U` or `-X` suffix | 24 |
-| Locale parity (`en/` vs `hu/`) | Identical (same 273 images in identical order) |
+| — Without `-U` or `-X` suffix | 33 |
+| Locale parity (`en/` vs `hu/`) | Identical (same 282 images in identical order) |
 
-> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 73 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
+> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 82 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
 
 ## Complete List (Page Order)
 
@@ -66,33 +67,42 @@ Audit of image files referenced on `en/raimondo-and-selena-detailed.html` and `h
 | 44 | `image-47-X.jpg` | Michelle Obama's birthday |
 | 45 | `image-48-X.jpg` | Michelle Obama's birthday |
 | 46 | `image-49-X.jpg` | Michelle Obama's birthday |
-| 47 | `image-50.jpg` | US President Donald Trump visits Waikiki |
-| 48 | `image-51.jpg` | US President Donald Trump visits Waikiki |
-| 49 | `image-52.jpg` | US President Donald Trump visits Waikiki |
-| 50 | `image-53-X.jpg` | Raimondo and Selena help build schools in India |
-| 51 | `image-54-X.jpg` | Raimondo and Selena help build schools in India |
-| 52 | `image-55-X.jpg` | Raimondo and Selena's leisure time |
-| 53 | `image-56-X.jpg` | Raimondo and Selena's leisure time |
-| 54 | `image-57-X.jpg` | Raimondo and Selena's leisure time |
-| 55 | `image-73-X.jpg` | Billboard Music Awards 2018 |
-| 56 | `image-74.jpg` | Billboard Music Awards 2018 |
-| 57 | `image-75.jpg` | Raimondo and Selena's first anniversary |
-| 58 | `image-76.jpg` | Raimondo and Selena's first anniversary |
-| 59 | `image-77.jpg` | Raimondo and Selena's first anniversary |
-| 60 | `image-78.jpg` | Raimondo and Selena's first anniversary |
-| 61 | `image-89-X.jpg` | Raimondo and Selena's Hawaii vacation |
-| 62 | `image-90-X.jpg` | Raimondo and Selena's Hawaii vacation |
-| 63 | `image-80.jpg` | New Year's Eve vacation |
-| 64 | `image-81-X.jpg` | New Year's Eve vacation |
-| 65 | `image-82.jpg` | International meetings in 2022 |
-| 66 | `image-83-X.jpg` | International meetings in 2022 |
-| 67 | `image-84-X.jpg` | Coronation of Charles III |
-| 68 | `image-85.jpg` | Trump wins the US presidential election again |
-| 69 | `image-86.jpg` | Trump wins the US presidential election again |
-| 70 | `image-87.jpg` | Trump wins the US presidential election again |
-| 71 | `image-88.jpg` | Trump wins the US presidential election again |
-| 72 | `image-94-X.jpg` | Iranian War |
-| 73 | `image-93-X.jpg` | Iranian War |
+| 47 | `hamburg-1.jpg` | Transatlantic trade talks in Hamburg |
+| 48 | `hamburg-2.jpg` | Transatlantic trade talks in Hamburg |
+| 49 | `hamburg-3.jpg` | Transatlantic trade talks in Hamburg |
+| 50 | `image-50.jpg` | US President Donald Trump visits Waikiki |
+| 51 | `image-51.jpg` | US President Donald Trump visits Waikiki |
+| 52 | `image-52.jpg` | US President Donald Trump visits Waikiki |
+| 53 | `image-53-X.jpg` | Raimondo and Selena help build schools in India |
+| 54 | `image-54-X.jpg` | Raimondo and Selena help build schools in India |
+| 55 | `image-55-X.jpg` | Raimondo and Selena's leisure time |
+| 56 | `image-56-X.jpg` | Raimondo and Selena's leisure time |
+| 57 | `image-57-X.jpg` | Raimondo and Selena's leisure time |
+| 58 | `image-73-X.jpg` | Billboard Music Awards 2018 |
+| 59 | `image-74.jpg` | Billboard Music Awards 2018 |
+| 60 | `image-75.jpg` | Raimondo and Selena's first anniversary |
+| 61 | `image-76.jpg` | Raimondo and Selena's first anniversary |
+| 62 | `image-77.jpg` | Raimondo and Selena's first anniversary |
+| 63 | `image-78.jpg` | Raimondo and Selena's first anniversary |
+| 64 | `image-89-X.jpg` | Raimondo and Selena's Hawaii vacation |
+| 65 | `image-90-X.jpg` | Raimondo and Selena's Hawaii vacation |
+| 66 | `image-80.jpg` | New Year's Eve vacation |
+| 67 | `image-81-X.jpg` | New Year's Eve vacation |
+| 68 | `image-82.jpg` | International meetings in 2022 |
+| 69 | `image-83-X.jpg` | International meetings in 2022 |
+| 70 | `warsaw-1.jpg` | Ukrainian teachers in Warsaw |
+| 71 | `warsaw-2.jpg` | Ukrainian teachers in Warsaw |
+| 72 | `warsaw-3.jpg` | Ukrainian teachers in Warsaw |
+| 73 | `image-84-X.jpg` | Coronation of Charles III |
+| 74 | `image-85.jpg` | Trump wins the US presidential election again |
+| 75 | `image-86.jpg` | Trump wins the US presidential election again |
+| 76 | `image-87.jpg` | Trump wins the US presidential election again |
+| 77 | `image-88.jpg` | Trump wins the US presidential election again |
+| 78 | `image-94-X.jpg` | Iranian War |
+| 79 | `image-93-X.jpg` | Iranian War |
+| 80 | `dominica-1.jpg` | A Caribbean reception on Dominica |
+| 81 | `dominica-2.jpg` | A Caribbean reception on Dominica |
+| 82 | `dominica-3.jpg` | A Caribbean reception on Dominica |
 
 ## Breakdown by Filename Pattern
 
@@ -171,3 +181,15 @@ Audit of image files referenced on `en/raimondo-and-selena-detailed.html` and `h
 - `images/image-88.jpg`
 - `images/image-94-X.jpg`
 - `images/image-93-X.jpg`
+
+### other `images/` filenames without `-U` (9 files)
+
+- `images/royal-diplomacy-hd/hamburg-1.jpg`
+- `images/royal-diplomacy-hd/hamburg-2.jpg`
+- `images/royal-diplomacy-hd/hamburg-3.jpg`
+- `images/royal-diplomacy-hd/warsaw-1.jpg`
+- `images/royal-diplomacy-hd/warsaw-2.jpg`
+- `images/royal-diplomacy-hd/warsaw-3.jpg`
+- `images/royal-diplomacy-hd/dominica-1.jpg`
+- `images/royal-diplomacy-hd/dominica-2.jpg`
+- `images/royal-diplomacy-hd/dominica-3.jpg`
