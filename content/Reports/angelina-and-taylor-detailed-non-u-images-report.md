@@ -7,16 +7,16 @@ Audit of image files referenced on `en/angelina-and-taylor-detailed.html` and `h
 | Metric | Count |
 | :--- | ---: |
 | Total content image references (`../images/`) | 325 |
-| Images ending with `-U` | 62 |
-| **Images NOT ending with `-U`** | **263** |
-| — `UniversalUpscaler_*.jpg` (without `-U`) | 121 |
+| Images ending with `-U` | 65 |
+| **Images NOT ending with `-U`** | **260** |
+| — `UniversalUpscaler_*.jpg` (without `-U`) | 118 |
 | — `image-*.jpg` (without `-U`) | 8 |
 | — other `images/` filenames (without `-U`) | 134 |
 | — Ending with `-X` | 31 |
-| — Without `-U` or `-X` suffix | 232 |
+| — Without `-U` or `-X` suffix | 229 |
 | Locale parity (`en/` vs `hu/`) | Identical (same 325 images in identical order) |
 
-> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 263 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
+> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 260 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
 
 ## Complete List (Page Order)
 
@@ -182,113 +182,110 @@ Audit of image files referenced on `en/angelina-and-taylor-detailed.html` and `h
 | 158 | `UniversalUpscaler_Legacy_Cinematic_2_1f1666bd-8066-6e70-a671-46eb2a69a3c9.jpg` | The Moana Temple declared a World Heritage Site |
 | 159 | `angelina-taylor-story-32.jpg` | The Moana Temple declared a World Heritage Site |
 | 160 | `UniversalUpscaler_efc68b67-cf5f-401d-a513-999de03a83bg.jpg` | Angelina and Taylor vacation in Spain |
-| 161 | `UniversalUpscaler_c91c6c1a-3010-4ad0-84e8-55ea750bf271.jpg` | Angelina and Taylor vacation in Spain |
-| 162 | `angelina-chameleon-islands.jpg` | Chameleon artificial archipelago |
-| 163 | `UniversalUpscaler_Legacy_Cinematic_2_1f16667c-938b-6f00-9626-bf8150b06eb1.jpg` | Chameleon artificial archipelago |
-| 164 | `UniversalUpscaler_Legacy_Cinematic_2_1f16667c-1791-6a80-8dfb-43c78896e598.jpg` | Chameleon artificial archipelago |
-| 165 | `UniversalUpscaler_Legacy_Cinematic_2_1f172532-5137-6440-bce9-d4a6aa6e1d9b.jpg` | Visit to the Waikiki Antarctic research station |
-| 166 | `UniversalUpscaler_Legacy_Cinematic_2_1f172539-e443-6c00-b62e-4c95203e6b8a.jpg` | Visit to the Waikiki Antarctic research station |
-| 167 | `angelina-taylor-story-34.jpg` | Visit to the Waikiki Antarctic research station |
-| 168 | `UniversalUpscaler_4a89005a-d976-43ba-8f92-90267adbe8dd.jpg` | Angelina takes an active role in international negotiations |
-| 169 | `UniversalUpscaler_aa7ec5b0-1267-452e-85ea-2888bf0590a4.jpg` | Angelina takes an active role in international negotiations |
-| 170 | `angelina-taylor-story-35.jpg` | Angelina takes an active role in international negotiations |
-| 171 | `angelina-and-taylor-diplomacy-charter-roundtable-038.jpg` | Argentine-Waikiki talks on financing energy imports |
-| 172 | `angelina-and-taylor-economy-fund-infrastructure-084-X.jpg` | Argentine-Waikiki talks on financing energy imports |
-| 173 | `angelina-taylor-story-36.jpg` | Argentine-Waikiki talks on financing energy imports |
-| 174 | `UniversalUpscaler_bfa3d7b7-d29e-439e-8eb7-acf9e5234eb4.jpg` | NATO membership |
-| 175 | `UniversalUpscaler_02d11787-a96f-49fc-91a4-0cef7e8a2e31.jpg` | NATO membership |
-| 176 | `UniversalUpscaler_cb151a4c-f16f-426c-99b5-4c90750a9f04.jpg` | NATO membership |
-| 177 | `UniversalUpscaler_Legacy_Cinematic_2_1f170aa6-54cf-66d0-8735-23afc0da1d1b.jpg` | Golden Future Forum |
-| 178 | `angelina-taylor-story-37.jpg` | Golden Future Forum |
-| 179 | `angelina-and-taylor-golden-future-workshop.jpg` | Student exchange talks at the Golden Future Forum |
-| 180 | `angelina-and-taylor-golden-future-follow-up.jpg` | Student exchange talks at the Golden Future Forum |
-| 181 | `angelina-taylor-story-38.jpg` | Student exchange talks at the Golden Future Forum |
-| 182 | `UniversalUpscaler_b9143c02-5cb5-4041-917e-d31e46d097d6.jpg` | Delivery of the first Boeing 7107 |
-| 183 | `UniversalUpscaler_0e6a9184-55bf-4fa1-9b5b-240381c1263f.jpg` | Delivery of the first Boeing 7107 |
-| 184 | `angelina-taylor-story-39.jpg` | Delivery of the first Boeing 7107 |
-| 185 | `UniversalUpscaler_66c913a4-c1cb-49c1-af44-1e23c818523d.jpg` | Javier Milei becomes president of Argentina |
-| 186 | `angelina-and-taylor-silver-jubilee-cable-car.jpg` | A Silver Jubilee trip to the World Islands |
-| 187 | `angelina-and-taylor-silver-jubilee-ferry-exhibition.jpg` | A Silver Jubilee trip to the World Islands |
-| 188 | `angelina-taylor-story-40.jpg` | A Silver Jubilee trip to the World Islands |
-| 189 | `UniversalUpscaler_4803ce8d-46c6-435f-8f5e-b4ace032763e.jpg` | Visit to France |
-| 190 | `UniversalUpscaler_a843b723-d206-40f0-a918-8535a33a2c4e.jpg` | Visit to France |
-| 191 | `angelina-taylor-story-41.jpg` | Visit to France |
-| 192 | `UniversalUpscaler_fbcb9492-c13d-4f0f-9de3-a97be50261e6.jpg` | Further public events in 2024 |
-| 193 | `UniversalUpscaler_fe24035a-253a-43d3-8d8c-4cb9e33a9942.jpg` | Further public events in 2024 |
-| 194 | `angelina-taylor-story-42.jpg` | Further public events in 2024 |
-| 195 | `UniversalUpscaler_Legacy_Cinematic_2_1f172cae-1842-6490-85a9-a2f31a0e0ba7.jpg` | Financial mentoring under the guidance of Jessica Walker |
-| 196 | `UniversalUpscaler_Legacy_Cinematic_2_1f172cae-9566-66b0-84a3-c3918d74ad75.jpg` | Financial mentoring under the guidance of Jessica Walker |
-| 197 | `angelina-taylor-story-43.jpg` | Financial mentoring under the guidance of Jessica Walker |
-| 198 | `council-preparation-1-X.jpg` | Financial mentoring under the guidance of Jessica Walker |
-| 199 | `council-preparation-2-X.jpg` | Financial mentoring under the guidance of Jessica Walker |
-| 200 | `council-preparation-3.jpg` | Financial mentoring under the guidance of Jessica Walker |
-| 201 | `angelina-and-taylor-contemporary-economy-infrastructure-fund-092.jpg` | Reviewing investments under the Green Bond Programme |
-| 202 | `angelina-taylor-story-45.jpg` | Reviewing investments under the Green Bond Programme |
-| 203 | `UniversalUpscaler_c39a3628-0535-4bd9-a64e-0a7f41881622.jpg` | Senate debate program |
-| 204 | `UniversalUpscaler_5731b338-8568-4492-805c-a171f36399c6.jpg` | Senate debate program |
-| 205 | `angelina-taylor-story-46.jpg` | Senate debate program |
-| 206 | `water-story-1-X.jpg` | Senate debate program |
-| 207 | `water-story-2-X.jpg` | Senate debate program |
-| 208 | `water-story-3-X.jpg` | Senate debate program |
-| 209 | `angelina-taylor-amazon-expedition.jpg` | Amazonian expedition |
-| 210 | `angelina-taylor-wedding-dance.jpg` | Angelina and Taylor's wedding |
-| 211 | `UniversalUpscaler_Legacy_Cinematic_2_1f181e80-2b94-6c90-8df2-8caaf6eccd91.jpg` | Angelina and Taylor's wedding |
-| 212 | `angelina-taylor-story-48.jpg` | Angelina and Taylor's wedding |
-| 213 | `toast-family-1.jpg` | Angelina and Taylor's wedding |
-| 214 | `toast-family-2.jpg` | Angelina and Taylor's wedding |
-| 215 | `angelina-taylor-story-49.jpg` | Angelina and Taylor's wedding |
-| 216 | `UniversalUpscaler_Legacy_Cinematic_2_1f183485-d364-6e00-9014-e9335555b67b.jpg` | Waikiki's accession to NATO |
-| 217 | `UniversalUpscaler_Legacy_General_1f15da38-a422-6880-9844-90d8430d44d8.jpg` | Waikiki's accession to NATO |
-| 218 | `angelina-taylor-story-50.jpg` | Waikiki's accession to NATO |
-| 219 | `brussels-1.jpg` | Waikiki's first spring in NATO |
-| 220 | `brussels-2.jpg` | Waikiki's first spring in NATO |
-| 221 | `brussels-3.jpg` | Waikiki's first spring in NATO |
-| 222 | `angelina-taylor-story-51.jpg` | American Independence Day at the White House |
-| 223 | `taiwan-welcome-X.jpg` | Defence Talks with Taiwan |
-| 224 | `taiwan-defence-talks-1-X.jpg` | Defence Talks with Taiwan |
-| 225 | `taiwan-defence-talks-2-X.jpg` | Defence Talks with Taiwan |
-| 226 | `angelina-and-taylor-state-session-opening-053-X.jpg` | Senate consultations on merchant shipping through the Taiwan Strait |
-| 227 | `angelina-taylor-story-52.jpg` | Senate consultations on merchant shipping through the Taiwan Strait |
-| 228 | `UniversalUpscaler_Legacy_Cinematic_2_1f183517-0941-6aa0-91aa-6665749504d0.jpg` | Mediterranean extension of the Blue Belt Treaty |
-| 229 | `UniversalUpscaler_Legacy_Cinematic_2_1f183513-62dd-6900-a0c0-772e7eab1193.jpg` | Mediterranean extension of the Blue Belt Treaty |
-| 230 | `angelina-taylor-story-54.jpg` | Mediterranean extension of the Blue Belt Treaty |
-| 231 | `blue-belt-shoreline-monitoring-1.jpg` | A shared record for the Blue Belt |
-| 232 | `blue-belt-shoreline-monitoring-2.jpg` | A shared record for the Blue Belt |
-| 233 | `santorini-marine-survey-quay.jpg` | A shared record for the Blue Belt |
-| 234 | `angelina-taylor-story-55.jpg` | Inauguration of the WSS Leviathan |
-| 235 | `venezuela-senate-X.jpg` | The Venezuelan operation and Angelina's role in the Senate |
-| 236 | `venezuela-press-X.jpg` | The Venezuelan operation and Angelina's role in the Senate |
-| 237 | `angelina-taylor-story-56.jpg` | The Venezuelan operation and Angelina's role in the Senate |
-| 238 | `reception-dance-X.jpg` | Raimondo and Selena's wedding |
-| 239 | `angelina-taylor-story-57.jpg` | Raimondo and Selena's wedding |
-| 240 | `iran-debate-X.jpg` | The Iranian conflict and the Senate debate |
-| 241 | `senate-vote-X.jpg` | The Iranian conflict and the Senate debate |
-| 242 | `angelina-taylor-story-58.jpg` | The Iranian conflict and the Senate debate |
-| 243 | `embassy-reception-X.jpg` | United States 250th Anniversary |
-| 244 | `embassy-fireworks.jpg` | United States 250th Anniversary |
-| 245 | `angelina-taylor-story-60.jpg` | United States 250th Anniversary |
-| 246 | `lisbon-1.jpg` | A royal dinner on the Tagus |
-| 247 | `lisbon-2.jpg` | A royal dinner on the Tagus |
-| 248 | `lisbon-3.jpg` | A royal dinner on the Tagus |
-| 249 | `003-opening-night-of-an-outdoor-silent-film-with-a-hand-cranked-projector.jpg` | Angelina and Taylor's Community and Cultural Programs |
-| 250 | `007-acoustic-folk-festival-in-a-shell-shaped-amphitheatre-X.jpg` | Angelina and Taylor's Community and Cultural Programs |
-| 251 | `011-historic-sailmaking-demonstration-in-a-loft-filled-with-canvas.jpg` | Angelina and Taylor's Community and Cultural Programs |
-| 252 | `015-vintage-bicycle-rally-outside-an-old-post-office-X.jpg` | Angelina and Taylor's Community and Cultural Programs |
-| 253 | `019-city-kite-festival-on-a-windswept-ridge.jpg` | Angelina and Taylor's Community and Cultural Programs |
-| 254 | `023-restored-carousel-s-first-ride-at-twilight.jpg` | Angelina and Taylor's Community and Cultural Programs |
-| 255 | `royal-bridgetown-1.jpg` | The Bridgetown summit |
-| 256 | `royal-bridgetown-2.jpg` | The Bridgetown summit |
-| 257 | `royal-bridgetown-3.jpg` | The Bridgetown summit |
-| 258 | `royal-rotterdam-1.jpg` | The cost of the Cape route |
-| 259 | `royal-rotterdam-2.jpg` | The cost of the Cape route |
-| 260 | `royal-rotterdam-3.jpg` | The cost of the Cape route |
-| 261 | `royal-dominica-1.jpg` | The first call from Dominica |
-| 262 | `royal-dominica-2.jpg` | The first call from Dominica |
-| 263 | `royal-dominica-3.jpg` | The first call from Dominica |
+| 161 | `angelina-chameleon-islands.jpg` | Chameleon artificial archipelago |
+| 162 | `UniversalUpscaler_Legacy_Cinematic_2_1f16667c-938b-6f00-9626-bf8150b06eb1.jpg` | Chameleon artificial archipelago |
+| 163 | `UniversalUpscaler_Legacy_Cinematic_2_1f16667c-1791-6a80-8dfb-43c78896e598.jpg` | Chameleon artificial archipelago |
+| 164 | `UniversalUpscaler_Legacy_Cinematic_2_1f172532-5137-6440-bce9-d4a6aa6e1d9b.jpg` | Visit to the Waikiki Antarctic research station |
+| 165 | `UniversalUpscaler_Legacy_Cinematic_2_1f172539-e443-6c00-b62e-4c95203e6b8a.jpg` | Visit to the Waikiki Antarctic research station |
+| 166 | `angelina-taylor-story-34.jpg` | Visit to the Waikiki Antarctic research station |
+| 167 | `UniversalUpscaler_4a89005a-d976-43ba-8f92-90267adbe8dd.jpg` | Angelina takes an active role in international negotiations |
+| 168 | `UniversalUpscaler_aa7ec5b0-1267-452e-85ea-2888bf0590a4.jpg` | Angelina takes an active role in international negotiations |
+| 169 | `angelina-taylor-story-35.jpg` | Angelina takes an active role in international negotiations |
+| 170 | `angelina-and-taylor-diplomacy-charter-roundtable-038.jpg` | Argentine-Waikiki talks on financing energy imports |
+| 171 | `angelina-and-taylor-economy-fund-infrastructure-084-X.jpg` | Argentine-Waikiki talks on financing energy imports |
+| 172 | `angelina-taylor-story-36.jpg` | Argentine-Waikiki talks on financing energy imports |
+| 173 | `UniversalUpscaler_bfa3d7b7-d29e-439e-8eb7-acf9e5234eb4.jpg` | NATO membership |
+| 174 | `UniversalUpscaler_02d11787-a96f-49fc-91a4-0cef7e8a2e31.jpg` | NATO membership |
+| 175 | `UniversalUpscaler_Legacy_Cinematic_2_1f170aa6-54cf-66d0-8735-23afc0da1d1b.jpg` | Golden Future Forum |
+| 176 | `angelina-taylor-story-37.jpg` | Golden Future Forum |
+| 177 | `angelina-and-taylor-golden-future-workshop.jpg` | Student exchange talks at the Golden Future Forum |
+| 178 | `angelina-and-taylor-golden-future-follow-up.jpg` | Student exchange talks at the Golden Future Forum |
+| 179 | `angelina-taylor-story-38.jpg` | Student exchange talks at the Golden Future Forum |
+| 180 | `UniversalUpscaler_b9143c02-5cb5-4041-917e-d31e46d097d6.jpg` | Delivery of the first Boeing 7107 |
+| 181 | `UniversalUpscaler_0e6a9184-55bf-4fa1-9b5b-240381c1263f.jpg` | Delivery of the first Boeing 7107 |
+| 182 | `angelina-taylor-story-39.jpg` | Delivery of the first Boeing 7107 |
+| 183 | `UniversalUpscaler_66c913a4-c1cb-49c1-af44-1e23c818523d.jpg` | Javier Milei becomes president of Argentina |
+| 184 | `angelina-and-taylor-silver-jubilee-cable-car.jpg` | A Silver Jubilee trip to the World Islands |
+| 185 | `angelina-and-taylor-silver-jubilee-ferry-exhibition.jpg` | A Silver Jubilee trip to the World Islands |
+| 186 | `angelina-taylor-story-40.jpg` | A Silver Jubilee trip to the World Islands |
+| 187 | `UniversalUpscaler_4803ce8d-46c6-435f-8f5e-b4ace032763e.jpg` | Visit to France |
+| 188 | `UniversalUpscaler_a843b723-d206-40f0-a918-8535a33a2c4e.jpg` | Visit to France |
+| 189 | `angelina-taylor-story-41.jpg` | Visit to France |
+| 190 | `UniversalUpscaler_fbcb9492-c13d-4f0f-9de3-a97be50261e6.jpg` | Further public events in 2024 |
+| 191 | `angelina-taylor-story-42.jpg` | Further public events in 2024 |
+| 192 | `UniversalUpscaler_Legacy_Cinematic_2_1f172cae-1842-6490-85a9-a2f31a0e0ba7.jpg` | Financial mentoring under the guidance of Jessica Walker |
+| 193 | `UniversalUpscaler_Legacy_Cinematic_2_1f172cae-9566-66b0-84a3-c3918d74ad75.jpg` | Financial mentoring under the guidance of Jessica Walker |
+| 194 | `angelina-taylor-story-43.jpg` | Financial mentoring under the guidance of Jessica Walker |
+| 195 | `council-preparation-1-X.jpg` | Financial mentoring under the guidance of Jessica Walker |
+| 196 | `council-preparation-2-X.jpg` | Financial mentoring under the guidance of Jessica Walker |
+| 197 | `council-preparation-3.jpg` | Financial mentoring under the guidance of Jessica Walker |
+| 198 | `angelina-and-taylor-contemporary-economy-infrastructure-fund-092.jpg` | Reviewing investments under the Green Bond Programme |
+| 199 | `angelina-taylor-story-45.jpg` | Reviewing investments under the Green Bond Programme |
+| 200 | `UniversalUpscaler_c39a3628-0535-4bd9-a64e-0a7f41881622.jpg` | Senate debate program |
+| 201 | `UniversalUpscaler_5731b338-8568-4492-805c-a171f36399c6.jpg` | Senate debate program |
+| 202 | `angelina-taylor-story-46.jpg` | Senate debate program |
+| 203 | `water-story-1-X.jpg` | Senate debate program |
+| 204 | `water-story-2-X.jpg` | Senate debate program |
+| 205 | `water-story-3-X.jpg` | Senate debate program |
+| 206 | `angelina-taylor-amazon-expedition.jpg` | Amazonian expedition |
+| 207 | `angelina-taylor-wedding-dance.jpg` | Angelina and Taylor's wedding |
+| 208 | `UniversalUpscaler_Legacy_Cinematic_2_1f181e80-2b94-6c90-8df2-8caaf6eccd91.jpg` | Angelina and Taylor's wedding |
+| 209 | `angelina-taylor-story-48.jpg` | Angelina and Taylor's wedding |
+| 210 | `toast-family-1.jpg` | Angelina and Taylor's wedding |
+| 211 | `toast-family-2.jpg` | Angelina and Taylor's wedding |
+| 212 | `angelina-taylor-story-49.jpg` | Angelina and Taylor's wedding |
+| 213 | `UniversalUpscaler_Legacy_Cinematic_2_1f183485-d364-6e00-9014-e9335555b67b.jpg` | Waikiki's accession to NATO |
+| 214 | `UniversalUpscaler_Legacy_General_1f15da38-a422-6880-9844-90d8430d44d8.jpg` | Waikiki's accession to NATO |
+| 215 | `angelina-taylor-story-50.jpg` | Waikiki's accession to NATO |
+| 216 | `brussels-1.jpg` | Waikiki's first spring in NATO |
+| 217 | `brussels-2.jpg` | Waikiki's first spring in NATO |
+| 218 | `brussels-3.jpg` | Waikiki's first spring in NATO |
+| 219 | `angelina-taylor-story-51.jpg` | American Independence Day at the White House |
+| 220 | `taiwan-welcome-X.jpg` | Defence Talks with Taiwan |
+| 221 | `taiwan-defence-talks-1-X.jpg` | Defence Talks with Taiwan |
+| 222 | `taiwan-defence-talks-2-X.jpg` | Defence Talks with Taiwan |
+| 223 | `angelina-and-taylor-state-session-opening-053-X.jpg` | Senate consultations on merchant shipping through the Taiwan Strait |
+| 224 | `angelina-taylor-story-52.jpg` | Senate consultations on merchant shipping through the Taiwan Strait |
+| 225 | `UniversalUpscaler_Legacy_Cinematic_2_1f183517-0941-6aa0-91aa-6665749504d0.jpg` | Mediterranean extension of the Blue Belt Treaty |
+| 226 | `UniversalUpscaler_Legacy_Cinematic_2_1f183513-62dd-6900-a0c0-772e7eab1193.jpg` | Mediterranean extension of the Blue Belt Treaty |
+| 227 | `angelina-taylor-story-54.jpg` | Mediterranean extension of the Blue Belt Treaty |
+| 228 | `blue-belt-shoreline-monitoring-1.jpg` | A shared record for the Blue Belt |
+| 229 | `blue-belt-shoreline-monitoring-2.jpg` | A shared record for the Blue Belt |
+| 230 | `santorini-marine-survey-quay.jpg` | A shared record for the Blue Belt |
+| 231 | `angelina-taylor-story-55.jpg` | Inauguration of the WSS Leviathan |
+| 232 | `venezuela-senate-X.jpg` | The Venezuelan operation and Angelina's role in the Senate |
+| 233 | `venezuela-press-X.jpg` | The Venezuelan operation and Angelina's role in the Senate |
+| 234 | `angelina-taylor-story-56.jpg` | The Venezuelan operation and Angelina's role in the Senate |
+| 235 | `reception-dance-X.jpg` | Raimondo and Selena's wedding |
+| 236 | `angelina-taylor-story-57.jpg` | Raimondo and Selena's wedding |
+| 237 | `iran-debate-X.jpg` | The Iranian conflict and the Senate debate |
+| 238 | `senate-vote-X.jpg` | The Iranian conflict and the Senate debate |
+| 239 | `angelina-taylor-story-58.jpg` | The Iranian conflict and the Senate debate |
+| 240 | `embassy-reception-X.jpg` | United States 250th Anniversary |
+| 241 | `embassy-fireworks.jpg` | United States 250th Anniversary |
+| 242 | `angelina-taylor-story-60.jpg` | United States 250th Anniversary |
+| 243 | `lisbon-1.jpg` | A royal dinner on the Tagus |
+| 244 | `lisbon-2.jpg` | A royal dinner on the Tagus |
+| 245 | `lisbon-3.jpg` | A royal dinner on the Tagus |
+| 246 | `003-opening-night-of-an-outdoor-silent-film-with-a-hand-cranked-projector.jpg` | Angelina and Taylor's Community and Cultural Programs |
+| 247 | `007-acoustic-folk-festival-in-a-shell-shaped-amphitheatre-X.jpg` | Angelina and Taylor's Community and Cultural Programs |
+| 248 | `011-historic-sailmaking-demonstration-in-a-loft-filled-with-canvas.jpg` | Angelina and Taylor's Community and Cultural Programs |
+| 249 | `015-vintage-bicycle-rally-outside-an-old-post-office-X.jpg` | Angelina and Taylor's Community and Cultural Programs |
+| 250 | `019-city-kite-festival-on-a-windswept-ridge.jpg` | Angelina and Taylor's Community and Cultural Programs |
+| 251 | `023-restored-carousel-s-first-ride-at-twilight.jpg` | Angelina and Taylor's Community and Cultural Programs |
+| 252 | `royal-bridgetown-1.jpg` | The Bridgetown summit |
+| 253 | `royal-bridgetown-2.jpg` | The Bridgetown summit |
+| 254 | `royal-bridgetown-3.jpg` | The Bridgetown summit |
+| 255 | `royal-rotterdam-1.jpg` | The cost of the Cape route |
+| 256 | `royal-rotterdam-2.jpg` | The cost of the Cape route |
+| 257 | `royal-rotterdam-3.jpg` | The cost of the Cape route |
+| 258 | `royal-dominica-1.jpg` | The first call from Dominica |
+| 259 | `royal-dominica-2.jpg` | The first call from Dominica |
+| 260 | `royal-dominica-3.jpg` | The first call from Dominica |
 
 ## Breakdown by Filename Pattern
 
-### `UniversalUpscaler_*.jpg` without `-U` (121 files)
+### `UniversalUpscaler_*.jpg` without `-U` (118 files)
 
 - `images/UniversalUpscaler_Legacy_Cinematic_2_891d9918-11de-4f81-ad7e-f3be9bece164.jpg`
 - `images/UniversalUpscaler_Legacy_Cinematic_2_de730fff-2e96-4556-9363-ad4c79e83392.jpg`
@@ -384,7 +381,6 @@ Audit of image files referenced on `en/angelina-and-taylor-detailed.html` and `h
 - `images/UniversalUpscaler_Legacy_Cinematic_2_1f1666c9-c62d-6560-8d3a-1afaa122e783.jpg`
 - `images/UniversalUpscaler_Legacy_Cinematic_2_1f1666bd-8066-6e70-a671-46eb2a69a3c9.jpg`
 - `images/UniversalUpscaler_efc68b67-cf5f-401d-a513-999de03a83bg.jpg`
-- `images/UniversalUpscaler_c91c6c1a-3010-4ad0-84e8-55ea750bf271.jpg`
 - `images/UniversalUpscaler_Legacy_Cinematic_2_1f16667c-938b-6f00-9626-bf8150b06eb1.jpg`
 - `images/UniversalUpscaler_Legacy_Cinematic_2_1f16667c-1791-6a80-8dfb-43c78896e598.jpg`
 - `images/UniversalUpscaler_Legacy_Cinematic_2_1f172532-5137-6440-bce9-d4a6aa6e1d9b.jpg`
@@ -393,7 +389,6 @@ Audit of image files referenced on `en/angelina-and-taylor-detailed.html` and `h
 - `images/UniversalUpscaler_aa7ec5b0-1267-452e-85ea-2888bf0590a4.jpg`
 - `images/UniversalUpscaler_bfa3d7b7-d29e-439e-8eb7-acf9e5234eb4.jpg`
 - `images/UniversalUpscaler_02d11787-a96f-49fc-91a4-0cef7e8a2e31.jpg`
-- `images/UniversalUpscaler_cb151a4c-f16f-426c-99b5-4c90750a9f04.jpg`
 - `images/UniversalUpscaler_Legacy_Cinematic_2_1f170aa6-54cf-66d0-8735-23afc0da1d1b.jpg`
 - `images/UniversalUpscaler_b9143c02-5cb5-4041-917e-d31e46d097d6.jpg`
 - `images/UniversalUpscaler_0e6a9184-55bf-4fa1-9b5b-240381c1263f.jpg`
@@ -401,7 +396,6 @@ Audit of image files referenced on `en/angelina-and-taylor-detailed.html` and `h
 - `images/UniversalUpscaler_4803ce8d-46c6-435f-8f5e-b4ace032763e.jpg`
 - `images/UniversalUpscaler_a843b723-d206-40f0-a918-8535a33a2c4e.jpg`
 - `images/UniversalUpscaler_fbcb9492-c13d-4f0f-9de3-a97be50261e6.jpg`
-- `images/UniversalUpscaler_fe24035a-253a-43d3-8d8c-4cb9e33a9942.jpg`
 - `images/UniversalUpscaler_Legacy_Cinematic_2_1f172cae-1842-6490-85a9-a2f31a0e0ba7.jpg`
 - `images/UniversalUpscaler_Legacy_Cinematic_2_1f172cae-9566-66b0-84a3-c3918d74ad75.jpg`
 - `images/UniversalUpscaler_c39a3628-0535-4bd9-a64e-0a7f41881622.jpg`
