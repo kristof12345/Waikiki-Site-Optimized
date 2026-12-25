@@ -6,15 +6,15 @@ Audit of image files referenced on `en/jennifer-and-tyler-detailed.html` and `hu
 
 | Metric | Count |
 | :--- | ---: |
-| Total content image references (`../images/`) | 190 |
+| Total content image references (`../images/`) | 206 |
 | Images ending with `-U` | 0 |
-| **Images NOT ending with `-U`** | **190** |
-| — other `images/` filenames (without `-U`) | 190 |
+| **Images NOT ending with `-U`** | **206** |
+| — other `images/` filenames (without `-U`) | 206 |
 | — Ending with `-X` | 69 |
-| — Without `-U` or `-X` suffix | 121 |
-| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 190 (190 non-`-U`, 0 `-U`); `en/` has 2 (2 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
+| — Without `-U` or `-X` suffix | 137 |
+| Locale parity (`en/` vs `hu/`) | **Mismatch** — `hu/` has 206 (206 non-`-U`, 0 `-U`); `en/` has 2 (2 non-`-U`, 0 `-U`). All `en/` images are a subset of `hu/`. |
 
-> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 190 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
+> **Note on non-content assets:** Both pages also reference UI/branding icons outside `../images/`: `../icons/logo.svg` (3 `<img>` tags), `../icons/favicon.ico`, and `../icons/logo-blue.png`. All 206 content image files listed below exist on disk in `images/` and none currently have a `-U` counterpart file on disk.
 
 ## Complete List (Page Order)
 
@@ -152,70 +152,86 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 | 128 | `jennifer-tyler-story-40.jpg` | Londonból Dubrovnikba | hu |
 | 129 | `dubrovniki-kepcsere-1-X.jpg` | Két kikötő egy digitális tárlaton | hu |
 | 130 | `dubrovniki-kepcsere-2-X.jpg` | Két kikötő egy digitális tárlaton | hu |
-| 131 | `jennifer-and-tyler-diplomacy-heritage-exchange-058.jpg` | Horvát-waikiki egyeztetés a digitális műtárgykölcsönzésről | hu |
-| 132 | `jennifer-and-tyler-contemporary-diplomacy-ceramics-loan-054-X.jpg` | Horvát-waikiki egyeztetés a digitális műtárgykölcsönzésről | hu |
-| 133 | `geneva-1.jpg` | Az oltóanyag útjának utolsó szakasza | hu |
-| 134 | `geneva-2.jpg` | Az oltóanyag útjának utolsó szakasza | hu |
-| 135 | `geneva-3.jpg` | Az oltóanyag útjának utolsó szakasza | hu |
-| 136 | `jennifer-tyler-rendelo-X.jpg` | Orvosi vizit az utazás előtt | hu |
-| 137 | `jennifer-tyler-szorf-X.jpg` | Szörfdeszka a mérnökök műhelyéből | hu |
-| 138 | `jennifer-tyler-dronverseny-X.jpg` | Drónverseny a szerelőpad mellől | hu |
-| 139 | `jennifer-tyler-dronverseny-companion.jpg` | Drónverseny a szerelőpad mellől | hu |
-| 140 | `kozvetites-jelnyelven-1-X.jpg` | Jelnyelvi közvetítés az állami televízióban | hu |
-| 141 | `kozvetites-jelnyelven-2-X.jpg` | Jelnyelvi közvetítés az állami televízióban | hu |
-| 142 | `kabattesztek-1-X.jpg` | Kabátpróba a követők kérésére | hu |
-| 143 | `kabattesztek-2-X.jpg` | Kabátpróba a követők kérésére | hu |
-| 144 | `jennifer-and-tyler-contemporary-economy-jeweller-export-012-X.jpg` | Élő ékszerbemutató és nyilvános helyesbítés | hu |
-| 145 | `jennifer-and-tyler-economy-small-enterprise-finance-008-X.jpg` | Élő ékszerbemutató és nyilvános helyesbítés | hu |
-| 146 | `jennifer-and-tyler-port-cold-chain-084-X.jpg` | Nemzetbiztonsági ellátási gyakorlat a gyógyszerraktárban | hu |
-| 147 | `public-service-receipts-1.jpg` | Visszaigazolás a digitális ügyintézésben | hu |
-| 148 | `public-service-receipts-2.jpg` | Visszaigazolás a digitális ügyintézésben | hu |
-| 149 | `civic-square-outreach.jpg` | Visszaigazolás a digitális ügyintézésben | hu |
-| 150 | `divatlicenc-1-X.jpg` | Szenegáli tervezők és a waikiki divatházak licencmegállapodása | hu |
-| 151 | `divatlicenc-2-X.jpg` | Szenegáli tervezők és a waikiki divatházak licencmegállapodása | hu |
-| 152 | `dakar-1.jpg` | Az első jogdíj kifizetése Dakarban | hu |
-| 153 | `dakar-2.jpg` | Az első jogdíj kifizetése Dakarban | hu |
-| 154 | `dakar-3.jpg` | Az első jogdíj kifizetése Dakarban | hu |
-| 155 | `jennifer-tyler-office.jpg` | Hazatérés Nova Aureliába | hu |
-| 156 | `jennifer-tyler-office-companion.jpg` | Hazatérés Nova Aureliába | hu |
-| 157 | `jennifer-tyler-terrace-breakfast.jpg` | Hazatérés Nova Aureliába | hu |
-| 158 | `vamportal-1-X.jpg` | Digitális vámügyintézés a külföldre értékesítő kis műhelyeknek | hu |
-| 159 | `vamportal-2-X.jpg` | Digitális vámügyintézés a külföldre értékesítő kis műhelyeknek | hu |
-| 160 | `jennifer-and-tyler-economy-reserve-audit-004-X.jpg` | Az AUREX aranyfedezetének bemutatása az exportőröknek | hu |
-| 161 | `jennifer-and-tyler-economy-digital-banking-020-X.jpg` | Az AUREX aranyfedezetének bemutatása az exportőröknek | hu |
-| 162 | `konzuli-video-1-X.jpg` | Többnyelvű konzuli videók a karibi kikötők utasainak | hu |
-| 163 | `konzuli-video-2-X.jpg` | Többnyelvű konzuli videók a karibi kikötők utasainak | hu |
-| 164 | `jennifer-and-tyler-diplomacy-maritime-cooperation-070-X.jpg` | Nemzetbiztonsági gyakorlat a hamis kikötői riasztások felismerésére | hu |
-| 165 | `jennifer-and-tyler-state-provincial-delegations-085.jpg` | Nemzetbiztonsági gyakorlat a hamis kikötői riasztások felismerésére | hu |
-| 166 | `jennifer-and-tyler-contemporary-state-speaker-reception-077-X.jpg` | Nyílt forrású hírszerzési jelentés a szenátus előtt | hu |
-| 167 | `jennifer-and-tyler-contemporary-state-speaker-reception-077-companion.jpg` | Nyílt forrású hírszerzési jelentés a szenátus előtt | hu |
-| 168 | `szenatusi-iratmegorzes-1-X.jpg` | Feloldott minősítésű hírszerzési jelentések a szenátusi irattárban | hu |
-| 169 | `szenatusi-iratmegorzes-2-X.jpg` | Feloldott minősítésű hírszerzési jelentések a szenátusi irattárban | hu |
-| 170 | `jennifer-and-tyler-contemporary-diplomacy-maritime-luncheon-066-X.jpg` | A grönlandi kikötők polgári használata az észak-atlanti tárgyalásokon | hu |
-| 171 | `jennifer-and-tyler-economy-harbor-investment-100-X.jpg` | A grönlandi kikötők polgári használata az észak-atlanti tárgyalásokon | hu |
-| 172 | `iceland-1.jpg` | Izlandi kikötő az atlanti kábeljavító hajóknak | hu |
-| 173 | `iceland-2.jpg` | Izlandi kikötő az atlanti kábeljavító hajóknak | hu |
-| 174 | `iceland-3.jpg` | Izlandi kikötő az atlanti kábeljavító hajóknak | hu |
-| 175 | `kabeljelentes-1-X.jpg` | Az atlanti adatkábelek gazdasági szerepe a nemzetbiztonsági bizottság előtt | hu |
-| 176 | `kabeljelentes-2-X.jpg` | Az atlanti adatkábelek gazdasági szerepe a nemzetbiztonsági bizottság előtt | hu |
-| 177 | `004-orchard-harvest-fair-weighing-a-giant-breadfruit.jpg` | Kenyérgyümölcs a mérlegen | hu |
-| 178 | `008-school-ceramics-firing-day-outside-a-hillside-kiln-X.jpg` | Iskolai kerámiák a domboldali kemencénél | hu |
-| 179 | `012-children-s-book-fair-inside-a-mobile-library-bus.jpg` | Gyerekkönyvek a könyvtárbuszon | hu |
-| 180 | `020-first-night-of-a-shadow-puppet-theatre-X.jpg` | Az árnyjáték első estéje | hu |
-| 181 | `royal-nuuk-1.jpg` | Téli kikötőrend Nuukban | hu |
-| 182 | `royal-nuuk-2.jpg` | Téli kikötőrend Nuukban | hu |
-| 183 | `royal-nuuk-3.jpg` | Téli kikötőrend Nuukban | hu |
-| 184 | `royal-reykjavik-1.jpg` | Az észak-atlanti kábelek védelme | hu |
-| 185 | `royal-reykjavik-2.jpg` | Az észak-atlanti kábelek védelme | hu |
-| 186 | `royal-reykjavik-3.jpg` | Az észak-atlanti kábelek védelme | hu |
-| 187 | `royal-azores-1.jpg` | Próbariasztás az Azori-szigeteken | hu |
-| 188 | `royal-azores-2.jpg` | Próbariasztás az Azori-szigeteken | hu |
-| 189 | `royal-azores-3.jpg` | Próbariasztás az Azori-szigeteken | hu |
-| 190 | `jennifer-tyler-gallery-hero.jpg` | Próbariasztás az Azori-szigeteken | hu, en |
+| 131 | `jennifer-tyler-story-41.jpg` | Két kikötő egy digitális tárlaton | hu |
+| 132 | `jennifer-and-tyler-diplomacy-heritage-exchange-058.jpg` | Horvát-waikiki egyeztetés a digitális műtárgykölcsönzésről | hu |
+| 133 | `jennifer-and-tyler-contemporary-diplomacy-ceramics-loan-054-X.jpg` | Horvát-waikiki egyeztetés a digitális műtárgykölcsönzésről | hu |
+| 134 | `jennifer-tyler-story-42.jpg` | Horvát-waikiki egyeztetés a digitális műtárgykölcsönzésről | hu |
+| 135 | `geneva-1.jpg` | Az oltóanyag útjának utolsó szakasza | hu |
+| 136 | `geneva-2.jpg` | Az oltóanyag útjának utolsó szakasza | hu |
+| 137 | `geneva-3.jpg` | Az oltóanyag útjának utolsó szakasza | hu |
+| 138 | `jennifer-tyler-rendelo-X.jpg` | Orvosi vizit az utazás előtt | hu |
+| 139 | `jennifer-tyler-szorf-X.jpg` | Szörfdeszka a mérnökök műhelyéből | hu |
+| 140 | `jennifer-tyler-dronverseny-X.jpg` | Drónverseny a szerelőpad mellől | hu |
+| 141 | `jennifer-tyler-dronverseny-companion.jpg` | Drónverseny a szerelőpad mellől | hu |
+| 142 | `jennifer-tyler-story-43.jpg` | Drónverseny a szerelőpad mellől | hu |
+| 143 | `kozvetites-jelnyelven-1-X.jpg` | Jelnyelvi közvetítés az állami televízióban | hu |
+| 144 | `kozvetites-jelnyelven-2-X.jpg` | Jelnyelvi közvetítés az állami televízióban | hu |
+| 145 | `jennifer-tyler-story-44.jpg` | Jelnyelvi közvetítés az állami televízióban | hu |
+| 146 | `kabattesztek-1-X.jpg` | Kabátpróba a követők kérésére | hu |
+| 147 | `kabattesztek-2-X.jpg` | Kabátpróba a követők kérésére | hu |
+| 148 | `jennifer-tyler-story-45.jpg` | Kabátpróba a követők kérésére | hu |
+| 149 | `jennifer-and-tyler-contemporary-economy-jeweller-export-012-X.jpg` | Élő ékszerbemutató és nyilvános helyesbítés | hu |
+| 150 | `jennifer-and-tyler-economy-small-enterprise-finance-008-X.jpg` | Élő ékszerbemutató és nyilvános helyesbítés | hu |
+| 151 | `jennifer-tyler-story-46.jpg` | Élő ékszerbemutató és nyilvános helyesbítés | hu |
+| 152 | `jennifer-and-tyler-port-cold-chain-084-X.jpg` | Nemzetbiztonsági ellátási gyakorlat a gyógyszerraktárban | hu |
+| 153 | `public-service-receipts-1.jpg` | Visszaigazolás a digitális ügyintézésben | hu |
+| 154 | `public-service-receipts-2.jpg` | Visszaigazolás a digitális ügyintézésben | hu |
+| 155 | `civic-square-outreach.jpg` | Visszaigazolás a digitális ügyintézésben | hu |
+| 156 | `divatlicenc-1-X.jpg` | Szenegáli tervezők és a waikiki divatházak licencmegállapodása | hu |
+| 157 | `divatlicenc-2-X.jpg` | Szenegáli tervezők és a waikiki divatházak licencmegállapodása | hu |
+| 158 | `jennifer-tyler-story-47.jpg` | Szenegáli tervezők és a waikiki divatházak licencmegállapodása | hu |
+| 159 | `dakar-1.jpg` | Az első jogdíj kifizetése Dakarban | hu |
+| 160 | `dakar-2.jpg` | Az első jogdíj kifizetése Dakarban | hu |
+| 161 | `dakar-3.jpg` | Az első jogdíj kifizetése Dakarban | hu |
+| 162 | `jennifer-tyler-office.jpg` | Hazatérés Nova Aureliába | hu |
+| 163 | `jennifer-tyler-office-companion.jpg` | Hazatérés Nova Aureliába | hu |
+| 164 | `jennifer-tyler-story-48.jpg` | Hazatérés Nova Aureliába | hu |
+| 165 | `jennifer-tyler-terrace-breakfast.jpg` | Hazatérés Nova Aureliába | hu |
+| 166 | `vamportal-1-X.jpg` | Digitális vámügyintézés a külföldre értékesítő kis műhelyeknek | hu |
+| 167 | `vamportal-2-X.jpg` | Digitális vámügyintézés a külföldre értékesítő kis műhelyeknek | hu |
+| 168 | `jennifer-tyler-story-49.jpg` | Digitális vámügyintézés a külföldre értékesítő kis műhelyeknek | hu |
+| 169 | `jennifer-and-tyler-economy-reserve-audit-004-X.jpg` | Az AUREX aranyfedezetének bemutatása az exportőröknek | hu |
+| 170 | `jennifer-and-tyler-economy-digital-banking-020-X.jpg` | Az AUREX aranyfedezetének bemutatása az exportőröknek | hu |
+| 171 | `jennifer-tyler-story-50.jpg` | Az AUREX aranyfedezetének bemutatása az exportőröknek | hu |
+| 172 | `konzuli-video-1-X.jpg` | Többnyelvű konzuli videók a karibi kikötők utasainak | hu |
+| 173 | `konzuli-video-2-X.jpg` | Többnyelvű konzuli videók a karibi kikötők utasainak | hu |
+| 174 | `jennifer-tyler-story-51.jpg` | Többnyelvű konzuli videók a karibi kikötők utasainak | hu |
+| 175 | `jennifer-and-tyler-diplomacy-maritime-cooperation-070-X.jpg` | Nemzetbiztonsági gyakorlat a hamis kikötői riasztások felismerésére | hu |
+| 176 | `jennifer-and-tyler-state-provincial-delegations-085.jpg` | Nemzetbiztonsági gyakorlat a hamis kikötői riasztások felismerésére | hu |
+| 177 | `jennifer-tyler-story-52.jpg` | Nemzetbiztonsági gyakorlat a hamis kikötői riasztások felismerésére | hu |
+| 178 | `jennifer-and-tyler-contemporary-state-speaker-reception-077-X.jpg` | Nyílt forrású hírszerzési jelentés a szenátus előtt | hu |
+| 179 | `jennifer-and-tyler-contemporary-state-speaker-reception-077-companion.jpg` | Nyílt forrású hírszerzési jelentés a szenátus előtt | hu |
+| 180 | `jennifer-tyler-story-53.jpg` | Nyílt forrású hírszerzési jelentés a szenátus előtt | hu |
+| 181 | `szenatusi-iratmegorzes-1-X.jpg` | Feloldott minősítésű hírszerzési jelentések a szenátusi irattárban | hu |
+| 182 | `szenatusi-iratmegorzes-2-X.jpg` | Feloldott minősítésű hírszerzési jelentések a szenátusi irattárban | hu |
+| 183 | `jennifer-tyler-story-54.jpg` | Feloldott minősítésű hírszerzési jelentések a szenátusi irattárban | hu |
+| 184 | `jennifer-and-tyler-contemporary-diplomacy-maritime-luncheon-066-X.jpg` | A grönlandi kikötők polgári használata az észak-atlanti tárgyalásokon | hu |
+| 185 | `jennifer-and-tyler-economy-harbor-investment-100-X.jpg` | A grönlandi kikötők polgári használata az észak-atlanti tárgyalásokon | hu |
+| 186 | `jennifer-tyler-story-55.jpg` | A grönlandi kikötők polgári használata az észak-atlanti tárgyalásokon | hu |
+| 187 | `iceland-1.jpg` | Izlandi kikötő az atlanti kábeljavító hajóknak | hu |
+| 188 | `iceland-2.jpg` | Izlandi kikötő az atlanti kábeljavító hajóknak | hu |
+| 189 | `iceland-3.jpg` | Izlandi kikötő az atlanti kábeljavító hajóknak | hu |
+| 190 | `kabeljelentes-1-X.jpg` | Az atlanti adatkábelek gazdasági szerepe a nemzetbiztonsági bizottság előtt | hu |
+| 191 | `kabeljelentes-2-X.jpg` | Az atlanti adatkábelek gazdasági szerepe a nemzetbiztonsági bizottság előtt | hu |
+| 192 | `jennifer-tyler-story-56.jpg` | Az atlanti adatkábelek gazdasági szerepe a nemzetbiztonsági bizottság előtt | hu |
+| 193 | `004-orchard-harvest-fair-weighing-a-giant-breadfruit.jpg` | Kenyérgyümölcs a mérlegen | hu |
+| 194 | `008-school-ceramics-firing-day-outside-a-hillside-kiln-X.jpg` | Iskolai kerámiák a domboldali kemencénél | hu |
+| 195 | `012-children-s-book-fair-inside-a-mobile-library-bus.jpg` | Gyerekkönyvek a könyvtárbuszon | hu |
+| 196 | `020-first-night-of-a-shadow-puppet-theatre-X.jpg` | Az árnyjáték első estéje | hu |
+| 197 | `royal-nuuk-1.jpg` | Téli kikötőrend Nuukban | hu |
+| 198 | `royal-nuuk-2.jpg` | Téli kikötőrend Nuukban | hu |
+| 199 | `royal-nuuk-3.jpg` | Téli kikötőrend Nuukban | hu |
+| 200 | `royal-reykjavik-1.jpg` | Az észak-atlanti kábelek védelme | hu |
+| 201 | `royal-reykjavik-2.jpg` | Az észak-atlanti kábelek védelme | hu |
+| 202 | `royal-reykjavik-3.jpg` | Az észak-atlanti kábelek védelme | hu |
+| 203 | `royal-azores-1.jpg` | Próbariasztás az Azori-szigeteken | hu |
+| 204 | `royal-azores-2.jpg` | Próbariasztás az Azori-szigeteken | hu |
+| 205 | `royal-azores-3.jpg` | Próbariasztás az Azori-szigeteken | hu |
+| 206 | `jennifer-tyler-gallery-hero.jpg` | Próbariasztás az Azori-szigeteken | hu, en |
 
 ## Breakdown by Filename Pattern
 
-### other `images/` filenames without `-U` (190 files)
+### other `images/` filenames without `-U` (206 files)
 
 - `images/jennifer-tyler-roma-X.jpg`
 - `images/bekezdes-01-1-X-companion.jpg`
@@ -347,8 +363,10 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/jennifer-tyler-story-40.jpg`
 - `images/dubrovniki-kepcsere-1-X.jpg`
 - `images/dubrovniki-kepcsere-2-X.jpg`
+- `images/jennifer-tyler-story-41.jpg`
 - `images/jennifer-and-tyler-diplomacy-heritage-exchange-058.jpg`
 - `images/jennifer-and-tyler-contemporary-diplomacy-ceramics-loan-054-X.jpg`
+- `images/jennifer-tyler-story-42.jpg`
 - `images/geneva-1.jpg`
 - `images/geneva-2.jpg`
 - `images/geneva-3.jpg`
@@ -356,43 +374,57 @@ Listed in `hu/` page order (the superset locale; `Locales` indicates whether the
 - `images/jennifer-tyler-szorf-X.jpg`
 - `images/jennifer-tyler-dronverseny-X.jpg`
 - `images/jennifer-tyler-dronverseny-companion.jpg`
+- `images/jennifer-tyler-story-43.jpg`
 - `images/kozvetites-jelnyelven-1-X.jpg`
 - `images/kozvetites-jelnyelven-2-X.jpg`
+- `images/jennifer-tyler-story-44.jpg`
 - `images/kabattesztek-1-X.jpg`
 - `images/kabattesztek-2-X.jpg`
+- `images/jennifer-tyler-story-45.jpg`
 - `images/jennifer-and-tyler-contemporary-economy-jeweller-export-012-X.jpg`
 - `images/jennifer-and-tyler-economy-small-enterprise-finance-008-X.jpg`
+- `images/jennifer-tyler-story-46.jpg`
 - `images/jennifer-and-tyler-port-cold-chain-084-X.jpg`
 - `images/public-service-receipts-1.jpg`
 - `images/public-service-receipts-2.jpg`
 - `images/civic-square-outreach.jpg`
 - `images/divatlicenc-1-X.jpg`
 - `images/divatlicenc-2-X.jpg`
+- `images/jennifer-tyler-story-47.jpg`
 - `images/dakar-1.jpg`
 - `images/dakar-2.jpg`
 - `images/dakar-3.jpg`
 - `images/jennifer-tyler-office.jpg`
 - `images/jennifer-tyler-office-companion.jpg`
+- `images/jennifer-tyler-story-48.jpg`
 - `images/jennifer-tyler-terrace-breakfast.jpg`
 - `images/vamportal-1-X.jpg`
 - `images/vamportal-2-X.jpg`
+- `images/jennifer-tyler-story-49.jpg`
 - `images/jennifer-and-tyler-economy-reserve-audit-004-X.jpg`
 - `images/jennifer-and-tyler-economy-digital-banking-020-X.jpg`
+- `images/jennifer-tyler-story-50.jpg`
 - `images/konzuli-video-1-X.jpg`
 - `images/konzuli-video-2-X.jpg`
+- `images/jennifer-tyler-story-51.jpg`
 - `images/jennifer-and-tyler-diplomacy-maritime-cooperation-070-X.jpg`
 - `images/jennifer-and-tyler-state-provincial-delegations-085.jpg`
+- `images/jennifer-tyler-story-52.jpg`
 - `images/jennifer-and-tyler-contemporary-state-speaker-reception-077-X.jpg`
 - `images/jennifer-and-tyler-contemporary-state-speaker-reception-077-companion.jpg`
+- `images/jennifer-tyler-story-53.jpg`
 - `images/szenatusi-iratmegorzes-1-X.jpg`
 - `images/szenatusi-iratmegorzes-2-X.jpg`
+- `images/jennifer-tyler-story-54.jpg`
 - `images/jennifer-and-tyler-contemporary-diplomacy-maritime-luncheon-066-X.jpg`
 - `images/jennifer-and-tyler-economy-harbor-investment-100-X.jpg`
+- `images/jennifer-tyler-story-55.jpg`
 - `images/iceland-1.jpg`
 - `images/iceland-2.jpg`
 - `images/iceland-3.jpg`
 - `images/kabeljelentes-1-X.jpg`
 - `images/kabeljelentes-2-X.jpg`
+- `images/jennifer-tyler-story-56.jpg`
 - `images/004-orchard-harvest-fair-weighing-a-giant-breadfruit.jpg`
 - `images/008-school-ceramics-firing-day-outside-a-hillside-kiln-X.jpg`
 - `images/012-children-s-book-fair-inside-a-mobile-library-bus.jpg`
