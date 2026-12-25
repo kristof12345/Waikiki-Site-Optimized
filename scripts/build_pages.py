@@ -152,22 +152,29 @@ T = {
 }
 
 GLOBE_ICON = (
-    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">'
-    '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>'
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">\n'
+    '                    <circle cx="12" cy="12" r="9" />\n'
+    '                    <path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" />\n'
+    '                </svg>'
 )
 
 THEME_ICON = (
-    '<svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true">'
-    '<mask id="theme-mask"><rect width="24" height="24" fill="#fff"/><circle class="theme-cut" cx="26" cy="2" r="6" fill="#000"/></mask>'
-    '<circle class="theme-core" cx="12" cy="12" r="5" fill="currentColor" mask="url(#theme-mask)"/>'
-    '<g class="theme-rays" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">'
-    '<path d="M12 1.5v2.2M12 20.3v2.2M1.5 12h2.2M20.3 12h2.2M4.6 4.6l1.5 1.5M17.9 17.9l1.5 1.5M4.6 19.4l1.5-1.5M17.9 6.1l1.5-1.5"/>'
-    "</g></svg>"
+    '<svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true">\n'
+    '                    <mask id="theme-mask">\n'
+    '                        <rect width="24" height="24" fill="#fff" />\n'
+    '                        <circle class="theme-cut" cx="26" cy="2" r="6" fill="#000" />\n'
+    '                    </mask>\n'
+    '                    <circle class="theme-core" cx="12" cy="12" r="5" fill="currentColor" mask="url(#theme-mask)" />\n'
+    '                    <g class="theme-rays" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">\n'
+    '                        <path d="M12 1.5v2.2M12 20.3v2.2M1.5 12h2.2M20.3 12h2.2M4.6 4.6l1.5 1.5M17.9 17.9l1.5 1.5M4.6 19.4l1.5-1.5M17.9 6.1l1.5-1.5" />\n'
+    '                    </g>\n'
+    '                </svg>'
 )
 
 FOOTER_WAVE = (
-    '<svg class="footer-wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">'
-    '<path d="M0 50c160 0 160-36 320-36s160 36 320 36 160-36 320-36 160 36 320 36 160-36 160-36V90H0z"/></svg>'
+    '<svg class="footer-wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">\n'
+    '            <path d="M0 50c160 0 160-36 320-36s160 36 320 36 160-36 320-36 160 36 320 36 160-36 160-36V90H0z" />\n'
+    '        </svg>'
 )
 
 TARGET_NEXT_IMAGES = {
@@ -273,17 +280,17 @@ def build_head(page: Page) -> str:
     <meta name="theme-color" content="#fbf7f0" />
     <link rel="stylesheet" href="{page.asset('css/fonts.css')}" />
     <script>
-    (function (d) {{
-        var h = d.documentElement;
-        h.classList.add('js');
-        try {{
-            if (localStorage.getItem('isDarkMode') === 'true') h.classList.add('body-dark');
-            if (localStorage.getItem('isAnimationDisabled') === 'true') h.classList.add('no-reveal')
-        }} catch (e) {{ }}
-        setTimeout(function () {{
-            if (!h.classList.contains('reveal-ready')) h.classList.remove('js')
-        }}, 3500)
-    }})(document);
+        (function(d) {{
+            var h = d.documentElement;
+            h.classList.add('js');
+            try {{
+                if (localStorage.getItem('isDarkMode') === 'true') h.classList.add('body-dark');
+                if (localStorage.getItem('isAnimationDisabled') === 'true') h.classList.add('no-reveal')
+            }} catch (e) {{}}
+            setTimeout(function() {{
+                if (!h.classList.contains('reveal-ready')) h.classList.remove('js')
+            }}, 3500)
+        }})(document);
     </script>
     <!-- /@chrome:head -->"""
 
@@ -300,9 +307,14 @@ def build_header(page: Page) -> str:
         items = []
         for slug, page_labels, *_ in pages:
             current = ' aria-current="page"' if slug == page.slug or couple_for(page.slug) == slug else ""
-            items.append(f'<li><a href="{page.href(slug)}"{current}>{esc(page_labels[loc])}</a></li>')
+            items.append(f'                    <li><a href="{page.href(slug)}"{current}>{esc(page_labels[loc])}</a></li>')
         groups_html.append(
-            f'<div class="menu-group"><h2>{esc(labels[loc])}</h2><ul>{"".join(items)}</ul></div>'
+            f'            <div class="menu-group">\n'
+            f'                <h2>{esc(labels[loc])}</h2>\n'
+            f'                <ul>\n'
+            + "\n".join(items)
+            + f'\n                </ul>\n'
+            f'            </div>'
         )
 
     lang_chips = (
@@ -352,7 +364,7 @@ def build_header(page: Page) -> str:
                     <button class="menu-chip is-active" type="button" data-animate-toggle aria-pressed="true">{esc(T["animate_chip"][loc])}</button>
                 </div>
             </aside>
-            {"".join(groups_html)}
+{chr(10).join(groups_html)}
         </div>
     </div>
     <!-- /@chrome:header -->"""
@@ -362,8 +374,15 @@ def build_footer(page: Page) -> str:
     loc = page.locale
     cols = []
     for _, labels, pages in GROUPS:
-        items = "".join(f'<li><a href="{page.href(slug)}">{esc(page_labels[loc])}</a></li>' for slug, page_labels, *_ in pages)
-        cols.append(f'<div class="footer-col"><h2>{esc(labels[loc])}</h2><ul>{items}</ul></div>')
+        items = "\n".join(f'                        <li><a href="{page.href(slug)}">{esc(page_labels[loc])}</a></li>' for slug, page_labels, *_ in pages)
+        cols.append(
+            f'                <div class="footer-col">\n'
+            f'                    <h2>{esc(labels[loc])}</h2>\n'
+            f'                    <ul>\n'
+            f'{items}\n'
+            f'                    </ul>\n'
+            f'                </div>'
+        )
     other = "hu" if loc == "en" else "en"
     return f"""<!-- @chrome:footer -->
     <footer class="site-footer">
@@ -375,7 +394,7 @@ def build_footer(page: Page) -> str:
                     <p class="footer-motto">{esc(T["motto"][loc])}</p>
                     <p class="footer-about">{esc(T["about"][loc])}</p>
                 </div>
-                {"".join(cols)}
+{chr(10).join(cols)}
             </div>
             <span class="footer-mega" aria-hidden="true">Waikiki</span>
             <div class="footer-bottom">
@@ -387,7 +406,10 @@ def build_footer(page: Page) -> str:
         </div>
     </footer>
     <button class="to-top" type="button">
-        <svg viewBox="0 0 54 54" aria-hidden="true"><circle class="ring-bg" cx="27" cy="27" r="24"/><circle class="ring" cx="27" cy="27" r="24"/></svg><span aria-hidden="true">↑</span>
+        <svg viewBox="0 0 54 54" aria-hidden="true">
+            <circle class="ring-bg" cx="27" cy="27" r="24" />
+            <circle class="ring" cx="27" cy="27" r="24" />
+        </svg><span aria-hidden="true">↑</span>
     </button>
     <!-- /@chrome:footer -->"""
 
@@ -401,14 +423,14 @@ def build_subnav(page: Page) -> str:
         if not (ROOT / page.locale / f"{slug}.html").exists():
             continue
         current = ' aria-current="page"' if slug == page.slug else ""
-        items.append(f'<li><a href="{page.href(slug)}"{current}>{esc(labels[page.locale])}</a></li>')
+        items.append(f'                <li><a href="{page.href(slug)}"{current}>{esc(labels[page.locale])}</a></li>')
     return f"""<!-- @chrome:subnav -->
-    <nav class="subnav">
-        <ul class="subnav-list">
-            {"".join(items)}
-        </ul>
-    </nav>
-    <!-- /@chrome:subnav -->"""
+        <nav class="subnav">
+            <ul class="subnav-list">
+{chr(10).join(items)}
+            </ul>
+        </nav>
+        <!-- /@chrome:subnav -->"""
 
 def build_next(page: Page, meta: dict[str, dict]) -> str:
     target = None
@@ -438,17 +460,17 @@ def build_next(page: Page, meta: dict[str, dict]) -> str:
     img_html = f'<div class="next-media"><img src="{page.asset(image)}" /></div>' if image else ""
     eyebrow = f'{T["continue"][page.locale]} · {group_label(group_for(target), page.locale)}'
     return f"""<!-- @chrome:next -->
-    <section class="next-chapter">
-        <a class="next-card" href="{page.href(target)}">
-            {img_html}
-            <span class="next-body">
-                <span class="next-eyebrow">{esc(eyebrow)}</span>
-                <span class="next-title">{esc(title)}</span>
-                <span class="next-arrow" aria-hidden="true">→</span>
-            </span>
-        </a>
-    </section>
-    <!-- /@chrome:next -->"""
+        <section class="next-chapter">
+            <a class="next-card" href="{page.href(target)}">
+                {img_html}
+                <span class="next-body">
+                    <span class="next-eyebrow">{esc(eyebrow)}</span>
+                    <span class="next-title">{esc(title)}</span>
+                    <span class="next-arrow" aria-hidden="true">→</span>
+                </span>
+            </a>
+        </section>
+        <!-- /@chrome:next -->"""
 
 # --------------------------------------------------------------------------- #
 # Legacy conversion
@@ -621,9 +643,10 @@ const opts = {
     max_preserve_newlines: 0,
     preserve_newlines: false,
     extra_liners: [],
-    end_with_newline: true,
+    end_with_newline: false,
     wrap_line_length: 0,
-    indent_inner_html: false
+    indent_inner_html: false,
+    space_after_anon_function: false
 };
 let input = fs.readFileSync(0, 'utf8');
 let out = beautify(input, opts);
@@ -649,7 +672,7 @@ def format_and_remove_empty_lines(html_content: str) -> str:
 
     # Fallback if node or js-beautify is unavailable
     lines = [line for line in html_content.splitlines() if line.strip()]
-    return "\n".join(lines) + "\n"
+    return "\n".join(lines)
 
 def format_file(file_path: Path) -> bool:
     """Format and strip blank lines for a single file in-place."""
